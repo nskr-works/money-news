@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T22:33+09:00",
+ "updated_at": "2026-11-29T01:20+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -1208,6 +1208,19 @@
    "type": "news",
    "published": "2026-11-26T17:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f7650ab9b556765b",
+   "title": "クレジットカードおすすめランキング41選【2026年最新】人気クレカの還元率・年会費も比較",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcmVYcXJOc2ZLUHJ0TUxQTDUxTTJkSzNSbF94NHVWY21fbkU3VlRCMFNjb1VMWG56VTVsZUJCWFJ1dzdYYWxIbkZ5YWdzaFplZXduM0JSZmFud3RhTUtaOGdsdlg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "クレジットカードおすすめランキング41選【2026年最新】人気クレカの還元率・年会費も比較 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-26T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "f3a11068d41c232c",
@@ -3607,6 +3620,19 @@
    "via": "日経クロステック"
   },
   {
+   "id": "00470bd510ec7674",
+   "title": "JR東日本株、高値へタッチ Suica刷新でさらに跳べるか - 日経ヴェリタス",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUlVQWF9QS2NEeWtJRVNoVWZkQmhJb0l2T2x4c3JyZFRmVC1LbGJiWjJKMG9yc0RoMXc1UHhaNGg4VXQyMlc1cTFYZEtEdFl3RWc4T0c2Z3o3VE0wWl95MDhxaGctbW9iNzF3TDE4Y1BrYUJ4ZUVROVlGTG4zZw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "JR東日本株、高値へタッチ Suica刷新でさらに跳べるか - 日経ヴェリタス 日本経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-24T05:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
    "id": "f1cf75a6703aadf9",
    "title": "後払い決済（BNPL）銘柄への需要が再び高まるなか、AFRMの上昇は続くのでしょうか？",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0VuOEtKWDA0MmNsRGNHZmgwT3lyaGZReEpqaFh5SEdPQXF0eVBoOEtyVlhSaF9xNWRIZWxtU01uX2EzQkRuOThadzFhZERpTVgtNDFza2RSb01Vb2YxT042SERzd2dhODc5clJ0WFFSY3hOeVdybks5T1JLWENWZmdkVXB0UVB2REd3Yg?oc=5",
@@ -4139,6 +4165,19 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQZzJfejNUNFZOclV1Q1hBLVdUNENjalJSSzF2Vmg3T3RTZXNQVDFfdDRGT2NjeTAtVEtVdmcxWlZsTTBiTThBTjFqU2xyUkp1RjFyMTZyNXVuRmtqT3NMUl9VMHJXVTYtb24wX2JGY2ktVmFZVmQ0SExrWlgxaHM?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "六花亭 クレカ情報8000件流出か セキュリティコードも 不正利用1件確認（テレビ朝日系（ANN）） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-22T09:48+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "c85739e630159ddf",
+   "title": "六花亭 クレカ情報8000件流出か セキュリティコードも 不正利用1件確認 – Quebee キュエビー",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80SDdsZkdwbFdsaENFcTZ5ejh1d3VOY2Z6Mm1ZNnNGZDJMeVM0TUkwS1NuVWNaVlVyVE02WXdwd2I2T3RoY2RhNVJYR1dvZWk2SXcwbFg5N28?oc=5",
+   "source": "QAB 琉球朝日放送",
+   "summary": "六花亭 クレカ情報8000件流出か セキュリティコードも 不正利用1件確認 – Quebee キュエビー QAB 琉球朝日放送",
    "categories": [
     "credit"
    ],
@@ -39916,47 +39955,6 @@
    "type": "news",
    "published": "2026-10-08T15:00+09:00",
    "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "801f33c310d84c1e",
-   "title": "World Liberty Financial、USD1の決済対応拡大 Meshの加盟店網に展開",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2dyVzFQSVNfUzc2a3VRZk1mRE5nbkNrdktrejJmcXpiWDlTNFlyVUpfc1JHNmo5YkJzS1BQNmdBdkV6U1oyQmdHZ2pPbzV3Tnl5UzA3aWxnVUc4RDRjcS1KcENoc25wVDE4Rm9RMVpDWG9wSWV3SU91Q1lrSTB1VWdjMzVJMjVXQ2c2OGpSSUdoTnkxdWU3YWtHajNVbFJJRFlVTFA3WE81U0RNZ3pSZGxxeDcyRW5Eak1falJjVjg?oc=5",
-   "source": "디지털투데이",
-   "summary": "World Liberty Financial、USD1の決済対応拡大 Meshの加盟店網に展開 디지털투데이",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-08T14:29+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "82d394cf1b200e3d",
-   "title": "Stripe、Parafin の買収に合意",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtZnZ2MThjZjllSWxnYkNNdWJ1am9qeURwUjFieTY4RWhzdFRuREV1cWJ6UXRIRENxTG5WbjB0d2tzZzVycUplMVJ5cnZicWdGdGtxZFVFWElYdU0wTFNZbk1ROUphcjRKNUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "Stripe、Parafin の買収に合意 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-08T14:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ストライプジャパン株式会社"
-  },
-  {
-   "id": "f3c15f56c005e9dd",
-   "title": "Mastercard、東京の街をキャンバスにする新感覚GPSランニングイベント「Mastercard GPS RUN」を10月8日より開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000145.000037691.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[Mastercard] [画像1: https://prcdn.freetls.fastly.net/release_image/37691/145/37691-145-30db412d65d2c6a6e5aa3040d289825c-1949x1008.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-08T13:40+09:00",
-   "company": "Mastercard",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
