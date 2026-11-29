@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T18:21+09:00",
+ "updated_at": "2026-11-29T22:44+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,32 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "11b44a5ebbf6b0e7",
+   "title": "お得に旅したいならクレジットカード選びから。旅行に効く「旅クレカ」5選【旅モノグランプリ2026】",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PRk1NQU5TWmlsTi1Lb0ZzbnBsUXNBNXE0Z3FobkJGaUtuYkhKUkw0Zi1rdXc5c0NCdm9JZXpMc29aVFFPWjdzUTZCUy1TOTFDM2NRUw?oc=5",
+   "source": "GoodsPress Web",
+   "summary": "お得に旅したいならクレジットカード選びから。旅行に効く「旅クレカ」5選【旅モノグランプリ2026】 GoodsPress Web",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-29T21:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b165aa5ae2b02302",
+   "title": "汚職や不正行為に対抗するため、行政改革とキャッシュレス決済を推進する。",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcTYxR1dQbGNsM1ROenhaV1VrR3NtMW9MeHhNZm5RWDF0cThEeE15M2tCRk0wV1oyOTEtRE1YT2JBdW5HUUFCREVabEs4LWFXaGpDTHZjT1Jjd1FEZzJxMjFKSm9WdV9Sc2tTdXppV1lVczNVbk1HU2lIREo4eE5pNUFiQkRlT0tGR1R1c1JVelBtYmxBQzBUaktiTW9YRUNvbnBwV2loZVRldzBCRFpJSExzXzl1NDByOWZkQw?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "汚職や不正行為に対抗するため、行政改革とキャッシュレス決済を推進する。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-29T20:59+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "450938e6618edd91",
    "title": "デジタル時代の相続で家族が困らないために必要な備えとは？ PayPay銀行が語る「デジタル資産」の引き継ぎ方（BCN）",
@@ -67,6 +93,19 @@
    "type": "news",
    "published": "2026-11-29T15:58+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "d84e4bc73dde47da",
+   "title": "宝くじをau PAYで購入すると最大5000 Pontaポイントが当たる 20代・30代は山分け特典も",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Od29oZjBMLU9wd0hpdUxVTDZ1eUZUWlVnRk1OOWY2RFByc3pGX25aT2ZpRzJVM1pfQzBGeTY0Ym11VUlEU1dadDFJd3VOU2JtUE1PSm1iZ1dLalh2TVBR?oc=5",
+   "source": "Infoseek",
+   "summary": "宝くじをau PAYで購入すると最大5000 Pontaポイントが当たる 20代・30代は山分け特典も Infoseek",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-11-29T14:33+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "9bfbe2ec8f795244",
@@ -1090,6 +1129,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "074757b1b19a94f5",
+   "title": "茨城県稲敷市でau PAY決済、中小企業のお店は最大20％・大企業のお店は最大10％還元",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tTjJ4QlYtRmZ2U0hXTWZac2o5M19ucTM0UzdJck1IWHJ3WnFUSy1MMV9YLU9wdVBNVXpwYmZqeF9sOFdoeVl3UzRPbmV1bHVTNVBEN0g0WEQxUGZ6d1E?oc=5",
+   "source": "au PAY magazine",
+   "summary": "茨城県稲敷市でau PAY決済、中小企業のお店は最大20％・大企業のお店は最大10％還元 au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-11-27T08:40+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "88190125dcc17b8e",
    "title": "【鈴木淳也のPay Attention】「AIが買い物」は実現するか? エージェントコマースに必要な12カ月の助走",
    "link": "https://www.watch.impress.co.jp/docs/series/suzukij/2158785.html",
@@ -1441,6 +1493,33 @@
    "summary": "改札前で慌てない！電子マネーの残高がわかるパスケースが登場 ウォーカープラス",
    "categories": [
     "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-26T17:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "23a1ce8168a0f6c3",
+   "title": "即日発行クレジットカード21選【2026年最新】審査が早い即時発行クレカは？",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTEJBNFBPd2dIY09PMXVKNHh2UmlSNDQ5WkRJb2tQWloyOS1qS0hqbi1VMWRfeDAxVjc4N2Q4MmhxTUJMVnJuREhVejNNN0xjOVl5aTF0ZXZ3bG5XVGRGY2diOFU5ektjOXc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "即日発行クレジットカード21選【2026年最新】審査が早い即時発行クレカは？ ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-26T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "653210bf12c73509",
+   "title": "【2026年最新】交通系クレジットカードおすすめ12選！タッチ決済乗車との違いや選び方も解説",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZSWZvTzJ2aldjRERDMlF1TEMtdUwyN0dBVnZOTHlpRElKdWJuSXNaZk1QelR2YURNenFSTUVzOWZLeXE5WlN2TnI2ancyUjByeTBlOGtoUUFSd21wN3c?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "【2026年最新】交通系クレジットカードおすすめ12選！タッチ決済乗車との違いや選び方も解説 投資情報のフィスコ",
+   "categories": [
+    "cashless",
+    "credit"
    ],
    "type": "news",
    "published": "2026-11-26T17:00+09:00",
@@ -39872,86 +39951,6 @@
    "type": "news",
    "published": "2026-10-09T03:20+09:00",
    "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "e6031c03ed1f873c",
-   "title": "『AEON Pay』が『GiGOアプリ』に導入！ ゲームプレイや回数券購入でキャッシュレス決済が可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YaDJVTDZQVFQ0OXpiTENJZHloR0UxN01hcVQ4X0M1Z2h1RXIwejdoSXpGUW9weHd4QldXS0NZcmZsX1dtTER6SC0zRkVBTXdQbjJNRk83eHJ6NWwyY29nVDlYeUp6WlRHb1E?oc=5",
-   "source": "AppBank",
-   "summary": "『AEON Pay』が『GiGOアプリ』に導入！ ゲームプレイや回数券購入でキャッシュレス決済が可能に AppBank",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-09T02:31+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "d2ac35380cd40241",
-   "title": "車両決済サービス市場需要における世界最大20社",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSkRoOFZ2c21EWk1iYnFjTkRWLUlmdVdRRXhqdFozbm1ZbVhEYWY2b01JUk5ZQnBpWXhHdGI4TzZrN3Z5aTdaai1Wa21za1FsSFhfOWE2OTQyMU1Ld1pwSGpzb2prSnROVm5VWkhGcjE5U2VBa0pvQVhZQkZQcXVyeHlvTlJQNzQzS0Y3VFZCeVNNUGlkck4xQ25mUkNRMzUtaEp0WThfUko2TTRwb3JLZXNBa04zcDZ0Mk1MdjdVRFVuc2czakZtMy0wRFM?oc=5",
-   "source": "Spherical Insights",
-   "summary": "車両決済サービス市場需要における世界最大20社 Spherical Insights",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-08T23:34+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "7c464a2eb1b63a47",
-   "title": "パンパンくんの“成金デザイン”クレジットカードが爆誕！",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqcHBVX3JtVExiVEZIWWs0ZkRaWTl1NW5QdVByWWltSTZTdHhDWjNaN0VILU1wVU9lUEx0el9HWU5XQi1ha19fTEdORmthSlUxSFR0Q1Fn0gFbQVVfeXFMTk02ZUlXYlBsVC11SGsxWU51ay1UX2JEU2FlejBzX2FURUMtVHVKRzZGNm9MdGN5cmpsdHVsa0dPSjF5RlU5aTRXTGFKZzd5ekNaNF9FU1FGd05lVQ?oc=5",
-   "source": "ウォーカープラス",
-   "summary": "パンパンくんの“成金デザイン”クレジットカードが爆誕！ ウォーカープラス",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-08T23:17+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "de3f761f9632f390",
-   "title": "画像131 / 131＞「電子マネーだよ早くしろ！」と切れる客。だけど電子マネーの種類によって、レジの操作が違うことを知ってほしい…／チェッカー鳥海さん、レジまでお願いします",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDd1pRdjNPQjJJZURCdWl1UUVOUUo5N2FuNVA1XzVENDdaWXVGY2R3ZUVFYldXUVRSVVYzV2pxdHQwV1VGS19TcEdjNEhNMjZOeThVdkY1dHVIUHlCVnRMZEV3ZTlHejh4MUM4ODln?oc=5",
-   "source": "ウォーカープラス",
-   "summary": "画像131 / 131＞「電子マネーだよ早くしろ！」と切れる客。だけど電子マネーの種類によって、レジの操作が違うことを知ってほしい…／チェッカー鳥海さん、レジまでお願いします ウォーカープラス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-08T23:11+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "6f84bba2b83c7c61",
-   "title": "トランプ一族支援のUSD1、世界数百万の加盟店で決済対応へ（NADA NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DUjRrRU5xZURfdm9SMGFLRGp6ZmFpTnVZQTZvN09fNE0xbXBZQThyWWJMN2VoeFVWZVV6aDgyQzdJenlSZXRVYW05andZdDVyaTI3bEFaemZlVGZ4Z2hERl9kZ1ZCN2RBTldEZVJmOWJQRXNtQmFqVjh2VnpleFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "トランプ一族支援のUSD1、世界数百万の加盟店で決済対応へ（NADA NEWS） Yahoo!ニュース",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-08T19:30+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "6d03259b7a5c8421",
-   "title": "「Stray Kids」 × FUQUOKKA[フクオッカ] 福岡公演を記念した限定バウムクーヘンを発売",
-   "link": "https://prtimes.jp/main/html/rd/p/000000140.000011956.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社 ぶどうの森] Stray Kids World Tour <RUN IT JAPAN>のみずほPayPayドーム福岡公演開催を記念し、「Stray Kids」と福岡発ギフトスイーツブランドFUQUOKKAがコラボ！ [画像1: https://prcdn.freetls.fastly.net/release_i...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-08T18:41+09:00",
-   "company": "株式会社 ぶどうの森",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
