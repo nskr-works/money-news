@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T01:20+09:00",
+ "updated_at": "2026-11-29T11:35+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,32 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "623c13c3dcd8eb6d",
+   "title": "ソフトバンク・周東佑京 「タッチ決済どんどん使って」福岡市地下鉄博多駅の一日駅長で奔走（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wTTJVS1N6alFQMnpQeVBvYkZ2b2JGRHBzN3U0WFVsVDNFNFJTSG13X3hQUnJFMmUxa2xxSVlESGZnS0tPRjBydDNxN2Z5Zy1JYndXb1Z0X0FhUlpRN3VzTzBaeHBZLTh1Rkg4T1RPZTNQd1pPRVdUNkFlWE0weGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ソフトバンク・周東佑京 「タッチ決済どんどん使って」福岡市地下鉄博多駅の一日駅長で奔走（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-29T06:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "019e7a656bf72dda",
+   "title": "ほっともっと「カニクリームコロッケ弁当」発売記念で電子マネー/金芽米3kgが抽選で当たるキャンペーン実施",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QdFVQRTRCeHU3Z0VJbFFBWE5LMWFRWnFlSnpocWhzTGswZDlINWdLNFlCcHZ3TjhyeWEzRE1iczYzVE5wZjdTX0RUdmc0amtKaFU0WS1IU2QwRDI4VlRSVE93U1BpWm9OZlE?oc=5",
+   "source": "グルメ Watch",
+   "summary": "ほっともっと「カニクリームコロッケ弁当」発売記念で電子マネー/金芽米3kgが抽選で当たるキャンペーン実施 グルメ Watch",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-29T05:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "0a8d930060bd91fd",
    "title": "【タッチ決済未導入】JR東日本と京成電鉄で導入されない理由と今後導入される可能性は？",
@@ -289,6 +315,19 @@
    "type": "news",
    "published": "2026-11-28T08:29+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "cdaabfa6626b58fb",
+   "title": "キャッシュレスに“ちょい足し” インバウンド集客成功店の知恵 （3ページ目）",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFRfYmxFSmhKVmZIWGVrRmNCTFAxVlBXbnQtZGxVZTZ6OXN5T002LVNwZUppeDZ6ZXZyNFk5Y1dVeEFtV2VJX2J3U2xrYjlmcEFISURsQ2JsN0NoN041MEljZUJ0NnZSclpFVG96VUF0MGtWNGxrNW43LUdDMzFnS1pINjlUdVM0R0lJeXZlWUhWdTJpV1dJaw?oc=5",
+   "source": "日経クロストレンド",
+   "summary": "キャッシュレスに“ちょい足し” インバウンド集客成功店の知恵 （3ページ目） 日経クロストレンド",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-28T08:23+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
   },
   {
    "id": "0d564a24c09bca17",
@@ -870,6 +909,20 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11RGpSQ0piUWwwQmFDX0h3eXhoeW9WR1ozbnFKX3c1eVVYVGxDMFo3VS1kcnd4QUhTaXdONWM2SkVUcll2T1plODRXSzU3bEZLVXY5T3dpVGZEUG1JaW9xU2NQRzFHUlJ5eWc?oc=5",
    "source": "PR TIMES",
    "summary": "Stripe インサイト：「Stripe AI インデックス」を発表 PR TIMES",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-11-27T10:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "ストライプジャパン株式会社"
+  },
+  {
+   "id": "e488d3935325c0a8",
+   "title": "Stripe インサイト：「Stripe AI インデックス」を発表 | ストライプジャパン株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11RGpSQ0piUWwwQmFDX0h3eXhoeW9WR1ozbnFKX3c1eVVYVGxDMFo3VS1kcnd4QUhTaXdONWM2SkVUcll2T1plODRXSzU3bEZLVXY5T3dpVGZEUG1JaW9xU2NQRzFHUlJ5eWc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Stripe インサイト：「Stripe AI インデックス」を発表 | ストライプジャパン株式会社のプレスリリース PR TIMES",
    "categories": [
     "psp"
    ],
@@ -2716,6 +2769,19 @@
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBRcVg0VGJURjlCcTdSdThhejdVRlp6NU9aMEVYVjNjM2QxOEQ0c21jRWxIMnVFWTNULUo4aElwRW1WMG8?oc=5",
    "source": "CoinPost",
    "summary": "「ビットコインでも最大4％還元」クラーケン親会社、米国でクレジットカード2種発行へ CoinPost",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-25T07:05+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "17457a08c447e944",
+   "title": "クラーケン運営のKrak、最大4%をビットコインで還元するVisaカードの米国ウェイトリストを開始",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VRDZjLTI1eVBrdkE5Qno0ZjRwR1c5aXMwTUxtYWhKNm5GQ01iOW5PVTJ0YWFCZ0p6UFlsc0xDS0pMZVB3UXp1RVROYURPOXBYcWZhZG9acFBlVWZmRzVsM1NVZ29nVjZ2Z05MVnUzN0RDMk5Q?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "クラーケン運営のKrak、最大4%をビットコインで還元するVisaカードの米国ウェイトリストを開始 BigGo ファイナンス",
    "categories": [
     "credit"
    ],
@@ -39887,74 +39953,6 @@
    "type": "news",
    "published": "2026-10-08T15:53+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3a5e8331bb676aad",
-   "title": "ジョルダン、竹富町・西表島交通の路線バスで島民向け顔認証キャッシュレス乗車サービス開始",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MSkJHZXJfb1hPZThQSGZSU0kwQ2MyRzJoN2Y5MnJUdjRlOHY3dzRWd1phWU5ZU2VXYU9Rc3Qzalo1RVVSUWhFX2JqWkhZUC1ldzJ4dk9TM3NUTksw?oc=5",
-   "source": "マイナビニュース",
-   "summary": "ジョルダン、竹富町・西表島交通の路線バスで島民向け顔認証キャッシュレス乗車サービス開始 マイナビニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-08T15:24+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "01aad2209d8a3ff6",
-   "title": "インタセクトはユーシーカードと連携し、 ウォークスルー型無人店舗・スマート冷蔵庫の クレジットカードタッチによる入店と自動決済に対応開始 | インタセクト・コミュニケーションズ株式会社、ユーシーカード株式会社",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jVVpzM1RyR3B4Mlh5WEJIclQwNFVhQmRYSTN4N1R1b2Y4c1BZV25hbXlfSkdZa08xRlhUem5xc1ZVNW40TDFnVmJKMWEwdw?oc=5",
-   "source": "アットプレス",
-   "summary": "インタセクトはユーシーカードと連携し、 ウォークスルー型無人店舗・スマート冷蔵庫の クレジットカードタッチによる入店と自動決済に対応開始 | インタセクト・コミュニケーションズ株式会社、ユーシーカード株式会社 アットプレス",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-08T15:00+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "インタセクト・コミュニケーションズ株式会社、ユーシーカード株式会社"
-  },
-  {
-   "id": "91b4c074d0140a76",
-   "title": "インタセクトはユーシーカードと連携し、ウォークスルー型無人店舗・スマート冷蔵庫のクレジットカードタッチによる入店と自動決済に対応開始 | インタセクト・コミュニケーションズ株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZ1FZak1uSGxadk1aRFF6eHNkd0tvZ25nQmRGcnk0bXo0VDh4U3hBbHE2bm1FOXMybkV6MGtVMVdWbXUzaE5TTGlwcThRVk92UXFEeTV0cktHczI0dktIWjk1M1RxcDJsX3c?oc=5",
-   "source": "PR TIMES",
-   "summary": "インタセクトはユーシーカードと連携し、ウォークスルー型無人店舗・スマート冷蔵庫のクレジットカードタッチによる入店と自動決済に対応開始 | インタセクト・コミュニケーションズ株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-08T15:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "インタセクト・コミュニケーションズ株式会社"
-  },
-  {
-   "id": "b6de85fd06ed621a",
-   "title": "「AEON Pay」がGiGOのアミューズメント施設向けアプリ GiGOアプリに導入",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UQ2p3cXZuTnVqYmpRaTVHQ1QxWmdjbHd1QzFqU2FEd3h4eUFQTlE3bFV4SmYxYVMxVHZjdHhDeTJHd3pSZnMyb0lobGgxUQ?oc=5",
-   "source": "アットプレス",
-   "summary": "「AEON Pay」がGiGOのアミューズメント施設向けアプリ GiGOアプリに導入 アットプレス",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-08T15:00+09:00",
-   "via": "@Press（決済）",
-   "company": "イオンフィナンシャルサービス株式会社"
-  },
-  {
-   "id": "b7959be978561cce",
-   "title": "GiGOアプリでAEON Payが利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT1hLeUVJcU0yaGFEMVJaOF9fang4c3NlSllNLU9ETWU5Zk1RbmN0eTFNOWdlclRrLVFMa2JVZDBVMjBCdXFUek9xRGpsTkQ3UVZkNUZwZEI5Szk4cGVySjQzb01NRUp4QmhFdjRnM3pFZm5HUGtLRGpNRk45Y2l0aHF6U2VRX19qcUwyQWJBZHdsQ21uZWdRX012SWMtNmFmbVJnQnlOd194d2RSbkxBSEw4SnhBNE1jc1Fwd2thRU9aTGZyUmtj0gHHAUFVX3lxTE1PWEt5RUlxTTJoYUQxUlo4X19qeDhzc2VKWU0tT0RNZTlmTVFuY3R5MU05Z2VyVGstUUxrYlVkMFUyMEJ1cVR6T3FEamxORDdRVmQ1RnBkQjlLOThwZXJKNDNvTU1FSnhCaEV2NGczekVmbkdQa0tEak1GTjljaXRocXpTZVFfX2pxTDJBYkFkd2xDbW5lZ1FfTXZJYy02YWZtUmdCeU53X3h3ZFJuTEFITDhKeEE0TWNzUXB3a2FFT1pMZnJSa2M?oc=5",
-   "source": "South65",
-   "summary": "GiGOアプリでAEON Payが利用可能に South65",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-08T15:00+09:00",
-   "via": "Googleニュース「コード決済」"
   }
  ]
 }
