@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T19:31+09:00",
+ "updated_at": "2026-12-01T01:07+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,59 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "62d6a8e3bda016db",
+   "title": "[本日の一品]丈夫でスマホスタンドにもなるMagSafe対応カードケース「AMS-MAGCSZERO」シリーズ",
+   "link": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2160614.html",
+   "source": "ケータイWatch",
+   "summary": "最近ではFeliCaやNFC、QRコードなどを使い、スマートフォン1つであらゆるキャッシュレス決済手段が利用できるようになりました。ですがスマートフォンのバッテリーが切れてしまったり、混雑や通信障害など何らかの理由で通信がうまくできなくなったりすると、スマートフォンでの決済がうまく利用できなくなることがあるのも事実です。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-01T00:00+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "083daede37b2cb45",
+   "title": "「不正利用でお金は戻る？」PayPayの補償条件と被害に遭ったときに確認したいスマホの対策3選",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiLXptNUJON1B3VnZ2RDkwSlRwRWl1ZXpuNFl6cW9OMWNhRE5GSEkyTmlybFQ5NGR5dll0R0pTejJDanYxYk85aWJIMXRmdlU?oc=5",
+   "source": "TRILL",
+   "summary": "「不正利用でお金は戻る？」PayPayの補償条件と被害に遭ったときに確認したいスマホの対策3選 TRILL",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-30T22:50+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "1951c70d87118d78",
+   "title": "【経済】タイ中銀がBNPL規制へ、2027年1月から20歳以上・年利上限20%",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYUJoYm1Wbnk0ZlZhODdSa01nVkU4dUMxUmI2MGh0Q0g2Ty1OTTlhQk5pRi14M1NWSlduQ2ZRQXY0aDNZMTFQZWR1N2ZjZVdf?oc=5",
+   "source": "バンコク週報",
+   "summary": "【経済】タイ中銀がBNPL規制へ、2027年1月から20歳以上・年利上限20% バンコク週報",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-30T21:18+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "a7ca06842ce365b1",
+   "title": "国境を越えたQRコード決済をより深く普及させる。",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQjdCUHkzWjNYN0phMmxjTVozRnRlNUNvTUtRVHBlMFpIRzNOc0RIV1QzM2lRN2YtQkJseWhCcEZNNnYtMTJHeUtuREF5SmZBcnhqcG12WmM5SURCazNxWGM5d0FqY1pWMEVSbUczbmtQczA0YkpaRm5fYlV5ei15UlpJZFJsdXJ4?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "国境を越えたQRコード決済をより深く普及させる。 Vietnam.vn",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-11-30T20:32+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
   {
    "id": "02b9f2650776416e",
    "title": "au PAY、茨城県稲敷市・栃木県鹿沼市で最大20％還元 12月～",
@@ -517,6 +570,19 @@
    "company": "JCB"
   },
   {
+   "id": "a58c798ae4a56c7c",
+   "title": "楽天ペイ、稲敷市の対象店舗で最大20%還元 12月1日から",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IRU1MQmRvV2FlOWY3VXFkR1lqcV9vLUR2VE91bUlmRjRNc05fQ1lPV1o2MzlCNUotS1VodTM2bFlMeTM0M3g0?oc=5",
+   "source": "Dellows News",
+   "summary": "楽天ペイ、稲敷市の対象店舗で最大20%還元 12月1日から Dellows News",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-11-30T10:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "c7e205d1c567e14c",
    "title": "【2026年最新】韓国旅行プリペイドカード比較！WOWPASS・Travel Wallet・クレカどれが正解？",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZbFpQTlh3YUR5SEFBcUp5QWNVM2sxRERRbEhZVmxySDBnT24zeXFJTUYtSDNraHNneEZQanBOamcyUmdjdTVSOTdWS2RCaE8wenRz?oc=5",
@@ -861,6 +927,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "a44f73fb0b7529e4",
+   "title": "セブン-イレブン、電子マネーで支払時の不具合「店舗ごとに順次復旧」「大変ご不便とご迷惑をおかけしました」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sbnEzZWRlNmNXa3Z2eXI1d2NGWFo1UTYzMTEwN2dJOXpJbmhVYVNzQWxYeVV3ZVFTNW9DNFBJNGduc0IyanNDemowaGl0VkZZQ0xZN2F2QlBOYnRwQ2cyTEI2OXJoSjM3bENIaWJxRU8?oc=5",
+   "source": "山陽新聞",
+   "summary": "セブン-イレブン、電子マネーで支払時の不具合「店舗ごとに順次復旧」「大変ご不便とご迷惑をおかけしました」 山陽新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-29T02:01+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "f9811f31cff1aa3a",
    "title": "介護ロボット、ヒットゲーム、決済端末、M&A仲介…狙い目の8銘柄 （2ページ目） | 日経トレンディ",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckZuRWZfLVZJeDNWdW9XaE95SXBmSWJ4bjc0bjdTWmN5TkY2U2VDNWdvMG1PSXhwR2NrbjNrX193cDU0WWxzYzFRR1plbE5uVktVekNhSWphM3Z1Tk9GSnR4cS1ZdU5xcGNxSkJ0dzFUaHZablhITDNvMkNfeURUU25vOWUxUTNBeUZoYVJVc0l0ZkFrUWlnUA?oc=5",
@@ -963,6 +1042,20 @@
    "type": "news",
    "published": "2026-11-28T17:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b8df753afc03bf0d",
+   "title": "「楽天ペイ」、島根県大田市が実施する最大20%還元の「おおだキャッシュレスキャンペーン」に参加",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LVFNFOHJXY2I3Rlp1SUs4S0x6dWQ5VGZxQjAwcFVzTVJjRkNZUDQ0TVZBUlpZcV9tZlU0VjAxemRhUmFwVWxjOGpkZ1RFeUphSHc?oc=5",
+   "source": "山陽新聞",
+   "summary": "「楽天ペイ」、島根県大田市が実施する最大20%還元の「おおだキャッシュレスキャンペーン」に参加 山陽新聞",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-11-28T17:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "4003048376d6d23c",
@@ -1459,6 +1552,19 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ITTFRTm03S0N1MHV3dnhQYjJRODRiMU5TZGt5ZkxzQnRKTE13MHRKaFZpNDJHMlJUSmg0Yi1JLVZlNGx6aWtmTkNRazdNeUlMRUs3dmxaN3BpajRYcFFESDAzVlVndw?oc=5",
    "source": "オリコン顧客満足度ランキング",
    "summary": "【79枚比較】おすすめのクレジットカード 年会費無料ランキング【17,026名調査】 オリコン顧客満足度ランキング",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-27T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "543eb84f3b6d3842",
+   "title": "HFM クレジットカード入金手順｜入金できない原因・対処法",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vY1B1MkV1N0JlcXR4QzI5YzYwUXRKcTN0enRyOXpWWGNXVlNtMXRmU08tdDRzSFJJMlM5LTRfYjRfYTFLcHU4Q1p2ZmFUNHpFS3ZBNlV4WUFtREFYWnNkRg?oc=5",
+   "source": "HF Markets",
+   "summary": "HFM クレジットカード入金手順｜入金できない原因・対処法 HF Markets",
    "categories": [
     "credit"
    ],
@@ -39853,110 +39959,6 @@
    "type": "news",
    "published": "2026-10-09T20:13+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "373986e7403a13d2",
-   "title": "マスターカード Ａ 株価[MA/Mastercard A]最新ニュース 日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNEFvUGtzOG01YjNXVklITHd0alBYRlhfUWFQdEdfYWloZ0EtUzZQNHc3eFVLSk03YmJXTzlUamxFclhMeGlDOFRvN05sbWVzYnB3?oc=5",
-   "source": "日本経済新聞",
-   "summary": "マスターカード Ａ 株価[MA/Mastercard A]最新ニュース 日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T19:58+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "504308ba823bf5f0",
-   "title": "宿泊と現地のお買い物でお得！楽天ペイが札幌市内で最大20％〜22.5％ポイント還元を実施",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MRDRTeUlvXy1seWo4QW5ZdkNGRFM0WGxsQlkweHNIaXphV241UDZkMEFGLVJqN1g4YnBTTjBFcG5SUGJsN1ItU1c5ci1aOGR1U1pV?oc=5",
-   "source": "DXマガジン",
-   "summary": "宿泊と現地のお買い物でお得！楽天ペイが札幌市内で最大20％〜22.5％ポイント還元を実施 DXマガジン",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:54+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "515733f9bc081de0",
-   "title": "「当選金1億円を受け取れます」とメッセージ 80代の女性が電子マネー323万円分だまし取られる詐欺被害 警察「身に覚えのない当選メッセージは無視して」広島",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BbzZpSHBGeklWcVdmU1hsZDNsN1pWR3hIV0VpOV9DaFB1YU5GTnROdm1qRnZpX0hLTEZOQi1KVUFkZFNmNU1vaUViVF9QYUc4Qmk0UjlzT3pxaUM1RmNV?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「当選金1億円を受け取れます」とメッセージ 80代の女性が電子マネー323万円分だまし取られる詐欺被害 警察「身に覚えのない当選メッセージは無視して」広島 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:36+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "857271705ac52ff2",
-   "title": "「特典がすごい」クレジットカード8選｜入会特典目当ての人も必見！高額な優待サービスはこれだ",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2E2c2FWejJ4TnJ5MEZYYWpNRmRFVjhuLUhLZnQ4TVA0X3NDcmRtZTlkUkR4VGdkeGtRVVNOcDRZOXB2UUFxbHNVRzZ4X3JaNjRmSzJuUXE0UEdUNTJ1WkZOY1lXbnJ4Q1BzZTJhdDF1RVAxeGNsc0JNMVRzV2Q2VnV3?oc=5",
-   "source": "ライフハッカー",
-   "summary": "「特典がすごい」クレジットカード8選｜入会特典目当ての人も必見！高額な優待サービスはこれだ ライフハッカー",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:34+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "724650c14c88d157",
-   "title": "NewsPicksで利用者情報が漏洩か クレカ番号の一部も [不正アクセス]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OeVJuaVJaUWN3QVRCX0FnNERTV1I5bjR5clQ1aGdVYlBSeS1oSjE3Y0NKMVcxVU1PM3Q4STFCbGE4Q3pKTXFEdzdCYUN6RFNsU3RYQm5XSDF4LUY3T19uczcyM2FyN1U?oc=5",
-   "source": "朝日新聞",
-   "summary": "NewsPicksで利用者情報が漏洩か クレカ番号の一部も [不正アクセス] 朝日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "33b013daf4a47d53",
-   "title": "年間100万円利用でお得なクレジットカード！50代・40代におすすめのゴールドカード8選",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEJsckJGNWJBMGljdVdiaXNzSWdBR1YyUFFlYmJhbm1tZEtCOGlfZ2pwVEE1ek94OVZIZzdpMXpiOGk3YjV2SUpsRnZqVnVzUDIxMm9NOGxXVFJuNnJ1TWxwdjFJSGF1TUt4eGlyVDlVSXdOSm1ucUZvZU9FMjJCUjl0SHpNRlJvLXowNG1zVDNLQXM?oc=5",
-   "source": "ライフハッカー",
-   "summary": "年間100万円利用でお得なクレジットカード！50代・40代におすすめのゴールドカード8選 ライフハッカー",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:18+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "da8d38b384a17715",
-   "title": "NewsPicks、最大117万件漏えいか クレカ情報も一部対象に",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sY3B1QjFfU3lwOFNPRndPYjliU1RFUzdXRnBKVkpHR2M3SFc0X1ktaXZId0JRakFyejhfbm1USzVXVVlyNXRHYW5YVXk5WE9WSzNyQTNlZTlnd2FWZnlFeXZlUGRlYTY5RF8yeVpBTnlkZmM2S2cwM0s0WQ?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "NewsPicks、最大117万件漏えいか クレカ情報も一部対象に ニコニコニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:09+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "3117e9f837612980",
-   "title": "楽天グループ、1億件超の会員情報流出説を否定 「情報漏えいが発生したという事実は確認されておりません」",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/09/news080.html",
-   "source": "ITmedia Mobile",
-   "summary": "サイバー犯罪フォーラムで楽天の会員情報1億件超が販売されているとの投稿が拡散した。ITmedia Mobileが楽天グループ広報へ取材したところ、流出の事実は確認されていないと回答した。同社は不正利用対策としてパスキーの導入やモニタリング強化などを進めている。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-09T18:08+09:00",
-   "via": "ITmedia Mobile"
   }
  ]
 }
