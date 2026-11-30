@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T11:55+09:00",
+ "updated_at": "2026-11-30T17:26+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,22 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "ea22650d5b41bd3d",
+   "title": "GMOペイメントゲートウェイ、「請求書カード払い byGMO」にてAPI連携を提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000005616.000000136.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[GMOインターネットグループ] GMOインターネットグループのGMOペイメントゲートウェイ株式会社（代表取締役社長：相浦 一成 以下、GMO-PG）は、企業間決済サービス「請求書カード払い byGMO」において、銀行サービスや会計・請求書管理サービ...",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-11-30T14:40+09:00",
+   "company": "GMOインターネットグループ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "67e606e231d5e97c",
    "title": "ハノイ：地元の市場の100％がキャッシュレス決済を導入。",
@@ -39937,20 +39953,6 @@
    "type": "news",
    "published": "2026-10-09T11:34+09:00",
    "via": "INTERNET Watch"
-  },
-  {
-   "id": "2a42dab0b11eae4b",
-   "title": "アップガレージ、PayPayマネーライト導入でキャッシュレス買取を実現した新サービス",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jRmJOTEgxaDQ4ZVNFaExlcE5PdmtyRXFXbHNxTlkteVRXaXNheElJVXRoczJ5UkJxSURvWEZPUDF6T0xONkJ6OWZEZEVBZ2FMc2NSTW84MjZYNmJKV2wtUlU2S3p5THUtQWhv?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "アップガレージ、PayPayマネーライト導入でキャッシュレス買取を実現した新サービス ニュースメディアVOIX",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-09T11:08+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
