@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T18:21+09:00",
+ "updated_at": "2026-12-04T06:09+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,58 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "32058f44b3984f82",
+   "title": "若年富裕層の獲得に成功のアメックス カードデザインを大幅刷新",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFRpVjBlTXRwZTlYWU1Md1ZFaFFyVC00ZkJDc1ZrMlJCM1JXaVoyRzBJQkJkME9pYy0yQWdVWVVXNkN3bFNQakNEWFN6czBiM1hOSjRfb0sxU3dzR3NEdGdHdXc1elY4Q3JndktPVlFSZFAzVS1LNGswWDBtS0ZoNFdaR0Rib29hWDhv?oc=5",
+   "source": "日経クロストレンド",
+   "summary": "若年富裕層の獲得に成功のアメックス カードデザインを大幅刷新 日経クロストレンド",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T00:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "9443506ac9ca4e5b",
+   "title": "「時代遅れ」「自然の流れ」パスポートや運転免許取得時に使う県証紙を廃止へ…キャッシュレス決済導入・ネットで完結目指す 廃止の動きは全国各地で 青森県では1円～1万円まで14種類・年度取扱162万件・19億円分",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SS2k2MnBiSWRUSGpuZFE5Nm5XRHlQcUlLZmIxQl94M2FocUxtQUpJTndPcGpmVkROUUFzWlJBTnExMWlRZ1dBZHZCTGFEdDk3cmpNcDJJOU5rMDJzdUx3VA?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "「時代遅れ」「自然の流れ」パスポートや運転免許取得時に使う県証紙を廃止へ…キャッシュレス決済導入・ネットで完結目指す 廃止の動きは全国各地で 青森県では1円～1万円まで14種類・年度取扱162万件・19億円分 TBS NEWS DIG",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T22:22+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "5dbbcb066cf3fae8",
+   "title": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbldxQ3E1aUpibHRpNXdsTHZ2RnVKYVNBOEJwbGx0Rzdsa3lINUdVYlFHREFyS0prSjR6Z0lTQ25LekhKTlp4TFQ5Vjg2Nkh2a3AwQ3dkZmoyVFY4OU5ONUFjSWJEdDl4?oc=5",
+   "source": "GameBusiness.jp",
+   "summary": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性 GameBusiness.jp",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T20:30+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "cac73244048e30ae",
+   "title": "【クレジットカード不正利用】被害額の約93%が番号盗用による非対面取引！官民15組織が12月16日まで注意喚起",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXRF9HVm1iVTlsMGYxVHFjS2YyR3Y0WVkwRjIxd2ZXUkRicWJtNGk4dzdmVE9aTm1remw5N2Q5OW4tcDR1UGFZeC1BdXdLYTZl?oc=5",
+   "source": "DXマガジン",
+   "summary": "【クレジットカード不正利用】被害額の約93%が番号盗用による非対面取引！官民15組織が12月16日まで注意喚起 DXマガジン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T19:32+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "c60e9f5123a6d600",
    "title": "JR東日本、コード決済「teppay」ダイレクト表示案内",
@@ -214,6 +266,19 @@
    ],
    "type": "news",
    "published": "2026-12-03T14:05+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "1024242e025ba284",
+   "title": "OpenAI、常時稼働の「dots」をChatGPT Plusに拡大 ログインや決済代行も強化",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96SWFfV3A0MTlVT2tLamlWNDcweUhLNXJkanV2Wm5jR05xbGtoODFlUjhSTGtrZzZIcjVoa0I3ZlJxQkVGWnVlN3hPQUpMV19pak1xNnROUUk3QQ?oc=5",
+   "source": "AntenneFrance",
+   "summary": "OpenAI、常時稼働の「dots」をChatGPT Plusに拡大 ログインや決済代行も強化 AntenneFrance",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-03T13:13+09:00",
    "via": "Googleニュース「決済代行」"
   },
   {
@@ -1314,6 +1379,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "2e27d78d64c516ca",
+   "title": "他人のクレカ情報でゲーム機など600万円分購入か 3人逮捕 70人以上の情報入手か（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xdTJURXJoX3JWMGlJS2pOYklabjR4U1RvZkVmdVd6WDl1UldZNElzSFlKSkljdkVVMy1NZTVMZnFOcjR4eEZRQWdkd2UxRVpwUWFZMzhhbTFiTWp6clNKVFVwVVNTbGd4eVFSUkwxcWxNa1BXNzZfZ0hVbXRZNVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "他人のクレカ情報でゲーム機など600万円分購入か 3人逮捕 70人以上の情報入手か（テレビ朝日系（ANN）） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T20:32+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "d504a3ee6fc72025",
    "title": "不正スマホ決済で中国籍の男3人逮捕 『九評』が指摘する中国社会の道徳と「党文化」",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91TENZUUZ4cTluc3NVa0todWhjMTh2THNHYlZJZDhZbEdHNm1PZXpjaElURDYxTGFqSzFidzhoQzU1eGNsaGdjTEZzQkc4cDg0cEdaQnhQMEVEeGE0V1HSAV5BVV95cUxPdUxDWVFGeHE5bnNzVWtLaHVoYzE4dkxzR2JWSWQ4WWxHRzZtT2V6Y2hJVEQ2MUxhaksxYnc4aEM1NXhjbGhnY0xGc0JHOHA4NHBHWkJ4UDBFRHhhNFdR?oc=5",
@@ -1470,6 +1548,60 @@
    "type": "news",
    "published": "2026-12-01T17:04+09:00",
    "via": "Impress Watch"
+  },
+  {
+   "id": "0e4b52f05071ad93",
+   "title": "Apple Pay対応のクレジットカードで選ぶ！Apple Payに登録して得する高還元率カードはコレ！",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nX0JJa2xwZTJucXdyaVdrd29GRmJuaDlqQXhPdFA2QWNpYXlTV1BaUkt6SmxVa3RXVVFSU05CRE4wbFpsVkV6ci0yNEJCWVNVSHc?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "Apple Pay対応のクレジットカードで選ぶ！Apple Payに登録して得する高還元率カードはコレ！ ダイヤモンド・オンライン",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8f0ccb16478e1476",
+   "title": "Suicaで得する、おすすめのクレジットカードを比較！【2026年最新版】Suicaチャージでポイントが貯まりやすい、おすすめクレジットカードをまとめて紹介！",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NNkVvd3RBQjFRNDRmdEFfQWZIcUE5VjF4MlhUbjVLUVN5V092WTVRRG9ZRlV0UllaSTE2TkE1bGh6SG82QS1WOC0wM3RYTGlaTEE?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "Suicaで得する、おすすめのクレジットカードを比較！【2026年最新版】Suicaチャージでポイントが貯まりやすい、おすすめクレジットカードをまとめて紹介！ ダイヤモンド・オンライン",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "953b493a84c13589",
+   "title": "公共料金はクレジットカード払いがおすすめ！メリット・やり方や変更方法",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kQ1p2SVQ1cDdCc1JyNk1rVmJYUEpkUFBzVmdUdGN3VUdxaWJYZFJNTGhGS1dLTUt3NTRRYTdKbEpUd2t3OXJoWjJTVVEyS0F1QnF4M1hWQ013a1c2LUhWY0p3?oc=5",
+   "source": "みんかぶ",
+   "summary": "公共料金はクレジットカード払いがおすすめ！メリット・やり方や変更方法 みんかぶ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "857271705ac52ff2",
+   "title": "「特典がすごい」クレジットカード8選｜入会特典目当ての人も必見！高額な優待サービスはこれだ",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2E2c2FWejJ4TnJ5MEZYYWpNRmRFVjhuLUhLZnQ4TVA0X3NDcmRtZTlkUkR4VGdkeGtRVVNOcDRZOXB2UUFxbHNVRzZ4X3JaNjRmSzJuUXE0UEdUNTJ1WkZOY1lXbnJ4Q1BzZTJhdDF1RVAxeGNsc0JNMVRzV2Q2VnV3?oc=5",
+   "source": "ライフハッカー",
+   "summary": "「特典がすごい」クレジットカード8選｜入会特典目当ての人も必見！高額な優待サービスはこれだ ライフハッカー",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "41f681886c3ce0bb",
@@ -2697,6 +2829,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "a60a18f07d03c94a",
+   "title": "「ポイント・マイル」で利用者おすすめの年会費無料クレジットカードは？ ～夏休みの旅行・買い物にも",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TYzRnQjRYbVBkMEotZWlfb1lpektROVVEekttYmhCd0xzcUZIYkt5UWwtS1JrRVQtYWF0LWloemV6d21GSUduT0o5Z0hycUdieVdOUEUwWklEdnNZM1lCU01BSVluY0U?oc=5",
+   "source": "山陽新聞",
+   "summary": "「ポイント・マイル」で利用者おすすめの年会費無料クレジットカードは？ ～夏休みの旅行・買い物にも 山陽新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-30T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "0865f53cc1b5aec9",
    "title": "GMO-PG、企業間決済サービス「請求書カード払い byGMO」においてAPI連携の提供を開始",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkVTRjZy1oZVdKMzZ6UXhidHBjN1dYa1Eyc2VTOVY5S2VNSzEta0dBMHdJZ2RqQ2lrYVJpZzVuQzhBYXRQcklnZjBicm5Dc0I1Wng2YXYtUmo3Rjc0RlBVVklIYk5MVERlVG5fOQ?oc=5",
@@ -3263,6 +3408,19 @@
    ],
    "type": "news",
    "published": "2026-11-30T06:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "00e842aea9d99c02",
+   "title": "【徹底比較】マイルが貯まるクレジットカードのおすすめ人気ランキング【最強なのは？2026年11月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9yd2hXdXpMTWJQc2ppOVZVdXJWS2hkZUZ3eTJ1V1ZRQWIySm9pZVpCSnpaZU11R0t1bFU1ZkJR?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】マイルが貯まるクレジットカードのおすすめ人気ランキング【最強なのは？2026年11月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-30T00:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39799,164 +39957,6 @@
    "type": "news",
    "published": "2026-10-14T16:08+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "40446a59385e5f7a",
-   "title": "SB C&Sがスマレジと契約 POSレジや決済サービスなど取り扱い開始へ",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xR1V4NjA1TkJsRFAwcTJrWE5Rd3c1aFlHQ3NnWGVlQXR0b3VoRWRhMHVLWUpqMldCYWZKRHB2cmNvNUdDcEE?oc=5",
-   "source": "Dellows News",
-   "summary": "SB C&Sがスマレジと契約 POSレジや決済サービスなど取り扱い開始へ Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:07+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "b351a8c538f8df2b",
-   "title": "建設業許可申請等の申請手数料に係るキャッシュレス決済の導入について",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82S0JlOFhzY1F1aC04OGdGMnZDc2VTMHpjZjZ4d2s5U2taZ2NhQ2lLNFFyTmNHRXRpZmNuUThNQmV0bnpHMnJpRjEwajVmVEt1SzdRTlNBZlN1TTVPZjNNTQ?oc=5",
-   "source": "鹿児島県公式ホームページ",
-   "summary": "建設業許可申請等の申請手数料に係るキャッシュレス決済の導入について 鹿児島県公式ホームページ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "74e568153bddbce9",
-   "title": "年会費無料クレジットカードおすすめ25選【2026年最新】高還元・特典で徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSGxrQzRWTzNKTDZGY0FvZU9ybmJ3bzhWSk5neUV3LWk4al9wOU11NE84TXJNVm5wLURhSlVJSF9UQzVmOEhyWUFJaV90c2VMSldHQ0lHQzR3TTZkWV9aR1M5OGVoSlVmaVRN?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "年会費無料クレジットカードおすすめ25選【2026年最新】高還元・特典で徹底比較 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "15275352367f7748",
-   "title": "au PAYでのお買い物がお得！沖縄県宮古島で最大30％残高還元キャンペーンを実施",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92ZXowMEkxQ1RPZUMxNEJKb0R4TFltOTl3d1hEU0ZfNWVNMXRTQzVvUTZnRXU0SjBydlVaMnd3NW0zbnhyTWNoZUNwRkpTdnlnbVJpWVhR0gFbQVVfeXFMUDV6SkNfQ3Y4WmU5Y0xuLW1zNkFLVWtDcVhYdmM3cFpCQXN1Sjd2eThhR0hIbWJDXzJlaTJsQ01pT1ZmQ1doemROakpreHlYRVRURks0RENoX1NCMA?oc=5",
-   "source": "ウォーカープラス",
-   "summary": "au PAYでのお買い物がお得！沖縄県宮古島で最大30％残高還元キャンペーンを実施 ウォーカープラス",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "3cfbd07a2c72df09",
-   "title": "ICOCAのチャージ方法は？クレジットカードでのやり方・おすすめカードを解説",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VN3U5MW1JQWFGY2VnclkxWlZHMTJDbU9Fdzh3ZXRnZ3ZabEFsd1JKc1FEREJXXzNpc0RPR0RjU25ISmhDaUpBbVpGNlFRaWh1Ul95bFZaWGR2ZXdZN0E?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "ICOCAのチャージ方法は？クレジットカードでのやり方・おすすめカードを解説 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0760b9d8c97247c2",
-   "title": "WAONにチャージできるおすすめクレジットカードは？チャージする際の注意点や方法を紹介",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adU1FMDRVWEUyT2NHUmtpNzBjTjFwTHZLTXJjaWRLTXc4MzQtRHktb3hQYk5JVjJoUjU3dmo1UGZOV2oyVHJNQXJvclZTUTBOV3c0M0pWajFiNl81?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "WAONにチャージできるおすすめクレジットカードは？チャージする際の注意点や方法を紹介 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0180866fda8df4d8",
-   "title": "ポイント還元率が高いクレジットカードランキング！最強候補のクレカを比較",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uYWFqVDRyYUswMmVBM0pyWUhWUWF0QXN2QTZHZmkwLXBCNTZCelVMaHVwTWxCWmFBTWg2X0FKbV81QjBFMWd2eUttb08?oc=5",
-   "source": "みんかぶ",
-   "summary": "ポイント還元率が高いクレジットカードランキング！最強候補のクレカを比較 みんかぶ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "793733093ffef692",
-   "title": "Stripe 、 Meta などと共同開発するパーソナル AI エージェント 向け オープンスタンダード「 Pers",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmNUREZpdnZybWxINDBMY1dFMkpiUWhqblkwNFJXaFF0YVNScnEyY0M0QmJaWk12cVFOU3RhQzVfQl8zbWFGZkZ6Nm9nYnduN0taUWNwNlp1Y2Y1ZFVZNHBBV1k1UlhGNkZZb1ZUa284WEVndkhNZVA3UHowUDRHSHBBSm5tazNmTVRnVVRR?oc=5",
-   "source": "PR TIMES",
-   "summary": "Stripe 、 Meta などと共同開発するパーソナル AI エージェント 向け オープンスタンダード「 Pers PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-14T15:43+09:00",
-   "via": "PR TIMES（決済）",
-   "company": ""
-  },
-  {
-   "id": "69b969d31ae108a3",
-   "title": "フライトソリューションズ、京セラ製タブレットで決済端末刷新",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95dDZjMnd4bEZEdV85ZjViUk9Oa01zM2FDaUp1eEVoLXE2eGkyUy03T2t1NVUzMm9GcjI2Q0lTZlpPbTVybnR3M0VxXy04MFJBazJR?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "フライトソリューションズ、京セラ製タブレットで決済端末刷新 ニュースメディアVOIX",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-14T15:31+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "41f37321b666514f",
-   "title": "松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XeHRsZUlIZmJYOGM4enhobEZ2YmdOcE9FUTE0S2JCd1hxUThRRjlta2lEVHdVajVMZk4wZHFlMFdOOC1FVUJmTVFhdEo2MFU3b0NISDJTQTJRdnc?oc=5",
-   "source": "山陽新聞",
-   "summary": "松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 山陽新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T15:24+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3274b1c87c772306",
-   "title": "中国の銀行カード決済市場が開放拡大 Visa中国が新機関設立へ 写真1枚 国際ニュース",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVTZRaUJTNzI0bXpfWHJLcFVtYUc4ME5tUFJTYVdfUkx0ZUFqZkRJbE5xQnEtZ0NzNGtReWd4TENmQmlqMnZncVVBQW1WZGZKdnkyME1ZQnpXYUxTUFZRUEdUcktha1E2T19SWWc2Z0NKVW1EWHVGUkQtSDBDN3B1Tw?oc=5",
-   "source": "AFPBB News",
-   "summary": "中国の銀行カード決済市場が開放拡大 Visa中国が新機関設立へ 写真1枚 国際ニュース AFPBB News",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T15:15+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c0f8b6cc9de20584",
-   "title": "Stripe、Meta などと共同開発するパーソナル AI エージェント向けオープンスタンダード「Personal Agent Protocol」を発表",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fenlIR250LWVjZV9sY0ptR08zVE1zMm5ZX1AzTU1XSG5ITGROLVRES1BsdHFWN2gtUjFneEMxRU1EMUo2Vkl2UFZZUjZlTmVnMDZCRG14Z3hEbHJqQV9XYlpNZWxpbFg3aEE?oc=5",
-   "source": "PR TIMES",
-   "summary": "Stripe、Meta などと共同開発するパーソナル AI エージェント向けオープンスタンダード「Personal Agent Protocol」を発表 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-14T15:15+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ストライプジャパン株式会社"
   }
  ]
 }
