@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T13:15+09:00",
+ "updated_at": "2026-12-03T18:21+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,193 @@
  "topics": {},
  "items": [
   {
+   "id": "c60e9f5123a6d600",
+   "title": "JR東日本、コード決済「teppay」ダイレクト表示案内",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oeDFGUHlMZ1VBckVOa3VKb19vREE1ek9xMndtdXVCamROdF9CQ05sc1l1czJ2dXlLRUU3Q2lBaVJjU0VQdlhEemFkY1pfZUpvS2JwMHVfQnNiVDFtaWZxNEFqSGFRa1RkdV9kNVA0eHFsRm5K?oc=5",
+   "source": "Jetstream",
+   "summary": "JR東日本、コード決済「teppay」ダイレクト表示案内 Jetstream",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-03T17:53+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "3da50bdc52181667",
+   "title": "青森県が収入証紙廃止しキャッシュレス決済来年導入へ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10TzJXMUZ6UEhwcVVud3F0OWhUbFFRVlNnS09WWjRieHFsVmtsWE9sc2R2SEZzREZnWVFGdDZXMFQ4SndWdGNZYzZCcEdHajROd3FTRVFrTS11NnhLZWxn?oc=5",
+   "source": "NHKニュース",
+   "summary": "青森県が収入証紙廃止しキャッシュレス決済来年導入へ NHKニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T17:53+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "d46f3b67eac65abb",
+   "title": "20代〜60代の男女の4人に1人以上が、香典をキャッシュレス決済で渡すと「気持ちが伝わりにくい」と感じると回答！",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91cGNhRkVyN1Z2TzdiWXZlZm15MnhQaTkyOTBXSzVLS2FwQThzOHBmOWRSbWdQUVZacl9QVEsxdUFLTXItd05pamZpa2o3QWtRVVBpZ1h0OGd3SzQ?oc=5",
+   "source": "東大阪経済新聞",
+   "summary": "20代〜60代の男女の4人に1人以上が、香典をキャッシュレス決済で渡すと「気持ちが伝わりにくい」と感じると回答！ 東大阪経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T17:26+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "22504b2e8ceece9e",
+   "title": "「teppay」と「モバイルSuica」はどう使い分ける？ シーン別ポイント獲得術を解説：スマホ決済のお得な活用術 - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80NWMzSEMyNnlXSWxIel9SOWpvdHBuNlViY0JRXzBxRTRDZmdTRWYxUGZuTE9aU0hoVXN1MVhnUEQ4ZUpBajVWSUtGUHljRGhXS1AxSHgtVjE4UVNPcXBncnF6d2tidGlNZmRHOEdKNNIBaEFVX3lxTE0tdk1HbjFKZi0wQzVKM0taMExPeGdsNU5LNmx0aXhLQ25IZk5kY3hyZ2Zra1pROVNiM1oxcnowVG50d3ZqRzZ1UkdkUGlPMGNISnFCQ2hWVndVd3FURk1rNkRsdWt2VG9Q?oc=5",
+   "source": "ITmedia",
+   "summary": "「teppay」と「モバイルSuica」はどう使い分ける？ シーン別ポイント獲得術を解説：スマホ決済のお得な活用術 - ITmedia Mobile ITmedia",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T16:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "273d64c5cfe76e80",
+   "title": "「teppay」と「モバイルSuica」はどう使い分ける？ シーン別ポイント獲得術を解説",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news076.html",
+   "source": "ITmedia Mobile",
+   "summary": "モバイルSuicaに加わったコード決済「teppay」と従来のSuicaは、利用シーンや還元率に応じた使い分けがお得だ。鉄道利用や定期券購入は最大10％還元も狙えるSuica、日常の買い物や高額決済はteppayが適している。12月25日までは20％還元キャンペーンも実施中であり、ビューカード連携と合わせて賢くポイントをためたい。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-03T16:37+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "8df4b4f019f65fea",
+   "title": "タイ｜エアポートレールリンクがスマホのタッチ決済に対応（12/1〜）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtT1RYTXhzQ1lDWXNPaXBCN2Y0WmNjcXpTWko4TVlHRlpDUXdYbDEzdVhtRXdQSFdONFItS2phUlV4MGM5RVJiQUtXbFM1Nkp4T3ZCTkFHYm13dDQ?oc=5",
+   "source": "日本橋夢屋",
+   "summary": "タイ｜エアポートレールリンクがスマホのタッチ決済に対応（12/1〜） 日本橋夢屋",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:43+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "62e8e8edc2ac9367",
+   "title": "韓国国会、クレジットカード税額控除を1年延長…小商工人連合会「恒久化の議論を」",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fMHRTQ3RzX1BpY2JBWVJHMk4xdXR6LUk5Und6elJSUGszbmEwNWJIMTNVVFY3dGNSMmlxWkVLOFBNSW1NdUR6RGVTaWFkTHFFMGlxU3JBZnhZZmdLR0poc3BOTVNKT25LcDhMLTgtdXZIUWt6?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "韓国国会、クレジットカード税額控除を1年延長…小商工人連合会「恒久化の議論を」 BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "99bd9596b20622a0",
+   "title": "ワイドレジャー全店のゲーム機約1万台に決済端末導入へ",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13dmRuQnBabUM4ZE1MWUxJdGx5LVp5bDZ1YlhGampqYWZfWkh4WXhkd0s5ejNOMzd5NXpscnRfemhtZ00wcm40?oc=5",
+   "source": "Dellows News",
+   "summary": "ワイドレジャー全店のゲーム機約1万台に決済端末導入へ Dellows News",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:30+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "71149446c83611d2",
+   "title": "香典のキャッシュレス化、内容まで知る人は6.4%",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JMmdlLV9oS1dzRTh1b0hfVmlMd1RtQllSZE4yY01RV09ZMzg3bTFaVmxRMFA1eEJqbjdBS01RcDFkUTJjNEpJ?oc=5",
+   "source": "Dellows News",
+   "summary": "香典のキャッシュレス化、内容まで知る人は6.4% Dellows News",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T15:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "0556d7cbbcb6df7d",
+   "title": "20代～60代の男女の4人に1人以上が、香典をキャッシュレス決済で渡すと「気持ちが伝わりにくい」と感じると回答！",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KT0FPZnprbGhEd1VFcW1IQ2tYTEdHRW80NVBWc08zeHVtU1ZsMTdwUC1fT3RLLTV4VkRpWXBjNDNzMDVKYlBLSWFheHNxREVjTjlKU1lSWFVaWWp4ajE0ZUlwZFFWSnNTdFE?oc=5",
+   "source": "PR TIMES",
+   "summary": "20代～60代の男女の4人に1人以上が、香典をキャッシュレス決済で渡すと「気持ちが伝わりにくい」と感じると回答！ PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-03T15:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社frantolive"
+  },
+  {
+   "id": "df16672424293516",
+   "title": "【期間限定】JCBゴールドの新規入会＆利用で最大4万円相当のJ-POINTプレゼント",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96cDl1MFNicjdIRWdWZFVCSVVHWE5ZSFVlZmxWd2ctV2NWN2l2NndnM3djb3RhSjVDVWVNWXYyaXdVR1ZOMm5lbDZONDZDZDV4dWI0eE0xUE45MkJJM0pEYkphZEpmRi0tSUE?oc=5",
+   "source": "PR TIMES",
+   "summary": "【期間限定】JCBゴールドの新規入会＆利用で最大4万円相当のJ-POINTプレゼント PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-03T15:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社ジェーシービー"
+  },
+  {
+   "id": "a47cfc485c9da590",
+   "title": "WASIMILとCARDNET、クレジットカード決済端末との連携を提供",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5PWHFsSks5ZWJIcFgwM0FMdVZDbXdURnYwYk1aTmVBV3dwS3pFM1VKeDcwZjExS0FHbklOa1ZNWThoaDJ3Xzln?oc=5",
+   "source": "Dellows News",
+   "summary": "WASIMILとCARDNET、クレジットカード決済端末との連携を提供 Dellows News",
+   "categories": [
+    "credit",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-03T14:38+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "ed53fae9ba99dcf6",
+   "title": "【ホテル決済DX】『WASIMIL』がCARDNETと連携開始：請求画面から直接クレジットカード決済を送信、チェックイン・アウト時の手入力が不要に",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3TkdHU1lPb3E0MXBDV2JHcml4R2dvZE5KSGdBaGo5V3J0cXZVTTRNN3RjRVk0cHd6anViLTBCdlBudHo5Z2g4S2Z0ZkxLVEViUDlqYmRpRy1mc3BoYzh0ei1QTmhzM2dKWkE?oc=5",
+   "source": "PR TIMES",
+   "summary": "【ホテル決済DX】『WASIMIL』がCARDNETと連携開始：請求画面から直接クレジットカード決済を送信、チェックイン・アウト時の手入力が不要に PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-03T14:38+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社AZOO"
+  },
+  {
+   "id": "9f198ebbdc025fac",
+   "title": "「ビールの縁側」でクレカ情報14件が漏えいの可能性 Amazon Payプラグインの脆弱性が原因",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hVVcwSng3S0EycGVtZkg4d3JUMm5vRGdQelRMRFQyRmNMNGhqWXI2LWdsU3ZEXzdZM3JLYzhtR0c0UUR0UGNBbkRGZXBidw?oc=5",
+   "source": "ポイ探ニュース",
+   "summary": "「ビールの縁側」でクレカ情報14件が漏えいの可能性 Amazon Payプラグインの脆弱性が原因 ポイ探ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T14:05+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "2a9b103eed324623",
    "title": "AIが自律的にEC攻撃し60万件超流出 かっこ、キャッシュレスセキュリティレポート公開",
    "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMExOX2FRR0JOR0hVZkdRU3J2TXZka3JRR2IycmxzSFdrYlBaWThuNXJZRENtX3NEOE5kR3hNNkV0QVoySWo3ZGFfSmo1SEh4VlRlVE8zTEt4Q0hTMlFCeWRkd0o1eFc5SVZrUjFZX2RNaGpHM0VoS250aW5uODRxZ3NIMFBJYVVJaXc0TlJrU0txeEZ2NWVmcHphRVg5djhocjR2ZjgwbGJINHZMazc0aUhidGp5RkF6bmxBQjhIQnRCTFhmWmVBUk9yeWlvRFNPcHFLZVNuODhVUU1HRVZLak1zUXlqZDdFc2JMY19fUVE0YmNQOXZVSDctQUtudDRIeHFTVllSb1c1TThxVkZ6RzJpVmR6Z2VucFhDNnlfSkxSQklmYm4xWGkyYmhMQUJxcTZiaU1xcmtTOUsyUnZnS3FZOG9zdmZBbzhhLXFtVjE?oc=5",
@@ -54,6 +241,20 @@
    "type": "news",
    "published": "2026-12-03T12:54+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "31909d9ee81e0490",
+   "title": "【PayPayほけん】物価高で「もう一つの住居費」も見直しの対象に！「これだけ賃貸」、サービス開始から2年足らずで累計加入5万件突破",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FQnkzVjlBZklKUzVuVExUYzhid2tBUnk2N2daYjVwcV9QQ0U3cFdVNWJjdFJqQjRzQ1duZ0xzeDJDM2lMck1SS0U1SUJFOVBPTk5fMC04SXRMUUN4Ri1MUWh1bkdsVmtYMUE?oc=5",
+   "source": "PR TIMES",
+   "summary": "【PayPayほけん】物価高で「もう一つの住居費」も見直しの対象に！「これだけ賃貸」、サービス開始から2年足らずで累計加入5万件突破 PR TIMES",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-03T11:19+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "LINEヤフー株式会社（金融）"
   },
   {
    "id": "0b8b81ea3adfd7df",
@@ -256,6 +457,19 @@
    "via": "ペイメントナビ"
   },
   {
+   "id": "a5e36d75b391a0f8",
+   "title": "消費者はAIエージェントにクレジットカードを渡さない | メディア研究｜MTS",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RNlFnMkJLOUtzUUxDRTg2R01HZmVxSlhDUEFmUkRaNG9wamRCMEN1d0dmLVkzS2pUVk9ITXl4V1RUZkhfTFNPUGRqRTFoX1BadHI0STBKZ3FFaUFZcEE?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "消費者はAIエージェントにクレジットカードを渡さない | メディア研究｜MTS BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T06:59+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "4d232ce35a265fd7",
    "title": "愛知・一宮市のトランク遺体、交際相手を詐欺罪で追起訴 生存装い被害者の父親から電子マネー詐取か",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xRk0xNFlLZ1p5b3BkOFdzMm9PZU0ybFVDM05pbm9FYWJYX0ZSckpMTUlvUzR0bS1qdHNRdDJKalVxWXZpQy1yOFVSZmptWlk1VFdIVQ?oc=5",
@@ -280,6 +494,19 @@
    "type": "news",
    "published": "2026-12-03T05:00+09:00",
    "via": "日経クロステック"
+  },
+  {
+   "id": "887e54682d383b9f",
+   "title": "クレカを問い直す 新興が挑む｢不正利用ゼロ｣決済",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ak41VEJjM0ZQNy1Hb1JXWXdVOUFzQ240bXBiZkpaNUJzM2hTd19JTGV0VUdVUjVETWdNZzlFUTJPaWJjd0pORnVBYUdta1V6QlQwaWpEaHdwWE5POWJ3U3Jsa2NzYVhKUkJIUkg3dlBhVEk?oc=5",
+   "source": "NIKKEI Financial",
+   "summary": "クレカを問い直す 新興が挑む｢不正利用ゼロ｣決済 NIKKEI Financial",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T05:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
   },
   {
    "id": "7580d4ba76a90276",
@@ -39730,229 +39957,6 @@
    "published": "2026-10-14T15:15+09:00",
    "via": "PR TIMES（決済）",
    "company": "ストライプジャパン株式会社"
-  },
-  {
-   "id": "329eb0aa1e65732c",
-   "title": "コメント | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nVE92RW12bXBiYVczUXVwS254QlRwNlcza3lkeUE5RVZqNUZpblNvY3MyMy0yT2lic1JzYnNkYmtQSDk4cEJrX1VwRFh6ZklyYmstbUVXeXFlUQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "コメント | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T15:01+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "6fbf7438059d703d",
-   "title": "「楽天ペイ」、「ケーズデンキオンラインショップ」で利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZTzRhYjlwTTRTQ1FKZk1mNnpBNUcySUh1b3ZhZG1XY0E2SjNYaEJYd0lIZEJkc2FISEtqREI3TUlIOXBpSkJpNzNNX2l6dHdGdnQ2SjhvdEJPZlpKX19fQnJkUXdDMVEzRVE?oc=5",
-   "source": "PR TIMES",
-   "summary": "「楽天ペイ」、「ケーズデンキオンラインショップ」で利用可能に PR TIMES",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-14T15:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "楽天ペイメント株式会社"
-  },
-  {
-   "id": "a13b0ecdaaecdbde",
-   "title": "JR西日本のスマホ決済Wesmo!が全国22か所のホテルモントレグループで利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1elVwQVBvSjZpRWZtR2VOTTNVSndiY0xwaExUbkEzaDQ3Z09YckRXTmpROFkxQXh3Qk9DdkJ2TDJnZEROZUE?oc=5",
-   "source": "Dellows News",
-   "summary": "JR西日本のスマホ決済Wesmo!が全国22か所のホテルモントレグループで利用可能に Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:54+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "08187d079fd81fc5",
-   "title": "コードレス決済で会計待ちを解消へ。端末切り替えでお店の導線を大きく変化させた",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTWhlZlF4dnpNclNMRVlWb2ViN2tkaDVFVmJWbmxHbXVXZGVqWUV1a2JxUlp4TjA0VWNLZV9rdXJySE9tRFFySGFLcUJlazlLYTc4RG43RmxZcHBEVGZUc2I2aHpOUVdu?oc=5",
-   "source": "PayPay",
-   "summary": "コードレス決済で会計待ちを解消へ。端末切り替えでお店の導線を大きく変化させた PayPay",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:35+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "a719bcc33bd5156e",
-   "title": "「GiGOアプリ」にスマホ決済サービス「AEON Pay」導入（イオンフィナンシャルサービス）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qdy13VlU0cElWcE1sVHpUQzIxNEYzT0FGUlo1Y2tXWjVYNmRGS18xd3dwUThtbEtZSktKS1pGd0ZZTXdzN2hRSHZDVUNiTUh3NnZ2SFlVREpWc0E?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「GiGOアプリ」にスマホ決済サービス「AEON Pay」導入（イオンフィナンシャルサービス） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:26+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "8d597f5b0f361dab",
-   "title": "請求書支払いサービスがAI接続規格「MCP」に対応（インフキュリオン）",
-   "link": "https://paymentnavi.com/paymentnews/183489.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月14日14:24（JST） 【日本】インフキュリオン（日本・東京）は、三井住友カードと提供しているBtoB決済サービス「請求書カード払い Powered by Winvoice」において、AIエージェント […] The post 請求書支払いサービスがAI接続規格「MCP」に対応（インフキュリオン） first appeared on ペイメントナビ .",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:24+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "00ab270b8cbcdeaa",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 6枚目",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0cWs1TlpxYndLUk9DS3luOEdDeGtCcFpCc3N6NkNKTzJVZEt0Vndtc0VSLWtNYWNXNEtuRTN1UHFFQWl1c3RRX3h2Q05LcGIycXktdHV6NDBLZWM0UnZLRE5VcTc?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 6枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "43b2a00abd2416db",
-   "title": "松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NRnA5dXM2b1l3S0NSVVBaXzU3UHFfemdsUVl1YlhJcVhKNV83M0lxZUVPR05sQzNsVnFGWHdxc0hsaHRILWlmVnhKTGdwN1U?oc=5",
-   "source": "オリコンニュース",
-   "summary": "松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "c0fb4d6336b53465",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 5枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44c201aXFrSjJnZERtV1Y5b0Izc01JYy1PQ1FNMVNodlBHMUp1TTRjUTNRV0JvTk5NVVJoUVV4bmVsdmo0MG9QZXJUczBjU19iVEJzMXJkWVh5UQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 5枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f9a3cd981790850d",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 3枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nckFwWEMwWWFhT3o5VXhNQmpfSThpdUh4RDNGelBZaF9PRWF5X1d2OHk2MkhhVkU5ZFlma0dwTlhRb2xEM05FTTE3YW9FV0hnZkZMZWFhVWhxZw?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 3枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "9b86e59a3581aead",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 13枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WVFExeW05ajVDODhfWjNzM0I4bEtsSllXUzFScGlrbzJhbEJQRDM3ZVJPR0FYWjNqVndmLUpvZUVTR0NObFppNjRXbHpyODNwM1ViWC1VLTVsY3c?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 13枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "23054f53547d05ad",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 21枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaW5md1ZPT2N5OU5hSFZ1VFdHeW11Nl90OTh0anppbmRFX3RYNUtzNDVnTUI1dzJCZnQySGs1NV9MRjFLZm5xNS1aOVhtOUFpbFlFVHJyTzFvZk0?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く 21枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "21394dd5b968870c",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 4枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ERmx0VTloRUc3U2hOTGgxeksxdV9WckxFcVZoclRmRXQ5SlZiV2Y2cWYxY3UtSG5IdHA4RWZQdWJvMjFGRWpmWjJFUkNOZnpDb3duMEM5ejBfQQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 4枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "0fbbb1f85586e1c7",
-   "title": "【画像】松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95d0NTUjBROVRhWThvQkdyRUYxOVRyZ092LTY1Q214Ri1nd2h1aUF4RWRMMGhlQVdsWThsLVB6ZHh2WVNfTWVfQkRmV2x0YVp6TFYzTjN4TXlBRzUyYXh4ODFtRUxZMnIzYVp2TjE1N3NYd21URk9lRVNLM2c?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】松下奈緒、実際もアナログ派「タッチ決済で変えたことがほぼない」 “デジタルデトックス”も初めて聞く ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "02e288029a21dbc9",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 17枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJREI1dVNYYlIyUUE2TENwdng3ZDlocEpmc2Q1Q1c5Z3F2enhRcjFUdGhNcGZ4bDBOd1ZVaXQ2ci0xblc3RTNDbmNWMlVQTW5NT202Sm1xbmpCYVk?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 17枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "07890cb32136f77f",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 10枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WDR0dmpicTJ1RVBLbExpbHpjcmp5Rm1mYWNFZ2JhNnRFSEhiek5YVUNUckJTbEFRNmpEbkJadjhxWkVNTG1naGZiWTdRcE5mdGlqVURKV2J6eEE?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 10枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b959521c26a7e925",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 12枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wcWw1bWdWa0JIU0RjRTlRWUpfMWloR0cyUF9qcjN2U0xfQkxVaE1PRlNBZ0ZhZGtsMHVQY2FqVFFRUzBOM1hoQnBsRHNUVlpvd2lhRUVhS3k3Q1U?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 12枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
