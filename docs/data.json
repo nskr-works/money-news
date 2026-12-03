@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T08:20+09:00",
+ "updated_at": "2026-12-03T13:15+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,164 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "2a9b103eed324623",
+   "title": "AIが自律的にEC攻撃し60万件超流出 かっこ、キャッシュレスセキュリティレポート公開",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMExOX2FRR0JOR0hVZkdRU3J2TXZka3JRR2IycmxzSFdrYlBaWThuNXJZRENtX3NEOE5kR3hNNkV0QVoySWo3ZGFfSmo1SEh4VlRlVE8zTEt4Q0hTMlFCeWRkd0o1eFc5SVZrUjFZX2RNaGpHM0VoS250aW5uODRxZ3NIMFBJYVVJaXc0TlJrU0txeEZ2NWVmcHphRVg5djhocjR2ZjgwbGJINHZMazc0aUhidGp5RkF6bmxBQjhIQnRCTFhmWmVBUk9yeWlvRFNPcHFLZVNuODhVUU1HRVZLak1zUXlqZDdFc2JMY19fUVE0YmNQOXZVSDctQUtudDRIeHFTVllSb1c1TThxVkZ6RzJpVmR6Z2VucFhDNnlfSkxSQklmYm4xWGkyYmhMQUJxcTZiaU1xcmtTOUsyUnZnS3FZOG9zdmZBbzhhLXFtVjE?oc=5",
+   "source": "ウェルネスデイリーニュース",
+   "summary": "AIが自律的にEC攻撃し60万件超流出 かっこ、キャッシュレスセキュリティレポート公開 ウェルネスデイリーニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T13:02+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "58850b88bd70b95a",
+   "title": "電子マネーだまし取った疑いで本籍八戸の男逮捕 五所川原署",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jNUdYYUdnUk9sWUQzNTQ0SmgtMFdLakVHVGs4RG5naEthUVYxVTFnTWhtM3JuM3o1MDc5OHI0aUFFamg3WU5TYTV3UnFLZEZMUzZOZmRuTUVJMll6cUVNVENreVdBZjQ?oc=5",
+   "source": "デーリー東北",
+   "summary": "電子マネーだまし取った疑いで本籍八戸の男逮捕 五所川原署 デーリー東北",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T12:54+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "0b8b81ea3adfd7df",
+   "title": "「涼宮ハルヒシリーズ」のクレジットカード登場へ、ファンはすでにイラスト場面の考察始める…利用額の一部は聖地の図書館保全に活用 (読売新聞オンライン)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmdhNUx4ZXYtTE45aE1fUTdFMzcyYjNvekRVd3ppdWZ4eUZSUkUteF9YbnNMYnRGRUdWaUdzREpqRFRnRGw4OFBJTHF5cXN5Wi00SWNFTldiQkVDd1NHZ3Fmckl2ajM4QmdqQVFxbXRyb1czbVRVNDg3bzR6MGFQRHlmdmMzTWUwb2h1YjVR?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「涼宮ハルヒシリーズ」のクレジットカード登場へ、ファンはすでにイラスト場面の考察始める…利用額の一部は聖地の図書館保全に活用 (読売新聞オンライン) Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T11:08+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "116b115233dd9cc3",
+   "title": "競馬ネット投票の後払い決済に関する意識調査。63.1％が利用に前向き、使いすぎへの懸念も",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hQTljVkxQTE01YWJyS0Y2Z2F1Q2stbndJX2pjamRqV182V2c2bTlKVzNuT1pNdFRRdWw5c1NQYS1UQnZQSnZ0UXhBZGJrZlFWN2VMZjBBRXVEMExMSDVHQUxGMFQyNUhYb2c?oc=5",
+   "source": "PR TIMES",
+   "summary": "競馬ネット投票の後払い決済に関する意識調査。63.1％が利用に前向き、使いすぎへの懸念も PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-03T10:30+09:00",
+   "via": "Googleニュース「後払い・BNPL」",
+   "company": "株式会社サイトクリエーション"
+  },
+  {
+   "id": "d565f7a6c53efcd0",
+   "title": "競馬ネット投票経験者の63.1％、後払い決済の利用に前向き",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sTUJsSk5oNHQyLUNmX01PTm9jNW1hZHAtZTJ0Q0lLakhHWS0xQVBtNlh4cWtqLXdZQy1nWHY3RnR4WTd0NFlB?oc=5",
+   "source": "Dellows News",
+   "summary": "競馬ネット投票経験者の63.1％、後払い決済の利用に前向き Dellows News",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T10:30+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "714b92b251653819",
+   "title": "PayPayとPayPayカードのキャンペーンまとめ【12月3日最新版】 スクラッチくじで最大全額還元、対象商品で最大20％還元も",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news053.html",
+   "source": "ITmedia Mobile",
+   "summary": "12月に利用できるPayPayとPayPayカードのキャンペーンをまとめた。PayPayスクラッチくじでは、対象店舗での決済で抽選を行い、最大で支払い金額の全額分のPayPayポイントを付与する。日用品の購入で最大20％還元を受けられる他、PayPayカードによる公共料金の支払いで抽選最大4万ポイントが当たる施策もある。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-03T10:30+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "36960e53fb213cce",
+   "title": "アングル：米年末商戦ひとまず出足好調、ＡＩで価格比較 後払い決済も拡大",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVNHdUhQckFYTHpVVjZEMUlnVW5QaklQNlpubmt2cnEtZzZHTXhMdWI5QUtnbEFNVWE2Rjh0c0lVcTU2UXFicm82OUpwenNTRGo2SFdDRGVtNXNUeFpWR1JpaXBpS0RJR3RPeEVJbVA0TG5BbS12b1c2TEd0UFlGbTBvLUFlUQ?oc=5",
+   "source": "Reuters",
+   "summary": "アングル：米年末商戦ひとまず出足好調、ＡＩで価格比較 後払い決済も拡大 Reuters",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T10:10+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "5aeb22652e1508b5",
+   "title": "無印良品、六花亭…クレカ情報流出相次ぐ 通知が来たら即“利用停止・再発行”申請すべき？ 三井住友・楽天カードなど大手4社の公式見解",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNmd5VjNQd0QyVzBtdXJoOEc3SFFjYkNCYmdLWDBaV1pwZC11MngweFhIZUxVczN4YzRkU2YwelRVVlAtODRmLWt0dmZaUUxIMXFoZVdRcFZ5QWpTWHNTeTBzVnN5VmE0ZGpNMGZwRVo1eWtkUG1PcGUzaV9nOGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "無印良品、六花亭…クレカ情報流出相次ぐ 通知が来たら即“利用停止・再発行”申請すべき？ 三井住友・楽天カードなど大手4社の公式見解 Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T10:03+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "93c0e9503bef44fc",
+   "title": "デジタル決済システムの回復力を強化する。",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfWTY1VXg2YldLLXFrbThFQVE0azNTS2RUMlkzQlZjOHpfSUZRWVY2R1lYOVNoVm5NdGxibnk4RWpLdDk3VFpCbHZVSXNZMnFSUXR1X3JzQmZ4VnhLT1RzWXlxRk1MdTVoSGNPODhYNldDVnJmRnUyLUFn?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "デジタル決済システムの回復力を強化する。 Vietnam.vn",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-03T09:55+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "91c78f7abafd20b4",
+   "title": "デジタルガレージ－底堅い ゲーセン「アドアーズ」にQR決済 全店の1万台で＝日経(トレーダーズ・ウェブ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1o5YVVLdmx6QTl4d0lJdVhuUHM4OVp5OWU0MmRLZDFyZmlrT2xHTFVTNURHSTN2ZUV6YWJjSmF2WDNtR2hKaW5EbnNoUzdHa3gwTERzM1BDbTY0d0ZvWmJuOHBMWE9ySXJkS2ZScUVNZlh1YzRFSGM0anFOeF85NTZkVWMyNkk?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "デジタルガレージ－底堅い ゲーセン「アドアーズ」にQR決済 全店の1万台で＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-03T09:06+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "bba060c7e1de5df9",
+   "title": "株式会社デジタルアイデンティティ、生成AIがクレジットカードの質問にどう答えるかを調査した「クレジットカード 生成AI回答の傾向レポート」を公開。回答の99.0%でAIが外部サイトを参照",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBibld0OHZsMUc5eVBLTHFKaWNyUnIxRVI2ZHZwUWNuWTkwOXloamN3cUhEcVpmSVF0WkxFVnhCdlpUMHRfUmtGQlVHTE1WSDlrbmp0dnNDTl9IOHU1dmlRVmdDOF9MTmh2Wmc?oc=5",
+   "source": "PR TIMES",
+   "summary": "株式会社デジタルアイデンティティ、生成AIがクレジットカードの質問にどう答えるかを調査した「クレジットカード 生成AI回答の傾向レポート」を公開。回答の99.0%でAIが外部サイトを参照 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-03T09:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社Orchestra Holdings"
+  },
+  {
+   "id": "b89a173114ea0a12",
+   "title": "簡便決済プリペイド手数料1.68％に低下…配達の民族などは零細店も同率",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONnhQLTlxQzlHb0NxcnVsSWxQUG14VlM4blNpUkI3Mm1yaS1mdHA5SjB0TGk5cENQZzBNclJrSlFXUGE4WGpEZ0FoT1lKa2VfekQ0ejAyU2FjMUE3YzBkYnV0NmJxQ20xMlNOcDdlX0EtRnhYR0dYMHFtVFVvNXBsYg?oc=5",
+   "source": "조선일보",
+   "summary": "簡便決済プリペイド手数料1.68％に低下…配達の民族などは零細店も同率 조선일보",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T08:35+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
   {
    "id": "4d4c7b882620d5ea",
    "title": "「楽天ペイ」、最大25%還元の「U25はじめての楽天ペイ」キャンペーン（楽天ペイメント）",
@@ -148,6 +306,19 @@
    "type": "news",
    "published": "2026-12-03T02:08+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "cda848f04c0cc377",
+   "title": "事業主を介さずに、拡声器を使った決済サービスで金銭をだまし取る。",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWnhmbFJmV21QcGdnVGZ3NlNxNFRpZGRPV0wyc0dPOXN0dHFlWEtWdU5LeFJOWlExQmtWRmZaQ2R6cHdNZFhUSDdfc1JraUVwUlpmc0NRX0VJUmJ5V19jYjRUaDZVbVhnNW82SnJaejRtaHFBN2ZUcWNFOFpVZXdOTXdXVzcxTFNuS3dodXVNWHdlbVZl?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "事業主を介さずに、拡声器を使った決済サービスで金銭をだまし取る。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T00:03+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "e290765624546386",
@@ -2284,6 +2455,19 @@
    "type": "news",
    "published": "2026-11-30T17:01+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "a892921ac3dff5ed",
+   "title": "キャッシュレス決済アプリランキングおすすめ【2026年最新版】高還元率の組み合わせ紹介",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9raHhxdEVPZlVPU09YUlVmcml0UXpWM01qdE5IRzJFbFFFaEczdXlZemFtdHBXZ091MGczdHNBb3JaZDdLOG1CX1d1a2RLSENaTjVKNnZpak9mVU11R0FUdjlRSC1XNTg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "キャッシュレス決済アプリランキングおすすめ【2026年最新版】高還元率の組み合わせ紹介 ペイメントナビ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-30T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "0865f53cc1b5aec9",
@@ -39769,190 +39953,6 @@
    "type": "news",
    "published": "2026-10-14T14:23+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "43d82faa1347be9a",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 15枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qLTBzZEdCTzFoUlpwTl9uakJKWHdKV1N2aTcxWmhCUm4tcEdXZVQxQTBpMEx1eUFvaElzMGRIcTFWSzhPRzkyZ1I1WldRamFDRkFFZlJjS3ZwM00?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 15枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f2b34ee3ef30400e",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 18枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YMXh1SGxqS3QtZHNHOTlZSC1OVG1rdC1IZ2xxQUdYZDdaQWI2NjNCTXpmdWZBSWNuNFVpeXBZTlp1cndMdFRoYlBxc3dncjVYSV8zdFhvbGFobjQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 18枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "8931039291fcc106",
-   "title": "【画像】松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95d0NTUjBROVRhWThvQkdyRUYxOVRyZ092LTY1Q214Ri1nd2h1aUF4RWRMMGhlQVdsWThsLVB6ZHh2WVNfTWVfQkRmV2x0YVp6TFYzTjN4TXlBRzUyYXh4ODFtRUxZMnIzYVp2TjE1N3NYd21URk9lRVNLM2c?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "30ec19ed12ca48b6",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 21枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaW5md1ZPT2N5OU5hSFZ1VFdHeW11Nl90OTh0anppbmRFX3RYNUtzNDVnTUI1dzJCZnQySGs1NV9MRjFLZm5xNS1aOVhtOUFpbFlFVHJyTzFvZk0?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 21枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "73bce33d11b9eb54",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 5枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44c201aXFrSjJnZERtV1Y5b0Izc01JYy1PQ1FNMVNodlBHMUp1TTRjUTNRV0JvTk5NVVJoUVV4bmVsdmo0MG9QZXJUczBjU19iVEJzMXJkWVh5UQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 5枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "4f6a37916eb82254",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 22枚目",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxSi1UR3JpVVNkbXRlVVNYbExPdU5OTEVjNHRPcXNsVHc4N1h2OHhSY2lRMnlwRjVUai1hb21ROTBaeFJuVE1kQmpBcGM2LU9Nb2xidkpkYWlldkU?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 22枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "0aec289756180a74",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 9枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NbVc2Q3dYaVI5SHhSTWhDcDltcUhPSHlObEtsLS1wZ0cwVDBNN3BjczBSbjdTX2M4U3l3Z1IwVGhEZXRmWk1lMGJETDBlLXpHUHVYSEZYSHRqZw?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 9枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "33763feceac26100",
-   "title": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 2枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jYlI2LWIwSHFZZWRfLUw5aUdOU2FETFhNb3llcG5pU25ITWtpOGJkU0NybG9xdG9kTDY2WlBXUkVJd01TLTI2TlRzWENnZHVmSHVZckNoRUkwZw?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 2枚目 オリコンニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "aa2aef8b06b65499",
-   "title": "三井住友カード、Mastercard(R)限定で「マスマスお得な秋！」キャンペーンを開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000001012.000032321.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[三井住友カード株式会社] 三井住友カード株式会社（本社：東京都江東区、代表取締役社長：佐々木 丈也、以下：三井住友カード）は、対象の三井住友カードのMastercard(R)を対象とした「マスマスお得な秋！」キャンペーンを、2026年10月14...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-14T14:15+09:00",
-   "company": "三井住友カード株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "2df7a93052b0e151",
-   "title": "おすすめウィジェットのテスト",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkt0MmU3WVBWSlBzYk1tVzdTVmJDVmVZQlNlS0NUdjUxOWl6c2pLRVZPNlhiTkNVY3c1Mk9CamZ6QUNmWTRMY0lLZldSLWdHOGVVMVB2TFNFSGc3UDA5X3F3cVQtc1ZkUGxZMEl1TklqQUJqSmdPYmR1dTQ0MTZPdFFkNkNxR3hOVFJJOXgycHEya1Z6RWZQQ2p1R1BTSExaX1pBR0ZtV2VZRlZCS3c?oc=5",
-   "source": "Mastercard",
-   "summary": "おすすめウィジェットのテスト Mastercard",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:14+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "93f7260c4dc2cb34",
-   "title": "三井住友カード、ハローキティの「プラチナプリファード」 年会費3.3万円",
-   "link": "https://www.watch.impress.co.jp/docs/news/2148012.html",
-   "source": "Impress Watch",
-   "summary": "三井住友カードは、「三井住友カード プラチナプリファード」のハローキティデザインを発行した。国際ブランドはVisaで、年会費は33,000円。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T14:10+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "8f941edaf440b5d5",
-   "title": "GiptにPayPayと銀行振込が導入 クレジットカード情報登録にも対応",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UMHpGRVJ3RU1tYW1ZSVl1TDZ4SkNFRTYwX1d1RGNsd2NRV3JyOTAxLTdnVVZFeHBBTkhCMU1yd01FbnNhTEkxNmRGT0Iwb1RfeTVNWl9MOGZsNnpvWmRVYzBoU0g?oc=5",
-   "source": "Dellows News",
-   "summary": "GiptにPayPayと銀行振込が導入 クレジットカード情報登録にも対応 Dellows News",
-   "categories": [
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T13:40+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "c8c8cee0e607e3c6",
-   "title": "決済端末が与信の窓口に。Alliex、LOTTE",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2WUI0ZFlxczAxLWhGZVJQVWxnVjhEaUJJTEoteXgtWV9zaG4zeU41ZS1yRmdEaHhNbDhsQVE5Y2c5RGNsZmtrYWRJbjVKcGVTdEpLM1NFUWRFWHcwVU1vZXZLbV9fYjNm?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "決済端末が与信の窓口に。Alliex、LOTTE ニコニコニュース",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-14T13:15+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "3eadd084557144a8",
-   "title": "auの「iPhone Duo」は一括41万9800円から、2年後返却で23万円超え 機種変更で割引も",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/14/news065.html",
-   "source": "ITmedia Mobile",
-   "summary": "KDDIが10月14日、折りたたみスマートフォン「iPhone Duo」のau Online Shopでの価格を発表した。iPhone Duoの一括価格は41万9800円（256GB）からで、最大容量の2TBだと64万9800円。機種変更では、au PAY ゴールドカードの会員に対し、au PAY残高に2万7500円相当を還元する「機種変更ゴールド割」を実施する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-14T12:58+09:00",
-   "via": "ITmedia Mobile"
   }
  ]
 }
