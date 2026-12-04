@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T19:47+09:00",
+ "updated_at": "2026-12-05T01:20+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,32 @@
  "topics": {},
  "items": [
   {
+   "id": "298a491d7ff01fca",
+   "title": "MagSafe対応のスマホスタンド兼カードケース「MOFT 8-in-1多機能スタンド」がセールで30％オフの4746円に",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news125.html",
+   "source": "ITmedia Mobile",
+   "summary": "スマートフォンスタンドとカードケースを1つにまとめたMagSafe対応アクセサリー「MOFT 8-in-1多機能スタンド」が、Amazon.co.jpのブラックフライデーセールで30％オフの4746円となっている。NFCカードを収納したままのタッチ決済にも対応する。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T22:08+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "4610fa777bbdf3b7",
+   "title": "外国人旅行者もフィリピンで現地決済！『GCash』の「GTourist」で30日間QRPh加盟店を利用可能に",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MUVNia2RqZ21IVVBMdjZoeFNQSmNiRF9GcG1rLUgwTXRPMk5QZk4xanB5VXRMOUdWT2FQUEZaQ2Z1TnpmaUhTMGd4Q3NKMWh2YmdnVlFhdXY2SGU0QkZCak5ZV2dKM1YwTHc?oc=5",
+   "source": "AppBank",
+   "summary": "外国人旅行者もフィリピンで現地決済！『GCash』の「GTourist」で30日間QRPh加盟店を利用可能に AppBank",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-04T21:47+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "ba056a77ae2454b3",
    "title": "楽天ペイが「令和8年度 鹿沼市キャッシュレスキャンペーン」開催、通常プログラムと合わせて最大22.5%還元も",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5S3hhNDNGbWhSNjN4dFhvbTk2QnQ1TzdmUlBtcDYycnpPSVAxQVJkaTdQbUtVWTBpdGUxM19BaFJ4bUtwLV9NN19WRXdWLTFC?oc=5",
@@ -41,6 +67,19 @@
    ],
    "type": "news",
    "published": "2026-12-04T19:43+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "e12d83d42953b623",
+   "title": "村々がキャッシュレス決済を積極的に導入している。",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzX0ZRME1uMy1RNHhLQnhSR1V0U0JuWWZxMDNVWFJpODAtRlRIOFNJa0NrdTdKVHFrdEhBSFlDZzJwM1ZfcXcyTWtDV2VyR3E5amtNT1l6MDRvbzh6SzVJc3hWLVVjc3hHclpNUjlLaUtWUWpTYUpGc3ZB?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "村々がキャッシュレス決済を積極的に導入している。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T19:07+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
@@ -39927,45 +39966,6 @@
    ],
    "type": "news",
    "published": "2026-10-15T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0b191d75d7a1131c",
-   "title": "【2026年5月】クレカ不要ポケット型WiFi調査｜口座振替希望が64.6%",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LWUdkb08zRjYtaG16SnNydm1xQ0ZHd0syTXBJWUZTV2VJN29KMHZ6dnY5d0x3THhWdGZBcGx5emZWOEwtdGM4aDVtWmo3RS1sOHhjOU9fQnlQOWt4TTEzcldxeTN6SmpPS1M1LVhR?oc=5",
-   "source": "株式会社ALL CONNECT（オールコネクト）",
-   "summary": "【2026年5月】クレカ不要ポケット型WiFi調査｜口座振替希望が64.6% 株式会社ALL CONNECT（オールコネクト）",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1b86bbba4b3476ca",
-   "title": "海外旅行におすすめのクレジットカード16選！海外で使える最強の1枚や学生におすすめのカードを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmSERKLS1XQWFlVjUyR2Jqdi1DVWNzYmg4UWJqRzYzWGtubzZOdG5BSmpTQUJrY0xWaXhNcTdvR0pzWnBJcUp6UXB4dER0WElUU05XUVhyeXFIYkRz?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "海外旅行におすすめのクレジットカード16選！海外で使える最強の1枚や学生におすすめのカードを徹底比較 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5ca73fd4dc3bd5f2",
-   "title": "メルカリにForterの「AI判定プラットフォーム」を本格導入 クレジットカードの不正決済を防止へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DaFR3MG1NcHNwSkhGRFAxazZzYV9NUG1hSDl4VFQyQWdqNDk1a0s5ZmVPTVBQcXI3dmJOLTRTUG54Vm14OXZ1dVVfMVRobHk2N3ZjRHByR2E1dDVyYk5N?oc=5",
-   "source": "AMP[アンプ]",
-   "summary": "メルカリにForterの「AI判定プラットフォーム」を本格導入 クレジットカードの不正決済を防止へ AMP[アンプ]",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T15:50+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
