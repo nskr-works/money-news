@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T11:30+09:00",
+ "updated_at": "2026-12-04T12:13+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "bbd17e6a91e5c71f",
+   "title": "RemitAid、西日本シティ銀行と「ラクヤス決済 振込」で連携を開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000039.000108273.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社RemitAid] 「テクノロジーで国際決済の“新たな道”を創る」をミッションに掲げ、海外取引における決済プラットフォームを展開する株式会社RemitAid（本社：東京都渋谷区、代表取締役：小川裕大、以下「当社」）は、株式会社...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-04T11:40+09:00",
+   "company": "株式会社RemitAid",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "5231ee6f6e1b3c4a",
    "title": "キャッシュレス決済でポイント還元 秋田市２回目、来年１月４日から",
@@ -39949,19 +39964,6 @@
    ],
    "type": "news",
    "published": "2026-10-15T00:56+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "839f7f233a6d54e3",
-   "title": "国境を越えたQRコード決済は、接続性を拡大し、デジタル経済を活性化させる。",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGFHZU4zX0pDbW03WlNKZkNzQWRkTTJtVXJSVXU5enpOaXI3TjA0MHJnTHE2aWVrRnJpWm52T2VIclhEeW9TWmVxRWh2TlYzc2VEWjhfejBsdERPRTE2M1lTNWlhOWhCRjhuVmppY21ESDV3MlRYdWJTWDFuTFZQVUxYUHEwWTAzWEhDalUxZW9FZHEtOEE?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "国境を越えたQRコード決済は、接続性を拡大し、デジタル経済を活性化させる。 Vietnam.vn",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-15T00:14+09:00",
    "via": "Googleニュース「コード決済」"
   }
  ]
