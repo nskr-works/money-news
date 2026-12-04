@@ -6,6 +6,7 @@ import html
 import json
 import os
 import re
+import socket
 import sys
 import unicodedata
 import urllib.parse
@@ -15,6 +16,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import feedparser
+
+# 取得先が応答しないまま止まるのを防ぐ（feedparser を含む通信すべての待ち時間の上限・秒）
+socket.setdefaulttimeout(30)
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -195,7 +199,13 @@ def notify(new_items):
 # ── 収集 ─────────────────────────────────────────
 
 def fetch_feed(feed):
-    parsed = feedparser.parse(feed["url"], agent=UA)
+    # feedparser は URLError しか受け止めず、接続が切れたとき（RemoteDisconnected・IncompleteRead など）は
+    # 例外がそのまま上がって全体が止まるので、ここで受け止めてその収集先だけ飛ばす
+    try:
+        parsed = feedparser.parse(feed["url"], agent=UA)
+    except Exception as ex:
+        print(f"  ! 取得失敗: {feed['name']} ({ex!r})")
+        return []
     if parsed.bozo and not parsed.entries:
         print(f"  ! 取得失敗: {feed['name']} ({parsed.get('bozo_exception')})")
         return []
