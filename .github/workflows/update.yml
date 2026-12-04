@@ -31,7 +31,8 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - run: python scripts/fetch_news.py
+      - id: fetch
+        run: python scripts/fetch_news.py
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # 新着通知の宛先（未設定なら通知しない）。通知のリンク先は config.json の site_url
 
@@ -43,3 +44,10 @@ jobs:
           git diff --cached --quiet || git commit -m "ニュース更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
           git pull --rebase
           git push
+
+      # 見張り：取得0件の収集先が半分を超えた回は、取れた分をコミット・push したあとで「失敗」にする
+      - name: 取得0件の収集先が多すぎないか確認
+        if: ${{ !cancelled() && steps.fetch.outputs.feed_alert == 'true' }}
+        run: |
+          echo "::error::取得0件の収集先が半分を超えました。上の取得の手順のログで「! 取得失敗」を確認してください"
+          exit 1

@@ -264,6 +264,31 @@ def fetch_feed(feed):
     return items
 
 
+# 見張り：取得0件の収集先が半分を超えた回は「失敗」にする（データの保存・コミット・push は済ませてから、ワークフロー側で失敗にする）
+ALERT_MIN_FEEDS = 3   # 収集先がこれより少ない実行（--hourly の PR TIMES 1つだけなど）は判定しない。1つが0件なだけで失敗になるのを防ぐ
+
+
+def too_many_empty(stats):
+    """取得0件の収集先が半分を超えていれば True。収集先が ALERT_MIN_FEEDS より少ない実行では判定しない。"""
+    if len(stats) < ALERT_MIN_FEEDS:
+        return False
+    empty = sum(1 for _, fetched, _ in stats if fetched == 0)
+    return empty * 2 > len(stats)
+
+
+def report_empty_feeds(stats):
+    """半分を超えていたら知らせ、GitHub Actions ではワークフローに feed_alert=true を渡す（最後の手順で失敗にする）。"""
+    if not too_many_empty(stats):
+        return False
+    empty = [name for name, fetched, _ in stats if fetched == 0]
+    print(f"!! 取得0件の収集先が半分を超えました: {len(empty)}/{len(stats)}（{'、'.join(empty)}）")
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as fp:
+            fp.write("feed_alert=true\n")
+    return True
+
+
 def log_stats(mode, rows):
     """実行ごとに、収集元ごとの取得件数・新着件数を CSV に追記する。"""
     STATS_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -312,6 +337,7 @@ def main():
                 new_here += 1
         stats.append((feed["name"], len(got), new_here))
     log_stats("hourly" if hourly else "full", stats)
+    report_empty_feeds(stats)
 
     if hourly and not new_ids:
         print("新着なし（data.json は更新しない）")
