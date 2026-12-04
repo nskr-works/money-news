@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:13+09:00",
+ "updated_at": "2026-12-04T12:14+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,32 @@
  "topics": {},
  "items": [
   {
+   "id": "344aed77a0d3ddd9",
+   "title": "山手線6駅のモバイルSuica利用で「LUUP」初回無料クーポンを配布、「JRE WALLET」連携で",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2161921.html",
+   "source": "ケータイWatch",
+   "summary": "Luupは4日、JR東日本のスマートフォンアプリ「JRE WALLET」と連携したキャンペーンを12月7日～25日に実施すると発表した。山手線の対象駅を利用したユーザーに、「LUUP」の初回ライドが最大180分無料になる限定クーポンを配布する。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:48+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "b2f599b58d40ca63",
+   "title": "PayPay、「送る」と「アカウント」のアイコン位置を変更",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2161901.html",
+   "source": "ケータイWatch",
+   "summary": "PayPayは3日、同社の決済アプリ「PayPay」ホーム画面の「送る」と「アカウント」のアイコンの位置を変更したと発表した。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:41+09:00",
+   "via": "ケータイWatch"
+  },
+  {
    "id": "bbd17e6a91e5c71f",
    "title": "RemitAid、西日本シティ銀行と「ラクヤス決済 振込」で連携を開始",
    "link": "https://prtimes.jp/main/html/rd/p/000000039.000108273.html",
@@ -41,8 +67,7 @@
    "type": "release",
    "published": "2026-12-04T11:40+09:00",
    "company": "株式会社RemitAid",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "5231ee6f6e1b3c4a",
@@ -458,6 +483,19 @@
    "published": "2026-12-03T14:38+09:00",
    "via": "PR TIMES（決済）",
    "company": "株式会社AZOO"
+  },
+  {
+   "id": "bc779f23de0e41cc",
+   "title": "Toss Bank、デビットカードでApple Pay対応",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmI1a29CVG1LVkNFS2Z0SnRFZGdkMGI0a3ZQM00tNmFuQnRyMzRrNHBWc3g1Y2FHMmpxd0tGdkthTWFpVThaajFEME9jUVk3eVlJREFaWFhiS0JwSlFMLW1HWFFybFBUcXpvZkZocG1fcm1JTzVKdkJVRGlTYnV5cXhVSTA2Sk5NMGo3akdOR1UtSlRNU1Rz?oc=5",
+   "source": "디지털투데이",
+   "summary": "Toss Bank、デビットカードでApple Pay対応 디지털투데이",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T14:26+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "9f198ebbdc025fac",
@@ -1107,6 +1145,19 @@
    "published": "2026-12-02T12:15+09:00",
    "company": "ヒビノ株式会社",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "340d6f6356b495c0",
+   "title": "通信アプリ上で476万件のIDやクレカ情報など公開、不正アクセス行為助長 容疑で京都の高校生を逮捕",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TdWkxUDJ4cGRRb3ppcWhuNy1PVmV0UDZoVG8xODdtYmxPRjVIUTZwck44ZnZwdUF2a21VRVhHVmM3S2RFU3FIRXdIMkVhczk5aVIxZGhVS3M?oc=5",
+   "source": "京都新聞デジタル",
+   "summary": "通信アプリ上で476万件のIDやクレカ情報など公開、不正アクセス行為助長 容疑で京都の高校生を逮捕 京都新聞デジタル",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-02T12:05+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "d9d53c82498e3a07",
@@ -3955,6 +4006,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "760abf83a723dcdf",
+   "title": "2026年南アフリカのベスト決済ゲートウェイトップ10",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SQWNka0tCa25pVjI4WUljMTBubG1SNzNTSXZYMjVBVTd4QkF5dkM5WElHOU9lRmpmREpYbzNtU2hGWWZKamhKcFktTkRRTTFxclVUb2tvaWlNNmczdmRTS2l3ZmhGeUx5eVc4X21jXzlTR1ptY0JpQ293?oc=5",
+   "source": "Nubia Magazine!",
+   "summary": "2026年南アフリカのベスト決済ゲートウェイトップ10 Nubia Magazine!",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-11-28T20:57+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "6e466e7bacc56e6d",
    "title": "KuCoinはクレジットカードで買える？手数料・手順・使えない時の対処",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93X094M0dHcHNibDlCeGtIal85X3FqX3NSM3pqZ1dRRVUyT2oyWFBFR3lQNG9HMlpIMWhaTVU3UnZWWi1oZTU3bFlaY1JxdlEwWlowNA?oc=5",
@@ -4164,6 +4228,19 @@
    "type": "news",
    "published": "2026-11-28T10:44+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "179695a6ab312965",
+   "title": "外国人観光客はドル·ステーブルコインで決済し、国内加盟店はウォンで代金を受け取る。 BCカードが8月、米国コインベース、国内デジタル資産企業ウェイブリッジと検証した決済方式だ。利用者がコインベースの",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZ054anBreGk0RUs5anUyZEYyanF5X2FFckRIRjFYSU9HX2FQcWRHNDZCVXVtMEVrUms1b003MGJrRzRHU0VHRHFxMVhoSUdYY2c?oc=5",
+   "source": "매일경제",
+   "summary": "外国人観光客はドル·ステーブルコインで決済し、国内加盟店はウォンで代金を受け取る。 BCカードが8月、米国コインベース、国内デジタル資産企業ウェイブリッジと検証した決済方式だ。利用者がコインベースの 매일경제",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-11-28T10:31+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "5dbc8cf41c26e68e",
@@ -39887,84 +39964,6 @@
    "type": "news",
    "published": "2026-10-15T08:05+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "76a3f7558590ebd6",
-   "title": "AIコマース（AI Commerce）とペイメント（決済）の融合について（AIコマースとオンラインペイメント第1部 第5回目-最終回）",
-   "link": "https://paymentnavi.com/paymentnews/181977.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月15日8:00 和田 文明 プロフィール キャッシュレス、電子マネー関連のジャーナリスト/ライター、主に欧米、アジアのセキュリティを含むキャッシュレス情報、カスタマーロイヤルティプログラム情報を取材 AI […] The post AIコマース（AI Commerce）とペイメント（決済）の融合について（AIコマースとオンラインペイメント第1部 第5回目-最終回） first ap",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T08:00+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "05eae0c30f993f88",
-   "title": "円建てステーブルコインに新基盤 日本主権型の「MIZUHIKI」始動",
-   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/100501511/",
-   "source": "日経クロステック",
-   "summary": "AltX Research（アルトエクスリサーチ）は2026年9月28日、ステーブルコイン発行・決済基盤「MIZUHIKI（ミズヒキ）：The Japan Chain」の本格提供を始めた。日本の法規制対応や、取引手数料の一部を発行体に還元するといった特徴を生かし、発行・決済を容易にする狙いだ。",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-15T07:00+09:00",
-   "via": "日経クロステック"
-  },
-  {
-   "id": "361446d699b1112c",
-   "title": "松下奈緒はデジタルに嫌われている？自販機のタッチ決済が「一切反応してくれない」 アナログ主義に共感する共演者も",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OSGlycVFNbHlnRG5tcUVkTlJiNW5GYjRpazBuaklsRVNuUFJPay1hZWxENm11cjdId2xpS1lOeE5MSU5tbXhWeGgyamppeklTWk9aTG9hS0x0WGE2OW1EWElhVlkwM2Y5TlE?oc=5",
-   "source": "デイリースポーツ",
-   "summary": "松下奈緒はデジタルに嫌われている？自販機のタッチ決済が「一切反応してくれない」 アナログ主義に共感する共演者も デイリースポーツ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T05:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "6cfe6765af15c2b7",
-   "title": "モバイルSuicaの障害、復旧まで9時間半 2つの要因が重なり高負荷に",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQTd1TS0tcDNZRE9pbnZqdXJmbEVRcFJhZDF6UnJ6Z3FiZGpDMGtPVnhhUDc2WUxNRHROV3BNU21pd2Z2eWN1M0tTTnc5bU1fek10aTRMbHp5dkluTWE3cVNHbnJVY0RyV2llZQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "モバイルSuicaの障害、復旧まで9時間半 2つの要因が重なり高負荷に 日本経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T05:00+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "ad7ffc9d6c06a434",
-   "title": "10/14(水) レコレール・アップデーツ 【 新決済サービス「teppay」とは？ 】ライター 小林拓矢さん",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YaW4ybGdtaVg0QXJuV3RSREZCbjI2Rndoa1ZySThNTTN0UkMyZnlLUzFPdUR3X2Rkdm9jWnFKVGVhTUdSbEExTUNZZ1ZtRXFtUWV6eTFkbWN6emZkWWw0aW1iUDNISkVE?oc=5",
-   "source": "JFN Pods",
-   "summary": "10/14(水) レコレール・アップデーツ 【 新決済サービス「teppay」とは？ 】ライター 小林拓矢さん JFN Pods",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T02:49+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "cc76d1caec030eb4",
-   "title": "QRコード決済が急増しており、ベトナム国家銀行はセキュリティ確保のための対策を講じるよう呼びかけている。",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHRYOXozVU5pRDNwMGY3c25PUGQta3lWc29oenlZZmVVdGU2bkFEMW1LaTdIVVIyQ1llLWNKenVLdW11Mjk1VmhZNjBWTFpFSVVyaWJob05DeGpFTTdhRjhveHpHSmE4aUxEaVdYdHRoOUF0RkRSVFdPbVZWU21xa0NDQ2hlNnQ2akQ1MUlJLTdfdGxWNFRr?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "QRコード決済が急増しており、ベトナム国家銀行はセキュリティ確保のための対策を講じるよう呼びかけている。 Vietnam.vn",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-15T00:56+09:00",
-   "via": "Googleニュース「コード決済」"
   }
  ]
 }
