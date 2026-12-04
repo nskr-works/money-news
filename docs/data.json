@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T06:09+09:00",
+ "updated_at": "2026-12-04T11:30+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,195 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "5231ee6f6e1b3c4a",
+   "title": "キャッシュレス決済でポイント還元 秋田市２回目、来年１月４日から",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QWDI4TXZuMjYxb2Q4ampzM01vdl9CWVAyeEFnbnYzOVgxOGNYRzNGS1JjTE51QkdnN0RqQ2p3RW9nX2NUVVl2bTlXN3BGUWg4QnR2WXE1VmlPZlJ0akp1QTNB?oc=5",
+   "source": "秋田魁新報電子版",
+   "summary": "キャッシュレス決済でポイント還元 秋田市２回目、来年１月４日から 秋田魁新報電子版",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T11:15+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "100a1d6f59327b7a",
+   "title": "競艇（ボートレース）の後払い決済、68.5％が利用に前向き。利用に慎重な層の約9割が使いすぎを懸念",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80VnduZ3FrSkYyaDE4TWFTQjloT3BEVzRZVXloUzdZQWc1bElldDJoR2FqMXNESE5oZ3oyb3lWUlByN2QzWkRqQk9wajNTNzFpZFZyWU9kWk82aGZ5aE5Ya3ZSZklfNHlxSnc?oc=5",
+   "source": "PR TIMES",
+   "summary": "競艇（ボートレース）の後払い決済、68.5％が利用に前向き。利用に慎重な層の約9割が使いすぎを懸念 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-04T10:30+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社サイトクリエーション"
+  },
+  {
+   "id": "b826c29f03894637",
+   "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年12月版】～PayPay、d払い、au PAY、楽天ペイ（ITmedia Mobile）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oSHFJN2FYdEpLckxuM1dyclpIRm1Db0g5Wi1sWlRKWndWZ1RZdXdRYkEzUk94YWt3WFhwWldzdTRBSTB2MmVRTEhwM1E4SHpkNElYVEVBYUtxVXhXdVVrWkxwRnRZUF9ScGZoU0NERzNvdlM4U252SlNjZ3RLclE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年12月版】～PayPay、d払い、au PAY、楽天ペイ（ITmedia Mobile） Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:05+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "170764f714fb27d1",
+   "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年12月版】～PayPay、d払い、au PAY、楽天ペイ - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nZFQ5b3llM0JTb1VuTnoxRnljR1FiTDFHbkgyZ2xpUGJsd0ZTaWdnSnVWSW40UGI2dDdLYVQ5cWFrVXFTOHFPc0dUNDdZTXBybzl3VU1Vak9jR1drMlBMLXN6N29rQ05CLTRoeENFc9IBaEFVX3lxTE5td3ppNnE2VEVOSmJqcU1XUElFNkJ2SllmOWxVYzIxZkRRTDdKdTlZbHBfMzQtcTRWNjRTWENIQjJmd2N4S19xOHE3eUpkT2RTX3lNNG5RNWFwQ3hUTy1mOXExS1JWMG9U?oc=5",
+   "source": "ITmedia",
+   "summary": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年12月版】～PayPay、d払い、au PAY、楽天ペイ - ITmedia Mobile ITmedia",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "73bb2c34030f2431",
+   "title": "「楽天ペイ」、栃木県鹿沼市が実施する最大20%還元の「令和8年度 鹿沼市キャッシュレスキャンペーン」に参加",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yRVJLUVotZUI5NEJ5SV8tSXZhWFhQTzhLaTE5OTc0ZFQxcm9yREVQV2ZIMmFXRjVjOTRJRjAwcnNNN29xWVhOcC01VHJEeXdfcGVybVNXendTeEJWYWdyYnNmZXVYOVh5MGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "「楽天ペイ」、栃木県鹿沼市が実施する最大20%還元の「令和8年度 鹿沼市キャッシュレスキャンペーン」に参加 PR TIMES",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-04T10:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "楽天ペイメント株式会社"
+  },
+  {
+   "id": "a42c266836a08175",
+   "title": "ゴダイで「AEON Pay」利用開始",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wMEp3SUZwRUN5ZlBKVVBSTkRVSjdHUnVLd0pFOWZFQTB6YXlpWFJ1c0tYZkRXUGxRX1g4YVFYNVp1aE14elA4SndDNjk2QQ?oc=5",
+   "source": "アットプレス",
+   "summary": "ゴダイで「AEON Pay」利用開始 アットプレス",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-04T10:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "イオンフィナンシャルサービス株式会社"
+  },
+  {
+   "id": "382fb7b0edfd4555",
+   "title": "楽天ペイと楽天ポイントのキャンペーンまとめ【12月4日最新版】 1万ポイント以上の還元チャンスが多数",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news065.html",
+   "source": "ITmedia Mobile",
+   "summary": "12月に利用できる楽天ペイや楽天ポイントのキャンペーンをまとめた。「冬のおトクが盛りだくさん祭」では、3つ以上の異なる対象店舗での買い物で抽選1万ポイント、残高へのチャージで抽選全額還元などの特典を用意する。15～25歳の初利用者向けに最大25％還元、パンパースの対象商品購入で最大40％還元を受けられるキャンペーンもある。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-04T10:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "791ff09987e64c8b",
+   "title": "香典のキャッシュレス化「葬儀の場にふさわしくない」「気持ちが伝わりにくい」と感じる人の割合は?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FOEFFYTVPdDJVSjJKaXJCT0ZnNXNMWFVlWF9nM3VQN3Nxd2dnRTJqXzJybHNSa3hzVFdfZ1d2MU9oZEV5eFRLMjhQbHc3bFh4MHZQa3BNZTY2dWtlNEY2czF6RUd4aHExR3dsaHVn?oc=5",
+   "source": "au Webポータル",
+   "summary": "香典のキャッシュレス化「葬儀の場にふさわしくない」「気持ちが伝わりにくい」と感じる人の割合は? au Webポータル",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:31+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "4706edc5e18e43ab",
+   "title": "【2027年お年玉】キャッシュレス決済で送金する人の割合は?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWeXFPZzE2Ymk2RkhrakpCZFhiZXI1YXBjU2tSSVZ0SC0wdXZ4VklxN0NMMDBYb3hXYmFXSFd4VUF1X0ZaZTVRNXBfTXdhRE9iNTZWX1NCMGJWeWg5LVI2ZnpNQ3hTWmVtRUpVTUln?oc=5",
+   "source": "au Webポータル",
+   "summary": "【2027年お年玉】キャッシュレス決済で送金する人の割合は? au Webポータル",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:27+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "db7fbe45190c6ad1",
+   "title": "「Visaのタッチ決済」公共交通機関での利用件数が前年同期比約9割増 - 利用する最多の理由は?",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qMnN5c3kxS1BjOTVkTVNDQWF3TVRERkEwang2ZlhuQjh1dS16WlQ2aHhWOVFJekdoaUhJbUs2bFRTdEVhMGpvbF9DMktGV05pcEFZSjYwN2VyRTlr?oc=5",
+   "source": "マイナビニュース",
+   "summary": "「Visaのタッチ決済」公共交通機関での利用件数が前年同期比約9割増 - 利用する最多の理由は? マイナビニュース",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T09:20+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "c113db820c4a0ce6",
+   "title": "【鈴木淳也のPay Attention】JR6社の「長距離QRコード切符」はどう実現されるのか 不正利用も対策",
+   "link": "https://www.watch.impress.co.jp/docs/series/suzukij/2161215.html",
+   "source": "Impress Watch",
+   "summary": "JR北海道、JR東日本、JR東海、JR西日本、JR四国、JR九州のJRグループ6社は11月30日、2031年春をめどに駅の窓口や指定席券売機等で販売している磁気切符をQRコードを利用したものに置き換えていくと発表した。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T08:20+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "eec39ad6ae7191b4",
+   "title": "Bank Payと連携、316金融機関からリアルタイム入金が可能に（Kyash）",
+   "link": "https://paymentnavi.com/paymentnews/187238.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月4日8:10（JST） 【日本】Kyash（日本・東京）は、同社が提供するデジタルウォレットアプリ「Kyash」において、日本電子決済推進機構（JEPPO）が運営する銀行口座直結決済サービス「Bank P […] The post Bank Payと連携、316金融機関からリアルタイム入金が可能に（Kyash） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T08:11+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "419a7a1e75ee35ee",
+   "title": "全店舗・ゲーム機約1万台を対象に統合DXプラットフォーム構築（DG/DGFT/ワイドレジャー/Nayax）",
+   "link": "https://paymentnavi.com/paymentnews/187417.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月4日8:04（JST） 【日本】デジタルガレージ（DG）、DGフィナンシャルテクノロジー（DGFT）、全国で複合アミューズメント施設を展開するワイドレジャー、および加盟店の事業成長を支援する、決済、ロイヤ […] The post 全店舗・ゲーム機約1万台を対象に統合DXプラットフォーム構築（DG/DGFT/ワイドレジャー/Nayax） first appeared on ペイメン",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-04T08:04+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "680a014f3b7e4588",
+   "title": "デジタルガレージ、ゲーム機約１万台のキャッシュレス化へ、４社協業でアミューズメントＤＸを推進",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TYldNdlJLcXNJVzFqbm1lbklzd3NYcHVvZVlXWENGaTZiMDBrcmRQdTZ3dVJad2NQc3kteG4xVEpibzBHTUlOT0hpcXY0Zkd4VW9SSQ?oc=5",
+   "source": "https://kabu-ir.com/",
+   "summary": "デジタルガレージ、ゲーム機約１万台のキャッシュレス化へ、４社協業でアミューズメントＤＸを推進 https://kabu-ir.com/",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-04T06:38+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "32058f44b3984f82",
    "title": "若年富裕層の獲得に成功のアメックス カードデザインを大幅刷新",
@@ -1170,6 +1359,20 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "eaf844d16c3b9165",
+   "title": "マルイ・モディでスマホ決済「AEON Pay」に対応 レジで確認したい支払い方法",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKcHRZU0EzZ3pVZDBRdGlDLWVBbkZteFZWanh5UGt5aHBWYTQ2bDBScGRxUDJDdlJ2Nk0wWFh4X2d4NDR4NW5FOVhndFFfbW5CQmZnTWMyLXR0dw?oc=5",
+   "source": "DXマガジン",
+   "summary": "マルイ・モディでスマホ決済「AEON Pay」に対応 レジで確認したい支払い方法 DXマガジン",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-02T05:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "437a7d8bed2bc636",
    "title": "メグ・ライアン、超ブラック上司だった？ 賃金未払いや不当解雇で訴えられる 違法クレジットカードの使用疑惑も",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlJxa3ZtUG5Sa2o3dlk1YmljcEdvM2tTbXVsMTZhQU92czloVVdIQmx0azV5TGtfc0FTbEY5TnI0RnRsMzBxNGFELVNpakhSY01WVWhVa0tWazlxYVNlMHIxRHdKOEFKc0s3cGRnR1NuUlFOMmQ4ejdKUWRrTjZTeUxKNW9DV3lLa0E?oc=5",
@@ -1207,6 +1410,19 @@
    "type": "news",
    "published": "2026-12-02T04:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "41f37321b666514f",
+   "title": "松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VR2NmOXJhbmlrMDRyRFZ3QlRDdXVhM3hkUmxtcHBfVjNVNXZiQmJ2OXNYU0JrNzB5VjA2eDJRVzV1Um1ZYXA2WklVQmlJckNNazVOUjJLNmExMTZlVDdCWkdZRW9lbDA?oc=5",
+   "source": "山陽新聞",
+   "summary": "松下奈緒、実際もアナログ派「タッチ決済で買えたことがほぼない」 “デジタルデトックス”も初めて聞く 山陽新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-02T03:09+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "cb50ca9cc1573331",
@@ -2158,6 +2374,19 @@
    "type": "news",
    "published": "2026-12-01T11:49+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "32297cd8e1343890",
+   "title": "１４０店超で不正スマホ決済か 他人名義で商品詐取疑い―中国籍３人逮捕・警視庁など：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZTTlNN2RlWHgzbzdqaXEtMnFrYTRQTG11NEQ4V3gtZXk0MmI3U3JSRklZa05KM2E0aDVaNzVBalMwSkdWOWhJemdmeEZlNnhkdUNKbEVWOTJoT1l2WWhlR2ItMA?oc=5",
+   "source": "時事ドットコム",
+   "summary": "１４０店超で不正スマホ決済か 他人名義で商品詐取疑い―中国籍３人逮捕・警視庁など：時事ドットコム 時事ドットコム",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-01T11:49+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "dd900c9e02fe9aab",
@@ -39734,229 +39963,6 @@
    "type": "news",
    "published": "2026-10-15T00:14+09:00",
    "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d22f5ca80a0fe824",
-   "title": "上期の後払い決済利用数、若者が全体の38％",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE44XzVTNnlyaF9wRWV3QlNXOGltVy13dnhRUXNDc2VMdENjUncyRDZrOFBHampvLTZUS1lmUEUwcWtFSEhyVmc?oc=5",
-   "source": "NNAアジア",
-   "summary": "上期の後払い決済利用数、若者が全体の38％ NNAアジア",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T00:00+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "1db283bc27ab03fa",
-   "title": "ファンクラブや推し活の「限定カード」がすぐ作れる！JCBらが発表した新しいカード作りの仕組み",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kLU9DOUF5T1NFSmYzNHp5RFpyX2RTRkpSNkxfdHhZLVozRlkxdTQxN1pCbWZNNl93bXF0S3g0TEFMVDdTUmRFT1lIYm4?oc=5",
-   "source": "DXマガジン",
-   "summary": "ファンクラブや推し活の「限定カード」がすぐ作れる！JCBらが発表した新しいカード作りの仕組み DXマガジン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T22:59+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6d8d762b51a45456",
-   "title": "欧州37行連合Qivalis、オランダで電子マネーライセンス取得",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82YmN0Y2VyWmhCb0ZBd1FsaEl5dHRpOFBoYzFBSkt2eWpsdklmYTBnX05LZjRxOXlfaHZWbXNhYm5mTmZHWHFPTXFBZ09XNzhKaC1ROGJfSmdlTU96elFtdm11dGlFLXUyVU15R0xBV2xMNldK?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "欧州37行連合Qivalis、オランダで電子マネーライセンス取得 BigGo ファイナンス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T22:35+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "7810bf8b15f6fac8",
-   "title": "タンディン村が「キャッシュレス市場」モデルを導入。",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV3BNUk1nRmNnaEFrRU1Yc1hqNVZKdjNOWFlheVdKbDVQSzZjZ2xVcncwSHpzSXVoeEtjOEpaNGw4OTd3UlFpSmlXWFVqZloyZlBoazFRbEVQdVhaNWxEVXQxYXhMVUk5clZoUE1rcUVMSzZHaUx0SXMtUWdCOUd5amJn?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "タンディン村が「キャッシュレス市場」モデルを導入。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T22:34+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "b8fbe7192e1f60b6",
-   "title": "熊本県内のバス・市電・鉄道が半額に タッチ決済を活用した「熊本応援プロジェクト」が10月29日から開始",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00NUVFbm9mYkNEeUNQVjJRc0plR2VDVHlDTDcwa1lXcGJ1dmZiVzBVWGFQejhxTG9GeTBrUWd0dk1RUms3cGh4ZEVFaW0wZmo0dnJlbzRPdEpEME43Smc?oc=5",
-   "source": "AMP[アンプ]",
-   "summary": "熊本県内のバス・市電・鉄道が半額に タッチ決済を活用した「熊本応援プロジェクト」が10月29日から開始 AMP[アンプ]",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T21:23+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "fceac605e9f76582",
-   "title": "【画像】熊本県内のバスや市電などの運賃が、タッチ決済で半額になる",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oT0FBblgzLWY1eDRUZTRBYTlOVDhtellaanlmV1lPYS1JSHA2UHpJdVZHbXBfMVVXMkdjeEhHSTAxaGFiYWhELXpyTW45YXBXRVhhUlRHeC1UeWwxTDNQYVRHMzAwZ1kzM1g1a3VxdGZTekZXRlNKazE5OFA?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】熊本県内のバスや市電などの運賃が、タッチ決済で半額になる ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T20:35+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "06ecd6fab57643bf",
-   "title": "熊本のバス・市電・鉄道、タッチ決済で運賃半額",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjTTg5aWVKOWJIcXozREN0V0NZMW8zdEFGM29xQWhjdElxUFJrbUFBRjhqSDIzZlVtRWlQWUw3bHRhZzRoNTZhQWVZbHZ4cHlRdFJTZ3dlX1FrcUE2Q080SDRITWo?oc=5",
-   "source": "Impress Watch",
-   "summary": "熊本のバス・市電・鉄道、タッチ決済で運賃半額 Impress Watch",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T20:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f4b4001db5b5a8b7",
-   "title": "TVアニメ『貸した魔力は【リボ払い】で強制徴収』第3話あらすじ＆先行カットを公開！",
-   "link": "https://prtimes.jp/main/html/rd/p/000009808.000014827.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社ブシロード] 株式会社ブシロード（本社：東京都中野区、代表取締役社長：根本雄貴）のグループ会社にあたる株式会社ブシロードムーブ（本社：東京都中野区、代表取締役社長：大貫佑介）は、累計発行部数210万部を突破したフレ...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-14T19:00+09:00",
-   "company": "株式会社ブシロード",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "3fb814c0addaff47",
-   "title": "【半額】タッチ決済で熊本県内のバス、路面電車、熊本電鉄、南阿蘇鉄道の運賃が50％オフに 熊本〜福岡の高速バスも",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1ZmhvVWVIZFV4U2l4NzdSMGZ1NUw0amFPX01ydVl3SkNZeWQwb1RlMW5EN0RpR0N1Z2JTSmU3YXkxVDB1M3MxWUxoRUhsMTBYWGdyM2xrWTZIREozRWxaXzJNOHlNOXFvZzdxZlAybUJEdE5XTndzX3BETnlmOFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "【半額】タッチ決済で熊本県内のバス、路面電車、熊本電鉄、南阿蘇鉄道の運賃が50％オフに 熊本〜福岡の高速バスも Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T18:40+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "80a8f70c9809c590",
-   "title": "【半額】タッチ決済で熊本県内のバス、路面電車、熊本電鉄、南阿蘇鉄道の運賃が50％オフに 熊本～福岡の高速バスも",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCaDFDV2w1LUxzNkN0Z2tocWhWTG9hWkR0clZBMHFKbUx1WS11OTNGNFF5SjV2MnFRMkJmYWduMURzN004VXRYS19QZktrcVFydjk5LVlhYzVfMWJZNWEw?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "【半額】タッチ決済で熊本県内のバス、路面電車、熊本電鉄、南阿蘇鉄道の運賃が50％オフに 熊本～福岡の高速バスも TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T18:39+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "1215fea449b3403e",
-   "title": "熊本県内のバスや市電などの運賃が、タッチ決済で半額になる (2026年10月14日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCa3ZGaFdwTDE4akdWb3Y2M1JrN21saS0tczJrdG9KeG9yT2dHU2RJdDZTdmZBNzFSOTUwTWdhaEtSeEJHOTcwMDhvdExxR3N1cHhXM3IwQ01pYmljVnc?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "熊本県内のバスや市電などの運賃が、タッチ決済で半額になる (2026年10月14日掲載) ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T18:39+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b6fc4d5a25e485aa",
-   "title": "タッチ決済でバス電車半額 29日から熊本県内7事業者 「熊本応援プロジェクト」＜2026年熊本地震＞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KR0JfZ2lBTkFOcUFlTG5WSXVXblZfRnJoblQtRWRvbDdqMFZkWjE4N1I1bXJOd1hsOXZmdldZWmVBRzQ3M0t0b3kyTzdibGs?oc=5",
-   "source": "熊本日日新聞社",
-   "summary": "タッチ決済でバス電車半額 29日から熊本県内7事業者 「熊本応援プロジェクト」＜2026年熊本地震＞ 熊本日日新聞社",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T18:34+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "5a1e606b4c5b170e",
-   "title": "キャッシュレスサービス「IDARE」で約13万件の情報漏えい 一部取引履歴も",
-   "link": "https://www.watch.impress.co.jp/docs/news/2148121.html",
-   "source": "Impress Watch",
-   "summary": "キャッシュレスサービス「IDARE」を展開するFivotは、第三者からの不正アクセスにより、利用者の個人情報が外部に漏えいしたと発表した。対象となるのは129,659名で、電話番号、メールアドレス、生年月日のほか、残高情報や取引履歴も含まれる。",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T18:00+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "8b50ffae47f2c624",
-   "title": "クラウド集約型決済サービスMPACが9月17日に商用提供開始 第一弾端末も同日提供",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mQ283MnY2OFFxdUU4ZlNOaU95dGxQZlFkLVlrREE5OVZuMWdfREtYbWxZVkhMamRVRjF4VlNYRlZlaXlLcEE?oc=5",
-   "source": "Dellows News",
-   "summary": "クラウド集約型決済サービスMPACが9月17日に商用提供開始 第一弾端末も同日提供 Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T17:11+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "07e8a31c9d4369dc",
-   "title": "化粧品販売「アエナ」約81万人分の個人情報流出か 氏名やクレカ下4ケタ・有効期限など",
-   "link": "https://www.itmedia.co.jp/news/article/2610/14/2000002268/",
-   "source": "ITmedia NEWS",
-   "summary": "会員の氏名や住所、電話番号、登録済みクレジットカードの下4桁、有効期限、カード名義などが流出した可能性がある。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:38+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "d16e3b92e135dba2",
-   "title": "熊本復興へ運賃半額＝タッチ決済で、２９日から―三井住友カードなど",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kTTMxeDB3Rmw0T21tb0p2a0E1aXc2OTQ0b0ptcUtFZkFsNnF2d3NEbHBPalNZb3FYMU52aUFRd0ZneEhLY1lkOWtuTXpzUmZhVDVKWDRtTWpQb3RYaXNRNlVXNXVpQXdhNTkwVlR0dnJnUnF5bHV1RjhPN1fSAYIBQVVfeXFMTkYzVm5LUjNyQ2plUm9pUTlfa2JUX01QZ1FWU0QzNWdMXzZJWFBCU3dIVWtlaDN0TmM1SG9uYVB2X1hodm5hZ3FrUzdQZm5MQnFNMGQ3eFprSklaeVJtWVNyVVg4dEo5SEloWkp5REN6dmh1YjJwRmhQX01RVjN4N1dldw?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "熊本復興へ運賃半額＝タッチ決済で、２９日から―三井住友カードなど ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:37+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b4cfb62e4db930b7",
-   "title": "インフキュリオンなど、医薬品業界向けBtoB決済サービスを2026年10月提供へ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKSGRPQk1KRVhPdUc1cUxOMmFTWlZTakJYYWM1c3lqNEtXY3FteFU3Tl9tLUZvQXJKRUthQWxtYnkwaFZoUjZ1RmRuT2g3OEk0c0oxUG1xa1MtS0dtcWc?oc=5",
-   "source": "Dellows News",
-   "summary": "インフキュリオンなど、医薬品業界向けBtoB決済サービスを2026年10月提供へ Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-14T16:08+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
