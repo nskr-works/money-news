@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:01+09:00",
+ "updated_at": "2026-12-05T18:44+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,45 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "c8bcf6985acd69bb",
+   "title": "女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（日テレNEWS NNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMWlJYlVwM0JpLW1HZVlYQkx6SXFGZnlXaEM0VHdNa3dsOWVZZFM0X0FrOVpsRkxsTVF4aU1nMTFDYmxUQ244cVYwMGpXcWdzNHFnU1JabkdWSTdoWkcxYkVnem1zbTBwTkJieVI4T3dETGFTSU9VMl92b1A3R2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "女子大学生になりすましSNSにウソの投稿…電子マネーだまし取ったか 27歳男逮捕（日テレNEWS NNN） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-05T18:18+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "fd3f57b591e6d46b",
+   "title": "【SMBC×NEC】グループ3社を2027年1月に合併！「SMBC Digital Core」で法人向けDX支援・決済サービスを強化",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaNlBaMVBMRWRwbmV4MEVkeFMyNGpsS2V1SFJFbU1pSHF6Mmo3TklaTTZiQzNQdFV5UmlXd0JpNURBWGRReWtfZXhaSGxNRVhaVEk4?oc=5",
+   "source": "DXマガジン",
+   "summary": "【SMBC×NEC】グループ3社を2027年1月に合併！「SMBC Digital Core」で法人向けDX支援・決済サービスを強化 DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-05T17:57+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "684fe794147a2e92",
+   "title": "WAON POINTやAEON Payのキャンペーンまとめ【12月5日最新版】 トップバリュ購入で3％還元、5日はポイント利用で20％還元も",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/05/news020.html",
+   "source": "ITmedia Mobile",
+   "summary": "イオングループで12月に利用できるキャンペーンをまとめた。対象のトップバリュ商品をAEON Payのコード決済で購入すると、税別購入額の3％分のWAON POINTを付与する。毎月5日に対象店舗でWAON POINTを利用すると20％分を還元する特典や、毎月25日に対象スーパーなどでポイントを利用すると10％分を還元するキャンペーンもある。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-05T11:44+09:00",
+   "via": "ITmedia Mobile"
+  },
   {
    "id": "02bb3119506f15eb",
    "title": "アメックスの「ゴルファー保険」は、月額830円から加入可能！ 最高500万円の第三者賠償責任のほか、ホールインワン・アルバトロス費用の補償なども付帯！",
@@ -64,9 +103,10 @@
    "categories": [
     "cashless"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-05T10:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "株式会社マーケットリサーチセンター"
   },
   {
    "id": "289271311436788b",
@@ -2574,6 +2614,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "bb05b51b15975887",
+   "title": "ポイント還元率が高いクレジットカード16選｜3％以上の高還元クレカも比較",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PX19ZNFd4UUhWRHFXT1VZSHVqQm91dlVha2h2clJSZFZiWDl0VnJITGJ3SmV1OGl1MGo0eVViZk5WSEVXS0NNb0xYeEUxN2RQ?oc=5",
+   "source": "株探",
+   "summary": "ポイント還元率が高いクレジットカード16選｜3％以上の高還元クレカも比較 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "41f681886c3ce0bb",
    "title": "他人クレカ情報でゲームや日用品購入、詐欺疑いで中国籍の男3人逮捕 70人分の名義悪用",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTmQ5LUwxRUlXZDIzUmQzU0JlbUZxRXdpNW5FZXdUb2Rpbnc3U0MwYTVmQXlKWGViSC16SmJRSTZnS0NQdUxRc2xMdlF1N1Z4enEzek1ndmlpWkE4WjA4UndmblZXX0ZuMml2VlkzQjdzUEVRNGc?oc=5",
@@ -3852,6 +3905,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "037f80deb8819f30",
+   "title": "韓国、ギャンブルへのプリペイド決済手段の使用禁止を提案",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vMlVpcTEtNEJkeURlZUlRZ3RtRF8xTkY3bE9VZ1JoQWlVYmtLNHhFVkE4NE1idlpTazgwNmI4NEpYVDJVMDNYekp5VERiajRiSUdrVng1RnlfUmVJSi01alBjUHhxeWdELUNpZF9xZ000c1lLNG9qaw?oc=5",
+   "source": "sigma.world",
+   "summary": "韓国、ギャンブルへのプリペイド決済手段の使用禁止を提案 sigma.world",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-11-30T17:00+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "0865f53cc1b5aec9",
    "title": "GMO-PG、企業間決済サービス「請求書カード払い byGMO」においてAPI連携の提供を開始",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkVTRjZy1oZVdKMzZ6UXhidHBjN1dYa1Eyc2VTOVY5S2VNSzEta0dBMHdJZ2RqQ2lrYVJpZzVuQzhBYXRQcklnZjBicm5Dc0I1Wng2YXYtUmo3Rjc0RlBVVklIYk5MVERlVG5fOQ?oc=5",
@@ -4426,6 +4492,19 @@
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9yd2hXdXpMTWJQc2ppOVZVdXJWS2hkZUZ3eTJ1V1ZRQWIySm9pZVpCSnpaZU11R0t1bFU1ZkJR?oc=5",
    "source": "マイベスト",
    "summary": "【徹底比較】マイルが貯まるクレジットカードのおすすめ人気ランキング【最強なのは？2026年11月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-11-30T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8b291f7e36935cd4",
+   "title": "【徹底比較】クレカ積立のおすすめ人気ランキング【投資信託でお得にポイントが貯まる証券会社は？2026年11月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBYX0V1Qm5KX0xaczZNU05mNWdvN1F1M1B4RXZ5SVl0YWRsYmJKN3ZUMk9YekdzUFJ2aVNESFl3?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】クレカ積立のおすすめ人気ランキング【投資信託でお得にポイントが貯まる証券会社は？2026年11月】 マイベスト",
    "categories": [
     "credit"
    ],
@@ -39886,85 +39965,6 @@
    "published": "2026-10-15T22:40+09:00",
    "company": "ABEMA",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "4f41ca8ce2b46bf8",
-   "title": "バーガーキング公式アプリに不正アクセス 会員情報約1118万件が漏えい 氏名や電話番号、生年月日など",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/15/news101.html",
-   "source": "ITmedia Mobile",
-   "summary": "バーガーキングの公式アプリが不正アクセスを受け、会員情報約1118万件が漏えいした。氏名やメールアドレス、電話番号、生年月日などが含まれる。クレジットカード番号は保持しておらず、漏えいはないという。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:23+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "c143cdeb6b01ba23",
-   "title": "業界初のプリンターEDR技術でオフィス向け複合機・プリンターのセキュリティーを強化 高度化するサイバー攻撃や複合機の不正利用を常時監視し、脅威の低減を支援",
-   "link": "https://prtimes.jp/main/html/rd/p/000001241.000013980.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[キヤノン株式会社] キヤノンは、プリンティング業界において初めて（※1）、PCやサーバーなどで普及しているEDR（Endpoint Detection and Response）の考え方をプリンター向けに展開したプリンターEDR技術を開発し、実用化（※2）して...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-15T20:15+09:00",
-   "company": "キヤノン株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "df9ac0c3fd857ca3",
-   "title": "EU銀行規制当局、CircleのUSDCを初の「重要な電子マネートークン」に指定し監督権を引き継ぐ",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5DbHEzZGt4cDYyYzZHdUVxVXFkY3AwSUZfaXB1RlRtRENFZGplc3ZOVTVLR0pYc3hwZXJ5cXZNelhsZUU?oc=5",
-   "source": "NEXTMONEY",
-   "summary": "EU銀行規制当局、CircleのUSDCを初の「重要な電子マネートークン」に指定し監督権を引き継ぐ NEXTMONEY",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:01+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "8bb0146c6105d906",
-   "title": "バーガーキング公式アプリ、約1118万件の情報漏えい クレカ番号「非保持」が被害拡大を防ぐ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DbTloSGZxZXYzVy1IdTRzMEZBZW5DOV9uQ1hsUWtvTURFTGwtM2xaMnUzUzh4T3p6a3BuVzdIemU1OXhjSVVvMTBSMUtEdDlsMVhOUGRSOHFDZE1qTzJfdDlSd1djQk9hbGJqXzF4Q0tXQQ?oc=5",
-   "source": "ITmedia",
-   "summary": "バーガーキング公式アプリ、約1118万件の情報漏えい クレカ番号「非保持」が被害拡大を防ぐ ITmedia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T20:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8550bb79731e5e8e",
-   "title": "「普段買わないものを…」常連客が8万円分の電子マネーカード 顔見知りの店員が“違和感” 「大丈夫？」声かけ、通報 コンビニ店が詐欺を未然に防ぐ「安心して買い物できる店に」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tM3RvT2RoWmFaWWE1NDZxZ25SQW1YMTdBcEhsT3gtcEVGeUJnZXFrUW5xZjlwX3doMkJHMUtvN3V0YlFVM01ldFBzZ2tmTlVwN2F3M0xHYng4b3RRSUVySXA1cmRZbjNGWUlzdtIBckFVX3lxTE5qWTFESE44cURfMnVHdjdwYU5zOHJRRjUzWG8xOHVSLTk5bmU4dktUT3RCX3VPVmxLRndfbUlPbTczTk1QOXAySWJEdHZXc3cycUp6MzZoVVgxUE9ldENaTXdaZ3B6R1h6WVVxUDFTVkxyQQ?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "「普段買わないものを…」常連客が8万円分の電子マネーカード 顔見知りの店員が“違和感” 「大丈夫？」声かけ、通報 コンビニ店が詐欺を未然に防ぐ「安心して買い物できる店に」 ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:55+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "0c3d5902be56b6dd",
-   "title": "バーガーキング公式アプリ 不正アクセスで1118万件の氏名・メアド・モバイルオーダー履歴など流出 クレカ情報は含まれず",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDY3BVWFpTNWcxWTMtQVpHNGtPMUl4R09Rem9Fb2lVUHFZZUNvRlVRWnROMkYzV2RQVWdWTWNKWjRjSnREZlg5Y3FRNVExQ2I0dHJVSVZmOHdGVXMwRVFLa1NWM0tqUWNxRmRVbm9lSjU0S3F4cUZVS28wVnZLRmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "バーガーキング公式アプリ 不正アクセスで1118万件の氏名・メアド・モバイルオーダー履歴など流出 クレカ情報は含まれず Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-15T19:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
