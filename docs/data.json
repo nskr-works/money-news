@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T22:42+09:00",
+ "updated_at": "2026-12-06T01:31+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,20 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "0ea74b3d9979eee8",
+   "title": "Binance Pay、訪日客向けにPayPay加盟店での暗号資産決済に対応",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9qOGI4Q3pTVVcwV2xTNjY5SUJsNTdhX3g3dzg2N0xTWlUxemc4R0pjbDdmSHFEcndfdVFjR2RZNUkyd05iN2c?oc=5",
+   "source": "Dellows News",
+   "summary": "Binance Pay、訪日客向けにPayPay加盟店での暗号資産決済に対応 Dellows News",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-05T21:48+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "eb0888ccda90d5c6",
    "title": "999名限定の最高峰クレジットカード会員だけが知る“ダイナースクラブの世界”とは？ 特別な一夜を体験できるディナーに潜入",
@@ -67,6 +81,19 @@
    "type": "news",
    "published": "2026-12-05T17:57+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "fc7676e069e9fd68",
+   "title": "【ひと・交差点】バスのタッチ決済拡大を 三井住友カードの石塚雅敏トランジット本部長",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zR3RRbGpobDUtVzJIczVBLWRRRVZ0UllQdHN2QnZYMGRPRzg4Wk51ZWZSM0ZiQ2ptNl9IV05ldmZZV2tDUk1KUmdPOEh3eFZwdlFjMnB5U0pSUQ?oc=5",
+   "source": "山陽新聞",
+   "summary": "【ひと・交差点】バスのタッチ決済拡大を 三井住友カードの石塚雅敏トランジット本部長 山陽新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-05T17:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "684fe794147a2e92",
@@ -1200,6 +1227,20 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "bc9f56a1b051d76f",
+   "title": "Apple Watchで使える電子マネー・QRコード決済一覧｜PayPay・楽天ペイ・au PAYも使える【2026年11月版】",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtbVhkZkp4bW45MEJhX0tROWdkdjE2R0lYRlFoTUxDUzNpYUVVTVhYcFM4N1A0LUNaanZLcmRETXFrV0psNnQwaHB3aw?oc=5",
+   "source": "スマートウォッチライフ",
+   "summary": "Apple Watchで使える電子マネー・QRコード決済一覧｜PayPay・楽天ペイ・au PAYも使える【2026年11月版】 スマートウォッチライフ",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-03T12:40+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "31909d9ee81e0490",
    "title": "【PayPayほけん】物価高で「もう一つの住居費」も見直しの対象に！「これだけ賃貸」、サービス開始から2年足らずで累計加入5万件突破",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FQnkzVjlBZklKUzVuVExUYzhid2tBUnk2N2daYjVwcV9QQ0U3cFdVNWJjdFJqQjRzQ1duZ0xzeDJDM2lMck1SS0U1SUJFOVBPTk5fMC04SXRMUUN4Ri1MUWh1bkdsVmtYMUE?oc=5",
@@ -1542,6 +1583,19 @@
    "type": "news",
    "published": "2026-12-03T00:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "6ea8361465cff3e0",
+   "title": "【徹底比較】高ステータスなクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5KTHR5emdKVTZjZDlsVzJ4cGRGMkFaQ3hsSW9pN3FOSzBEUlRBYzlDMEJJSkR4clZSQ2hQY0JB?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】高ステータスなクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "19f8fecde656df77",
@@ -2653,6 +2707,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "a3825193b2d516aa",
+   "title": "年会費無料のクレジットカード【2026年12月】永年無料の最強おすすめクレカを比較",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wdHcwZVdKNzJpV2c4YlR2OW5XNnhxUWVaVDZwX3FxNmY4djNMZENud0w2eFdHOWt5YVYwYlQ5Mk5pWFJTV2hFLXFPZXdNZkY3TUR1emt5SFZ3cUtL?oc=5",
+   "source": "株探",
+   "summary": "年会費無料のクレジットカード【2026年12月】永年無料の最強おすすめクレカを比較 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "41f681886c3ce0bb",
    "title": "他人クレカ情報でゲームや日用品購入、詐欺疑いで中国籍の男3人逮捕 70人分の名義悪用",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOTmQ5LUwxRUlXZDIzUmQzU0JlbUZxRXdpNW5FZXdUb2Rpbnc3U0MwYTVmQXlKWGViSC16SmJRSTZnS0NQdUxRc2xMdlF1N1Z4enEzek1ndmlpWkE4WjA4UndmblZXX0ZuMml2VlkzQjdzUEVRNGc?oc=5",
@@ -3395,6 +3462,20 @@
    "type": "news",
    "published": "2026-12-01T10:30+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "07ff9853c38e37c7",
+   "title": "「楽天ペイ」、「冬のおトクが盛りだくさん祭」を開催 | 楽天ペイメント株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YX1RiRzFTWm43RHU4Y0dFZzI0RkQwQ1ByTUJoUXBmck42bXZ2NWZ6el9JTmVpNXl5S2JJWE44WmdadVd4ckRPdHF4OVhkS2c5RnVub2FIS2lNWUFpN0YwRWpSX25lUXZVYVE?oc=5",
+   "source": "PR TIMES",
+   "summary": "「楽天ペイ」、「冬のおトクが盛りだくさん祭」を開催 | 楽天ペイメント株式会社のプレスリリース PR TIMES",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-01T10:30+09:00",
+   "via": "PR TIMES（決済）",
+   "company": ""
   },
   {
    "id": "f4596896dfbea03b",
@@ -39886,84 +39967,6 @@
    "type": "news",
    "published": "2026-10-16T05:15+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "ed5b3444d19af8ca",
-   "title": "タイムズカー情報流出、信用機関に悪用防止要請殺到 クレカ発行に手間",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05MGR1aS1GRmpmREU1SU4xRWViZDlGcEtLRHZWV3dza29LNmQxNV9STGNLbGZpOW96SEtaaS1DSXl2dXN5amNpQzRpODdEWjVvT0s2aG0ya3h1dFJkYmpfYmo5cW0xR0tSdkFMWQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "タイムズカー情報流出、信用機関に悪用防止要請殺到 クレカ発行に手間 日本経済新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T05:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "aa8d648ae53dde98",
-   "title": "PayPayカードと楽天カードはどっちがお得？還元率・特典を徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XUFVzaEg1UVAtVHREcHJ1TGdDMVBSLURCRjNldDdVNmhETHdISlhXYWFQRFctMTZrUkgzeG0zQVhqS3g0cC1hSmV5Q2NBWUU3X3NFVEtPZUs5UC1NSHRUOA?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "PayPayカードと楽天カードはどっちがお得？還元率・特典を徹底比較 投資情報のフィスコ",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T03:21+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6a6811dbcc195423",
-   "title": "QRコード決済の急増に伴い、ユーザーは送金前にどのような点を確認すべきでしょうか？",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOEJhMFNZQkRRSFRyaDFVZEFDdXRzeEZRcW9lakNiSkJ4RF9Ga3lSYWh2OUZFNkxRM1J5Rm5Sd21VYlNscFQ0dDhVdGVTOVE3amVYN3NtVFJfc3pCcDFSZWdZSW9seXpGU3JqSTZZMmpROUFxZ2lpY3FGV3ltSDlKb080SzltS1plRlNKbGpCb0Z3Slp6dEVTZERMbjNHNVVkbE02MUVR?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "QRコード決済の急増に伴い、ユーザーは送金前にどのような点を確認すべきでしょうか？ Vietnam.vn",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T02:16+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "0efecd0c931f9f76",
-   "title": "SAMURAI証券、海外BNPL事業者支援ファンドの募集を開始",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Tc2xiaExyOU96eGVuXzMwTlppUEx4bm5nQkFEc1lONkVrSGtPWjZaeDJIN0NheHdyaDNfb1JnNGtYVzNONnJuZFhBUi1IUTRyaWlKcHphZjBMdVlkcjVKc2FrNjE?oc=5",
-   "source": "Dellows News",
-   "summary": "SAMURAI証券、海外BNPL事業者支援ファンドの募集を開始 Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T01:28+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "e1fc4ba97050e33e",
-   "title": "即日発行できるクレジットカード16選｜審査が早い＆すぐ使えるカードを徹底解説",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xY1V2VFBfYVVhSTA1cGJUTFZXMUdpTmFka01waFVKM1FmVmlmNFNFdUFlQjRMTTY4a3Q2ckdtUmM4bUU1QTlUbTduaWh0WWEySERHV2p4a1h1eFJhOEJnZlFqYlk?oc=5",
-   "source": "株探",
-   "summary": "即日発行できるクレジットカード16選｜審査が早い＆すぐ使えるカードを徹底解説 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T00:58+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "025ed47d2c794b8e",
-   "title": "SAMURAI証券、海外BNPL事業者支援ファンド公開 目標利回り7％",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kOUEteGVMNW01cW1BSWtoWlVQaDZZSW5UUm5KUjZiak9kbUliajdDUUNIaUFfdW5fSWRDZ01yZmdJV19VWFVXalg1WE1HQXFRa2pPejZ6WmlZQWF4WDlMWHpGUDI?oc=5",
-   "source": "Dellows News",
-   "summary": "SAMURAI証券、海外BNPL事業者支援ファンド公開 目標利回り7％ Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T00:40+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
   }
  ]
 }
