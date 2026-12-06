@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T22:54+09:00",
+ "updated_at": "2026-12-07T01:33+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -81,6 +81,19 @@
    "type": "news",
    "published": "2026-12-06T12:00+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "80aeebbf0e769ce0",
+   "title": "＜画像3 / 3＞人気ゲーム「ラブプラス」がクレジットカードに！会員限定のレアグッズも",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWUtlTVIxZGhhbWk4MWNXVzJuWjRBdjg5d1FHNmFrbnFEUzM5YkVnUmJqTWxXM3UwYmx1WW5hQnlvR0EtOFFUSXI0dFFoNWxaWVhtOU5zQWcxbXk3eHNNWFI3TjB5RGM?oc=5",
+   "source": "ウォーカープラス",
+   "summary": "＜画像3 / 3＞人気ゲーム「ラブプラス」がクレジットカードに！会員限定のレアグッズも ウォーカープラス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-06T11:01+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "9152d1460d4835da",
@@ -344,6 +357,19 @@
    "type": "news",
    "published": "2026-12-05T05:26+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "6829b6d64ca5d2f4",
+   "title": "＜画像1 / 7＞クレジットカードを20枚持つ筆者が教える！超お得な使い分け術",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRWNOV2l6X24zTS1DSjZsakJWY0VwanRJdVpPdEF1QjhGRDlKaWFueExESTZHZ3c2SUlZaExRY1ZTczNyRHdSeHRlSFY5X3d0eGZIVkZNM1g5U0Jxa2MyYS1TUzNfMWp6NzhJTTV3?oc=5",
+   "source": "ウォーカープラス",
+   "summary": "＜画像1 / 7＞クレジットカードを20枚持つ筆者が教える！超お得な使い分け術 ウォーカープラス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-05T01:28+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "6b2583f07de87efb",
@@ -39934,33 +39960,6 @@
    "type": "news",
    "published": "2026-10-16T10:28+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f5d4d6690b6d3a53",
-   "title": "オルタナバンクが新たに発表した海外BNPL事業者支援ファンドID1187の魅力",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXRVNFNVpPTGc4YjNfbXk4RG5DLVdySGxabXdFV3BDVktRRVIwSWctUEp3a0RSMGs0bHJ3SUhnTHJndU9vN1R0OEsxSndyWXNyMmN6Yw?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "オルタナバンクが新たに発表した海外BNPL事業者支援ファンドID1187の魅力 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:26+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "d3e226bbae7c29f5",
-   "title": "JCBとりそなHD、資本業務提携 法人決済や地域のキャッシュレスで新サービス創出へ",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2FCU1BCOE5FQnp0UkwwTUdFc3BOaDl4bWczMHRVMjl1VV84REFPYjVKTkxJX3AxWmdWV0I5VllNNG9zcTltS0s1UUxPQXRVd0hmdW9WVWZmVjU3OEMwOXd1Wkx3dWprZ0RBUXBVN0sxM1FBU1ZKNTRlYUszdWRqX1JLQlkyUQ?oc=5",
-   "source": "月刊「事業構想」オンライン",
-   "summary": "JCBとりそなHD、資本業務提携 法人決済や地域のキャッシュレスで新サービス創出へ 月刊「事業構想」オンライン",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T10:22+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
