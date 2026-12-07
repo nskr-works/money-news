@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T17:16+09:00",
+ "updated_at": "2026-12-07T19:29+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,86 @@
  "topics": {},
  "items": [
   {
+   "id": "3a774de3fd0ec75a",
+   "title": "決済代行会社「全東信」の破産で東和銀行に約59億円の負担…80億円融資が決算に与えた影響（みんかぶマガジン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRmw4ckdodnM5cHFHS1pzZllQTmpWRy1iUUJVUFpoYW8yX3NkdjduNW05QUFDcE02b0g3QnlBY0VLMHluMkRYalpybWRqREpRMmdTLTdob1FkeFBoWWxldDRsZWRQN3BfdUpGWUp1V2l5YkNlalY5WDE3VzFNWGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "決済代行会社「全東信」の破産で東和銀行に約59億円の負担…80億円融資が決算に与えた影響（みんかぶマガジン） Yahoo!ニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-07T19:10+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "626028341397c5ff",
+   "title": "Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
+   "source": "ITmedia Mobile",
+   "summary": "JR東日本が「Suicaのペンギン」の卒業に伴う特別なグリーティングイベントと、イベントに合わせた旅行列車を運行する。その影で、Suicaカードからペンギンがいなくなる日が近づいている。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T18:15+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "660af77a8043831c",
+   "title": "栃木県鹿沼市、「楽天ペイ」でキャッシュレス促進 最大20%還元",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVTk3Q1JCT3FjMFJoMmRpMFNYZWI2Nk1YaEdRZklaaDdPeDBDUmpXVnVEUjd6eTVLVno5S3NPTU5PMHZyeUg0dnVOWWNaZ2FrOGowUkZZV0ZtanN6aVNZdDg3SE9CV2x0YndDcw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "栃木県鹿沼市、「楽天ペイ」でキャッシュレス促進 最大20%還元 日本経済新聞",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T18:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "b3f91fa1e3ca5909",
+   "title": "109シネマズ、不正アクセスで新たに170万件の情報漏洩か 全19劇場を休館",
+   "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03498/",
+   "source": "日経クロステック",
+   "summary": "映画館「109シネマズ」を運営する東急レクリエーションは2026年12月5日、新たに会員サービス「109シネマズ シネマポイント」の会員情報約170万件が漏洩した可能性が高いと発表した。会員の氏名や住所、メールアドレス、ログインID、パスワードなどが含まれる。クレジットカードなどの決済情報は含まれていない。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T17:45+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "b3564f920b6b87d5",
+   "title": "Yahoo!ショッピングで「超PayPay祭」、12月18日から最大21％還元",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2162553.html",
+   "source": "ケータイWatch",
+   "summary": "LINEヤフーは、オンラインショッピングモール「Yahoo!ショッピング」で、大型セール「超PayPay祭」を開催する。期間は12月18日～20日。条件を満たすと最大21％分のPayPayポイントが進呈されるほか、1万点以上の商品がセール価格で販売される。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T17:10+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "ec275e3333ba3df8",
+   "title": "25年間の感謝を込めて、「Suicaのペンギン」が各地の皆さまに会いに行きます！",
+   "link": "https://prtimes.jp/main/html/rd/p/000001586.000017557.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[東日本旅客鉄道株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/17557/1586/17557-1586-0b4cba9e44ed2f742609e4603954e2a7-486x222.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-07T16:15+09:00",
+   "company": "東日本旅客鉄道株式会社",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
    "id": "3287f566e5fd57be",
    "title": "福祉型キャッシュレスサービスのKAERU、静岡市を引受先とする第三者割当増資の実施を決定。お金の管理が難しくなっても安心して暮らし続けられる地域の仕組みづくりの共創に向け、静岡市と始動",
    "link": "https://prtimes.jp/main/html/rd/p/000000039.000084783.html",
@@ -41,8 +121,20 @@
    "type": "release",
    "published": "2026-12-07T16:00+09:00",
    "company": "KAERU株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "dd7996bd1a9e7040",
+   "title": "【ラーメン店の決済実態】現金払い利用者の73.8%が本当はキャッシュレス希望！非対応で入店を断念する場合も…",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rLUZ5LU1rTjdMSXJaSWhJQndsb2JOa2RTeUVnSm9VbHRpWVNGaVFkZWJlN0xuMjVXam5xeEEtQ1pPd3hHakVhZHNkckI?oc=5",
+   "source": "DXマガジン",
+   "summary": "【ラーメン店の決済実態】現金払い利用者の73.8%が本当はキャッシュレス希望！非対応で入店を断念する場合も… DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T15:51+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "c5d98c57a397de0e",
@@ -56,8 +148,141 @@
    "type": "release",
    "published": "2026-12-07T15:41+09:00",
    "company": "アクアクララ株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "cba18394e56e4341",
+   "title": "日本クレジット協会、クレジットカード不正利用被害の集計結果(2026年7月〜9月)を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zS004REhRX0pvTVROajRLNHdKalltT2tpNlViSTM2eHJXSkNPVExQNTY5bjR1clVqVEdPX0dWREppNC1fTC1IVl9Lb0llTVJlWi1ZX2FsSGxRVXlFeUE1Rl9VVXVpUDBOQ05KNg?oc=5",
+   "source": "日本経済新聞",
+   "summary": "日本クレジット協会、クレジットカード不正利用被害の集計結果(2026年7月〜9月)を発表 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T15:32+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "33f1f8faf289aa46",
+   "title": "ペイジェント、「楽天ペイ」の包括契約スキームを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EX2lveUw4d3IxaURUU21DYTNCT1A4YjZiUzVQMWstNHZib2lQbkxfZEdsNzVlVkhTX2kydTFZbjBLZUloYjBB?oc=5",
+   "source": "Dellows News",
+   "summary": "ペイジェント、「楽天ペイ」の包括契約スキームを提供開始 Dellows News",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T15:24+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "97527dcf47d2c9ff",
+   "title": "暗号屋、ステーブルコイン決済サービスの本番公開と加盟店募集を開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95QTRBcEhMZkZ3M2hNTnBPSXJsOHhHV3V0Z3FJSDZ3OGNSUHA0S2dORXJsZ2ljUndnTE52SWNBdm1Nc0hLNjln?oc=5",
+   "source": "Dellows News",
+   "summary": "暗号屋、ステーブルコイン決済サービスの本番公開と加盟店募集を開始 Dellows News",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-07T15:10+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "7e9788c4858d3bc0",
+   "title": "話し相手ネット、後払いをカード自動決済のみに 1,000円のお試しも",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03Y3RZYWtyelg4eUNXaVhiTEJHcklrSlQ3VUw1cWdhd2JiQi1mWERrSUxiMEpZT2JfLXQ3SEJhdXA1ZFBZM0JF?oc=5",
+   "source": "Dellows News",
+   "summary": "話し相手ネット、後払いをカード自動決済のみに 1,000円のお試しも Dellows News",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T14:53+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "c640c51e9685b4c7",
+   "title": "話し相手・愚痴聞きの電話サービス「話し相手ネット」、後払いをクレジットカードの自動決済に一本化",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qaFRYY09xMEJFWWxBZTF1OG5WWllfcjVfQWF6QkNLWjEwa01hNkVHQTdUTkt2Y2NZU09FQm9VRG5BRzNzcUJMQ3dpM0huY1NUSHNrd3o3d0hpcjlSdjVwV01JVG0yX2MzeGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "話し相手・愚痴聞きの電話サービス「話し相手ネット」、後払いをクレジットカードの自動決済に一本化 PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-07T14:53+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "インフィスケール"
+  },
+  {
+   "id": "c1e35179d166c029",
+   "title": "最もよく使う決済手段は「QRコード決済」、現金を上回る36％ ドコモ調査",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43NmxVRGk0SWVVQ3M5TmVwX1ZRT29DV25zNHJIak1iQ2NQeHVfREZfeXhXS0lkT19PLVRKVmpjN0kwaTZUaXJRY21IVXFJbzhjQ1RrUnJIdFgzZHZJUmEzVmpBVnV6bUE?oc=5",
+   "source": "ケータイ Watch",
+   "summary": "最もよく使う決済手段は「QRコード決済」、現金を上回る36％ ドコモ調査 ケータイ Watch",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T14:26+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "1f7076df25725ab8",
+   "title": "「ドコモの銀行」口座開設で5000ポイント、dカードPLATINUM向け",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2162468.html",
+   "source": "ケータイWatch",
+   "summary": "NTTドコモ・フィナンシャルグループは、クレジットカード「dカードPLATINUM」ユーザーを対象に、ドコモSMTBネット銀行の対象支店で新規口座を開設し、条件を満たすとdポイントを5000ポイント付与する「～dカードPLATINUMご契約者さま向け～ 口座開設キャンペーン」を開始した。期間は2027年3月31日まで。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T13:44+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "31188def9999e69d",
+   "title": "「三菱UFJカード」デザイン、「エムット」のシンボル取り入れリニューアル（三菱UFJニコス）",
+   "link": "https://paymentnavi.com/paymentnews/187620.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月7日13:43（JST） 【日本】三菱UFJニコスは、2026年12月4日、同社が発行するクレジットカード「三菱UFJカード」がライフステージ総合金融サービスブランド「エムット」のシンボルを取り入れたデザ […] The post 「三菱UFJカード」デザイン、「エムット」のシンボル取り入れリニューアル（三菱UFJニコス） first appeared on ペイメントナビ .",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T13:43+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "f6083e18e7ef7054",
+   "title": "生成AIに「クレジットカードのおすすめは？」を144回質問、言及率50%超は2社【2026年11月調査】",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fbTV6MWZVY2d2TTA2a0cwZHFGeVdLbW8zNjZPdnI5ZWdtT0U4a0dzU0JaUElSVmFQMzV6SG1SbVd5WlRKWGtQQlhrU0owRjJObGpIdmZzaVExaGY5V0o1b1Z0MEtxQ0FrVnc?oc=5",
+   "source": "PR TIMES",
+   "summary": "生成AIに「クレジットカードのおすすめは？」を144回質問、言及率50%超は2社【2026年11月調査】 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-07T12:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社ブランディングワークス"
+  },
+  {
+   "id": "1302362f598e8036",
+   "title": "LUUPがPayPay決済に対応、ライド終了時に自動決済 1万円分抽選も",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2162401.html",
+   "source": "ケータイWatch",
+   "summary": "Luupは、電動キックボードや電動アシスト自転車などのシェアリングサービス「LUUP」の支払い方法に「PayPay」を追加した。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T11:48+09:00",
+   "via": "ケータイWatch"
   },
   {
    "id": "87a5037cf42a217d",
@@ -105,6 +330,19 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GbDRDNlZ0cnlwZkhqX2ZvVVFjMkdWNmhna0JIenhrTE94ZTRkTTRDRWZpLUZfaWp3bWxucFp2czlsM3ZQYTZzazlwQWtzdGZDRGI3RTNqVnNsZDVUSGVvZTBrNEoyQ2llOUlzZVkwbGYtdw?oc=5",
    "source": "テレ朝NEWS",
    "summary": "女子大学生になりすまし58万円相当の電子マネーだまし取る 27歳の男逮捕 テレ朝NEWS",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T11:07+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ce1bb0a9da4f6175",
+   "title": "女子大学生になりすまし58万円相当の電子マネーだまし取る 27歳の男逮捕（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTDlpZmJINmV5ZmxoLTVZWGp4WDhoek5nbGhCU2ppQjZRUV9RWWlLeHRBdDFMdzl1aUd4RmlGeHE0RGxtWUpRZmFOZl9WZmEwNWFhX015VThEYzdJNWloelJfOUZGZEtqWWlWaUc3VW04TFZGQk9pLWFGdFlwbUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "女子大学生になりすまし58万円相当の電子マネーだまし取る 27歳の男逮捕（テレビ朝日系（ANN）） Yahoo!ニュース",
    "categories": [
     "cashless"
    ],
@@ -238,6 +476,20 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "0f475106b3ac22a4",
+   "title": "キャッシュレス・セルフチェックアウト端末の世界市場（2026年～2032年）、市場規模（キャッシュレス・セルフチェックアウト・キオスク、ハイブリッド・チェックアウト・キオスク）・分析レポートを発表",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FMHJQNTZfbjlPTWl3TmpWcm9SWUtiQlZwZmJLeXZQN1ZHMWlsY3JnSWRBT3FkSVVsdDFNdnQ5dTlqOTJ2V2NydUl1ZTlNQQ?oc=5",
+   "source": "アットプレス",
+   "summary": "キャッシュレス・セルフチェックアウト端末の世界市場（2026年～2032年）、市場規模（キャッシュレス・セルフチェックアウト・キオスク、ハイブリッド・チェックアウト・キオスク）・分析レポートを発表 アットプレス",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-07T09:30+09:00",
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "株式会社マーケットリサーチセンター"
+  },
+  {
    "id": "838faf75b7458279",
    "title": "暗号屋、銀行振込で使えるステーブルコイン決済「すてぶるペイ（STBLpay）」を正式リリース、加盟店募集を開始",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15c3cwRHMwQmk3M0JlQWFyRnVZMUJweWg3SGI2aE1XSWU3ZE00WVY5Q3lTQTlIWGZWM2JTelpITllKYm4yS3ExRi1namVUR084NkpJa2RUV2JXc2ZGZXRacEJfM0FZTk95alE?oc=5",
@@ -330,6 +582,19 @@
    "type": "news",
    "published": "2026-12-07T00:30+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "f272ab970742420d",
+   "title": "加盟店向けSatispay手数料、2026年に受け取りへかかる実際のコスト",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2lEUE43ME1vZnlPTW5FVGczVjllUkZIblQ0TzVtVF8ydEtLWU5FN1FpaFJONERjd0YtTEwtZU9QNDF6NWpReFo4dFlXWVBlUDUwTXR6TzlFYUc5ZXRGdXo1N2VKaUJwbU1VMmlGUzRzRnlPd2o5MzlvejNXMWpEYmhCX3k4SG5OLU1PbFdTRQ?oc=5",
+   "source": "Pasquale Pillitteri",
+   "summary": "加盟店向けSatispay手数料、2026年に受け取りへかかる実際のコスト Pasquale Pillitteri",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-06T18:36+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "d0e8cae4aa47993e",
@@ -500,6 +765,32 @@
    "type": "news",
    "published": "2026-12-06T06:00+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "6d0ce287ed2ecbae",
+   "title": "アップガレージが買取金額のPayPayマネーライト受け取り機能を導入",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JbUxsUTc3bHVCeDRnWmViRHFYNERSd2tPLXdGS3hkYkU5end2LWl4ZGc3cjYwcVU4cXEzaktBNHMyVzlQWkE?oc=5",
+   "source": "Dellows News",
+   "summary": "アップガレージが買取金額のPayPayマネーライト受け取り機能を導入 Dellows News",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-06T04:38+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "c6221a2a2e3f935a",
+   "title": "【決済手段の実態調査】ギフトカード購入で現金払いが38.7%！クレジットカード43.7%に次ぐ利用率",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nRUQ2eU9BSzZncDJhNHZCVUdFZE5NaFozT2l3Yllma2tXa3F0b3Q5em1pMkhKM1V1OEIxMEJSN0NIZDIzT1FzLU1VOVNGZ2hu?oc=5",
+   "source": "DXマガジン",
+   "summary": "【決済手段の実態調査】ギフトカード購入で現金払いが38.7%！クレジットカード43.7%に次ぐ利用率 DXマガジン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-06T00:34+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "0ea74b3d9979eee8",
@@ -3673,6 +3964,19 @@
    ],
    "type": "news",
    "published": "2026-12-01T14:57+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "bad7d8301a32493d",
+   "title": "SBI証券のクレカ積立、おすすめのクレジットカードはどれ？ ポイント還元率＆設定のやり方も解説",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFFKcGJYNnYzeGszSjNfdnhYR3Y3TWFsVGN3TTdxWUlzU2VXMGlfZHRpTS0tWkFiLUtrZXZvQ1BxUlg1U0FRRzZtMk4yTFlTc05SVjVKc1hZajNMUDd5bHVYOHNOcUljWl9ZQ0dINi1YQW1iZHRidi11Z3JDWmoxTEhFN1NZdVZUZVE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "SBI証券のクレカ積立、おすすめのクレジットカードはどれ？ ポイント還元率＆設定のやり方も解説 Yahoo!ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-01T14:54+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39663,305 +39967,6 @@
    "type": "news",
    "published": "2026-10-16T16:35+09:00",
    "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "f6d7a1694cd5664c",
-   "title": "日経新聞でも…183万件の個人情報流出 ヤマト運輸も約531万件の情報持ち出され発表 「後払い決済サービス」に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zQnhFTlFUU1M0TWNYUHptVURVOHl6MGhZUjZsUHpjZ18xM2NXRUlaRVUtWGZjQXVUSXpGU0xBMW5HRUg4Tkt5WlM2NTRVZHY5MTZiMTJydEQ4Q3MzS1JyMzZLRXoxTVk?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "日経新聞でも…183万件の個人情報流出 ヤマト運輸も約531万件の情報持ち出され発表 「後払い決済サービス」に不正アクセス TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:23+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "73484a7dd24cb69a",
-   "title": "【画像】ヤマト運輸で約531万件情報流出 後払い決済サービス利用の氏名や住所、商品の明細などに不正アクセス 不審なメールに注意 - ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYUYwYWp4SUFneWphanNoT3BqVlNScGliSjE2T3ZoMVVrMFlyeGhOS1FkQzExWGwxZkVTVlYxeThfSTdIdGNOaWhVVnh3akFtb0k4NjVDWjBMbE1CWlZjWFlORjBpM0NsLTdtN1hHZmNJMzlVRXZ6b0VqeWk?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】ヤマト運輸で約531万件情報流出 後払い決済サービス利用の氏名や住所、商品の明細などに不正アクセス 不審なメールに注意 - ライブドアニュース ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:13+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "2e2ffc4c3ba41495",
-   "title": "ヤマト運輸で約531万件情報流出 後払い決済サービス利用の氏名や住所、商品の明細などに不正アクセス 不審なメールに注意",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nbGMyTDVFWEVPXzRfN0dkeGxJbl9LbmZiNVRudEswSDVpd0VoUXVHeG83V1lSdnF2ak1vVm01X3pkOHZtTE9uLXpPYy1RZG9nY0Y3TGFJMkJpVXA4YXJ4NzUxSWVCOXFkVTR4aWw3Tk02ckN6a1d2SUhWMmNURVE?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ヤマト運輸で約531万件情報流出 後払い決済サービス利用の氏名や住所、商品の明細などに不正アクセス 不審なメールに注意 Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "d3da1f8adce2e4c0",
-   "title": "電子マネー時代に、親子でお金について考えるきっかけをつくる。金融経済教育推進機構と取り組む「かいがら書店」が2026年",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45TlpDallPUDFDTHk0Mm1tOXdKNTRYcE5JZndmOVpYUUYwSDREbnlTY0JqV19ZVVZ0aFVRUjFsWVBoYXVFUmFnUVhZUnhCcU9mSEcyeS1hZEtlcmcyTHhqRkZJdlRyY1Vv?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "電子マネー時代に、親子でお金について考えるきっかけをつくる。金融経済教育推進機構と取り組む「かいがら書店」が2026年 ニコニコニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "919eb8e0d6b312f3",
-   "title": "500万ベトナムドン以上の金を購入するにはキャッシュレス決済が必要です。知っておくべき4つのポイント。",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQk40TXRPaWwxTG1hQkVlSzBxZV9zYTdHTjU4MVdrMEtyeHJGaldvTTBhZDRqbTFLWnZ4Y1NZNkl4MWxoU1BSVldyLUF1MlEzUnFNZkZlb3lBeUVSYVZpQk5JV1dBMWtWQTBXV0hrQ2VNV1duRjVYWFZfR1JlaVRfM0FkQ3BmaUtzUXdmUUtldFBoWkpPMlAtY0h1amV4YWlG?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "500万ベトナムドン以上の金を購入するにはキャッシュレス決済が必要です。知っておくべき4つのポイント。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "cdc2fe3423306963",
-   "title": "2026年10月16日以降、1日あたり500万ベトナムドンを超える金の売買は、キャッシュレス決済で行わなければならない。",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVJpYXVzTlFBLWVYMDcxUUtIYzlrd0oxbldsNHVMV2VsdG54OXQzb19yZVluWWVMS21nendldzVQaDU3bUxOZVQwb3R3OWktY0RiNVBNaWhWMGs3eC1kMTd1YlUwRU1Sek1DOUdmaEx3bUExYTZXb18wMloxcjR4aDZLYkR0aWVFZjh3YTlOeVFJLU80ZGgxTlM1blhrQ2RpcVZRLWQ4MkJDRXBFZUE?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "2026年10月16日以降、1日あたり500万ベトナムドンを超える金の売買は、キャッシュレス決済で行わなければならない。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7395ac7beea140c9",
-   "title": "【2026年最新】クレジットカード最強の2枚は50代でどう選ぶ？おすすめ組み合わせ10選",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CeU53emtXSEFjUktXQmFDeVlLd1gxWnVNZXg3eGNtTlJnUmdSYmZjUW5VYVE3M2J4c2owczNZaUh3R0NIYjAwLThBVml3cWt2Ylp5bmNmNThsQUhjNml3bS1ybTliNU9GOG8zOUlUM1B0UQ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】クレジットカード最強の2枚は50代でどう選ぶ？おすすめ組み合わせ10選 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "05ceafa9088d06cb",
-   "title": "【2026年最新】家族カードのおすすめ人気ランキングTOP9！夫婦や子供にお得なクレジットカードを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xd21DM0U4aGRSemsxRW1XQ3FRczN3Ym8xenh1Y09zd1RqLS1UbjRaUkY4Nkl2UEtkRU1jd05YZlQteng4Qy1jU2FDZldJbWhFQlF2bHQ1d2FpUkNSeFZOM0lJODNndWtpd2c?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】家族カードのおすすめ人気ランキングTOP9！夫婦や子供にお得なクレジットカードを徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "95f484db748c567c",
-   "title": "後払いアプリの最新おすすめ22選！審査なしでも利用できるバーチャルカードを紹介",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMlIydW9PTzJkZTFCNUNYWVhYeVBHbmM0dk9xdnQzM19uWWc3VW8zVll1eW41azFmVEI2azZ1LTFPX1oyTFd1c1VtSUpuSEdRbWt1NGRYcURUYVIxbC1KeWF0ZDFubVl4aXJZZXRGbmNlRUJoMm5oc2pPc2U?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "後払いアプリの最新おすすめ22選！審査なしでも利用できるバーチャルカードを紹介 ペイメントナビ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d1ec5f0bd2311b43",
-   "title": "【2026年最新】Amazonでおすすめのクレジットカードランキング！還元率で選ぶお得な8枚を徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NLUJ0bU5hSE54UVI2UmpxczBQVUJCZ1NiOHpWS1FIT0poeTR6TVFTZUFfR1YzU2dxcjY1ZElnX2p3SDdUUzV5MGMycmJtWGNtaFZxVDVpUTM0bWJmZ2J1VUE5aG9lQmtlTEE?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】Amazonでおすすめのクレジットカードランキング！還元率で選ぶお得な8枚を徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "9ed5cc63e0bd8135",
-   "title": "【2026年最新】公共料金の支払いにおすすめのクレジットカードランキングTOP7！還元率で選ぶお得なクレカを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBYjNwdjZ5OXBPUmdmZThUQ1l1WURoY3JULW00UEJXdFJpVzhGaUFLMlAxbUszOFV6dUNXSVhNZm9HSVpDUm1EbTVyNXRHbkdPdC1DWU1FdDREa1l5Mm1SU3hQNF9ySUhZM0o1Rm9WTHljRlU?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】公共料金の支払いにおすすめのクレジットカードランキングTOP7！還元率で選ぶお得なクレカを徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "96004fdfeb27d288",
-   "title": "【2026年最新】結婚式費用におすすめのクレジットカードランキングTOP8｜選び方と注意点も解説",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5cWVRdThRLVF3ZngzMEFNNS10LW9aR0pUdjdEUDFtSGczakw5bkVDVkFnOVNkajYxaEZoemx0cTJ4ZGNIYTg3N0JVY2laWS1wX3BVOFhjYUtXc3lQRzNoOTIxNldQM0V3TmhJ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】結婚式費用におすすめのクレジットカードランキングTOP8｜選び方と注意点も解説 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b8a70f899dbde632",
-   "title": "【2026年最新】国民年金の支払いにおすすめのクレジットカードランキングTOP7｜ポイント還元でお得に",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vWVN4RFY1dXM4bjJUTTgxTDkwWUctdnhUY3loLW42M3BHQkEyNHFRQ29ONmotaWx0aWdEdGp5MkxyUWItb0Z1a3lkMEhmZUFuTVVQVzJxdTRxdk9kRXJzOTgxRTFNWU9WWVh1ZW93Qmd4RUVJRmNkaGZSdnNRRk0?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】国民年金の支払いにおすすめのクレジットカードランキングTOP7｜ポイント還元でお得に 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d89e424cfd0f019b",
-   "title": "【2026年最新】20代のクレジットカード最強の2枚はこれ！還元率で選ぶおすすめ組み合わせ10選",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPV3V5VDVKanA1am0wWVRRNWZEV2lyYldxeFJiUmdBNlpNdHdBQjQ2RU9VaHJzMFk1QlA3M0JabElxZEZCdGNoQ3dVbG1TR0ptbVJjUVFJcERNR21Ea2ozNkVIV1hnZ2c3SjdOTGcxaVFYZw?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】20代のクレジットカード最強の2枚はこれ！還元率で選ぶおすすめ組み合わせ10選 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5eddcbaeab063a73",
-   "title": "【2026年最新】ポイント還元率が高いおすすめクレジットカードランキングTOP10｜高還元の最強クレカを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KejRldlR1WDZfX1NlcmN2a01fSlpDQXNKcHhZc3R3WGE1c0VfSGU3N0lMVW5GYjBGSDZ6SFBUSDBJNVZaM3A1SjA4X1kzci1uT2tRYzljRkxsZ0VYYjc5V21pOWVHTnUwQ2NoVV9IZw?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】ポイント還元率が高いおすすめクレジットカードランキングTOP10｜高還元の最強クレカを徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6978249fce432624",
-   "title": "【2026年最新】海外旅行保険が自動付帯のクレジットカードおすすめランキングTOP3",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92WDlxMXZvOEZDT2xhZkN4cU14NlpHQWRNX0lhVldpQkVkWFdlTWluM291RnZVaVRwRnNXUjgwWnpVdmczc2c3bHJCWEpaVDNZbnhRR0FZTGttOGFONFRoZGp6Ymt6U2F1eGpWeERvUUdueC1YQ0YtVzUxLXdhZw?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】海外旅行保険が自動付帯のクレジットカードおすすめランキングTOP3 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "fe786ec6f7ddadaf",
-   "title": "【2026年最新】税金の支払いにおすすめのクレジットカードランキングTOP6！手数料負けしない高還元カードを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSmR3dmdKZ2YxSUpkV01iOEY3X1lBT0tTUmVHVUdPMjlzWVJjZDA3em5lWnV1MmtYQWhKWnVyOGRGZml3djd5OGgwdWNWblhMYUtDcEdkQ01jbXh4b25UcGE1TC1qUQ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】税金の支払いにおすすめのクレジットカードランキングTOP6！手数料負けしない高還元カードを徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6a5f09ab064b2978",
-   "title": "クレジットカードおすすめランキング41選【2026年最新】人気クレカの年会費や還元率紹介",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcmVYcXJOc2ZLUHJ0TUxQTDUxTTJkSzNSbF94NHVWY21fbkU3VlRCMFNjb1VMWG56VTVsZUJCWFJ1dzdYYWxIbkZ5YWdzaFplZXduM0JSZmFud3RhTUtaOGdsdlg?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "クレジットカードおすすめランキング41選【2026年最新】人気クレカの年会費や還元率紹介 ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "a2a6fd59694c79d3",
-   "title": "品質保証＜ PC・決済端末用部品＞",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXaENaTy1OM2VoemVzS282TXBNTWNET3ZBMXgya0d6Nnp1VEQ4cHAwb2pmNmItd0pzajNibkdKR0dtY2JQSGw5anpBYmdyNjNLdnV5a1VtZ2VFR1JDR0JTSHp5dE1Mb0p2Z3AzTi13?oc=5",
-   "source": "日経転職版",
-   "summary": "品質保証＜ PC・決済端末用部品＞ 日経転職版",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "79a3e466fa0f7a18",
-   "title": "口座振替対応の格安SIMおすすめ11選｜クレカなしで契約できる契約先を比較 | オールコネクトマガジン",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlSUYyc2pFMERCWjZzcTRZOXlXZ1FNcFBObnlVVTBFX0ZIRHJxbm0zaUlveFRFd3h1TXo2WWNRbUhaVExQaTlaQlhzQkM4cklSQ08wU3pUbHhVUXI4T1cxMW9fcnRaYTZTOU8xcw?oc=5",
-   "source": "株式会社ALL CONNECT（オールコネクト）",
-   "summary": "口座振替対応の格安SIMおすすめ11選｜クレカなしで契約できる契約先を比較 | オールコネクトマガジン 株式会社ALL CONNECT（オールコネクト）",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "605cdfcd2a4d88ff",
-   "title": "【2026年最新】学生におすすめのクレジットカードランキングTOP6｜大学生でも作れる人気カードを徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aN2F5RktNVXM0THhKbU1hcmVpY3BIWHF3X1RQd2hrNEV1WUg0U0o1bmdha1g0VG0wR0hob0JicDU5TFBERDQ1YU0xN09KUkpSQ3MzU2hfdlA2WUd4WWFPcTFsVlZsZ1NtR2lJ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】学生におすすめのクレジットカードランキングTOP6｜大学生でも作れる人気カードを徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "e4a2ed1a3c5cb38a",
-   "title": "【2026年最新】ハワイのクレジットカードおすすめランキングTOP7！選び方と使い方を徹底解説",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Uay01YUctay1kakJwVWhxQVlUWmRDSTdNSzV5aEZmdDFvMVhid2hwWDdlMVBXN1Q3dFZaazhIb2pJQmU4emJTQ0RDVzI1N1V1ZzM4cHUwWEdQdnAtR3VnTGQyUk5rbktIRUE?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】ハワイのクレジットカードおすすめランキングTOP7！選び方と使い方を徹底解説 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "437d4ea13fe4e3cf",
-   "title": "西鉄、クレカ乗車を路線バスに拡大 Vポイントたまる新カード発行",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6OVhQUVNfdHM1d3NEaUUtTnBiOW5rb0M2MmFyZG16R21TYUxRWEhoNWNPUk9jM0d2YXFHVndvZjI5U0ltQ1pxdXkwYlhwNERESnhoaDg2ei1tQ21HR1AwQnlkQlZBVEdLUHBqMA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "西鉄、クレカ乗車を路線バスに拡大 Vポイントたまる新カード発行 日本経済新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T15:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
