@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:51+09:00",
+ "updated_at": "2026-12-07T17:16+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,36 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "3287f566e5fd57be",
+   "title": "福祉型キャッシュレスサービスのKAERU、静岡市を引受先とする第三者割当増資の実施を決定。お金の管理が難しくなっても安心して暮らし続けられる地域の仕組みづくりの共創に向け、静岡市と始動",
+   "link": "https://prtimes.jp/main/html/rd/p/000000039.000084783.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[KAERU株式会社] 福祉型キャッシュレスサービスを提供するKAERUは、静岡市を引受先とする第三者割当増資の実施を決定し、投資契約を締結しました。静岡市とKAERUで、お金の管理が難しくなっても安心して暮らし続けられる地域の仕...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-07T16:00+09:00",
+   "company": "KAERU株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
+  {
+   "id": "c5d98c57a397de0e",
+   "title": "株式会社アクアクララ東北が仙台市保健所の公衆衛生関係功労者表彰を受賞",
+   "link": "https://prtimes.jp/main/html/rd/p/000000220.000001717.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[アクアクララ株式会社] 「たしかなお水でくらしをととのえる。人と人を信頼でつなげる。」を理念に掲げるアクアクララ株式会社（代表取締役社長：藤井靖之、本社：東京都港区）のFC加盟店である株式会社アクアクララ東北（取締役社長：...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-07T15:41+09:00",
+   "company": "アクアクララ株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "87a5037cf42a217d",
    "title": "Ponta薬局、第1類医薬品もスマホで買えるオンラインストア開設 au PAY対応・5000円以上で送料無料",
@@ -39927,34 +39957,6 @@
    "source": "日本経済新聞",
    "summary": "西鉄、クレカ乗車を路線バスに拡大 Vポイントたまる新カード発行 日本経済新聞",
    "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T15:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "cfb6950236742a4b",
-   "title": "西鉄、路線バスもクレカ「タッチ決済」 Vポイントたまるカード発行",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6OVhQUVNfdHM1d3NEaUUtTnBiOW5rb0M2MmFyZG16R21TYUxRWEhoNWNPUk9jM0d2YXFHVndvZjI5U0ltQ1pxdXkwYlhwNERESnhoaDg2ei1tQ21HR1AwQnlkQlZBVEdLUHBqMA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "西鉄、路線バスもクレカ「タッチ決済」 Vポイントたまるカード発行 日本経済新聞",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T15:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5d6fab228861d5ee",
-   "title": "西鉄、路線バスでもクレジットカード「タッチ決済」",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6OVhQUVNfdHM1d3NEaUUtTnBiOW5rb0M2MmFyZG16R21TYUxRWEhoNWNPUk9jM0d2YXFHVndvZjI5U0ltQ1pxdXkwYlhwNERESnhoaDg2ei1tQ21HR1AwQnlkQlZBVEdLUHBqMA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "西鉄、路線バスでもクレジットカード「タッチ決済」 日本経済新聞",
-   "categories": [
-    "cashless",
     "credit"
    ],
    "type": "news",
