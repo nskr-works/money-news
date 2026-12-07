@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T19:29+09:00",
+ "updated_at": "2026-12-08T01:11+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,112 @@
  "topics": {},
  "items": [
   {
+   "id": "57d3a360c26bf583",
+   "title": "Suicaのペンギン、カード券面から卒業 14駅で卒業イベント",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162653.html",
+   "source": "Impress Watch",
+   "summary": "JR東日本は7日、カード型の「Suica」について、発売箇所における在庫がなくなり次第発売を終了し、以降キャラクターを用いない無地のSuicaカードに切り替えると発表した。8月に在庫限りと発表していたが、Suicaのペンギン卒業イベント発表にあわせて改めて告知した。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T00:06+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "a0571f183068ba6b",
+   "title": "キャッシュレス決済に関する規制の改正および追加。",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ3BoWVBGdnBhM2FybTdOWWNuNE9VT3lET1NnT25DQVZtcElYdXZ0ekgwZ1h5Wms1QVlKbHdyMnNxZEF4TXlBdHlEbnJUNWNvQXlLZFQzMW55ZHpXY2Q3dVpvbWRWcHNsR21mQW1JNWNUVG1QR0Rsd2F6Ty1lc3VOaUZ1NkhuaURldm1tRA?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "キャッシュレス決済に関する規制の改正および追加。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T23:39+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "909bd7dcd91a343f",
+   "title": "サイクルベースあさひ、全国558店舗でワケタラやAlipay+などに対応！ スマホ決済がさらに拡大",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LaHJZbWhzdmZUb1c4OVBuYlRCS3BZQWZ4aXd2Um9jMjM5ZU5JN2FBZk5FbGVsdG1YTndTNzhqUUxNZVktSlN4V0xyWFNaS0MzRlF3azBYcFNTNU5lc0Nyc2dTNjFXcXFGT2c?oc=5",
+   "source": "AppBank",
+   "summary": "サイクルベースあさひ、全国558店舗でワケタラやAlipay+などに対応！ スマホ決済がさらに拡大 AppBank",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T23:01+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "fbd492e1b295a021",
+   "title": "LUUPが『PayPay』決済に対応！ クレジットカードなしで利用可能に、えらべるPayが当たるキャンペーンも",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwYUpDOWNQVWI2QTk2a2RDNjJQNVhUU0wycXI0MDdnZXhoVGFGYlk4REV3Mm03SWlXVjFCS2xLR2RnYy0xX0ppeko4dklkOWVQa1J0WXl3dlFqNFBfVURyN2ZKWVcwY1R4U2c?oc=5",
+   "source": "AppBank",
+   "summary": "LUUPが『PayPay』決済に対応！ クレジットカードなしで利用可能に、えらべるPayが当たるキャンペーンも AppBank",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T22:31+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f7a88a21082531bd",
+   "title": "【12月のスマホ決済】PayPay最大20％還元やau PAY最大50％オフなどお得なキャンペーンまとめ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56bjZ5eXU0eGI1QlNYdWNXQ29nZi1jUkxiSkg3R1RxN2ZZSm5fV19ldmI1V3NyVGxyZnYxRGdmVjdic3hKcHBaZTZTOW1OMUREMDNKdTNCOWtDMmtpaVRR?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【12月のスマホ決済】PayPay最大20％還元やau PAY最大50％オフなどお得なキャンペーンまとめ ライブドアニュース",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T20:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "9e85066fbc2d0951",
+   "title": "「宝くじで10億円当選」手数料名目で電子マネー549万円分をだまし取られる 三田の42歳男性が被害",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xVDFYOVFIU1g4YVlqR29OTFBlTy1ySlM3X09KTnVLazJSWWVQeWp0WllLa1lyT2tIaWQwR1VIUVZhcUhmbmR0djhJZU55MjFTRXQ3b2FnYmk3LWxjbHZIVk9Ja1hJOFhxU05z?oc=5",
+   "source": "神戸新聞",
+   "summary": "「宝くじで10億円当選」手数料名目で電子マネー549万円分をだまし取られる 三田の42歳男性が被害 神戸新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T19:53+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "cdb29f5521dc0b38",
+   "title": "【急増！”遠隔操作でキャッシュレス決済”被害】不正アプリ「TikTok 18+」ダウンロードでゲーム機2台（計9万5000円）を購入された男性が語る手口「押しちゃうと痛い目に遭う」〈北海道〉",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55b29UN0txQVAyalBRY3I5Qng5eno2LW5UNEJ3MUthazR1ZU9jcV9QVi15RzlvRlliNVJLT3NPUDVmRlZIcTBmNVh0bGR1aGwtUnYycFBkakM5VW9qMjRsckZvQ1lvRl9pbE8xNzJ3ankyTHpDUUVYSHdWcDFaMzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【急増！”遠隔操作でキャッシュレス決済”被害】不正アプリ「TikTok 18+」ダウンロードでゲーム機2台（計9万5000円）を購入された男性が語る手口「押しちゃうと痛い目に遭う」〈北海道〉 Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-07T19:45+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f403fd664782bd8f",
+   "title": "最もよく使う決済手段は「QRコード決済」、現金を上回る36％ ドコモ調査 | News Everyday",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KdWt3amw3NWlWY1RyNkIyalI4RHlhM3VJa1pOMkZ1dDZpQUMtSWpkRGxQNEk0Z0lPRGU4?oc=5",
+   "source": "Howl.Link",
+   "summary": "最もよく使う決済手段は「QRコード決済」、現金を上回る36％ ドコモ調査 | News Everyday Howl.Link",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T19:15+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "3a774de3fd0ec75a",
    "title": "決済代行会社「全東信」の破産で東和銀行に約59億円の負担…80億円融資が決算に与えた影響（みんかぶマガジン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRmw4ckdodnM5cHFHS1pzZllQTmpWRy1iUUJVUFpoYW8yX3NkdjduNW05QUFDcE02b0g3QnlBY0VLMHluMkRYalpybWRqREpRMmdTLTdob1FkeFBoWWxldDRsZWRQN3BfdUpGWUp1V2l5YkNlalY5WDE3VzFNWGs?oc=5",
@@ -41,6 +147,19 @@
    "type": "news",
    "published": "2026-12-07T19:10+09:00",
    "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "c232d321a10b58da",
+   "title": "Yahoo!ショッピングの「超PayPay祭」12月18日から 50％オフ以上のセールや最大21％ポイント付与など",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news070.html",
+   "source": "ITmedia Mobile",
+   "summary": "LINEヤフーは、12月18日から20日までYahoo!ショッピングで「超PayPay祭」を開催。条件を満たすと最大21％のPayPayポイントが付与され、家電や食品などの50％以上オフセール、1500円オフクーポンなど提供する。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T19:07+09:00",
+   "via": "ITmedia Mobile"
   },
   {
    "id": "626028341397c5ff",
@@ -872,6 +991,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "88f08d560b0fa64b",
+   "title": "【新NISA口座おすすめ比較】NISAでより多くのポイントが貯まる証券会社はココ！ ｢クレカ積立｣で年1万ポイント以上が貯まることも！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxOS1DXzZNZndncm9RTlMtRDJval9CbFI3bmxJU0JPcm1tYlN3SjZobE5OZnk3YkVHTWp1T2EzTkRZSnNHRXhHU0ZPRFVUckJHSzYw?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "【新NISA口座おすすめ比較】NISAでより多くのポイントが貯まる証券会社はココ！ ｢クレカ積立｣で年1万ポイント以上が貯まることも！ ダイヤモンド・オンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-05T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "684fe794147a2e92",
    "title": "WAON POINTやAEON Payのキャンペーンまとめ【12月5日最新版】 トップバリュ購入で3％還元、5日はポイント利用で20％還元も",
    "link": "https://www.itmedia.co.jp/mobile/articles/2612/05/news020.html",
@@ -1184,6 +1316,19 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTEJBNFBPd2dIY09PMXVKNHh2UmlSNDQ5WkRJb2tQWloyOS1qS0hqbi1VMWRfeDAxVjc4N2Q4MmhxTUJMVnJuREhVejNNN0xjOVl5aTF0ZXZ3bG5XVGRGY2diOFU5ektjOXc?oc=5",
    "source": "ペイメントナビ",
    "summary": "即日発行クレジットカード21選【2026年最新】すぐ使えて審査も早いカード紹介 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "9ed5cc63e0bd8135",
+   "title": "【2026年最新】公共料金の支払いにおすすめのクレジットカードランキングTOP7！還元率で選ぶお得なクレカを徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBYjNwdjZ5OXBPUmdmZThUQ1l1WURoY3JULW00UEJXdFJpVzhGaUFLMlAxbUszOFV6dUNXSVhNZm9HSVpDUm1EbTVyNXRHbkdPdC1DWU1FdDREa1l5Mm1SU3hQNF9ySUhZM0o1Rm9WTHljRlU?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "【2026年最新】公共料金の支払いにおすすめのクレジットカードランキングTOP7！還元率で選ぶお得なクレカを徹底比較 新日本保険新聞社",
    "categories": [
     "credit"
    ],
@@ -1919,6 +2064,19 @@
    "type": "news",
    "published": "2026-12-03T16:37+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "5f2a1581768d08f6",
+   "title": "アライアンス・バンク・マレーシア、企業向け仮想ビジネスクレジットカードを発表",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkRleHlCTWhrSmViUWx2dlVWbE5JTWdRT3JxYWVrdTBLTEpmcEdiMDVXX2J5ejAyMjdVUzQ0MGpoWXJuWE9MemZla184U2sxM2hwSmRoMmJEM3ZYNzh3bml5dUtCci1YcjF6X3gyay1GMVUxanVVRk5TOUFfWkxZMlZGUktxZmRSOVl4T1cxVXdVZ3dsTVpqdHpZaFpBSnhhT2x5amNVdkJ4YjBxY3BDd0N4WGNVS3kxaGRic0Rn?oc=5",
+   "source": "Moomoo",
+   "summary": "アライアンス・バンク・マレーシア、企業向け仮想ビジネスクレジットカードを発表 Moomoo",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T16:23+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "8df4b4f019f65fea",
@@ -2694,6 +2852,19 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FeHJwU0loX2VHS0JFLTJFRTZrVmNiVWhWLXVXX0diRlZFd3ozNWp4RWlDUUxzMTk5STdoOG5vXzhUcHdfWl9pZmRSMVRvMUVEYURFZFNMNUk1RjZhb1ZZX3U0bw?oc=5",
    "source": "株探",
    "summary": "大和コネクト証券のクレカ積立のポイントは？対象カードはクレディセゾン 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-02T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "e4a2ed1a3c5cb38a",
+   "title": "【2026年最新】ハワイのクレジットカードおすすめランキングTOP7！選び方と使い方を徹底解説",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Uay01YUctay1kakJwVWhxQVlUWmRDSTdNSzV5aEZmdDFvMVhid2hwWDdlMVBXN1Q3dFZaazhIb2pJQmU4emJTQ0RDVzI1N1V1ZzM4cHUwWEdQdnAtR3VnTGQyUk5rbktIRUE?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "【2026年最新】ハワイのクレジットカードおすすめランキングTOP7！選び方と使い方を徹底解説 新日本保険新聞社",
    "categories": [
     "credit"
    ],
@@ -39797,176 +39968,6 @@
    "type": "news",
    "published": "2026-10-16T18:41+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "4a31823854942d76",
-   "title": "ヤマト運輸の決済サービスで顧客情報約531万件流出",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOTllhNXB1V2lJSzhTckVWc1lfU2NyeFpmcmtWelBDcmZVMng3THBtTFZCejh1OHM3WUxKWlNaOGx2ZC1pdE1rOTFWYmZZQW5ybUZLektJSXZxODJ0VFg4THNaRko1TUVwRWQ3NU1PVEJhc3A3ZkM3azR0bTIzSTNZTXBTWENoT2tFZlRzWjdzTWJNSGZSeDl4UEdwRUhoMlViSGJTcHhmYXpMbDk5RklJcUZJYkRqOG5YSmE5Mm9mOFNEX0xDZTc4NWZoR3N3WXJVVHVTV2o0S0F5MkpXTjZDQVc2NDhfdlRfeW1BTmRkODQ2d0NXcnloZndlTFhBZHU1NGliOWpzTHhRbzJTMkRydnI0QUpvblVrUEZoYjJmb2FEUG1GdGVnWldDU1FpM0dmdndyRmotWWhoNllkQnJxa0htMWVpLUlibkZIZEpPZThyMzg0X204MWNiV2F6Z1ZLbnM2MEVsRERBNnFIVENUOUJDY0JlU3c?oc=5",
-   "source": "SmartNews",
-   "summary": "ヤマト運輸の決済サービスで顧客情報約531万件流出 SmartNews",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T18:22+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "ae276182212012ea",
-   "title": "他人名義の口座でクレカ作成し課金か 男女２人逮捕 １００件超の不正作成に関与の疑い 帯広市",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZTJGSVk1Ty1seWl2QmpVUzIxWnc5MnJFRFhkMnVlZFg4UFNGNmt4LW5hclNxTE5xQ0JzQzhYdzlzQTQ3b05yZDBmWnZQbEk5aW1BY0s4SEsxdw?oc=5",
-   "source": "HTB 北海道テレビ",
-   "summary": "他人名義の口座でクレカ作成し課金か 男女２人逮捕 １００件超の不正作成に関与の疑い 帯広市 HTB 北海道テレビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T18:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "be0afb075afe5175",
-   "title": "他人名義の口座でクレカ作成し課金か 男女２人逮捕 １００件超の不正作成に関与の疑い 帯広市 HTB北海道ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwZTJGSVk1Ty1seWl2QmpVUzIxWnc5MnJFRFhkMnVlZFg4UFNGNmt4LW5hclNxTE5xQ0JzQzhYdzlzQTQ3b05yZDBmWnZQbEk5aW1BY0s4SEsxdw?oc=5",
-   "source": "HTB北海道テレビ",
-   "summary": "他人名義の口座でクレカ作成し課金か 男女２人逮捕 １００件超の不正作成に関与の疑い 帯広市 HTB北海道ニュース HTB北海道テレビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T18:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8bbab60f5f604c06",
-   "title": "西鉄が福岡都市圏の全路線バスに「クレジットカード乗車」導入へ",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SajkyZ1ItS01vUnlnOUZyMkhjQnFmWGxLVWxwNENyaFBELWJhTm5Dazc5dmducDZYdHFNNFlLZlZzNG5jWVlkSi1JYi15LUo4blFDSzNB?oc=5",
-   "source": "西日本新聞me",
-   "summary": "西鉄が福岡都市圏の全路線バスに「クレジットカード乗車」導入へ 西日本新聞me",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c09f27239299840c",
-   "title": "服のタカハシ全店でau PAYを1,000円（税込）以上利用すると200円割引クーポンがもらえる",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSHVwTDc0OFQ4TTRyWW1fc1c4UjBXcmR6VVRUVFk0bjdEUTVUdDlISnVxYy11MTJyN05qbWxCYXhqX0NVWmtDVU9oRWR3dnN0TC1zVUhYakM5QVppb2c?oc=5",
-   "source": "au PAY magazine",
-   "summary": "服のタカハシ全店でau PAYを1,000円（税込）以上利用すると200円割引クーポンがもらえる au PAY magazine",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:25+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "26954c22666ac1bf",
-   "title": "丘の上プラザ対象店でau PAYを3,000円（税込）以上利用すると抽選で最大500円割引クーポンが当たる",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PYl92SmRGYUNTTUtndHp2TEtVcWlxbGpfQXE3S2lBSzlzb3hmek5hbWJUMzd2c1VBalFVWkdmWkFpZE14YW8ycWxmX1BMLU9LRjE5WGY5Q0hmbEFUOUE?oc=5",
-   "source": "au PAY magazine",
-   "summary": "丘の上プラザ対象店でau PAYを3,000円（税込）以上利用すると抽選で最大500円割引クーポンが当たる au PAY magazine",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:25+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "1b20f80413fa7b4d",
-   "title": "丘の上プラザ専門店の対象店舗で最大20％割引、au PAYクーポンは10月31日まで",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3RG9TY1QwQnNQb2pYX0pWcEhxdTFMMnlDUXdQNHhSOU1QMnZPZzJpMWNXQjVIeHdUT0REVkNlRXA5YWlzRl9uTUliQVotcmVGVm1waWl4NzJjVzZPd1E?oc=5",
-   "source": "au PAY magazine",
-   "summary": "丘の上プラザ専門店の対象店舗で最大20％割引、au PAYクーポンは10月31日まで au PAY magazine",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:23+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "2fc3f3b4d330e314",
-   "title": "ヤマト運輸、氏名や住所など計530万件超が漏えい 「クロネコ代金後払い」不正アクセスで",
-   "link": "https://www.itmedia.co.jp/news/article/2610/16/2000002339/",
-   "source": "ITmedia NEWS",
-   "summary": "ヤマト運輸は10月16日、9月に確認した「クロネコ代金後払いサービス」への不正アクセスについて、利用者情報など計約531万件が漏えいしたとする調査結果を発表した。",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:15+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "3f1e5a06a7be678b",
-   "title": "クレジットカード会社をかたった不審なメールが香川県職員に届く 13日に個人情報漏えいの可能性を発表 香川県",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sLUt2SUFsUFl4RjVBMHBlWkVkRndJa1RpejRsVG0zYTNDSUdGbFVOUXVrdUQ5NGxkNlRBdzRjaUZPcFZONGR5UFdXS2dWN3NzTXZYVF82blh2Xy1yeDFEcnB4SnF0WVd4b2VpY2hIVnpHR203M2FpZXozdzVrRXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "クレジットカード会社をかたった不審なメールが香川県職員に届く 13日に個人情報漏えいの可能性を発表 香川県 Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:13+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7eba60055001f4ed",
-   "title": "ヤマト運輸、「クロネコ代金後払いサービス」不正アクセスで約530万件の個人情報漏えい",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2148860.html",
-   "source": "INTERNET Watch",
-   "summary": "ヤマト運輸株式会社は10月16日、「クロネコ代金後払いサービス」で発生した不正アクセスに関する調査結果を発表した。",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T17:06+09:00",
-   "via": "INTERNET Watch"
-  },
-  {
-   "id": "949d2d07f2a087de",
-   "title": "AEON Payの注目キャンペーンまとめ！ポイント還元や特典を解説",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ETDROTVJqODdVck9UdGE1YmR0SzBNeVV6anZTa01pRG12X0VmZHNFYlgyZ2ZkQ3RxeE9IZzNHQU1QUEVfYUdzZ01EaEx2Ylh1VjdXZVgyYnVQQ1pLWEpwNHdwaEF4VFIz?oc=5",
-   "source": "イオン銀行",
-   "summary": "AEON Payの注目キャンペーンまとめ！ポイント還元や特典を解説 イオン銀行",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:51+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1bee1898b7485cc3",
-   "title": "西鉄バスのタッチ決済による「クレカ乗車」 福岡都市圏全ての路線バス1300台に拡大へ 2028年度めど（TNCテレビ西日本）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pTjZocHNiZ3BhUnJPWWFYNl90UzIzeWhVSjg4c3B2T0tJZU1MUVB4emN5aXN6T1hVSEl5YjlUa25LRE80dElqZjFxVkFkcTdUNWVuNVhNRTVwWHZSa3dfandoQmZfNVc0WGFfbGNpMkp5RmtzcmNVdTJ2RFNQUVU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "西鉄バスのタッチ決済による「クレカ乗車」 福岡都市圏全ての路線バス1300台に拡大へ 2028年度めど（TNCテレビ西日本） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:39+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "61d46aadd4735684",
-   "title": "【画像】日経新聞でも…183万件の個人情報流出 ヤマト運輸も約531万件の情報持ち出され発表 「後払い決済サービス」に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OOE9WeWRoT2FRSXB3WE9WUVBLeHBnWWRmRjVLbFBJTmxKTi1QNGhLbDNxeVgwZnBUVGxqVVo3a1RMQUxjNFdMaGFFc1Y3dE9VYm5xekJzSDF0N1hrbDZlRFdPdFllRm40WVJvS0tMdmJFRGVUUzI3YndCN2w?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】日経新聞でも…183万件の個人情報流出 ヤマト運輸も約531万件の情報持ち出され発表 「後払い決済サービス」に不正アクセス ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T16:35+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
   }
  ]
 }
