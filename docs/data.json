@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T01:11+09:00",
+ "updated_at": "2026-12-08T05:58+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,32 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "cdf139bfb141fff4",
+   "title": "福岡 駐輪場刺殺事件 クレカで刃物買えず 金に困った状況か",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZEZQUGJEbllZbTY5QmVLZHNORDdCZUs0U0pJWjVHNnZvOHEyMHZLZUdGRW03MS15bERyNTBRQjhmR0xfdmhXUEl2d3pWY3FkT1ZDTlhFSXNRRldQYnRn?oc=5",
+   "source": "NHKニュース",
+   "summary": "福岡 駐輪場刺殺事件 クレカで刃物買えず 金に困った状況か NHKニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T04:40+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0c6c4978c06badea",
+   "title": "クレジットカード情報の漏洩、発行会社に相談 利用停止や再発行",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndWJPRmx4UENLV01Sa2wtZUlQYUJWVmVyTGpWelJLcVZFY1dGd0FhRkFRUWNaUEV1aW5mOWJuMmNQQ2xodkVTcnNQME5ucGhndm9jdEhxNGdadXlrUHRqenJCR0dMcXVCZzlOYQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "クレジットカード情報の漏洩、発行会社に相談 利用停止や再発行 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T04:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "57d3a360c26bf583",
    "title": "Suicaのペンギン、カード券面から卒業 14駅で卒業イベント",
@@ -81,6 +107,20 @@
    "type": "news",
    "published": "2026-12-07T22:31+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "4a22294586a9839a",
+   "title": "LUUPがPayPay決済導入、クレカ登録不要で若年層取り込みへ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5peHRkTzZMc2laYzJpWnpLUktEdlhKaEFGLUpvSGt2SXdWbE13aGJFcVRkdlBzNExKWF9IWVFrMXB6ejdOUklnRklaWUVLeUIxYWgxNDdyU3YweWNyZE5Sek9wRENhejk3bEtSZDdLTi1Sakwt?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "LUUPがPayPay決済導入、クレカ登録不要で若年層取り込みへ BigGo ファイナンス",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T21:25+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "f7a88a21082531bd",
@@ -518,7 +558,8 @@
    "source": "産経ニュース",
    "summary": "ペイジェント「楽天ペイ」の包括契約スキームを提供開始。EC事業者の導入負担を軽減し、経理業務の一元化を実現 産経ニュース",
    "categories": [
-    "code"
+    "code",
+    "psp"
    ],
    "type": "release",
    "published": "2026-12-07T10:00+09:00",
@@ -2703,6 +2744,32 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "dd81544c2febb068",
+   "title": "【徹底比較】韓国で使えるクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE14c1Frb05KdUVBT0pWUjQwbEZXYWF1ZVMyUDAtWWk1U0o5RXhxQlJSbktaRlRPaGN4LV9oNzFB?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】韓国で使えるクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "aec67cbef357c6bb",
+   "title": "【徹底比較】スマホ保険付きクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5nenp1elZNMEFVVmEzb3JpTy1ZRFdCRkVOZVJ3WEkyejYtZEFYMkJhWEFKRXhDYTR6NllwOXRn?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】スマホ保険付きクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-03T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "19f8fecde656df77",
    "title": "来店した７０代男性が電子マネー購入しようと...特殊詐欺防いだドラッグセイムス津野葉山店に須崎署が感謝状",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wLTI5VEVGRlBaUVJfN0xPaUd1eGdDSThfZTlILU1GVDhrdm92R3ktSUUtY3NZNnlIcDU3OURqQmNCNkxFOTdrRW9xcmJNVGktMDVmcWs3Wm1EV2NQMWVJ?oc=5",
@@ -2865,6 +2932,32 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Uay01YUctay1kakJwVWhxQVlUWmRDSTdNSzV5aEZmdDFvMVhid2hwWDdlMVBXN1Q3dFZaazhIb2pJQmU4emJTQ0RDVzI1N1V1ZzM4cHUwWEdQdnAtR3VnTGQyUk5rbktIRUE?oc=5",
    "source": "新日本保険新聞社",
    "summary": "【2026年最新】ハワイのクレジットカードおすすめランキングTOP7！選び方と使い方を徹底解説 新日本保険新聞社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-02T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "fe786ec6f7ddadaf",
+   "title": "【2026年最新】税金の支払いにおすすめのクレジットカードランキングTOP6！手数料負けしない高還元カードを徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSmR3dmdKZ2YxSUpkV01iOEY3X1lBT0tTUmVHVUdPMjlzWVJjZDA3em5lWnV1MmtYQWhKWnVyOGRGZml3djd5OGgwdWNWblhMYUtDcEdkQ01jbXh4b25UcGE1TC1qUQ?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "【2026年最新】税金の支払いにおすすめのクレジットカードランキングTOP6！手数料負けしない高還元カードを徹底比較 新日本保険新聞社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-02T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5eddcbaeab063a73",
+   "title": "【2026年最新】ポイント還元率が高いおすすめクレジットカードランキングTOP10｜高還元の最強クレカを徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KejRldlR1WDZfX1NlcmN2a01fSlpDQXNKcHhZc3R3WGE1c0VfSGU3N0lMVW5GYjBGSDZ6SFBUSDBJNVZaM3A1SjA4X1kzci1uT2tRYzljRkxsZ0VYYjc5V21pOWVHTnUwQ2NoVV9IZw?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "【2026年最新】ポイント還元率が高いおすすめクレジットカードランキングTOP10｜高還元の最強クレカを徹底比較 新日本保険新聞社",
    "categories": [
     "credit"
    ],
@@ -39876,98 +39969,6 @@
    "type": "news",
    "published": "2026-10-16T20:38+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "28bce8c146f03491",
-   "title": "スカイチケットの個人情報流出「クレジットカード情報も」新たに発表 | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BekpmSFBYc2ZISGZsSVJwSmN2MFppaHZZN3Ayb2JWUUFodkdFaHVnVUV0NTBUSW1lT081UXpjV2x5M00xR0ZuWVRQNWRHQTZuMF93X2xpeVh6NFBrWkJrUXhpMFJCa1E?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "スカイチケットの個人情報流出「クレジットカード情報も」新たに発表 | TBS CROSS DIG with Bloomberg TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T20:38+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f0aa214a894d28ef",
-   "title": "クレカ会社の偽造ギフト券 広島県内で今年200枚以上確認",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56MzQzdHdXT3B4TzZjSjUzaVVoUVZCMm1ScHRKM012MnhtVTlYdGVIVEJwTmlhOXU2RzNTRE5zV3JCWHNzRmFYTGZyVDYtdWF3VFJFSFpRQnp3aUhNZDBj?oc=5",
-   "source": "NHKニュース",
-   "summary": "クレカ会社の偽造ギフト券 広島県内で今年200枚以上確認 NHKニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T19:46+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "3d5da5e48aee100d",
-   "title": "クレカ会社の偽造ギフト券 広島県内で200枚以上確認【解説】",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56MzQzdHdXT3B4TzZjSjUzaVVoUVZCMm1ScHRKM012MnhtVTlYdGVIVEJwTmlhOXU2RzNTRE5zV3JCWHNzRmFYTGZyVDYtdWF3VFJFSFpRQnp3aUhNZDBj?oc=5",
-   "source": "NHKニュース",
-   "summary": "クレカ会社の偽造ギフト券 広島県内で200枚以上確認【解説】 NHKニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T19:46+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d4ec65d12473f593",
-   "title": "西日本鉄道とニモカ、三井住友カードが手を組むキャッシュレス推進の新たな取り組み",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02ZHJrOHlLeEFralBkMnMtdVRwVjU2dE9qQlUyWHBoZC1jLU50bXppNGZsUjI4NHp1NXpBZ244ZWY1Q0p5U0s5WEpCc05QNHVmTzJCUUtENG83QnFLdWVJODQ4VTRoOTJlR3lULVFJanl3dDJmUVE?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "西日本鉄道とニモカ、三井住友カードが手を組むキャッシュレス推進の新たな取り組み ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T19:24+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "38c9b86c92126feb",
-   "title": "キャッシュレス料金徴収システムにより、ハティンバスターミナルにおける車両の出入り時間は30秒未満に短縮されます。",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbEdlVXo5ZUxQR19ZbzBuamlVZkREOTdrenA3OVRGTVQwd0VJQ3BxRlB6aVFhSk5XMWtVSkphbWZQUHJFSEMwRUl6akxRdXQ1bkpzRzY4U3ZZMTZNVHFGZDNsVHBVNlJQUEtzcnlxOHZBQXQ1b1NTamhnMVlKZnBwX1VXWnVjY0Q4MFN4MmtZZTZqT0swUkpBRFhkNUNBd2JsX2dYMjVKRQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "キャッシュレス料金徴収システムにより、ハティンバスターミナルにおける車両の出入り時間は30秒未満に短縮されます。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T19:03+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "17cc152d0128e8d4",
-   "title": "10/17（土）〜11/1（日）テラスモール松戸にて開業7周年「Lucky 7th Anniversary！」が開催！ハンドタオルのプレゼントや電子マネー10%還元も",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5aTN6ZS1fWUw5TUYwdXB0WkxjbEV1WmtQU1VZU2lGcWNHYVF2a2REMjNfd184X0lsc2VCZTd1NjVxdGdTYWpvaEp1LXZya3c?oc=5",
-   "source": "松戸つうしん",
-   "summary": "10/17（土）〜11/1（日）テラスモール松戸にて開業7周年「Lucky 7th Anniversary！」が開催！ハンドタオルのプレゼントや電子マネー10%還元も 松戸つうしん",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-16T18:50+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "57af9bc5a9c428ca",
-   "title": "【北信越・東海・関西限定】スマホのVisaのタッチ決済乗車で最大20％還元！～ユニバーサル・スタジオ・ジャパン 1デイ・スタジオ・パスを当てよう～を開催！",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xV1JldW82WGR6S0RRSmdtUmFtVWFJSEk4RVZLeHJxVVJzWnhjVndiWFBjX0w3U1NYRVF2aWNQcXBYVlBTMjItZTRPSm14RVBwaXE0ZnBfX2djMVk?oc=5",
-   "source": "朝日新聞",
-   "summary": "【北信越・東海・関西限定】スマホのVisaのタッチ決済乗車で最大20％還元！～ユニバーサル・スタジオ・ジャパン 1デイ・スタジオ・パスを当てよう～を開催！ 朝日新聞",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-16T18:41+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
