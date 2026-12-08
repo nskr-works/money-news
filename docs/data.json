@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:16+09:00",
+ "updated_at": "2026-12-08T19:57+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,36 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "dc5a291cdc8df52c",
+   "title": "Stripe インサイト：BFCM 2026、エージェンティック コマース購買額が 9 月 1 日比 115 倍に。小売・旅行中心に利用広がる",
+   "link": "https://prtimes.jp/main/html/rd/p/000000147.000077879.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ストライプジャパン株式会社] プログラマブルな金融サービスを提供する Stripe は、2026 年 11 月 27 日 (金) ～ 30 日 (月) に行われたブラックフライデー・サイバーマンデー (以下、BFCM) セール期間中のエージェンティック コマースの最新...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-08T19:40+09:00",
+   "company": "ストライプジャパン株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
+  {
+   "id": "7ad88ddac13a5931",
+   "title": "Suica Renaissance 第7弾 ～地域の”豊(ふ)”を創出する「ご当地Suica」が2027年3月から始動～",
+   "link": "https://prtimes.jp/main/html/rd/p/000001587.000017557.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[東日本旅客鉄道株式会社] 〇JR東日本グループは、グループ経営ビジョン「勇翔2034」で掲げるライフスタイル・トランスフォーメーション(LX)の実現を目指し、Suicaを「移動と少額決済のデバイス」から「生活のデバイス」へ進化させ、地域の...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-08T18:15+09:00",
+   "company": "東日本旅客鉄道株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "978a166a2c4a8015",
    "title": "海外の事業者が日本の「PayPay」などに対応可能に SBペイメントサービスとNomupayが決済システム連携",
@@ -39955,32 +39985,6 @@
    "type": "news",
    "published": "2026-10-17T16:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8d1d5a7964a9e26f",
-   "title": "「skyticket」運営会社 約6000人クレカ情報流出（ABEMA TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uNVB5X1EtMFZ6a1VzaWs3clRIcExHcXBGWkRTQkFFV3JJSThxNEVFYzQ3SVFQcU1fTGxvaHBxUzAtRXBBeWhmdDZfRXE5TWV2TmVFR3VtRDRTaUsxMzdULW9RdFdpUFppOWVKaG1TOEk1cV96YWFNRjhudmJmdDA?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "「skyticket」運営会社 約6000人クレカ情報流出（ABEMA TIMES） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T15:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b8f886d89b16bcc4",
-   "title": "熊本のバス・市電・鉄道、タッチ決済で運賃半額 10月29日から、事前登録不要｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5cjJKSmxrOEVvZ19iRE1RNnFzYmEzdUowX0Q4ZktfbXFCSHJGSnBJZlQxdlAyZUhFekVXSzc3azVkLXN1akMtTXFCaHhmdUYxTkthUVRHWlo4Vk1qNHpn?oc=5",
-   "source": "Infoseek",
-   "summary": "熊本のバス・市電・鉄道、タッチ決済で運賃半額 10月29日から、事前登録不要｜Infoseekニュース Infoseek",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-17T15:15+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
