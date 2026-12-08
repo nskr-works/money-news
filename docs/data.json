@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:52+09:00",
+ "updated_at": "2026-12-09T04:43+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,33 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "f4a7fe1bca61e15e",
+   "title": "大賀薬局、全121店舗にドゲンジャーズ基金のPayPay募金QRコードを設置",
+   "link": "https://prtimes.jp/main/html/rd/p/000000036.000168233.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[JAFPIC] 一般財団法人日本未来創造公益資本財団（所在地：福岡市西区、代表理事：丸尾 好幸）が運営する「ドゲンジャーズ基金」について、ドゲンジャーズのオフィシャルパートナー企業である株式会社大賀薬局（本社：福岡...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-09T04:10+09:00",
+   "company": "JAFPIC",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "2d431f5c325f88b2",
+   "title": "富裕層向けクレジットカードの優遇 資産まとめて条件達成",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Sa2VEV1N2NEp2WU9TeHhvd0M1VUVYOU52bndOdnBZaEFwRENQSEtULVFEejdIc1oxM0VCQi03VGJVaDJIazJCTTMzMmFwNnRnZFRjQWFsUEEtajhFT2Y3UkNHZTRFU1JCeGp4cw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "富裕層向けクレジットカードの優遇 資産まとめて条件達成 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-09T04:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "6998319842de1d28",
    "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済）",
@@ -662,6 +689,19 @@
    "type": "news",
    "published": "2026-12-08T04:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "e185b691ebe56256",
+   "title": "女子大学生になりすまし58万円相当の電子マネーだまし取る 27歳の男逮捕 最新の社会ニュース【随時更新】",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZcWFsNkVOcnNZU3pzTllLWEl3UDB3OVlsVmR0ZlJMWVlEYmp3V3dUNnFlMkdFWHUzWG5NaEVCT2c2UlZXanlNcVhCMzBXVDh5Z0gzZVFFV0M5WVE?oc=5",
+   "source": "ABEMA",
+   "summary": "女子大学生になりすまし58万円相当の電子マネーだまし取る 27歳の男逮捕 最新の社会ニュース【随時更新】 ABEMA",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T03:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "57d3a360c26bf583",
@@ -1687,6 +1727,20 @@
    "source": "ダイヤモンド・オンライン",
    "summary": "【新NISA口座おすすめ比較】NISAでより多くのポイントが貯まる証券会社はココ！ ｢クレカ積立｣で年1万ポイント以上が貯まることも！ ダイヤモンド・オンライン",
    "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-05T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "1bcc4397fa698f1f",
+   "title": "岡山県初！10月8日より、宇野バス全路線でクレジットカード等のタッチ決済による「クレカ乗車」サービスを開始します",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PWmJTUFRZeWM1akdfeFl4RWZoNVBqUTdULWc3cGh0SHBWY0l6SE5ZR0NZQTU3WURQcEtnS19GbU9SUVVNLTdOTXhsQU9ab1RkUUE?oc=5",
+   "source": "山陽新聞",
+   "summary": "岡山県初！10月8日より、宇野バス全路線でクレジットカード等のタッチ決済による「クレカ乗車」サービスを開始します 山陽新聞",
+   "categories": [
+    "cashless",
     "credit"
    ],
    "type": "news",
@@ -39932,61 +39986,6 @@
    "type": "news",
    "published": "2026-10-18T15:20+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "87e68d1ecfbacc67",
-   "title": "西鉄バスがクレジットカードのタッチ決済を順次拡大、福岡都市圏の全路線に…現在の８倍１３００台対応（読売新聞オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nQ2hEVDNNZFBBdUYtbl9aX1RoYUxiN2FYS1Y3STlFY2RKbmM3MWpTeGdNdTgzeTJyWEstRlVfSHl3WG5IaXluLTlTdW5RZlV0MHZqSHNfRTktOXBWem1IUDdxQ1VjNmozQk9paldDODVlaWV4ams2Ri1DSGxyRUk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "西鉄バスがクレジットカードのタッチ決済を順次拡大、福岡都市圏の全路線に…現在の８倍１３００台対応（読売新聞オンライン） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T15:06+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d60829d2b09d5fd6",
-   "title": "メルカリのスマホ決済「メルペイ」が不正利用されている？自宅にいるのにゲーセンでの利用通知が止まらない→不安の声が集まるが通知タイミングの問題かも",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PNW0zRnVRN18yS1VZRUR3U2o0SmxpWERXR0VJd3VJcGtQRVN1RDNMXzNiNHk3SnphdmVfblBnQmg3cmYxYUE?oc=5",
-   "source": "Togetter",
-   "summary": "メルカリのスマホ決済「メルペイ」が不正利用されている？自宅にいるのにゲーセンでの利用通知が止まらない→不安の声が集まるが通知タイミングの問題かも Togetter",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T15:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7ec70119efc91746",
-   "title": "ハティン省では、年金と社会保険給付金のキャッシュレス決済率がほぼ100％に達した。",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQk81YUQ2cXF2MnYyVFpVTGRtaVM0aVptWDVkRGFHMzZNUUcwcU9RX0VKQWpuY25TbHFQb2g2ZDZwbjFGdERJbjBYMFJkRmpZNnNoeGNYeDB5V1E5dDZZSk5sQ2tXb01HM1BzaXBnNWhhYWxrLWhFRVVjcThLVm9pUTk0THBwQmp4ZG40RUF1UlBPTkRJM0MyQ0JMVV9pSEdvY2thZw?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "ハティン省では、年金と社会保険給付金のキャッシュレス決済率がほぼ100％に達した。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T13:29+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "cb20af00813815ad",
-   "title": "生活困窮経験者の64.7%が生活必需品に後払い利用 携帯喪失につながる実態も",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ScTBOMk11bjQ0cFpqbGI1UEM3SHZrb1VOYjJmYVhQOVJpXzROU3JuZkhHMzBTN1EyS0FxbEtERnlmdHl2VVE?oc=5",
-   "source": "Dellows News",
-   "summary": "生活困窮経験者の64.7%が生活必需品に後払い利用 携帯喪失につながる実態も Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T13:29+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
   }
  ]
 }
