@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:57+09:00",
+ "updated_at": "2026-12-08T21:19+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,32 @@
  "topics": {},
  "items": [
   {
+   "id": "6998319842de1d28",
+   "title": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZOXBIOWZqajlvWng4VC1qS09TdWlZUXhNZll3ME5XYlZldC1rUTlmXzM4YV9HMFF3M1hKbWpsRVhZRzNNV3FGQ0Y3SjlFczdaa3I2M291T0VJa0VrM29LRmdBSUZHN1FMT2xvNTFYSWpBRUNCZXAxbVhIRmdMMTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "暗号屋、JPYC決済「すてぶるペイ」一般公開、加盟店募集開始（あたらしい経済） Yahoo!ニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-08T21:02+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "383cecea94d18617",
+   "title": "PASMOカードからAndroid端末への移行機能が一時停止 「SEIBU PRINCE CLUB」の個人情報漏えいで",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news091.html",
+   "source": "ITmedia Mobile",
+   "summary": "西武ホールディングスなどは12月7日、会員サービス「SEIBU PRINCE CLUB」への不正アクセスにより約286万人の個人情報が外部へ漏えいしたと発表した。漏えい対象にPASMO番号が含まれていたことから、パスモはPASMOカードからAndroid端末への移行機能を停止した。ログインパスワードやクレジットカード番号は含まれておらず、既存のAndroid版モバイルPASMO利用者はそのまま使い",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T20:35+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
    "id": "dc5a291cdc8df52c",
    "title": "Stripe インサイト：BFCM 2026、エージェンティック コマース購買額が 9 月 1 日比 115 倍に。小売・旅行中心に利用広がる",
    "link": "https://prtimes.jp/main/html/rd/p/000000147.000077879.html",
@@ -41,8 +67,73 @@
    "type": "release",
    "published": "2026-12-08T19:40+09:00",
    "company": "ストライプジャパン株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "2c470bf2c4b9ca34",
+   "title": "ワンバンク、AIエージェント専用のプリペイドカード MuseやGrok Bot対応",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162956.html",
+   "source": "Impress Watch",
+   "summary": "スマートバンクは8日、ウォレットアプリ「ワンバンク」において、AIエージェント専用のVisaプリペイドカード「ワンバンク AIカード」を提供開始した。普段使うクレジットカードとは別に、AIに支払いを任せるためのカードを発行できる。利用枠は最大10万円で、1回・1日・1カ月ごとの利用上限も設定できる。",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T19:12+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "dd2c5cec757b13f4",
+   "title": "不正にクレジットカードを作成したとして逮捕の女性を不起訴処分に 釧路地検帯広支部",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PX2U1QmcxVUxuNzdKRGZnd2xHbzNtSnl6MUw3ZmhSOE14c0Z5bnIwNV95WEQ3UDQ3Q0lQUUkwaVp2SFZ0b0xnUkZPaklEMnV6VXFITEVRcGtFdw?oc=5",
+   "source": "HTB 北海道テレビ",
+   "summary": "不正にクレジットカードを作成したとして逮捕の女性を不起訴処分に 釧路地検帯広支部 HTB 北海道テレビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:58+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "014f87dd09e91588",
+   "title": "Y!mobile Free Styleで「REDMI Note 15 Pro 5G」「OPPO Find X9 Ultra」販売 回線セットだと約2.2万円の割引＋ポイント付与も",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news087.html",
+   "source": "ITmedia Mobile",
+   "summary": "ソフトバンクは、Y!mobile Free Styleで「REDMI Note 15 Pro 5G」「OPPO Find X9 Ultra」を販売開始。いずれも回線セット割引で約2万円割引となり、購入で3000～5000円相当のPayPayポイントが付与される。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:58+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "40e5a3e9e72ad4eb",
+   "title": "“スマホ乗っ取り”でキャッシュレス決済 遠隔操作で9万5000円被害 存在しない“TikTok18+”アプリの広告をタップ、2つの“決済アプリ”勝手にインストール（FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PU0tkNWp6QzFBUU5Uc1dIQ0lETjh6QU45VVZoalBBRTVWYWhVMG5SamRidm84TnhoQW9hV1NVR2xhMnBRMWxmU0J5OEJkcTRrQmhPakp5UUF4QXF6Rkk3b2xjRkxTX1ZvenJJRHpnY1BVNEFTcHl6ZlhsMGJYRFk?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "“スマホ乗っ取り”でキャッシュレス決済 遠隔操作で9万5000円被害 存在しない“TikTok18+”アプリの広告をタップ、2つの“決済アプリ”勝手にインストール（FNNプライムオンライン（フジテレビ系）） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:37+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "b20f5ccf51881486",
+   "title": "“スマホ乗っ取り”でキャッシュレス決済 遠隔操作で9万5000円被害 存在しない“TikTok18＋”アプリの広告をタップ、2つの“決済アプリ”勝手にインストール (2026年12月8日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yQVRXVkpndmxKcEdmejZSMEZyV1FEMXE1aFY3Rll6XzBqQVpFanBnSWdYeldrbDk3QkJ4eDAxNzNwblZ3NEZ4YmtiMnFiS2xmRDFkRDdrX2tCVk5zdEE?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "“スマホ乗っ取り”でキャッシュレス決済 遠隔操作で9万5000円被害 存在しない“TikTok18＋”アプリの広告をタップ、2つの“決済アプリ”勝手にインストール (2026年12月8日掲載) ライブドアニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:28+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "7ad88ddac13a5931",
@@ -56,8 +147,87 @@
    "type": "release",
    "published": "2026-12-08T18:15+09:00",
    "company": "東日本旅客鉄道株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "26e8801fdc6f5a5c",
+   "title": "「ご当地Suica」27年3月13日開始 モバイルSuicaが現地で切り替わる",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162926.html",
+   "source": "Impress Watch",
+   "summary": "JR東日本は、地域連携機能を高めた「ご当地Suica」について、群馬県・宮城県・長野県にて、2027年3月13日から順次開始すると発表した。群馬県は3月13日に、宮城県と長野県は4月1日にスタートする。県外から訪れるユーザーも、改札通過やQRコードの読み取りでご当地Suicaに切り替えられる。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T18:01+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "13f2036e6357b4ec",
+   "title": "JR東日本、「ご当地Suica」を2027年3月に開始 群馬・宮城・長野で順次 改札通過で旅先仕様に",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news085.html",
+   "source": "ITmedia Mobile",
+   "summary": "東日本旅客鉄道（JR東日本）は2026年12月8日、導入地域に特化したサービスを提供する「ご当地Suica」を2027年3月13日から群馬県、宮城県、長野県で順次開始すると発表した。改札通過などにより観光や防災情報へ切り替えられるほか、マイナンバーカード連携による交通助成割引にも対応する。2027年12月にはインバウンド向けサービスとも連携する。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T17:42+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "49da1ce9840f172d",
+   "title": "「3COINS」展開のパル、約960万件の個人情報漏えい",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162925.html",
+   "source": "Impress Watch",
+   "summary": "パルは8日、「3COINS」などの商品を取り扱うECサイト「PAL CLOSET」への不正アクセスにより、約960万件の会員情報が外部に流出したと発表した。約408万件の注文情報や退会者の情報も含まれる。クレジットカード情報は同社で保持していないため、漏えいの対象には含まれない。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T17:33+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "54b5f7b85dd7bb9a",
+   "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+   "source": "ITmedia NEWS",
+   "summary": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T16:40+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
+   "id": "7ba123e1483c4db2",
+   "title": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNVIyalpiMjRtWjZRcXpHM09qSVE4allwdlZXdUZGZ3R5VGo2SDZSTUpoUFRlc3dBdEV4cDdNV25aOXdnSXpjdkZvVnM0RDRsZlhlblpuS1RkYXlJTGtDY3N4eXJ5UmFWMUE?oc=5",
+   "source": "PR TIMES",
+   "summary": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-08T16:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社スマートバンク"
+  },
+  {
+   "id": "45c56e4fc64a036e",
+   "title": "～越境デジタル決済サービスの拡充によりインバウンド需要の取り込みを強化～",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmFHRDZrUFRnbjkxdUFWV3ozREZMd1VuQ1NXbHFhQnNmczVSby1fTy0xTmhVQnRydGJoQ09xbFZLVmhtWmZaWXJpXy1PWWhCNmtnb19lVzZaSWFzeE53YzhERnpENzZTbk1aZnplQUJqdGFJQldmMmdwTm90R0pXUlJULU1yX0hlR19HRVI3WU1lSjNaLTVtYlVLS3A?oc=5",
+   "source": "日本経済新聞",
+   "summary": "～越境デジタル決済サービスの拡充によりインバウンド需要の取り込みを強化～ 日本経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-08T15:39+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
   },
   {
    "id": "978a166a2c4a8015",
@@ -318,6 +488,20 @@
    "company": "スクヒコ株式会社"
   },
   {
+   "id": "88fa59bd25656465",
+   "title": "総フォロワー242万人、クレカ・ポイ活・マイル特化のインフルエンサー事務所「タメテク合同会社」が企業向け支援4メニューを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52aUZ6R0hjWUV3MGJNdGdmbGNuWXZ5b3pzTHZqSHdKZlVlTENycTVranRsd29HMjUwc0lZaktQWnYzUmk4S05kRlltYXRWc01vWFB3Z0FkWUVOWm5WV0xhekhEbjktUl9jZXc?oc=5",
+   "source": "PR TIMES",
+   "summary": "総フォロワー242万人、クレカ・ポイ活・マイル特化のインフルエンサー事務所「タメテク合同会社」が企業向け支援4メニューを提供開始 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-08T10:10+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "タメテク合同会社"
+  },
+  {
    "id": "83db5dcd4600f4cf",
    "title": "7～9月のクレカ不正利用被害額94.6億円…日本クレジット協会",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50aERvQTh3ZE5WSkZmSEhHYUtvSUtySUJqM0dhU1pvS1ppV2RqWHFQN056VVY5cmNMVDVkQ3BNNnlFOGd6MU5SVmFtNVB3MTYzYUN2dVhn?oc=5",
@@ -357,6 +541,34 @@
    "published": "2026-12-08T09:33+09:00",
    "via": "Googleニュース「決済代行」",
    "company": "UnivaPay"
+  },
+  {
+   "id": "23c4de644a3dc940",
+   "title": "競馬のクレジットカード利用実態を調査。約7割が月1万円未満、91.8％が支払い遅延の経験なし",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CX3VCaTJhbWFoaWNFa202M0VoRlZRaWxISTNnbGF4SzVEQXA3dzdVVGVYYzkyYXlxc1F5c0FVbFkxOG0zYmZvVFFzMEpFc0NBQkFIbmtXbWY0SnhLb0FQR01qOVNrNW5HQ3c?oc=5",
+   "source": "PR TIMES",
+   "summary": "競馬のクレジットカード利用実態を調査。約7割が月1万円未満、91.8％が支払い遅延の経験なし PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-08T09:30+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社サイトクリエーション"
+  },
+  {
+   "id": "57aee1c54d555cf3",
+   "title": "松坂桃李さんが出演するJCBプラチナの新CM「JCBプラチナ 成長への扉」篇を12月8日（火）より全国で放映開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtQjdXQXdCYzNabnZlekNvb1dpVGVVQkswWkM5YXZpY2c3aW9TV1JFbVpab2M2anJCeW1mczZ1Q1NFNmJabTBqQ2xNUjZWblZBNnhDZWVkd00xb2d4WW9vWFdXYzFNalUyaEE?oc=5",
+   "source": "PR TIMES",
+   "summary": "松坂桃李さんが出演するJCBプラチナの新CM「JCBプラチナ 成長への扉」篇を12月8日（火）より全国で放映開始 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-08T09:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社ジェーシービー"
   },
   {
    "id": "38c9bb1123849d47",
@@ -410,6 +622,20 @@
    "type": "news",
    "published": "2026-12-08T08:25+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "b9746afff504c9d9",
+   "title": "【500人調査】クレジットカードの保有枚数と理想の枚数に関する意識調査",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LSFpvWkV5Q1NZQXZNc0o0NzdjVFM2bW1Xd1NMUHEza0Ywd1I3b2NLMk5VTm9HM2NBMlJYVVB4UEVtV1BONmVlSGpUVEJLOXVoc1otN29wal82QmhrY21pRURNNVlWWGNERVE?oc=5",
+   "source": "PR TIMES",
+   "summary": "【500人調査】クレジットカードの保有枚数と理想の枚数に関する意識調査 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-08T08:20+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "ウェブスターマーケティング株式会社"
   },
   {
    "id": "cdf139bfb141fff4",
@@ -1179,6 +1405,20 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "cddd7f33ae883de8",
+   "title": "コード決済と電子マネー、1回当たりで払う金額が大きいのは？ キャッシュレス4手段を比較",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhaUh5RkhKZW1sTkpJLUNJOHVoZWFqbmFDR1Q0dWRleE42YmtPWUR6ekZHUjByVGlpVlF3ZkU3RlRDdUZ6Y0JhT1JEM3RpU2JRYnJNY0hn?oc=5",
+   "source": "DXマガジン",
+   "summary": "コード決済と電子マネー、1回当たりで払う金額が大きいのは？ キャッシュレス4手段を比較 DXマガジン",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-06T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "cbed5b0be6b29a37",
    "title": "RoamQR™とJPQR Globalが接続、シンガポールからの訪日決済に対応",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1X2ZVMG41azlOd2dla3ExN28wdlNzSHNrdHFqNURHNWgxTUJGQXZBQW1PSC1lMy1WYUh5MGlIWUxEYkpFZWpj?oc=5",
@@ -1787,6 +2027,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "b8a70f899dbde632",
+   "title": "【2026年最新】国民年金の支払いにおすすめのクレジットカードランキングTOP7｜ポイント還元でお得に",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vWVN4RFY1dXM4bjJUTTgxTDkwWUctdnhUY3loLW42M3BHQkEyNHFRQ29ONmotaWx0aWdEdGp5MkxyUWItb0Z1a3lkMEhmZUFuTVVQVzJxdTRxdk9kRXJzOTgxRTFNWU9WWVh1ZW93Qmd4RUVJRmNkaGZSdnNRRk0?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "【2026年最新】国民年金の支払いにおすすめのクレジットカードランキングTOP7｜ポイント還元でお得に 新日本保険新聞社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "42b059a201fa03d5",
    "title": "GMOペイメントゲートウェイ、CDP2026「気候変動」分野で最高評価の「Aリスト」企業に2年連続選定",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00OVE1MjRjWG5iYk9zYW5DTUx4eTFVOGdXclNWcVNtMGpxakVQTmNPbHZjVWdnSlE4T0JhbHFTTXNJbU81amhZcEwtb2pVY3ZOR0ltY2E4YXFLeHBfVTJDLXlHNkxCcVdiNXc?oc=5",
@@ -2364,6 +2617,19 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE41Q2R0S0xJWWtMaVpjb21vZ3RoZDFjSU93eE9zaUlyaVAyT2o3aDQyNFNiLVBQcUl1ZWpJdGUyalVFLVZENHZsMA?oc=5",
    "source": "マイベスト",
    "summary": "結婚式の支払いにおすすめのクレジットカードとは？メリットや利用限度枠を超えるときの対処法も解説 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-04T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b4bf99d0a868817b",
+   "title": "アメックスとダイナースはどっちがいい？違いやおすすめの人を解説",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2YktUU2pfZWMxdTluWTJ1Y3hEXzM4bmhQbzRXY3BvSmd5ZlFmUVNhTDdLWW5DRFZsZmhKUXU5MjZpRmVBeVQw?oc=5",
+   "source": "マイベスト",
+   "summary": "アメックスとダイナースはどっちがいい？違いやおすすめの人を解説 マイベスト",
    "categories": [
     "credit"
    ],
@@ -3903,6 +4169,20 @@
    "type": "news",
    "published": "2026-12-02T06:11+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "be9bf143e67fd1b2",
+   "title": "遠州鉄道、路線バスの「クレカタッチ決済」２割引き １２月１２日～来年１月１１日まで",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YbnNJWFVxMnlBT3Y3bDc3djlveUhBd1oyU3U3U1BxMG5MRjIzamppNFdmY1doU2J1cUw3a3dXVkRMc1hLY3Y3eWhVR0Jidw?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "summary": "遠州鉄道、路線バスの「クレカタッチ決済」２割引き １２月１２日～来年１月１１日まで 静岡新聞DIGITAL",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-02T06:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "eaf844d16c3b9165",
@@ -39706,285 +39986,6 @@
    "type": "news",
    "published": "2026-10-18T11:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "80c28da0cd2a77a0",
-   "title": "香典をQRコード決済のイメージ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFp1VWUxS3h6clg5cTJVeUNiSHUzcndjYVVXZWNyRDBfTk5FQlFVNEk3aHQ4ak95ZDFsemlDZUZadXcxRUVCYnlUMDhaT09OVmhqWFJzX2RWaXFuRGFxT2VlOEpWNVFERk5EUUdCcnRZaVdicWFrYlNXYUZFWTY2cXBoU21sZ3ZVZ0s4WVU4SmZFb0tHNlZBcUo5dEhEZldGTFE?oc=5",
-   "source": "産経ニュース",
-   "summary": "香典をQRコード決済のイメージ 産経ニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-18T10:01+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7b62ef5a41f14a5d",
-   "title": "香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も（オリコン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zai1YQVVjMVRSSHkzeGRUbGtlN1l6WHlQSUZjTXd5R0NJajlxeVJhdVMzRmZmNXJzWDM4SUFWT3dCY01qblgxelFyQTdMd3licHN5ajhnQ3ExTUw4OXhuSDY3eDZPYUVqX2I4dHZfYVdmVmFGT2FzS1liRWpVVG8?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も（オリコン） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "86b1b8771952ac14",
-   "title": "葬儀の香典や寺の賽銭にもキャッシュレスの波、独自決済の検討も進む (2026年10月18日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sb1dwN2hPVk9JQnFleXZUS2Z3M0VrUlhVZkd4OERlUzhtQWFQVFhRUXc1eWdBeldGSE1BM0V0VmcxXzJCWkhSZmVMaEQ0bW5SRXJ3Ul9vYkR4ZWVKc2c?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "葬儀の香典や寺の賽銭にもキャッシュレスの波、独自決済の検討も進む (2026年10月18日掲載) ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7181b90c39a0f588",
-   "title": "【写真・画像】香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も | | オリコンニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yaXkxQUZ0X1ZROVJJcFI1SHBhQ2FHSHV3WjhwNDdoUDhpSlcwOWN4YldEQndoekx2aVJpX2RFYmVzRGFRUmUyOFRNbEx5MWpjSzVuN1F1S1p3NW5KZXc?oc=5",
-   "source": "佐賀新聞",
-   "summary": "【写真・画像】香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も | | オリコンニュース 佐賀新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "a3c6785278650b31",
-   "title": "画像・写真 | 香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も 2枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aV1puNGdYTjg1QUo4NHBwZGw4OEFOdktNa0NiN3pBcXlud0VXX0RhMTVEaTE3Y19fUzcteUVjZjVwUHFtbGRDN1BNc2MwRW80QWJEaGUzTmdUZw?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も 2枚目 オリコンニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "5a810ee472d068b0",
-   "title": "画像・写真 | 香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も 1枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82YWpRXy15U2k0US0td2FwWjU2ejVyemVvcVJnSXFkV1lTYlExbF9UT0VSWjNCVFFaSGdVVHgycEZEUmE5MjRmRC1FRS1qclFEYjRDV1lzUi1fUQ?oc=5",
-   "source": "オリコンニュース",
-   "summary": "画像・写真 | 香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も 1枚目 オリコンニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "f12b2dc8a67f95a9",
-   "title": "【画像】葬儀の香典や寺の賽銭にもキャッシュレスの波、独自決済の検討も進む",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBadGdYSjBxS2U0a2wtLW5BVktaX3hCd2VrU0ZfMWtvcmFiQzR0SEpqUjFoQzhfMXhqZDJWUWx1R09SbnlIZ1NNSWtFNzY1cHYtaVF3SGJERlFyTm9EaFZ2UTJ1Vzl1U0c2Rm5yOElvdVdnemFZYnFicFZlNnM?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】葬儀の香典や寺の賽銭にもキャッシュレスの波、独自決済の検討も進む ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T09:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "a48ca2a1dfb29b79",
-   "title": "Mastercard、カード番号を守る時代から、なくす時代へ 利便性とセキュリティを両立する次世代決済とは？",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83VHRJV0dkM0c0V2d1YmstbzJ0WUlBNUJsZ3U4SVJNS3dmR1dNU0FYZ2prZ1NEUTNab2hOaW5veFFPbVNfbVlnd2Jwc3NSMXZlTi16aTFmc29LSlk?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "Mastercard、カード番号を守る時代から、なくす時代へ 利便性とセキュリティを両立する次世代決済とは？ ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T08:30+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "370d910e6ff8f028",
-   "title": "「12億円当選」を通知するショートメールが届き… 掛川市の20代男性、1万5000円分の電子マネー利用権詐取被害",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15RWRUZUxyWjlTa0FMcWhyaldyMEF0TU1wYnFvYk1nTHd4Z1hWLTRTRWFoY3psT2hYVTNXNFFBQmJlSWFJZ1B2c3JjRF91Zw?oc=5",
-   "source": "静岡新聞DIGITAL",
-   "summary": "「12億円当選」を通知するショートメールが届き… 掛川市の20代男性、1万5000円分の電子マネー利用権詐取被害 静岡新聞DIGITAL",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T07:48+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3e9bc9d439714a7b",
-   "title": "キャッシュレス推進とデータ利活用で包括連携協定（西鉄/ニモカ/三井住友カード）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wMEF2b1paOHlMQlBkQUtRNllIZkpxSUk1U3VzOHpUdEYwOEtHS3hSbWUydjFDMUZnQUtucVBoQ2xFY1pOd2psRTBwa3lqVU5SUTk5SVhoaTh5cTA?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "キャッシュレス推進とデータ利活用で包括連携協定（西鉄/ニモカ/三井住友カード） ペイメントナビ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T07:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "67ad081c3524d178",
-   "title": "高金利ブラジル、クレカに悲鳴 多額債務、大統領選の焦点に",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4RlZ1Q1M5Q2Ewel9oZHM4cURNa0RYMUxwNkJHOFJfdGZzVGk5Q19UOHRvUGllMHlVOHlzTkF0MFNTQkxjSHgyUDBmSkhJcnZVNmlLbENEaHM2Y3pB?oc=5",
-   "source": "朝日新聞",
-   "summary": "高金利ブラジル、クレカに悲鳴 多額債務、大統領選の焦点に 朝日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T05:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "930e5dc41a424777",
-   "title": "ウェルネットがOEM電子マネーと地域マネーの提供を開始",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXd1VDVm85YzJham9qcFNqTXA3c1pva01mRUlFNC12dllYS19HV1lIeGxnQ2ZUSG00RUFaenI3ZTlwSU03TXJ3YW1ya1ctdUM4TDZZU0tsLWhsRTN6X3hNUw?oc=5",
-   "source": "Dellows News",
-   "summary": "ウェルネットがOEM電子マネーと地域マネーの提供を開始 Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T04:05+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f0d315199a81126d",
-   "title": "オートレースの後払い決済利用調査でクレカが7割超 チャージ月5万円未満が約9割",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kdkZJbjNSSDFScmwyZzlFLWk0cUpndjd1akRuWUluUzBncTI4b3MtclQ0V2tmQXhtazdPelVoLUxDTU5lMEE?oc=5",
-   "source": "Dellows News",
-   "summary": "オートレースの後払い決済利用調査でクレカが7割超 チャージ月5万円未満が約9割 Dellows News",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T03:44+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "d0fee38a6a416a1f",
-   "title": "名古屋の地下鉄で9月3日からサービス開始 クレジットカードを“タッチ”して乗車 VISAなど7ブランド スマートフォン設定でも",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEb252ZzhqMGZTODhNVEQ1YnJlSEdXZENDQktZUjdoQ2pjZ0t6WGI0cFdxblh1aDNrS3hhV0p1dnkwSi1WM21MMGRMdkc0blFwOHE1Wm5TZzF6TWdGTnZz?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "名古屋の地下鉄で9月3日からサービス開始 クレジットカードを“タッチ”して乗車 VISAなど7ブランド スマートフォン設定でも TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T01:33+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b348c7dd90b17f63",
-   "title": "三谷幸喜氏 個人情報流出の話題に「僕はクレジットカード１枚も持ってないですから」（東スポWEB）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qdVRHRVo2RlBULUszZFNzbmk3WU5FQkRJUWNyaTFQLWNodlNtbVoyMHZoTHFNT19IOEQzMmlvVjdqSzVJcERYeVJjZW9sS0Y5eWgtRjM0elpOR1NNenVsWDV2bHNHNjhJZWFhcExTdWVrOFEwNlVuT01Oem5LZ1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "三谷幸喜氏 個人情報流出の話題に「僕はクレジットカード１枚も持ってないですから」（東スポWEB） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T23:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d700b663c66fcf02",
-   "title": "【「PayPay」システム障害】ランチタイム直撃 支払いできず… Moncton Wildcats (GiHE741dVy)",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQalFhSzhLVDIzb3hwRVdHMUJzTmE3dF9ZcGN6X3YtaXhVX2NORm1yUk1lMzBtaUZYQ2paeC14ZGJsMjY5RWdJSHdMRUtXMnUwclRfMDY5ZEdqVFZIODdoZXlVTTZRekgxcXBQQzRQaGlEcGUyVDlhNHlTaFdCVmlVeVEwZw?oc=5",
-   "source": "Unisba Media",
-   "summary": "【「PayPay」システム障害】ランチタイム直撃 支払いできず… Moncton Wildcats (GiHE741dVy) Unisba Media",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-17T18:39+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "4d7c2f376eb9ac72",
-   "title": "キャッシュレス決済「ファジアーノペイ」導入 ファジアーノ岡山独自 スタジアム周辺でスムーズに買い物",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WOENGbTVRU0xSTENjci14cUxVZVFOa3lfTE5iQ2NWbUgtTzVZYnZBMlZRdzFEQkMyR3kzek5kdHlvTVdTQ0lERW5GMl9mM1NLeXc?oc=5",
-   "source": "山陽新聞",
-   "summary": "キャッシュレス決済「ファジアーノペイ」導入 ファジアーノ岡山独自 スタジアム周辺でスムーズに買い物 山陽新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-17T17:24+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "118de82787823856",
-   "title": "「skyticket」クレカ情報も流出 過去に記録残っていたことが調査で判明 最新の経済ニュース【随時更新】",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tSzFsbzV0Y1cxVGRQc0wzcGEtVGpsWnAwaVp0ajhhQW9tdG9Xa0RYcXlaWl9qdFdHT1N3WUNpQ1BJblJHeU5yc1JUN2dsOEVaNHVKZ3lNaU1JMDA?oc=5",
-   "source": "ABEMA",
-   "summary": "「skyticket」クレカ情報も流出 過去に記録残っていたことが調査で判明 最新の経済ニュース【随時更新】 ABEMA",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T16:34+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "e523bdd5f5ad02ca",
-   "title": "旅行サイト「スカイチケット」で最大6140人分のクレジットカード情報流出 不正アクセス被害拡大 当初は「流出なし」と説明",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UbjhRMUtJa1JrUWwwdzB3eHdXRHQzWEJ5aWNCWVBkYkhPdGlHOER2clBXUlpBV3lRY3hzSEdfX21zaEp5RndScnJYWi0zUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "summary": "旅行サイト「スカイチケット」で最大6140人分のクレジットカード情報流出 不正アクセス被害拡大 当初は「流出なし」と説明 FNNプライムオンライン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T16:23+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1bcc4397fa698f1f",
-   "title": "岡山県初！10月8日より、宇野バス全路線でクレジットカード等のタッチ決済による「クレカ乗車」サービスを開始します",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9USkIySDFiNkdOOEJVaEZ6Q3ZGeUJORC1YM3lJVXhTUXYxclZTaXlHR3J3M2pEQXdDX2tRRUItYlVZYWp6eDFWYTB1X3lGWlBrcXc?oc=5",
-   "source": "山陽新聞",
-   "summary": "岡山県初！10月8日より、宇野バス全路線でクレジットカード等のタッチ決済による「クレカ乗車」サービスを開始します 山陽新聞",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T16:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3b7ea9bfa11f085c",
-   "title": "公共料金・税金におすすめのクレジットカード還元率ランキング13選【2026年最新】",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2X29WQ3BqMlJnalhxYXVYSHZSczdDTTRQUFRFcFNPWmZvSGFxZnZORzVLN3pQU1BudEdGdkF1amtFZ0F5MkVfMzlhalVVZGhOQ3h5dHZ1ZmRiSlV4a01B?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "公共料金・税金におすすめのクレジットカード還元率ランキング13選【2026年最新】 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-17T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
