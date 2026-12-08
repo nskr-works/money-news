@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:19+09:00",
+ "updated_at": "2026-12-09T00:52+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -1720,6 +1720,20 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "7b62ef5a41f14a5d",
+   "title": "香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUWkJBWkk0ZlJVcTA5VTgzMWtKeGFBVmd1aks1cUdZNU9DLWZ4QmUyMVJqLWk5TnpONVRqMDBFTHhrbl9keTRvcE9Bd055eHVTdDNWSDJYVkt1WDlz?oc=5",
+   "source": "山陽新聞",
+   "summary": "香典をQRコード決済… 進むキャッシュレス化 寺では賽銭に独自の決済検討も 山陽新聞",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-05T10:41+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "f949a20a3fec829a",
    "title": "市民テニスコートもキャッシュレスの時代に！浦添市で始まった新たなサービスとは",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1weFZWTWtrbm45S3FZZk42b1A3MDFLS0ZWLXRRSFpKODVmZUV2Y29wZVNUdXl5cWdNSl9zQW1kTm9meFo3MzNvYThCcw?oc=5",
@@ -2643,6 +2657,19 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SS2k2MnBiSWRUSGpuZFE5Nm5XRHlQcUlLZmIxQl94M2FocUxtQUpJTndPcGpmVkROUUFzWlJBTnExMWlRZ1dBZHZCTGFEdDk3cmpNcDJJOU5rMDJzdUx3VA?oc=5",
    "source": "TBS NEWS DIG",
    "summary": "「時代遅れ」「自然の流れ」パスポートや運転免許取得時に使う県証紙を廃止へ…キャッシュレス決済導入・ネットで完結目指す 廃止の動きは全国各地で 青森県では1円～1万円まで14種類・年度取扱162万件・19億円分 TBS NEWS DIG",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-03T22:22+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "5273d845fce7a133",
+   "title": "「時代遅れ」「自然の流れ」パスポートや運転免許取得時に使う県証紙を廃止へ…キャッシュレス決済導入・ネットで完結目指す 廃止の動きは全国各地で 青森県では1円〜1万円まで14種類・年度取扱162万件・19億円分（ＡＴＶ青森テレビ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MZEk1d1hMQXgtckxMOFJpMXhscWE4Vk9iWk1BZFlWTjlxazBoQXR1Qi05VXdjODZtNkZwSG81S192SExIVHg2TjFVMldvdVBIODNEZWFUSWFIYkpzdWtCOHJyNDEwTmhrWlZVeFhhX2lZbFU0T0RfVjFOM2hXclk?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「時代遅れ」「自然の流れ」パスポートや運転免許取得時に使う県証紙を廃止へ…キャッシュレス決済導入・ネットで完結目指す 廃止の動きは全国各地で 青森県では1円〜1万円まで14種類・年度取扱162万件・19億円分（ＡＴＶ青森テレビ） Yahoo!ニュース",
    "categories": [
     "cashless"
    ],
@@ -39960,32 +39987,6 @@
    "type": "news",
    "published": "2026-10-18T13:29+09:00",
    "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "0533fa319f5107f9",
-   "title": "三谷幸喜氏の突然告白に共演者びっくり「僕はクレジットカードを１枚も持ってない」（日刊スポーツ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bFdwbm9iM0dpUWMzRzVFVjVvWEhqQXRfZThqcFBuZWppRURGdERMSUliZzJmNXoweXRXM001WXhnQ0tkakNMY2lTS1hOaEUzRFBfYTZXYWVOYXBGZVp5QzVJN2dNOWZ5SHdFb2JiTWZFcXNIeDJyMHUzaEdLNXc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "三谷幸喜氏の突然告白に共演者びっくり「僕はクレジットカードを１枚も持ってない」（日刊スポーツ） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-18T11:29+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b1a2f589b83a2eb9",
-   "title": "「娘と色違いで買いました！」 中川政七商店の“がま口財布”が大好評 「コンパクトになるのでキャッシュレスにちょうどいい」「軽くてお気に入り」（ねとらぼ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sdkFQQ3pSekE2bFRKZS1GZlQ1bkZxdEJxQjNtZWV2VmdsMHJ4cE9VbG9MalRSX295ZWVueGNnS2xhOW1OTWpqSThSZzd0RE5BdzZ1Qmd4YmtreUlEamFoT1ZKMFhBMV83QmgzeXFzelRYSWVYcU1RZ0VTY1hOa28?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "「娘と色違いで買いました！」 中川政七商店の“がま口財布”が大好評 「コンパクトになるのでキャッシュレスにちょうどいい」「軽くてお気に入り」（ねとらぼ） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-18T11:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
