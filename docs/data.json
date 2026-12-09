@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:04+09:00",
+ "updated_at": "2026-12-09T20:25+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "59f070d556d19480",
+   "title": "【超PayPay祭】エクスプライス株式会社、Yahoo!3店舗にて日替わり399円セールや時間限定ポイント最大5%アップなど超お得イベントを実施！2026年12月18日（金）スタート！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000509.000028810.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[エクスプライス株式会社] エクスプライス株式会社（本社 東京都墨田区、代表取締役社長 清水 敏光）は、2026年12月18日（金）～12月21日（月）に開催の超PayPay祭にて、Yahoo!店の自社3店舗において399円セールや3日間限定タイムセール、...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-09T15:15+09:00",
+   "company": "エクスプライス株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "8f4ad32e61908462",
    "title": "楽天ペイメントが冬企画の抽選キャンペーンを開始、異なる対象3店舗以上で合計500円以上のコード決済が対象",
@@ -39970,21 +39985,6 @@
    "published": "2026-10-19T11:00+09:00",
    "via": "PR TIMES（決済）",
    "company": "株式会社スマートバンク"
-  },
-  {
-   "id": "6655eaef8e481c52",
-   "title": "Stripe インサイト：Stripe の数十億件のデータが示す地域別カード不正利用の最新動向",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DNE5KYWJzc0tfN25wcVh3N25FYTRtdHhCUS00N3lkM0V6ZlNMOGR0bnI5QV9QV183NVNReHJMcDZINE1MWFN5cmFuNGJNMlVlUUxIdVFjaDUzNVN5blJULVVMSkF3dW1sVHc?oc=5",
-   "source": "PR TIMES",
-   "summary": "Stripe インサイト：Stripe の数十億件のデータが示す地域別カード不正利用の最新動向 PR TIMES",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-19T11:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ストライプジャパン株式会社"
   }
  ]
 }
