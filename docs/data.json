@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:22+09:00",
+ "updated_at": "2026-12-10T07:43+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,59 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "9b7b2f25b29a874d",
+   "title": "無印、カード番号109万件流出恐れ 発行会社が削除を依頼も実行せず",
+   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001537/",
+   "source": "日経クロステック",
+   "summary": "「無印良品」を展開する良品計画が不正アクセスを受け、クレジットカード番号全桁が約109万件漏洩した恐れがある事案について、カード発行会社と良品計画の間でなされたやり取りが分かった。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:05+09:00",
+   "via": "日経クロステック"
+  },
+  {
+   "id": "0c49cf01e46a52c0",
+   "title": "買い物の支払いは日本円なのに、お店はデジタル通貨で受け取る!? 私たちの支払い方を変える新たな決済サービスとは",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1NVRjT1FVWE5kOHBqc0xmQmFDbkJ3VGFmYzdpd2dVTzlzcmlmNHVpTl96U3h5NTE5b05GN0lrNDRDRnFGM010RGdtd01jSlFHZzZPYw?oc=5",
+   "source": "DXマガジン",
+   "summary": "買い物の支払いは日本円なのに、お店はデジタル通貨で受け取る!? 私たちの支払い方を変える新たな決済サービスとは DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T06:55+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "118b92ba0a793c70",
+   "title": "スマートバンク、「日本初」AI専用プリペイドカード「ワンバンク AIカード」開始",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mWmRwanJuYW1SMEh2NEROdGQ5dzEzdTJPQjB1cDgwRktCT3g5MlFCWnhvSUFzNmo0cVF4RE80YjIxTU1NUTFQSzJia1hiTVE?oc=5",
+   "source": "ビジネス+IT",
+   "summary": "スマートバンク、「日本初」AI専用プリペイドカード「ワンバンク AIカード」開始 ビジネス+IT",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T05:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "055338f1cc22a040",
+   "title": "世界初※の完全非加熱生プラセンタ原料を配合。ジェニックジャパン、サロン専売化粧品「Proskin（プロスキン）」の取扱加盟店を募集",
+   "link": "https://prtimes.jp/main/html/rd/p/000000010.000178125.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社ジェニックジャパン] [画像1: https://prcdn.freetls.fastly.net/release_image/178125/10/178125-10-a5b56084b8fcbbf1f084273141ee7cc5-2400x1260.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-10T04:40+09:00",
+   "company": "株式会社ジェニックジャパン",
+   "via": "PR TIMES 新着（直接）"
+  },
   {
    "id": "4363fa518fa3053e",
    "title": "国境を越えたQR決済は、ベトナムの貿易と観光への道を開く",
@@ -331,6 +384,19 @@
    "via": "ケータイWatch"
   },
   {
+   "id": "bf34827c1b58d315",
+   "title": "暗号屋が「すてぶるペイ」を一般公開、銀行振込から加盟店の円建てステーブルコイン受取に対応",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MbzdDV0VRaWN2RFZ5OUtlaXpDSTdpRldGZ2VjdzNjd0V1WTlUcWlDd2J5b0FRdjVkT3pwTExROG1xSUxVQ3BwOUgzTDM?oc=5",
+   "source": "DXマガジン",
+   "summary": "暗号屋が「すてぶるペイ」を一般公開、銀行振込から加盟店の円建てステーブルコイン受取に対応 DXマガジン",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-09T12:52+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "98d40958722b1ff7",
    "title": "Mastercard GPS RUN 第3弾 12月「メリクリRUN」プレスリリース",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZl9FMkQyMFZUSzhrbGZ5aWcwaGs2MTNSa0JsSFA5REotWjNndTBtYkg5T0lOSnlKQlhaNm1RdkJZVjdVQWdrUzI2Ui1rY2dUeUJsRldjQ1VGcUl1b2d3Vk9JZkozZTJfVlNNbWpxdV8zUDNaWG9KdDNPLTI1QnJYZnpLcnlOMmZROHNGS19n?oc=5",
@@ -585,6 +651,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "69d791216fc65850",
+   "title": "クレジットカードおすすめランキング2026年12月最新版！人気30選を徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvOVZaRkl0ZGtQd01QdFI0aVM3bE42RFZwTFltZnJ5Yjl0bm1qcHktM3R5ZkVFdWx5SUk2RjhPZ1ZKV3o1enpVZXNHTmFKT2pVdkhxY3hVUlFBSWJRQk1TWnh5Tk9GSGVuaUs0?oc=5",
+   "source": "新日本保険新聞社",
+   "summary": "クレジットカードおすすめランキング2026年12月最新版！人気30選を徹底比較 新日本保険新聞社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-09T07:48+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "8e61760d2cc95e62",
    "title": "QRコードもタッチも不要に!? JCBとりそなグループが目指す次世代のキャッシュレス決済とは",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xTXk4UnlKZTduekNMQU9VMlRkaU80XzVBNG9CclIwN21iZGVRdk4wVEtLRVRaUEU1Y25taWtOc0ZjXzZoWGo3VWRzM0llbDdpeEJ2cg?oc=5",
@@ -715,6 +794,19 @@
    "type": "news",
    "published": "2026-12-08T20:35+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "b97d9ecaab561ee9",
+   "title": "韓国・現代カード 加盟店オーナーの個人情報80万件流出",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DeGZHc1FzTkN1bE9tRnZrNkFzSy02UUd3Nms1WlQtN25WV19VaDIzUGc4ODB0UG15QzRSaHFRejl5RFBSczB2RjZLdEphSi13dHN5eHl5ZG5JcmJvY0tVYm13UXctMWR1NG9xVlBfbTV2UjhhTTFuQWpMVHhXWXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "韓国・現代カード 加盟店オーナーの個人情報80万件流出 Yahoo!ニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-08T20:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "dc5a291cdc8df52c",
@@ -1657,6 +1749,19 @@
    "via": "ケータイWatch"
   },
   {
+   "id": "0760b9d8c97247c2",
+   "title": "WAONにチャージできるおすすめクレジットカードは？チャージする際の注意点や方法を紹介",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adU1FMDRVWEUyT2NHUmtpNzBjTjFwTHZLTXJjaWRLTXc4MzQtRHktb3hQYk5JVjJoUjU3dmo1UGZOV2oyVHJNQXJvclZTUTBOV3c0M0pWajFiNl81?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "WAONにチャージできるおすすめクレジットカードは？チャージする際の注意点や方法を紹介 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T17:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "ec275e3333ba3df8",
    "title": "25年間の感謝を込めて、「Suicaのペンギン」が各地の皆さまに会いに行きます！",
    "link": "https://prtimes.jp/main/html/rd/p/000001586.000017557.html",
@@ -2192,6 +2297,19 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdnlYakwySlJOQllWb1RCMWhFMFREWDFNTFY3Z3owa3IteFpYa3JJUFZyY0ZMdjZsZ0dtM3hteHI1eTg2UjBpRmEtZnV0SXh4aU1veURyWXY3emI5cHJVMlBfSDJ2c2ZYZjVRYQ?oc=5",
    "source": "日本経済新聞",
    "summary": "ダイナースが20〜30代開拓 老舗高級カードが狙う新富裕層ビジネス 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5b50216d110fc97e",
+   "title": "【2026年12月】クレジットカードの新規入会キャンペーンを解説！特典がお得なのはどれ？",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPLWQzYURIVjBIMEg0UTkwZ29yZERwZmwwdG9GakxpQkI4aVdBZFRqRTJGSXYwM2ljZEVmdU9wdVpYSTdvRHQtQQ?oc=5",
+   "source": "マイベスト",
+   "summary": "【2026年12月】クレジットカードの新規入会キャンペーンを解説！特典がお得なのはどれ？ マイベスト",
    "categories": [
     "credit"
    ],
@@ -39853,129 +39971,6 @@
    "type": "news",
    "published": "2026-10-20T07:10+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "6ccaddbeaef3fe9f",
-   "title": "Suicaとどう違う？ 新コード決済「teppay」の使い方から加盟店まで、まとめて解説（ITmedia Mobile）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUTljbm9yUE43dlR6bGU1V2ZQOXB0OHhpYk9BT3pZcVRhbmVwQW5vNTBlbWV6QU0walExTDRsV2EyYXVXTXVrRG5PN1RnclFtTUV2MEFhRmhEbXBRU0RBbGI0VFVzcTN3Vmlfb3p5bDNjeFNRZGt0b0Z6N01ma1E?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "Suicaとどう違う？ 新コード決済「teppay」の使い方から加盟店まで、まとめて解説（ITmedia Mobile） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:05+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "74f90cf6bd9f9ed7",
-   "title": "［経済やわらかゼミ］決済代行、未払いで混乱",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jSVdYamR3NmRkeE5SdXY1cmsweDhqaEpoSUlENlVkZFFra094T21McnRGdXRSbUIxQ1dLMTNISkhEUUtxeTFqdmc4VV8zTldqZEtBdzFEWm1NYmhuS2lyWg?oc=5",
-   "source": "愛媛新聞",
-   "summary": "［経済やわらかゼミ］決済代行、未払いで混乱 愛媛新聞",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:00+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "111e0d65ca6e73fa",
-   "title": "Suicaとどう違う？ 新コード決済「teppay」の使い方から加盟店まで、まとめて解説 - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95cFJsZTkyOXl1OGFkNjJOQkJITUpjQ19DZlBrT05uTUx1NWdZTmExWXBBblZ4TXdhTllIRThDQmg0OU0wYWhreXg4VXFseG42QzVHY3NxcDFzaXpyeEI0d2NOeXhUd3Zo0gFoQVVfeXFMT3lwUmxlOTI5eXU4YWQ2Mk5CQkhNSmNDX0NmUGtPTm5NTHU1Z1lOYTFZcEFuVnhNd2FOWUhFOENCaDQ5TTBhaGt5eDhVcWx4bjZDNUdjc3FwMXNpenJ4QjR3Y055eFR3dmg?oc=5",
-   "source": "ITmedia",
-   "summary": "Suicaとどう違う？ 新コード決済「teppay」の使い方から加盟店まで、まとめて解説 - ITmedia Mobile ITmedia",
-   "categories": [
-    "cashless",
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "adce3f13d9bab851",
-   "title": "阪急・阪神百貨店、126万件の情報流出 「クレカ情報の一部」漏えいの可能性も",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WYTRhQ0o2dnd2V0dHYlg2Z1V3ekRiLWh5NjQ4bkFmZ1Nra0hxaVZ5T2xNR05pRkVVbVB3TFJOd2lpcGF1NGNmczFMTzJhaTRWbWdMZEZEcWZLejlzWGdmNXRPWjRWUFhDUkhKODlhOGk0UQ?oc=5",
-   "source": "ITmedia",
-   "summary": "阪急・阪神百貨店、126万件の情報流出 「クレカ情報の一部」漏えいの可能性も ITmedia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8bd34c51dfbaf16e",
-   "title": "クレカの還元率が下がる時代、どれを選ぶ？ 「2％」と「1.2％」の2枚を使い分けたい理由（1/4） | 経済 ねとらぼ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKLXNkV2M1LU02YXlUcmNWb0lHYTluT2VXVWIwUy0taC03UGttcEdjNFdPbFVwWmRqdjZLRUk4dU1PcWEwWHliRi1POGFEUEJ5T1EycERaRTVEOUJNZmfSAWNBVV95cUxNQTZsOUdQT1dWaDJZMWV0Skdkcm5RVWVzNWxrVG5NQjl2bUZ0ZDRBdmk3YXFFTEdlVnRIT1pUVkFZcVBDRlo4RXcxcUVXaldGM2NpdktQQk03NVdPTGNwSXRnaHc?oc=5",
-   "source": "ねとらぼ",
-   "summary": "クレカの還元率が下がる時代、どれを選ぶ？ 「2％」と「1.2％」の2枚を使い分けたい理由（1/4） | 経済 ねとらぼ ねとらぼ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4cd6a7c8b2cf7d05",
-   "title": "新コード決済「teppay」きょう開始 提供の狙いは？ “キャッシュレス疲れ”解消なるか（ITmedia Mobile）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzQ2tIN2YwMFA3eXloRTJLbzJxdzNHX3liX25oaGtsVXdwYUo4RW52ODBfdHAzWDJmWV9rRTFWLWJwY1lOV2c0REViVE8tejJoZkEwSTdCSW1HQXhjYmVxTF93aEhLSkZSZ1B0RE4teXE0Tm40OXpkMFBEMXBwWWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "新コード決済「teppay」きょう開始 提供の狙いは？ “キャッシュレス疲れ”解消なるか（ITmedia Mobile） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T06:05+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7708ff21dfa89cb9",
-   "title": "プラチナ系カードに相次ぐ変化。アメックスは限定「ミラー」、ラグジュアリーカードは値上げ、ダイナースは若年層を開拓",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VXzR2cnF0ZkxHaFpmS3ZDeFRuckRWWmFpd21aMXJQZ0RqOElkU0s1TERaMWFLN3c1ZnNQRkJZR05OcVdJaGFhOW5Ja1VQbFpHeHRaTXNLYW1hMjNoT1doWXdiazRPQQ?oc=5",
-   "source": "健美家",
-   "summary": "プラチナ系カードに相次ぐ変化。アメックスは限定「ミラー」、ラグジュアリーカードは値上げ、ダイナースは若年層を開拓 健美家",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T06:02+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f5a5849553dedab6",
-   "title": "新コード決済「teppay」きょう開始 提供の狙いは？ “キャッシュレス疲れ”解消なるか - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HUy1aT0ZqRERpVENfRk5TT1JPNFJGVWxNd0JGTHZzelRTamtWMDV5b2kxcGQ3UVdja0JjZ1E2aU5kVWVYWU9tVVdray1lRlpVVHR1VjB4NEZYWlIyUzBVQ0E4NE9uYXRvdFI3UjRYUdIBaEFVX3lxTFBfN3M0TWlXMmx1Z3pYcmhpMDBGQmVWRXF2TldIRm1ESFdQMmZKMTYwUllkN2lNRnVBUlhvTTZBWFh1RjlhVU5HLTdHOTNhdGZwcmZEYkpMUGROb2ZnVklTWUt2alE3QUNm?oc=5",
-   "source": "ITmedia",
-   "summary": "新コード決済「teppay」きょう開始 提供の狙いは？ “キャッシュレス疲れ”解消なるか - ITmedia Mobile ITmedia",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T06:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "27f4c1082669b226",
-   "title": "タイ財務省とタイ中央銀行、BNPL規制案で意見公募 限度額2万バーツ・金利込み年15%以下",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBucFBlYmJXQk9rVzZnVmtHZzAydVhEZDBMdW1YVlZ5UW9uQmZiNmwyYmVpTnY2Zkp6RTlzY25QcDdpTXFWLWw3VG43Sk1RUWdQZWpXRnlBWHpYNGlBdFVJOFF6REZEbWZwWkYwVE45ZnlkbFBV?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "タイ財務省とタイ中央銀行、BNPL規制案で意見公募 限度額2万バーツ・金利込み年15%以下 BigGo ファイナンス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T03:25+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
   }
  ]
 }
