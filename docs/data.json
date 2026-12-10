@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T07:43+09:00",
+ "updated_at": "2026-12-10T18:56+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,257 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "752fa460e1621ffd",
+   "title": "DiDiモビリティジャパンが茨城県取手市・群馬県前橋市で配車を開始し、全国47都道府県へ展開！PayPayミニアプリや車内QR決済「DiDi Pay」も",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNm5rQk52R2dodXZydE1zU016M0ZHWUNxWlFQeDBtNHQxLWZXYTNiaWtqMFdycUxDRV83VkVqQ1ZNSHVZdHRDbkxTQ25tdw?oc=5",
+   "source": "DXマガジン",
+   "summary": "DiDiモビリティジャパンが茨城県取手市・群馬県前橋市で配車を開始し、全国47都道府県へ展開！PayPayミニアプリや車内QR決済「DiDi Pay」も DXマガジン",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:12+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "5c1a5ed91a5a5206",
+   "title": "危険性の高い送金を避けるための警告メッセージ機能が追加されました｜d払い - かんたん、便利なスマホ決済",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12TkZoX3MwTV9kUVNSLTF4RFFiMXdYYVBIdnpDTlB2V1lvRDhhQ1phdDk3WUF2Y0ZhbUlz?oc=5",
+   "source": "Howl.Link",
+   "summary": "危険性の高い送金を避けるための警告メッセージ機能が追加されました｜d払い - かんたん、便利なスマホ決済 Howl.Link",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "6f7f7df899815020",
+   "title": "海外富裕層に米国のクレジットカードとAIコンシェルジュを提供するKarta、シリーズBで5,000万ドルを調達",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43Q2xQRjU1bzNSbEJ3dFJvaVJ1WVNMcmpMQjNuLWxyYVFpWjAzRzA2aTlJa1ZmaVQ1WktaWGNheGx2d0dEdGF1OGpHcHdqNC1Jb0p6Mmln?oc=5",
+   "source": "BRIDGE（ブリッジ）",
+   "summary": "海外富裕層に米国のクレジットカードとAIコンシェルジュを提供するKarta、シリーズBで5,000万ドルを調達 BRIDGE（ブリッジ）",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T16:19+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "23998a6479178dc7",
+   "title": "UPIクレジットカードや預金をアプリで提供するインドのslice Small Finance Bank、総額1億ドルを調達",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQVlRRWM0c0sxQjNlNm44UWlJb1FsMEZyQ3E0SDRvamVQSlU4Q19YZWVkeThMenNDUWxhRDJiSHJLRlpSUFc4YTRid3B4NVhIdU5OVk1QMWlsSWhDcGxfLV9peTctV3V0UFE?oc=5",
+   "source": "BRIDGE（ブリッジ）",
+   "summary": "UPIクレジットカードや預金をアプリで提供するインドのslice Small Finance Bank、総額1億ドルを調達 BRIDGE（ブリッジ）",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T16:17+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "39dce4f687c07a39",
+   "title": "d払い、好きなデザインで送金できる「メッセージカード」追加 抽選で1万ポイント還元も",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news074.html",
+   "source": "ITmedia Mobile",
+   "summary": "NTTドコモ・フィナンシャルグループは、12月10日に「d払い」の送金時に、シーンに合った好きなデザインを添えられる「メッセージカード」機能を追加。抽選で1万ポイントが当たるお年玉キャンペーンも開催する。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T14:51+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "803697c3d8201d60",
+   "title": "「d払い」の送金にメッセージカード機能、抽選で1万ポイントが当たるお年玉キャンペーンも",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2163596.html",
+   "source": "ケータイWatch",
+   "summary": "NTTドコモ・フィナンシャルグループは10日、キャッシュレス決済サービス「d払い」の送金機能に、メッセージカードを添えられる新機能を追加した。また、12月17日からは、送金したユーザーを対象に抽選で1万ポイントが当たるキャンペーンを実施する。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T14:08+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "2b6f4dbdc86b6bfd",
+   "title": "ガーミン（Garmin）のスマートウォッチがAmazonでセール中！ ソーラー充電対応モデルも Suicaにも対応したフィットネスGPSウォッチ「vivoactive 6」は4万2491円から",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2163447.html",
+   "source": "INTERNET Watch",
+   "summary": "Amazon.co.jpのガーミン（Garmin）ストアページでは同社のスマートウォッチがタイムセール中だ。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T11:30+09:00",
+   "via": "INTERNET Watch"
+  },
+  {
+   "id": "af346f76df8ad736",
+   "title": "米FRBが再利上げ、政策金利を4～4.25%に クレジットカード金利は20%接近へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkZnZKX0pZRHZFRGszMkxVdXVpMEtqb0dPeEdQNEhNNG5JNTFGMUlMZ3hjTzVmeEZVOXNLbXl4eWtNc3d1enMzWVNMV2hXME5vUnlrX09scnhkY1ZpMl9ZMGljNm52YXk2UVlvN1VyVlFJSDRI?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "米FRBが再利上げ、政策金利を4～4.25%に クレジットカード金利は20%接近へ BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T10:56+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "7795ce5ccccd2f26",
+   "title": "公営競技の後払いアプリ利用実態を調査。使いたいアプリ最多はペイディ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54TV8zbHRBVU4yZ2RTOFB3RHllQzFhWnIxb3lLbkZRa0Iyb19XajRFZVRsOGhicmZIeUFSdFZUYWxpTGFKVEdiTHEya2ZBUURkY09oSHNPem5LNWtjMFlxTEc0T3FkRkFIZTU1VUZZMHY1SGQ0dy1UM1VvUQ?oc=5",
+   "source": "産経ニュース",
+   "summary": "公営競技の後払いアプリ利用実態を調査。使いたいアプリ最多はペイディ 産経ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-10T09:30+09:00",
+   "via": "Googleニュース「後払い・BNPL」",
+   "company": "株式会社サイトクリエーション"
+  },
+  {
+   "id": "0ac9077d56fccdbd",
+   "title": "後払い決済アプリの利用状況、PayPayクレジットが95.2",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rc3ZoSjJudXlGaEtRUkFuMVdrRzJnTHZrakMzdHFDYWxueUpXNktsLWItLTdzUzF6NmJaWG5LOHM0YkNubEtF?oc=5",
+   "source": "Dellows News",
+   "summary": "後払い決済アプリの利用状況、PayPayクレジットが95.2 Dellows News",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:30+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "343867ce9ae82ba6",
+   "title": "AIエージェント専用プリペイドカード「AIカード」を提供（スマートバンク）",
+   "link": "https://paymentnavi.com/paymentnews/187707.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月10日9:15（JST） 【日本】スマートバンク（日本・東京）は、ウォレットアプリ「ワンバンク」において、AIエージェントに支払いを任せるためのAIエージェント専用プリペイドカード「ワンバンク AIカード […] The post AIエージェント専用プリペイドカード「AIカード」を提供（スマートバンク） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:16+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "19278f0474412ce3",
+   "title": "「PayPay」決済を導入、「えらべるPay」が当たるSNSキャンペーン開催（LUUP）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yOEVRYWNHcXc4V1R5RmViUkREUXplNjR6UFRSbGNuemlnc2FkN0lOX2dSZm9yYmxoVlI5eTFZX1FodjVsU3AwM21zX1ZHd0RvM1NCeWRCRVlkQlE?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "「PayPay」決済を導入、「えらべるPay」が当たるSNSキャンペーン開催（LUUP） ペイメントナビ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:08+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "af047bc2b8bafae3",
+   "title": "群馬県・宮城県・長野県で新たに「ご当地Suica」が始動へ（JR東日本）",
+   "link": "https://paymentnavi.com/paymentnews/187713.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月10日9:04（JST） 【日本】JR東日本グループは、2027年3月13日から順次、群馬県・宮城県・長野県で新たに「ご当地Suica」が始動すると発表した。「ご当地Suica」は、それぞれの導入地域に特 […] The post 群馬県・宮城県・長野県で新たに「ご当地Suica」が始動へ（JR東日本） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T09:04+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "f5f4e0e5efd5cc26",
+   "title": "賃貸の初期費用を海外QRコード決済で支払い可能に（クロスハウス）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTTNQNVJLMnAyUEFGX0ZrbTlsWFpBMlNINXZPallRN1JGYzBtdFR0aF9sTGh3bDc4OUphWmdZNXJWckpvMVNwNFRFM2pMRElHbmtEZHUwSGFBYU0?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "賃貸の初期費用を海外QRコード決済で支払い可能に（クロスハウス） ペイメントナビ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T08:58+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "e7d8db4e37eaadce",
+   "title": "Alipay+対応の越境デジタル決済サービスに7種類を追加（ユニヴァ・ペイキャスト）",
+   "link": "https://paymentnavi.com/paymentnews/187724.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月10日8:55（JST） 【日本】ユニヴァ・ペイキャスト（日本・東京）は、2026年12月8日より、アントインターナショナルが運営するグローバルウォレットゲートウェイAlipay+に対応する越境デジタル決 […] The post Alipay+対応の越境デジタル決済サービスに7種類を追加（ユニヴァ・ペイキャスト） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T08:56+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "f41789b841630232",
+   "title": "シンガポールのNETS、SGQRをNFCで起動する「Tap QR to Pay」実証実験 QR決済のUX向上へ",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZLTRVclZkazhIaklBemdJNDJqRHZraHZYSENLR3JPYmZ3NTBZWk1BaUVZZEtIM0F4V1lhV01pT1hyNXctblNTVGdZN0IxNmdNWGJGYmJDbGJ4VzQ?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "シンガポールのNETS、SGQRをNFCで起動する「Tap QR to Pay」実証実験 QR決済のUX向上へ ペイメントナビ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-10T08:50+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "d9555920538e7a58",
+   "title": "VisaがBtoB決済成長に向けた次の一手 データ活用とバーチャルカードで企業の支出管理を変革",
+   "link": "https://paymentnavi.com/paymentnews/187774.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月10日8:00（JST） 【日本】Visaが法人向け決済事業の強化を進めている。従来の法人カード提供にとどまらず、決済データの活用やバーチャルカードを活用した支出管理の高度化に注力。企業の経費精算や購買業 […] The post VisaがBtoB決済成長に向けた次の一手 データ活用とバーチャルカードで企業の支出管理を変革 first appeared on ペイメントナビ .",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T08:00+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "806ab669237a74bc",
+   "title": "男性、1億3400万円相当を失う…金塊4個、購入金額は1億2708万1500円 さらに現金700万円 自宅の郵便受けに入れると消える 電子マネーの購入も指示されコンビニへ→女性店員が不審に思い110番、被害が発覚（埼玉新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9veTZrRHM5blJ0YTBITHlkT2R2Z2t4Z0J0RnhBUHdidGR6dFZMS1JFOFhhWDQ1T3lPbDlTbjJtMVdNOFp6aWtJN3ZrWDIxckExbWdUTmxjYnhjV1NHQXRJTmIxamlUT1N5VktXNkg1cEFoQWtPaDBsdzFEeUx1aEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "男性、1億3400万円相当を失う…金塊4個、購入金額は1億2708万1500円 さらに現金700万円 自宅の郵便受けに入れると消える 電子マネーの購入も指示されコンビニへ→女性店員が不審に思い110番、被害が発覚（埼玉新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:56+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "523b995227767453",
+   "title": "ゴールドマン・サックス、トランプ氏のクレジットカード金利上限案には借り手にとって隠れたリスクがあると警告",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTFF4dVNFU01YVm1NMXYxU0JOQnpBZmZjSDEta3VoTWt3aDhpdC1tQVBNMDhMUng0WkRjZG1tQThQRjRteDJKaC0wdDlMRlhES19QWnlvM2VvZXhCelFySlY1enA4YXU4WTgwYTZScmZrWS1MTXhHaElZMWJiR0JDYWRraWpvdFJEX1FlOHR6ZFQwZkNsNzhhZ0hTZ3U?oc=5",
+   "source": "Business Insider Japan",
+   "summary": "ゴールドマン・サックス、トランプ氏のクレジットカード金利上限案には借り手にとって隠れたリスクがあると警告 Business Insider Japan",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:45+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "9b7b2f25b29a874d",
    "title": "無印、カード番号109万件流出恐れ 発行会社が削除を依頼も実行せず",
@@ -238,6 +489,19 @@
    "type": "news",
    "published": "2026-12-09T17:41+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "99d23f565e9c9836",
+   "title": "【負債総額1151億円】決済代行会社『全東信』の倒産劇…潮目が変わった「コロナ禍」「社員逮捕」決定打となったのは？飲食店は衝撃「お金は返ってこないと覚悟を」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kbzV1LV96MFJadFRWYVFlOS01bzZqNlNGVEpSLTRyRjFQcS1XZTVWNTFZTG5nSUppTW5NZEtkcFh1eVpVclVnYzNqTEVtdzhpbzVIZC0zNU1rRE9vZWRV?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "【負債総額1151億円】決済代行会社『全東信』の倒産劇…潮目が変わった「コロナ禍」「社員逮捕」決定打となったのは？飲食店は衝撃「お金は返ってこないと覚悟を」 TBS NEWS DIG",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-09T17:30+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "ba88761fea015979",
@@ -1053,6 +1317,20 @@
    "via": "Googleニュース「決済代行」"
   },
   {
+   "id": "e13ec68fd7ff4958",
+   "title": "SBPSとNomupayが決済プラットフォームを連携し、日本国内の決済サービスへの対応を開始｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lVWd3MVZoZ3J1X0JzdjJqT1F3Q0R6U19wNUVlLWJscEhEcFpMTUVSQU1xU21CZ0hWbkZnVHpkREIzWGh4QnQ3a0FreWJaTWE4ZkdaZUt4dDRHV0R5WEVuVg?oc=5",
+   "source": "Infoseek",
+   "summary": "SBPSとNomupayが決済プラットフォームを連携し、日本国内の決済サービスへの対応を開始｜Infoseekニュース Infoseek",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-08T15:00+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "61e381737c4f852e",
    "title": "外国人も海外発行のクレジットカードで地方のバス・地下鉄に乗車可能に…開始時期は？",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oOHZWemE0UkJNd0xBMG1HN2JlRE1MSlFTVngyVDJvV09MakdmdHdLZ0ludXpRSlNDU1ptNDZHMlRfWnFHQ2pIZmhWejFzNXZGUkE?oc=5",
@@ -1562,6 +1840,19 @@
    "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
+   "id": "bfde1ea2f4687800",
+   "title": "オートレースのクレジットカード利用実態を調査。87.1％が月5万円未満、約2割に支払い遅延の経験｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1cFRTQldSakVhSWNKTnFBTEYwTncyWUtWT0xJUU92cVVxWGwwWE5tNERKQloyRnQwR2pIcGVwb2Q4MVJGWWEwYWIycnlhd3htSmJqakZjNjg3Z2Jsb3NSQUZ6X1U4a19GUU9BYVB1M2VXdw?oc=5",
+   "source": "Infoseek",
+   "summary": "オートレースのクレジットカード利用実態を調査。87.1％が月5万円未満、約2割に支払い遅延の経験｜Infoseekニュース Infoseek",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T22:40+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "fbd492e1b295a021",
    "title": "LUUPが『PayPay』決済に対応！ クレジットカードなしで利用可能に、えらべるPayが当たるキャンペーンも",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwYUpDOWNQVWI2QTk2a2RDNjJQNVhUU0wycXI0MDdnZXhoVGFGYlk4REV3Mm03SWlXVjFCS2xLR2RnYy0xX0ppeko4dklkOWVQa1J0WXl3dlFqNFBfVURyN2ZKWVcwY1R4U2c?oc=5",
@@ -1762,6 +2053,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "a4aed51faa29afc9",
+   "title": "BOOTHでPayPay決済開始、利用注意点とショップ登録が話題",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PN0tsX2NrR0cwZnBDLVpyQ3lZT2ZiR1Q3QXFIZVBwd3I5YXh4elJpRllOVkY5TG1kaUYyN2pKSXJRZzhkbjBGTHJOSmp6MlZHX0F5M2Q5RQ?oc=5",
+   "source": "X",
+   "summary": "BOOTHでPayPay決済開始、利用注意点とショップ登録が話題 X",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T17:00+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "ec275e3333ba3df8",
    "title": "25年間の感謝を込めて、「Suicaのペンギン」が各地の皆さまに会いに行きます！",
    "link": "https://prtimes.jp/main/html/rd/p/000001586.000017557.html",
@@ -1801,6 +2105,19 @@
    "type": "news",
    "published": "2026-12-07T16:06+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "65e2a81c79035ec5",
+   "title": "子どもが親に無断でクレジットカードを作ったら、「18歳未満」なら民法で契約を取り消せる。年齢を偽っていた場合は取り消せないことも",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSbEQxc0V6blFCYjVZZi16TVc4OGVLRG0ydWMyTkhRU1UyM3FpYjVQbExhdWtrZVcxZHh0TEdEZEtjZU5ZNFVHcThpS2M?oc=5",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "summary": "子どもが親に無断でクレジットカードを作ったら、「18歳未満」なら民法で契約を取り消せる。年齢を偽っていた場合は取り消せないことも LIMO | くらしとお金の経済メディア",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T16:03+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3287f566e5fd57be",
@@ -2265,6 +2582,19 @@
    "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
+   "id": "58ee4ba2d1a885c5",
+   "title": "「今月だけ立て替えといてよ」私のクレジットカードを無断で使った同棲相手が、翌朝、私の返答を聞いて言葉を失った",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYWVrYi1Lc1FYeDFadXZBYnJzODJpTE16SFJIUXBNM0ZRZ08wOHRROE12VlB1NzdrMm5qQlFSZmZRSUpjX0FWN1B6b2ZOckhMaWdKcDA4UllPVGRLXzR3?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "summary": "「今月だけ立て替えといてよ」私のクレジットカードを無断で使った同棲相手が、翌朝、私の返答を聞いて言葉を失った 千葉テレビ放送株式会社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-07T07:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "74c2398612bbfd3f",
    "title": "東南アジア、QRコード決済で「世界をリード」 国境越え連携拡大",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seUp5b3c0ZEptYnBZVUc1eFhramoyRmtlWEJUSEVrYjFvdWVYQjRxME81ZHlUM09vcldCLVQ2ZndtNWRPU19sck40MkdJY1FpZEhSU2REMEhiWTlNVWJOR2hOMkxGSWlPd1dISA?oc=5",
@@ -2599,6 +2929,19 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxLVpFMzd3blVXSkhrUmdJMUw2dE5ic2FGd3RnR0hoQlk2djd5STl2LVNRVDFkaW5RZ0RTNWQxdWhDVmNyeGtuQUZzWW4?oc=5",
    "source": "LIMO | くらしとお金の経済メディア",
    "summary": "クレジットカードの不正利用、被害の9割超は「番号盗用」。カードが手元にあっても起きる！知らない請求はすぐカード会社へ、家族に貸していたら「補償対象外」になることも LIMO | くらしとお金の経済メディア",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-05T18:21+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5e45e38ce9a4e865",
+   "title": "クレジットカードの不正利用被害は2025年で510.5億円、93.1％は番号盗用。明細に知らない請求があったら、まず何をする？",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEtxeXNQdlJuSy0wY2czdnhJOThISjcyaDFIdkpJbEdfb2hEX3ZzdTdhTHdBeWl0S0VGYkhxaGNkZEFmUklhc0E2Z3FWZHE1RzlnaUZTb0VtVlpPcEZqUWxGb1hnNUgwNWF6UU8tZ0JqXzBia1pKcDRnZ3V6SE5kXzBRRF9wWmZWTXpRc3RB?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "クレジットカードの不正利用被害は2025年で510.5億円、93.1％は番号盗用。明細に知らない請求があったら、まず何をする？ Yahoo!ニュース",
    "categories": [
     "credit"
    ],
@@ -39617,360 +39960,6 @@
    "type": "news",
    "published": "2026-10-20T11:41+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "d6c1e6825b3f31cc",
-   "title": "【画像】JR東日本のコード決済サービス「teppay」開始、Suicaより高額の決済が可能",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MMHdYWGRsUEZXd0h5QWtZSlc1d1JHSTFCTm9yYTg0U3d6ZExObGFQWVYybVFNX29HeTh1dGg3aGNsN2hLS3ZUN2E2N2RWWGNFMzF6VVR4X3dYcG9hZHVPUEZCMzB6Z3BReDVfc1JEdl9XUmFJOHVTM1RaMTA?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】JR東日本のコード決済サービス「teppay」開始、Suicaより高額の決済が可能 ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:41+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "921f0ce3df645832",
-   "title": "ＪＲ東が「テッペイ」開始 コード決済、スイカと連携 | | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVeWFGdFZ6UThUQ0Vub3VfaHFjZ0ZCWWhOWk50Snp6SE5LTGNFbTlnN19iRW9oZmxiVXJaYm4wUWktYk13QU5IeWdiN2NOeFk5X0RaY3VR?oc=5",
-   "source": "佐賀新聞",
-   "summary": "ＪＲ東が「テッペイ」開始 コード決済、スイカと連携 | | 全国のニュース 佐賀新聞",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:41+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "0c53e455b37096b6",
-   "title": "JR東日本の新コード決済「teppay」スタート 本人確認で上限額30万円に モバイルSuicaからワンタップで利用可能",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VbTNOZ0JnRTloeHdWdmdDWkJJbEFubTNXRUs5eXNrWWxLWmdNeGZIdndLTkczNy01VjVVV3hWMWk1bkZjelVGak1MbHA3QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "summary": "JR東日本の新コード決済「teppay」スタート 本人確認で上限額30万円に モバイルSuicaからワンタップで利用可能 FNNプライムオンライン",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:40+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "3a5b1389c7d8cd6d",
-   "title": "ララガーデン川口でSuicaやPASMOが使えるように！クレカのタッチ決済も。10月20日から。",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LWWs5SW1oWjhuOEluQmxvSXpPc0oyVzJ2YXRxeE84bVctVzVSSDJfSEZGN1JxbEtmZldlVXRfeFQ3QmpxVXVzUjd2TzBWTmZzdXgtVWctdmE2QQ?oc=5",
-   "source": "川口マガジン",
-   "summary": "ララガーデン川口でSuicaやPASMOが使えるように！クレカのタッチ決済も。10月20日から。 川口マガジン",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:36+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e7b4aeff079ff552",
-   "title": "【速報】JR東の新コード決済「テッペイ」開始",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HWnZLNDBfUk5FN3NBdFBIdTBuY0NGcGtrN1k0djd0V0JTWnhGX3NFMzE1Q3VCUFJNUHZ3THdhdGNTelM3c2VqUUZaTQ?oc=5",
-   "source": "47NEWS",
-   "summary": "【速報】JR東の新コード決済「テッペイ」開始 47NEWS",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:18+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d24c25ec822a7e1f",
-   "title": "ＪＲ東の新コード決済「テッペイ」開始",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXeU45bko0LWdHQ0lBM3F2SHVybXBDU1NvVUF1VUVaZllOX3ROY1gxb1VFZU5PdXc1cmxhZHFNemVkUURDNnYzXzJfczRwaE9BcW1OZVhqQkJqMmx1M2c?oc=5",
-   "source": "沖縄タイムス社",
-   "summary": "ＪＲ東の新コード決済「テッペイ」開始 沖縄タイムス社",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:18+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "e2468e6bb95979b6",
-   "title": "ＪＲ東の新コード決済「テッペイ」開始｜全国のニュース｜Web東奥",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuZzN3UFZKakFkbF9rYmRHT1hJY1lGX2FvTVZTbUpjUW5LZ1AySmxWaU1rR2NsWXl6UEswbG8yTVJkT1pTcFNERlVJb1RhbUZNcm9Hbi02R08?oc=5",
-   "source": "東奥日報社",
-   "summary": "ＪＲ東の新コード決済「テッペイ」開始｜全国のニュース｜Web東奥 東奥日報社",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:18+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "fb9d7a90087546ee",
-   "title": "JR東日本のコード決済「テッペイ」スタート 2万円超え決済などSuica拡張",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrX1RXcTg2NHh5QTA4TTVpQkNsbGlNa2Y2UmwySlhFRjU1OVF2bXpkUjE1Z1B0eUlvSUZWN2ZoaGhxdGU2VnJUUGo3U1VjcmNNekpPSHZSYnVJaWpqOUpNTEJpbEM?oc=5",
-   "source": "Impress Watch",
-   "summary": "JR東日本のコード決済「テッペイ」スタート 2万円超え決済などSuica拡張 Impress Watch",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T11:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "3adb4d0ff8ea8a68",
-   "title": "JR東日本の「teppay」が10月20日(火)より全国のSmart Code(TM)加盟店で利用可能に",
-   "link": "https://prtimes.jp/main/html/rd/p/000001485.000011361.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[JCB] 株式会社ジェーシービー (本社：東京都港区、代表取締役会長兼執行役員社長：二重 孝好、以下：JCB)は、JR東日本が2026年10月20日（火）にリリースした「teppay」について、JCBが提供するQRコード・バーコード決...",
-   "categories": [
-    "code",
-    "credit",
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-20T11:00+09:00",
-   "company": "JCB",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "b9c2361ddb5f8c3a",
-   "title": "「teppay」のテレビCMとキャンペーンが始まります！～モバイルSuicaの新コード決済サービス「teppay」が本日スタート～",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85T2dJT25hNi1CTmcxZVFhUkI5cTZiUm9xLXp1VDFoeTEzNUEzdVc2eXZvTkpHMGZZNEFaRHlBZEpLODZUTUdzQkdrNTlIRDF1UmI1NVExdFJETXJpaFdmZ0huNzdEY2J6anc?oc=5",
-   "source": "PR TIMES",
-   "summary": "「teppay」のテレビCMとキャンペーンが始まります！～モバイルSuicaの新コード決済サービス「teppay」が本日スタート～ PR TIMES",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-20T11:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "東日本旅客鉄道株式会社"
-  },
-  {
-   "id": "91eca9451b3c5d10",
-   "title": "会員管理・決済システム『会費ペイ』、スクール運営の事務負担を軽減する「クラス・スケジュール管理機能」をリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CYWJJSHdVWThPZFdmUGx2cTkyUzJjVVZ0Vl90MHM5bnJxdE1aZHZ6WmJzMnRPQWZJRFhDMWQ2S180SDVwWklLRTJOOVEyX1ZlVHhDZ1FRLVRnNDlRdmxwM0diS2xaZnF1aVE?oc=5",
-   "source": "PR TIMES",
-   "summary": "会員管理・決済システム『会費ペイ』、スクール運営の事務負担を軽減する「クラス・スケジュール管理機能」をリリース PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-20T10:41+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ペイメントフォー"
-  },
-  {
-   "id": "be8cf0640c4a7439",
-   "title": "d払い・docomoコンテンツ決済の利用限度額の設定基準変更（NTTドコモ）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nYVJxcUVPMXBOUFgtOFNQcHpNMlZ5MEFpNC1ZZ3VKa1lCMnFfQTFSdU5YSFFYOEJJTERwVnl5Zk0zVWg4OVZwaGNWZmtfUHFWMWpGZ1pUUXUxcVE?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "d払い・docomoコンテンツ決済の利用限度額の設定基準変更（NTTドコモ） ペイメントナビ",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T10:40+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "aaef924556c2a294",
-   "title": "「ANA Pay」会員数200万人を突破、残高プレゼントキャンペーン実施（ANA X）",
-   "link": "https://paymentnavi.com/paymentnews/183652.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月20日10:40（JST） 【日本】ANA X（日本・東京）は、スマートフォン決済サービス「ANA Pay」において、累計会員数200万人を突破したと発表した。2023年のリニューアル以降、Visaのタッ […] The post 「ANA Pay」会員数200万人を突破、残高プレゼントキャンペーン実施（ANA X） first appeared on ペイメントナビ .",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T10:40+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "21952da93da4016e",
-   "title": "VisaとMeshが提携、世界1億7500万の加盟店で暗号資産決済が可能に",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBCOFlxWWFuWEZqZnVndTMtYjdWdlgwMXpfeU5jSDdDQnBObVlPWlQ0UXdRY050YXppV0loOEdBamY0NDg?oc=5",
-   "source": "nextmoney.jp",
-   "summary": "VisaとMeshが提携、世界1億7500万の加盟店で暗号資産決済が可能に nextmoney.jp",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T10:02+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "dcd82d7af12313ae",
-   "title": "新しい公式アプリを公開！クラブ独自のスマホ決済サービス『サンフレッチェPay』登場！",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrT1RyUGZqLVdSeU1EUU9YQk16LVpiR1RNREN2emRYN2lZSDE2Q2prbmNydlpIWU9sci16dUYzdzFzRlZ4Q2VrcXpuVEV6LVFuc0k3blZUWQ?oc=5",
-   "source": "サンフレッチェ広島 オフィシャルサイト",
-   "summary": "新しい公式アプリを公開！クラブ独自のスマホ決済サービス『サンフレッチェPay』登場！ サンフレッチェ広島 オフィシャルサイト",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:34+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "096dfcc0ee543ccd",
-   "title": "StarPayがJR東日本のコード決済teppayと接続 加盟店の申込受付を開始",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kQzgyQXVqWi1IUmtJM09pdVpwMmtEWUtQZVNva3c0RWxFWDIzbkJPWGhLWjdYSm82cEg4TERHLVZoNnd3UkE?oc=5",
-   "source": "Dellows News",
-   "summary": "StarPayがJR東日本のコード決済teppayと接続 加盟店の申込受付を開始 Dellows News",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:11+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "73f1c43c590673a7",
-   "title": "MeshとVisaが提携、ユーザーが暗号資産を1億7500万の加盟店で利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3hvbWZLR0VPU0g5SlNqb0pKZjAwdEJLUGNjMkdtSmVXWVZ4dGJGU1l1Skw5eXRGTmNlUVRIUi1FOVpPcEJZd2ZiUUwybXFmQ09ud2JWWm9Rek1kTzJJN2tFX2RPR3JUNGVQOV9xaEhZR0tJaktxOUlTQkNrV1V5S1o0REY4WDBpckl3M1ZoUXpLMTREUFlQenhtZ0UzZE00Y210UzVn?oc=5",
-   "source": "FinanceFeeds",
-   "summary": "MeshとVisaが提携、ユーザーが暗号資産を1億7500万の加盟店で利用可能に FinanceFeeds",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:06+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "34ea835c798bc61d",
-   "title": "ネットプロテクションズ、後払い決済「atone」スマホアプリを刷新 UI/UXを根本から再構築（日本ネット経済新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wT0NKXzR6cGs3YnhuQ1VhZ1hhOWM3TjQzZ282bkI2LVRUX0wtVnE0bG1HdXF4bnlxdHpqZ0pTQ2JTR0dnWjR0d0FFYkZEN2dqbmhUQjBCem5aV25JeXNZVGtGblFFOXRoRWpoNFNUNElGYUp4a0RCOWxLZnhRWE0?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ネットプロテクションズ、後払い決済「atone」スマホアプリを刷新 UI/UXを根本から再構築（日本ネット経済新聞） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T09:00+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "0c51018399af3b8a",
-   "title": "「ワンバンク」のカード決済が今年度1,000億円を超える水準に（スマートバンク）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80UVNJSzBKdmZ3NmpVU29oeTJmbUM0SC00YktyRTFiQm80Y2VTZ0xjYXgyVU5zamQ2cUl4YTFORlRGdkMzUnRvQlZHQ25weldqMThNMWVDbUZfMlU?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「ワンバンク」のカード決済が今年度1,000億円を超える水準に（スマートバンク） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:18+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "cbbfa055240b850a",
-   "title": "弘前城植物園にキャッシュレス決済実証導入／青森県弘前市（陸奥新報）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90YnN0bFQzSWthOG9MTF95MkQ4eTFvbUhxR2VrSUFsX1BDSk82RkM5Ukh0OWMzQVJkaXBnQmYxT3lTNGlTWXJTWldKTlNTSHZ5RFdCbm5DMC1vWmMwcVB5c2ROdTJDTXZ5VnUzb21Kd0VGUk03SXd4QmRFZWdEU2c?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "弘前城植物園にキャッシュレス決済実証導入／青森県弘前市（陸奥新報） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:16+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7ef7987f97455481",
-   "title": "JCBと共同で台湾キャンペーンを開始（ジグザグ）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BRzBoN0hwcm1vMjV3Zk0xWXpSY2h1a0MwWFFfOWVJcmFja2ptZW44Qklhd0xQNjBTRC02cERFcWNvLXRnQU5EYmdtUnNNZDl2Y1NHSUFvMmhnUWs?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "JCBと共同で台湾キャンペーンを開始（ジグザグ） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:15+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "f3f9038d7918a7c2",
-   "title": "地域別カード不正利用、APACが3-Dセキュア効果で全地域最低水準（Stripe）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URkVmNjZRREU0YUExUm90endQYV9jR1REeFg0Q0p6Tl9jS2UyZW5NYlFlLVhpUDZYTThEN2cxUEVycFk5M05zTjlzLUVyLWd0T3N5dXgzTnRQekk?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "地域別カード不正利用、APACが3-Dセキュア効果で全地域最低水準（Stripe） ペイメントナビ",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T08:13+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "c2383bda82b22418",
-   "title": "かっこ、リンクと共同で「キャッシュレスセキュリティレポート2026」公開",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zUFRtLUN1ekJ3ckxoLWVPT3ZRRGNaX25FOXkwcmJtMnVzelBvcE1SbjB6cWxqOE1qaTF6bHhjbDJUS0FaWHEzUGlmMjJWLWpTYlU2UktR?oc=5",
-   "source": "日本ネット経済新聞",
-   "summary": "かっこ、リンクと共同で「キャッシュレスセキュリティレポート2026」公開 日本ネット経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:31+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7c3b35154e8ebf5c",
-   "title": "VisaとMeshが提携、1億7500万以上の加盟店で暗号資産とステーブルコインの残高が利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ET1BsS3p0S20tY2dkbWpxWWZfNndKWjREUmZFd0xSM05vSEFudnZucGhGZUtVZTNuRXVF?oc=5",
-   "source": "Howl.link",
-   "summary": "VisaとMeshが提携、1億7500万以上の加盟店で暗号資産とステーブルコインの残高が利用可能に Howl.link",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:30+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "0256a67161eb9947",
-   "title": "最大5000ポイント獲得！ Suicaの新決済「teppay」開始、20％還元キャンペーンの条件と注意点",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRZ3hXZlpNaXB3RzBZSktOMk1BeUhWUFRoVDZrUGNhRHdDaU1JblRCZWZUS0h3Z2h4Z0VxbWJrb0pwUy1EQWdlRnIzZzhaVk1pR3V6NFlLWUZmSEdvQVB6eXljVlROb0t0V2NrMGR6Qm9NZUE?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "最大5000ポイント獲得！ Suicaの新決済「teppay」開始、20％還元キャンペーンの条件と注意点 ニコニコニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:12+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "ef7bdc8ff57d8179",
-   "title": "【還元率約17%】ゆうちょデビット×タッチ決済が熱い！現金500円＆新規1500円もらえるキャンペーン！ Paolo Bertolucci (OzwV66nmxi)",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjMzQlFmUFF2SVpaa2lTYjhIVGxPQmFZaktnNkk0NENGOS1jY1ZsYldydE1FMEpHLUpDMXZJLVktc3k4ZWxFQVlzNl9ReFo4ZWZGbTR3aWk3RG0zeUozWFdGd1VHNy0xZ3NvMDZQM1NBX0lmbHEtd0g3ZmRYYWJmLQ?oc=5",
-   "source": "Unisba Media",
-   "summary": "【還元率約17%】ゆうちょデビット×タッチ決済が熱い！現金500円＆新規1500円もらえるキャンペーン！ Paolo Bertolucci (OzwV66nmxi) Unisba Media",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T07:10+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
