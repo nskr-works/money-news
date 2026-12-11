@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T05:09+09:00",
+ "updated_at": "2026-12-11T09:34+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,60 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "dc30b9429c352bfa",
+   "title": "かっこ、キャッチボールの後払い決済に不正検知サービスを提供",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAycnc5MEF0blU4SUlieUNnay1Vc3BGOWE3UTIyRUFMM202QnAyZktLQ2w3RWJZdlNwTUtIYlNXR3puS0NHNko4NDFQaDBfeS0ycXBB?oc=5",
+   "source": "ニュースメディアVOIX",
+   "summary": "かっこ、キャッチボールの後払い決済に不正検知サービスを提供 ニュースメディアVOIX",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:18+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "14726a83711575ed",
+   "title": "Cacco、キャッチボールと後払い決済の不正利用対策で連携",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMVZOeE5qSzlZanc4X1JRZDM4cXoydmJ1T2tVMk4tTGFYcHFlOENTMGZwQWUzRnItYThDa0U0VkZrTlZIVFdCZmRmeGNDTEY3YXVFQTNqWC1xNFF4UzBJTUR4dVlNcEhRYmc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Cacco、キャッチボールと後払い決済の不正利用対策で連携 PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-11T09:13+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "かっこ株式会社"
+  },
+  {
+   "id": "e39e2e965bdc3ebe",
+   "title": "しげよし加盟店訴訟を検証する（４） キャンセル手数料、契約上の根拠を問う",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQRGN4NkJvSURIblVreWhXcEFWaXJjZTRzLVlSU3ZrMDlPR3BaaXNmVVQ2UmV1ZlRLTG1wUmtWMEtORHFyX005TW9oeG9ZWktuQmMzYzJxR3gwSno0MXJqS0MxQUt0M0tPSll5cW9wQm1WM3I0aW15Y01XeThQNjMtS21UajFvSmVUZUVfTUpMdW8zRjFTb2NSMVVZZnliQjNacHZZM2FQOXBRa3BjOGVKOEtGN0JwWWJXM0FMa2FRdnZZcTBYa0toMGhWa25qZlhHZnNsZ2plM3c5V3ZHVE42Yl9HUU44TzRxOHU5dW9KTzZsN3BBbS1YeG1yZjkzZUlENDlHMFBaLWVydFo0NE1WZlBLRmJEUnNyblAxOFR4TENJWERNWjdZZ292Q1VfOE9Sb2pCQXE1WkF5NTVQSFJGYjNETFM5M0R5ZVIxemk4OHF3VGM?oc=5",
+   "source": "ウェルネスデイリーニュース",
+   "summary": "しげよし加盟店訴訟を検証する（４） キャンセル手数料、契約上の根拠を問う ウェルネスデイリーニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T07:31+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "c95ec0cf55f708fc",
+   "title": "JCB、NFCタグの用途拡大 車内広告と決済連動も",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BZFR4YzZneFFhNUhjRzZKM201ZXo1QnU3dmptVkFNRWd2S0VLdndxTzFLa0ZCcW5Cd1RKTG1Wa1pXbnNWQ0dDZmxGMWNUZXZ3YVFiekV3?oc=5",
+   "source": "ニッキンONLINE",
+   "summary": "JCB、NFCタグの用途拡大 車内広告と決済連動も ニッキンONLINE",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T05:15+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "1ccd1281b8407c5d",
    "title": "カードショップあまくだりin大阪なんば日本橋【クレカ・QR決済・電子マネー対応】 (@Amakudari_cards) on X",
@@ -1542,6 +1596,19 @@
    "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
+   "id": "baae5ed50cca45c3",
+   "title": "「ソウルペイ＋」と預金トークンを連携、加盟店への精算を迅速化へ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fcjhCSkFCWVNwR002MHBndUVuMWU3U2pTQk16aG9oNjY1TkZXc1Q3dkdTcmt5Yng3Y2dDUHl4cXJzdks0Y2IwMldES0FORE9TQURVTG5pNGtGMlJsM2lNcWhwaw?oc=5",
+   "source": "재경일보",
+   "summary": "「ソウルペイ＋」と預金トークンを連携、加盟店への精算を迅速化へ 재경일보",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-08T13:05+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "a9df8a272e77a039",
    "title": "【小規模飲食店のキャッシュレス決済導入実態調査2026】キャッシュレス導入店の半数（50.0％）が「売上増加」と回答",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJOWhZVTlXSzFJelhwcDlUS0FhanNYVWJwN0F1NHh3MlRNbk5lMnp3dmlDdnllckcwQmRiMFhBNXhCYnNWVE5tZXZPYkVEX1VrOVNBV3VFN1BxbnlJLV9fX0hySkpRbTNRYkZlSWpGdEpqNzRodXdBbzQydw?oc=5",
@@ -2386,6 +2453,19 @@
    "type": "news",
    "published": "2026-12-07T14:26+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "bb592a276597925b",
+   "title": "Eromnetが「Korea Fintech Week 2026」で統合決済プラットフォームを公開",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFUks5RjFVMW5URjdKX1R0ZzRJZDBybUwtcXBsSU4wZHRvMVN2V3lIeFhxdjNoSl8zNHRidEV5ekRvM1VsTVl2V1JpdXNoWFJKaDZqWU1YNG94ZkNfWDQ2elNubmxMemYtVjRCMVFCVQ?oc=5",
+   "source": "내외경제TV",
+   "summary": "Eromnetが「Korea Fintech Week 2026」で統合決済プラットフォームを公開 내외경제TV",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-07T14:14+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "1f7076df25725ab8",
@@ -3280,6 +3360,19 @@
    "type": "news",
    "published": "2026-12-05T05:26+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "efa3875a12dc6d71",
+   "title": "競艇（ボートレース）の後払い決済、68.5％が利用に前向き。利用に慎重な層の約9割が使いすぎを懸念｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5la0ZHM0NRb2pBc3hxT08zXzROdmx6QlF6bUVjLUNBcWI2XzFCbDRjeUxMb01DVF9QbjJDVnFGakowMjFOQlFaR29sTXNXZDZDSHROdGFqWHBZU2oyWUlOS2pQUE90QVl5eWVqeElCLUtQZw?oc=5",
+   "source": "Infoseek",
+   "summary": "競艇（ボートレース）の後払い決済、68.5％が利用に前向き。利用に慎重な層の約9割が使いすぎを懸念｜Infoseekニュース Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-05T04:40+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
   },
   {
    "id": "6829b6d64ca5d2f4",
@@ -39855,104 +39948,6 @@
    "type": "news",
    "published": "2026-10-20T13:02+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "869361142ad94a90",
-   "title": "【東京都のラーメン店における決済実態調査2026】ラーメン店で現金払いをする人の73.8％は“本当はキャッシュレスを希望”",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45Rlp6TVlacktXRDBuY1ZIRGlpOGVrLVZwRTN1T2d3cE1FNzdrRHZONjh5bUYyVU92QlhGWmZNNjVvVDVyVW12Y0tRRFhsRTZwelNUVkl0NVRuTGIzQnpoSlI5UjBCNUJzYWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "【東京都のラーメン店における決済実態調査2026】ラーメン店で現金払いをする人の73.8％は“本当はキャッシュレスを希望” PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-20T13:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "株式会社エム・ピー・ソリューション"
-  },
-  {
-   "id": "b010925e0108547b",
-   "title": "JR東の「teppay」で「NewDays」で使える“5％オフパス”を進呈、期間中5000円以上の利用で",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2149575.html",
-   "source": "ケータイWatch",
-   "summary": "JR東日本は、同社のコード決済サービス「teppay」について、同社グループの「NewDays」で「teppay」を利用すると何度でも使える「5％オフクーポン」を配布するキャンペーンを開始した。期間は11月30日まで。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T12:53+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "9164e0839629d7ff",
-   "title": "“PayPay追撃”ではなく「Suicaの価値向上」──新決済「teppay」の意義や狙いを聞いた",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFJaem4zeXFGSEpoU3dIRDJaUU5POXVHQ0N1WndfOXRGbGh2bkkyY0prRzFvVVgteFhIeWM3NldDcjNtMlZETzJmVDcyOUtHTU9kTm9GeUxSYzFyZ2U3Zmh6TnNqYkNPd244M3Y1UWZOLUk1dXFiMzI3Y3FjYzhwdEYtU2tBU2Q3bVV1NDNwaFNuUdIBlwFBVV95cUxNdEgzZ2ZwMU9BejhmVUpBSnFLNERWZ2JIQ2tLZ2l6RnkxWC1qQVFlaDh4YzhfQnVuUTNySk5KX2E0cW1PTjhtRFdXMldHd2E5S1c2TDlydU5BUW1zejZ1dms1SjZfRUh2NXh5alotc1RvSllibGVzd3BKT3Jsai1aZEdqR01LQUl3ZzZxUDU2eFN6cFBaR01Z?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "“PayPay追撃”ではなく「Suicaの価値向上」──新決済「teppay」の意義や狙いを聞いた ｄメニューニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T12:51+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7e7c058b899dc677",
-   "title": "“PayPay追撃”ではなく「Suicaの価値向上」──新決済「teppay」の意義や狙いを聞いた - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVnU2WDZTMmdQUTdmNEFWcnNIVnZ4NzhmbUlNbnREeWpBRHlOZHVvbzNOS19fSVpnRlBmTWs0MXpsNzByS2ZTZ0h5c3cxU1RzLW9UM3puRnptS3ZwLWdod0tZb0tTRHl1czFVaHQta9IBaEFVX3lxTFBuSEQyeUxBSzFhZWFjN3ZGbkFCZHJaOE1OTGJsV2EzOGgxOHgwS0ZsZWo3dXdxSE4xOU82eHFhUWFUSEdqQUo2MVFsMnhLajhaUkNTZlFBUmY3b1VpQ3NTeGJUc1NCQ2lj?oc=5",
-   "source": "ITmedia",
-   "summary": "“PayPay追撃”ではなく「Suicaの価値向上」──新決済「teppay」の意義や狙いを聞いた - ITmedia Mobile ITmedia",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T12:44+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "c1899482f49354a8",
-   "title": "アクル、国内最大級のスキー場情報サイト「SURF&SNOW」リフト券販売サービスに不正検知・認証システム「ASUKA」の提供を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000128.000035938.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[アクル] クレジットカード決済などの不正利用対策ソリューションを提供する株式会社アクル（本社：東京都港区、代表取締役社長：近藤 修、以下「アクル」）は、一般社団法人日本料飲外国人雇用協会（本部：東京都新宿区、...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-20T12:40+09:00",
-   "company": "アクル",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "d785522753e06934",
-   "title": "車、推し活、そして予約体験。キャンセル保険を旅行予約サイトに簡単に組み込める仕組み「Tag-in」が「2026年度グッドデザイン賞」を受賞",
-   "link": "https://prtimes.jp/main/html/rd/p/000000065.000076752.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[Mysurance株式会社] 損害保険ジャパン株式会社（本社：東京都新宿区、代表取締役社長：石川 耕治）の子会社で、少額短期保険業を営むMysurance（マイシュアランス）株式会社（本社：東京都新宿区、代表取締役社長：清水 廣臣、以下...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-20T12:40+09:00",
-   "company": "Mysurance株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "4f3295cc84be84ef",
-   "title": "ＪＲ東日本のSuicaのペンギン、ＪＲ東海のＴＯＩＣＡのひよこ、 ＪＲ北海道のＫｉｔａｃａが【数量限定】ひざかけブランケットで、10月20日（火）正午から予約販売開始！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000179.000027598.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[有限会社アサミズカンパニー] [画像1: https://prcdn.freetls.fastly.net/release_image/27598/179/27598-179-da336bab2b58f402a73ba4d51b8fb236-3125x1042.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-20T12:40+09:00",
-   "company": "有限会社アサミズカンパニー",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
