@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:06+09:00",
+ "updated_at": "2026-12-12T02:05+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,58 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "e928dd5e5436ffdd",
+   "title": "NAPASはVietQRMeをローンチし、ベトナム国内および国際的にQRコード決済方法を拡大する。",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWW8zQ1dsOXl2LWNGNzBUQWJFNGhvLVJHZGp2MDVRNkRoNjFrQk9XZzkySzFaT2tRamNfUXc4dFRUQWNVTml1NW8wMUhMNE4yckx2YTM3NHJEUHZ3cldwaHZsZ09OZXQ1cWpBMENpeW1PTTJXYjNyZ0w5QVhWRFZWQVBZMzltX3J4Sm0yLWM4VmFtY1ZKSDlqeTZnb1FlNXFwdXpJNUtWU3Y?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "NAPASはVietQRMeをローンチし、ベトナム国内および国際的にQRコード決済方法を拡大する。 Vietnam.vn",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T22:56+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "5570344241db142c",
+   "title": "JR東日本の「Suicaエリア統合」「QR近距離きっぷ」は2027年3月13日から ダイヤ改正に合わせて",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news092.html",
+   "source": "ITmedia Mobile",
+   "summary": "JR東日本が2027年春としていた「Suicaエリアの統合」「QR近距離きっぷの開始」の期日が、2027年3月13日となった。ダイヤ改正に合わせた格好だ。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T20:30+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "483d6beb34efe3ea",
+   "title": "コード決済「teppay（テッペイ）」20％ポイント還元が早期終了。12月13日まで（トラベル Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zV0p0VFRyWGl3aENRd1ZVaVMydFFRRTFBOXRFUnl4clpEbTJDcXlvVE54aktWeEg5YVVCbS1KYnlEWUtOQXV3VTY4eXBKUlJ6R2hGRGhzelY3cklTNlNRZlh6cmQ4OVFYdkx3RHVNRWh6cS1OakVhelJlUnFrbU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "コード決済「teppay（テッペイ）」20％ポイント還元が早期終了。12月13日まで（トラベル Watch） Yahoo!ニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T20:25+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "cfbbbeb1957b1cc2",
+   "title": "Google ウォレット「海外 QR 決済」PayPay対応準備進む【アプリ解析】",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMzk2R1luT1NIbHFaWTBFSWlsR2RKUVYxd1R0Ty14elRLdTdsYndyYmM5WDZDTmJ3YTRaa1RNbi1EWW0wWEVDNEFYTEN4ckp1QUt0UzFWbkEzZWlWVkRrUHJ0Nnk4UVBNWGE2endlbHZKRmZMNldZb3pyNGxrS2ZCc2FFS045NUVFQktzRlV2UENJRWJWNDBtQzFacFpCTzB2Wmc?oc=5",
+   "source": "Jetstream",
+   "summary": "Google ウォレット「海外 QR 決済」PayPay対応準備進む【アプリ解析】 Jetstream",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T20:19+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
   {
    "id": "25a2e203dab18fb2",
    "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
@@ -431,7 +483,8 @@
    ],
    "type": "release",
    "published": "2026-12-11T12:00+09:00",
-   "via": "PR TIMES（決済）"
+   "via": "PR TIMES（決済）",
+   "company": "株式会社セブン・カードサービス"
   },
   {
    "id": "53b2fa694d5dd73d",
@@ -536,7 +589,8 @@
    ],
    "type": "release",
    "published": "2026-12-11T11:00+09:00",
-   "via": "PR TIMES（決済）"
+   "via": "PR TIMES（決済）",
+   "company": "株式会社Luup"
   },
   {
    "id": "ce0afeab1e0de7c1",
@@ -2177,6 +2231,19 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcmVYcXJOc2ZLUHJ0TUxQTDUxTTJkSzNSbF94NHVWY21fbkU3VlRCMFNjb1VMWG56VTVsZUJCWFJ1dzdYYWxIbkZ5YWdzaFplZXduM0JSZmFud3RhTUtaOGdsdlg?oc=5",
    "source": "ペイメントナビ",
    "summary": "クレジットカードおすすめ人気ランキング41選【2026年最新】還元率や年会費も比較 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "ff78462df90adf23",
+   "title": "スヌーピーファン必見！三菱UFJニコスのクレジットカードにフライングエースが新登場",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiak94OUR6UmpDZFpsektvLTVZMkFBNmdMeWI5WHhjR1lnUG1aNC12Ymk3YXBCUkhNTXVrNjNoNFdSV2o5WkJIcmVTbUVUb3pSaWZsdzhB0gFbQVVfeXFMTWlYZkJJaDNaeGhYbWVMSUpjUjBsNTI3ZU9Sam9KSFNJZkkzNHlXbU9jc1JDQ2E0UHd4YW9wb1VhMklGamxNQUJMNTJxQW90M0dlTE96aENwdDlxVQ?oc=5",
+   "source": "ウォーカープラス",
+   "summary": "スヌーピーファン必見！三菱UFJニコスのクレジットカードにフライングエースが新登場 ウォーカープラス",
    "categories": [
     "credit"
    ],
@@ -39865,74 +39932,6 @@
    "type": "news",
    "published": "2026-10-20T20:27+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "259c273e1890de02",
-   "title": "JR東日本が新コード決済「teppay」開始、個人間送金やオンライン決済も対応",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wd3JJQ0dTZ1hILXpFMjBqMXRhV3BOTGlneGpONW9YMmpNbXJ6UTN3VXZna2w3cFp5dFdaZUxydmRxd0hSSnpTMGNjLWNNdWM?oc=5",
-   "source": "ビジネス+IT",
-   "summary": "JR東日本が新コード決済「teppay」開始、個人間送金やオンライン決済も対応 ビジネス+IT",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T20:23+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "897380a33765a838",
-   "title": "JR東日本、決済サービス「テッペイ」利用スタート（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnQmExWXVzNVQxMWNsZE9SNnBEbkJuY3dTZzdpb0Nocl9LZ0JoSENJLVBtVXM2UEhaMVlLWUZOZHdQYlM1UmNrMHVQc2dkUjZ1VEg3clhuRGdMZEsyWGx1eFYyNGJRVFExLTVkNnBnMlBfYWFKU1dnNUJjRkdyQjQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "JR東日本、決済サービス「テッペイ」利用スタート（時事通信） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T20:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "76c19b42a71ea760",
-   "title": "JCBとCPS、NFCタグ決済サービスで8種類のQRコード決済の取扱いを開始",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tNEUtVlcyLTA2SXIxRUpsMzB6cVNpdTUxeExPNzNoSXdkREJJNHJ4dUREU0N3WHZjRHVoSGt6Y1ViUGRKVkZOcXFIYzJEbTVzTE96UXVmLWxTdnc?oc=5",
-   "source": "朝日新聞",
-   "summary": "JCBとCPS、NFCタグ決済サービスで8種類のQRコード決済の取扱いを開始 朝日新聞",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T19:51+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "543744e995f79fe4",
-   "title": "Y!mobileが「ハロウィンセール」開催 スマホが一括1円などの割引、1万ポイント増量など",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/20/news082.html",
-   "source": "ITmedia Mobile",
-   "summary": "ソフトバンクは、Y!mobileオンラインストアで「ハロウィンセール」を開催。事務手数料やPayPayポイント特典の1万円相当分増量、「OPPO A5 5G」や認定中古品「iPhone 15」のセールなどを行う。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T19:18+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "65edca930b48d3f1",
-   "title": "「くまモンのICカード」来年9月で終了 スマホ用の決済アプリ活用へ キャッシュレス決済の拡大狙う 熊本",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QdHVfRWhkY01iMFVPOFpkWDZkaHJNT3h2QWFVMmkyMFJYdElIaVhkX3IyNFoxbi1qSEVOUUJySHBrbHUtU1czNGlVU1NHdE9aU0JHM1BsMDFMOXFBY2NF?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「くまモンのICカード」来年9月で終了 スマホ用の決済アプリ活用へ キャッシュレス決済の拡大狙う 熊本 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T19:06+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
