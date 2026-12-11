@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T09:34+09:00",
+ "updated_at": "2026-12-11T20:06+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,729 @@
  "topics": {},
  "items": [
   {
+   "id": "25a2e203dab18fb2",
+   "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3U2F2N3ZwMkFZNWN0eTNXYmtvQUFDX2pFMWhfb3lMMHpYNUVuTktVbG1CbU9LOUdwLXZfbDhwUVNWOUlUbUZjT1FQN2JMQVk?oc=5",
+   "source": "あたらしい経済",
+   "summary": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース） あたらしい経済",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T19:51+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b0bcdbd50dde9f88",
+   "title": "【アプラス×SBI VCトレード】アプラスポイントの交換賞品にJPYSCを追加 ～国内初！ポイントから円建てステーブルコイン「JPYSC」に交換できる～",
+   "link": "https://prtimes.jp/main/html/rd/p/000000102.000005563.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社アプラス] SBIホールディングス株式会社（本社：東京都港区、代表取締役会長兼社長：北尾 吉孝）の連結子会社で、クレジットカード事業等を営む株式会社アプラス（東京本部：東京都中央区、代表取締役社長：嶋田 貴之、以下...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-11T19:10+09:00",
+   "company": "株式会社アプラス",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "c1d8eb8645509c3f",
+   "title": "西松屋、会員情報214万件漏洩か 氏名やクレカ情報は含まず",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEM2RmYkFTMXhNU1pHaWIxTUNqUWJ0UmlkbzJtRWw5MEp3Y0Qzem45bFV1SGJhQlNyTzRtS01EV2V6bDB1SlFYelg5VVlXdnUtX1QyYTFtd3MzUkNrN2FTZ0x1NWZaazhUNkdkRA?oc=5",
+   "source": "日本経済新聞",
+   "summary": "西松屋、会員情報214万件漏洩か 氏名やクレカ情報は含まず 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T18:56+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "cbe269d717c30fec",
+   "title": "韓国の決済サービス「PAYCO」で情報流出…個人会員約570万人、加盟店会員約36万件",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EaHJ4ZEtodWxxUWlsU1ZNTTYyeVFWV2JMVUhmbWJRRi1xRmU5VXhzV2hyMnVoZ2V1aWdYVUpwR2pzSFl1Z2ZIMlNCMnhmeUc3TXBqOTlxN00wY0tESzFwME9kNGtlUnN3TjE2OUdkQnZGZ9IBVEFVX3lxTE9lVFpLOVVfSk9IZFh1OF9weG9jTWlHYzNVWko3TWlDcDg4MVRWQkZicXZmaFFGdkE0T0J3VEMxbHNRdF9KZURGMW05V3JTT2N3bmdqaw?oc=5",
+   "source": "AFPBB News",
+   "summary": "韓国の決済サービス「PAYCO」で情報流出…個人会員約570万人、加盟店会員約36万件 AFPBB News",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T18:45+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "d58a98fa67df026e",
+   "title": "「PayPayカード」のスマホタッチ決済が前年同期比2.6倍、スクラッチくじ開始後は3倍超（ケータイ Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XSHBmYVgwMlk2ZGJ2X0RhU2VNcU9iZlJJVTdmSklWUzdfYWdWQldxaVh3WUdMUUpqODkzOUJ2dlVsS2ktRDFGRG9MckJmMXlGRldJMWt2dXExenBrRzVVX1J3U0tQRl9QaVF0U29oU204c2UyOHZjQmtlazIxQXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「PayPayカード」のスマホタッチ決済が前年同期比2.6倍、スクラッチくじ開始後は3倍超（ケータイ Watch） Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T17:23+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "d523ead2548b40a8",
+   "title": "稲敷市の最大20％キャッシュレス還元が好評展開中、12月27日まで中小店舗は20％・大手店舗は10％を付与",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yNHVvMWtFcTBpRU5pTFVPRmRzVE9zVEpDSzlSdkV4OUVLdXdKcVhEWUY3UWdPR0lCWGxiQTNBTGxLVjBNQVFSY0NpcVZKc3c?oc=5",
+   "source": "DXマガジン",
+   "summary": "稲敷市の最大20％キャッシュレス還元が好評展開中、12月27日まで中小店舗は20％・大手店舗は10％を付与 DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T16:41+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "2b07363a5c492764",
+   "title": "「ファミペイ」アプリからApple Gift CardやGoogle Playギフトコード購入可能に",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2164087.html",
+   "source": "ケータイWatch",
+   "summary": "ファミマデジタルワンは、インコム・ジャパンと提携し、「ファミペイ」アプリ上で、Apple Gift CardやGoogle Playギフトコードなどのデジタルプリペイドカードの取り扱いを開始する。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T16:08+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "a69380f782040651",
+   "title": "『涼宮ハルヒ』使うたびに“聖地”を守るクレジットカードが誕生！西宮市の図書館を支援、描き下ろしデザインも",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZGtiOUJ3MzVYbkNSbmRKb0ppS2JKT3NkNXBSWW54Q1lLVjdVcm9rTXRNbXZMdG5sLTFDN0JUTjhKQXFjZC1vTjdKMGFqWkVOaUFlQlVfdnZ4NENPZ1pRX0Fhd0tHYmJxelFZcWh1bmE4LU5zQl9EaXVWNWEtdUtTUHpwRXI4WFU4aF9R0gGQAUFVX3lxTFBXUUZvOEltcDEySlFCUy1GbUVfTEVkTENHQzVmcXhzMHFVVzZCVjhTZ1YzTHlBOEJNaU9pUnJIOXZia0pCWWxtZm9BbGFGeHd6d3JlZ3FqNTcyMlJ4NU1DcVNGRmdwZVJ0VFBQVFgwejk3WTB6REJBSU81ZlgzQWZrWjRId1hsX3ZfLWtmZEQ1eg?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "『涼宮ハルヒ』使うたびに“聖地”を守るクレジットカードが誕生！西宮市の図書館を支援、描き下ろしデザインも ｄメニューニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T15:54+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0727286a14d031c7",
+   "title": "teppay、ビックカメラで20％還元キャンペーン 最大35％還元も 12月14日～25日",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news080.html",
+   "source": "ITmedia Mobile",
+   "summary": "ビックカメラは、12月14日から25日まで「teppay×ビックカメラ 20％ポイント還元キャンペーン」を開催。実施中の「ビックカメラ Suica×teppay 決済キャンペーン」と併用すると合計最大35％のポイント還元となる。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T15:54+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "669569d7f45de725",
+   "title": "「VCT Kickoff」Finalsの公式物販ラインナップが公開―「戦略ベア」「ペンギンのダン」Lサイズぬいぐるみやモッシュピットのスクイーズなど14品…キャッシュレス決済のみ対応【VALORANT】",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLMTYzTW1nVm5HeWZ2STg4a1JJem1QUWc1a2lFWC1CNGw0Z2g2cmtDSjJKMVJlTUEwMEpyOTUzaUNqVVZHUXNsUUpLQ1B1MFNHUVNkWGJQeW1YVmNRYlZVbVhyMA?oc=5",
+   "source": "FISTBUMP",
+   "summary": "「VCT Kickoff」Finalsの公式物販ラインナップが公開―「戦略ベア」「ペンギンのダン」Lサイズぬいぐるみやモッシュピットのスクイーズなど14品…キャッシュレス決済のみ対応【VALORANT】 FISTBUMP",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T15:08+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "1acefe86259dfb9c",
+   "title": "JR東日本、Suicaエリアの壁を撤廃 27年3月13日ひとつの「Suicaエリア」に",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164088.html",
+   "source": "Impress Watch",
+   "summary": "JR東日本は、2027年3月13日に東日本のSuica利用可能エリアを1つに統合する。これにより、これまでの各エリアをまたいだ区間でタッチ&ゴー乗車が可能となり、Suica定期券の利用範囲を拡大する。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T15:06+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "31acd089ff43053e",
+   "title": "後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応！ 会員登録不要の「つど後払い」も",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kTjNEclFuSUExb0FSUVdSeDMyd3c5d0F2clAzQzJDNzFySTVhWnk2bWZUVExzR3lZQ29MamJBZXlaLVkzSHlmTDdnNlJsZ1RSQjU1c1Q4RElpYTVZTFNvajh2VHliYVNvNWc?oc=5",
+   "source": "AppBank",
+   "summary": "後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応！ 会員登録不要の「つど後払い」も AppBank",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:42+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "8fc87f6a29b8f8bf",
+   "title": "【9月1日以降の発行分】au PAY カードのETCカード、判定期間に使わないと発行手数料1100円。請求は1年2か月後（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzb2FqY2wxd0NwOWRULTlZRXR6WEFUWTF4ME1YcnJVaFZTc3FxaHk1Q0JqTDVlSGcwZDYyU2Q3SlQwM3E4VzBObFFYTTlibElPd1hWdHFTdEtiMGFWb0VlU0tnYmRBR3RHQTFTOXhfZFRQNlctaEJZU3pETkw3cnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【9月1日以降の発行分】au PAY カードのETCカード、判定期間に使わないと発行手数料1100円。請求は1年2か月後（LIMO） Yahoo!ニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "eb7ade8a391932b9",
+   "title": "EUが「デジタルユーロ」創設で合意 27年から試験",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164034.html",
+   "source": "Impress Watch",
+   "summary": "EU理事会と欧州議会は10日、デジタルユーロの創設で政治的合意に達したと発表した。「欧州の単一通貨の新たな時代を切り開き、デジタル時代にふさわしい通貨になる」としている。一方、現金のユーロについては店舗に受け入れを義務付け、「現金お断り」は禁止するなど、欧州の決済システム全体の自律性を高める取り組みも明らかにされた。",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:07+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "805be6723acfb040",
+   "title": "TNG Digital、12月31日でQR決済手数料の無料期間終了へ 2027年から加盟店に0.5%徴収",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TUWZCSnZhZDE0Y3dQSzhzb245cV94X1hPWGV1TW9TY0ZtVHNYMzBhazZuNFRLWUpvcVFQTFJyQlRaRV9FMWF0VFNQc2Q1VUNMbjFLUnFBTFc4akhueGFsLWdOU0FUSFpJUXV0M0c0N2pYYU9k?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "TNG Digital、12月31日でQR決済手数料の無料期間終了へ 2027年から加盟店に0.5%徴収 BigGo ファイナンス",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:05+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "60f5f42709bcb577",
+   "title": "枚方市がキャッシュレス還元を実施、12月d払い・1月au PAYと切替へ 各最大15％で買い物や家計節約に活用",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tYjQ4UXJvMDNGNjhhd1FQSkJPV2R1dEp2bm5nd1lPS290S1R4ck0wRTdCMkhiUjBNU2pEY1daelpBOTJjUHVLNDZRNVRJYTVkNVBJ?oc=5",
+   "source": "DXマガジン",
+   "summary": "枚方市がキャッシュレス還元を実施、12月d払い・1月au PAYと切替へ 各最大15％で買い物や家計節約に活用 DXマガジン",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:03+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "2fda1ccde477a445",
+   "title": "海外送金サービス「DCOM MONEY EXPRESS」、DCOMデジタルVisaカードが登場！",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KNWh6c0JGUnp1eFFTMXZmS1VaVE9uM2ZpbjVZRzJTRUhKbnk4Ty12cUtnTGw5c0hlN3FjOU1qSnJ0d3d5bEdUV0pkZkQ2WWdsazVEcDdsTzRSbnVPc1lNdzg3b0xXa0RuMHc?oc=5",
+   "source": "PR TIMES",
+   "summary": "海外送金サービス「DCOM MONEY EXPRESS」、DCOMデジタルVisaカードが登場！ PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-11T14:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社ディコミュニケーションズ"
+  },
+  {
+   "id": "5414bec8f352955f",
+   "title": "PayPayカードの「スマホタッチ決済」が前年同期比2.6倍に拡大 「PayPayスクラッチくじ」開始後は3倍超へ",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news073.html",
+   "source": "ITmedia Mobile",
+   "summary": "PayPayカードは、「PayPayカード」を登録したスマートフォンのタッチ決済回数が、2026年6月から11月にかけて前年同期比2.6倍に拡大したと発表した。11月20日開始の「PayPayスクラッチくじ」での優遇策が奏功し、開始後11日間では同3倍超を記録した。年末年始の海外実店舗向け還元キャンペーンも展開する。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "62640e792c58096c",
+   "title": "コインチェック、USDCに対応する決済サービス『Coincheck Pay』を開始",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE40TVY1WVpuZjZIU3VzeWYzVkpvbXMzX3lrSjQ4NFlYcU1iRy0waUo4UThWazNBbnNmS3hSUUZ6SkFYajQ?oc=5",
+   "source": "CoinPost",
+   "summary": "コインチェック、USDCに対応する決済サービス『Coincheck Pay』を開始 CoinPost",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T13:25+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "8d203bc4968855ac",
+   "title": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に（あたらしい経済）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUzZicGdraDdLMnIyWG9OM094Y0tiUFJoT2R4WXJxVzhCU1RtNHlNN19mSTJ5YWZYZGg1MEdDQnE4YlJ3cVI1Um9zYms1NTN1ZFhaVGpZcU1uUUQxZHFqQXhHMkt4cnlyUDlPc3dZbTZtZktVUWI3WGl2R0JET28?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "コインチェック、USDC決済サービス「Coincheck Pay」提供開始。第1弾は京都寺社の賽銭受付に（あたらしい経済） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T13:24+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "3f334daadad0093a",
+   "title": "HKMAとUnionPay、FPS x UnionPay QR決済サービスを開始",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1cjNGOVowdklSQWhRSi1Tc1dtdXZqX1lKbjlORzRsTTZ0VGJzZzJWYWNGSUg1RmM5TEtyMEMzT3F2NWFKZkROM3BoWF8telBTempYSlNhVkVyaHR2YjJlZURndXBTcElrbzVudGhLNEVGMkc0T1FJdjNJSQ?oc=5",
+   "source": "blockchain.news",
+   "summary": "HKMAとUnionPay、FPS x UnionPay QR決済サービスを開始 blockchain.news",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T13:21+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "c909e68c27c009f1",
+   "title": "ファミマで「マインクラフト」キャンペーン、限定グッズの配布やファミペイでの抽選も",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2163989.html",
+   "source": "ケータイWatch",
+   "summary": "ファミリーマートは12月15日から、ゲーム「Minecraft（マインクラフト）」とのコラボキャンペーン「集めて楽しい！ファミマのマインクラフト」を実施する。対象商品の購入で限定グッズがもらえるほか、アプリ「ファミペイ」を利用した抽選キャンペーンも行われる。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T13:03+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "cbcd2ab6598b03c4",
+   "title": "コインチェック、ステーブルコイン決済サービスを開始、寺院の賽銭や災害時の寄付に活用へ",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUckstbTFjZVI0ZEZkdDlXNzJwSWY1aUU3Z29sN2RVdl9MZWJsN1QzSkczUGhLbmM5cmJQdWNxUGVoS0w2Rk1lRXF4czNkWkJuWVR5eQ?oc=5",
+   "source": "https://kabu-ir.com/",
+   "summary": "コインチェック、ステーブルコイン決済サービスを開始、寺院の賽銭や災害時の寄付に活用へ https://kabu-ir.com/",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:58+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "856c1c2d6a72d513",
+   "title": "nanacoクレジットカードがスマホのタッチ決済で5％還元！ セブンカード・プラスも対象に｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zb3Q4ejZQblhKTnQ0RVdfQUxxOVR4SzBtcjlUT3F4a2UwQTFPU0FTbjlIRUxkdkVsTXNGb0k4emNuem9OSk9WUXQ3RFl2QTlEU0t1Q0hzczk2aTZSR2J3?oc=5",
+   "source": "Infoseek",
+   "summary": "nanacoクレジットカードがスマホのタッチ決済で5％還元！ セブンカード・プラスも対象に｜Infoseekニュース Infoseek",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:43+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5970665174d20633",
+   "title": "ペイジェント、店舗・MOTO向け決済サービス「Smart TG」と連携開始",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGaWFGZWlPOE1zdGVNV0NER2NnOFhkTUJLREZTYWFOZXRya3Mxa3RqYWpvS0NnM1VNR0VfTmluRU0wM1VHV2EzVTRfei1qenR1SjZhSElHTXhoM2JkM0d0ZGpzTElIRE9fUlNpU0ttamdXb3NuOTc1MGo2NA?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "ペイジェント、店舗・MOTO向け決済サービス「Smart TG」と連携開始 ニコニコニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T12:30+09:00",
+   "via": "Googleニュース「決済代行」",
+   "company": "ペイジェント"
+  },
+  {
+   "id": "54b75993258db231",
+   "title": "かっこ、キャッチボールと後払い決済の不正対策で連携、１２万サイト超のデータ活用",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qcUpfZlNoU1h4Vk9xRHcteWtfbmhYUkl5ZmxtNlZtOW9QRjRDc3R5X2VOcFdGRE56SzVnQWhfVTAtOFBkcHRVRUd6MUtpOVRsZVYyZA?oc=5",
+   "source": "https://kabu-ir.com/",
+   "summary": "かっこ、キャッチボールと後払い決済の不正対策で連携、１２万サイト超のデータ活用 https://kabu-ir.com/",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:17+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "b18c4b9b8c180f4c",
+   "title": "真言宗泉涌寺派 即成院（京都市東山区）、ステーブルコイン決済サービス「Coincheck Pay」による賽銭受付を開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKVGVPMUJHV25pZ3NrNm1mTFJHV2xFbnlROTI4bkhwUWZ0TFVabG5qR3VWY2tOWHFzaVNDb19WcVNyem1QcVhfdkQ0V2VjUjdWTFlTazIwWHB4S05BaGQ1bmNObWxkUThlLXc?oc=5",
+   "source": "PR TIMES",
+   "summary": "真言宗泉涌寺派 即成院（京都市東山区）、ステーブルコイン決済サービス「Coincheck Pay」による賽銭受付を開始 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T12:13+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "コインチェック株式会社"
+  },
+  {
+   "id": "a16356dabf22ac95",
+   "title": "コインチェック、ステーブルコイン決済サービス「Coincheck Pay」の提供を開始",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50a2FNOGh0dncyOGlJd2FnNW5GdWlVdzUyUkRWMjgzVXpSMWtSUzRGUWFYVDVpeGFwUnhMTGJlelhWci02blFLc3ZqbVJMQXJUVEkyVmwzWElOZw?oc=5",
+   "source": "コインチェック株式会社",
+   "summary": "コインチェック、ステーブルコイン決済サービス「Coincheck Pay」の提供を開始 コインチェック株式会社",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T12:02+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": "コインチェック"
+  },
+  {
+   "id": "ddc30fdf80720ff4",
+   "title": "「個人情報」提供に最も抵抗があるのは「クレジットカード番号・銀行口座番号」 MMD研究所調査",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91Y1RJTlNva0Q5aG5xSHltNTZCN2Q2NHBSeGotOWJqdzhmWG1kcXBHUmZPTnJfYVdvYkNhaUFOaXFscUlzZ2h4elVtTERSUHhUMWQyRDdHWDg0UQ?oc=5",
+   "source": "ECのミカタ",
+   "summary": "「個人情報」提供に最も抵抗があるのは「クレジットカード番号・銀行口座番号」 MMD研究所調査 ECのミカタ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "a4cca88c8351c412",
+   "title": "Apple Pay/Google Pay™ でのお支払いでnanacoポイントが10倍になるキャンペーンを実施",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53QUMzaTMzSVFKYURUMmE5b21XR3NvbzVnY0NXT0hxZDBpYlhtUlZ6ejVVYnFEOXpuRDdiSl9VejU4Z2VmUUFQaGlydlFMcXBncGZHWkhYVFRDb052aV8tZks4RnNzaWM1SGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Apple Pay/Google Pay™ でのお支払いでnanacoポイントが10倍になるキャンペーンを実施 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T12:00+09:00",
+   "via": "PR TIMES（決済）"
+  },
+  {
+   "id": "53b2fa694d5dd73d",
+   "title": "ワイモバイル、「Google Pixel 10a」購入で5000円相当還元 端末代金は2年で24円",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2163964.html",
+   "source": "ケータイWatch",
+   "summary": "11日、ワイモバイルオンラインストアで「Google Pixel 10a」（128GB）の「PayPayポイントプレゼントキャンペーン」が始まった。期間は2027年1月12日14時59分まで。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:56+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "599da388c4c14e8c",
+   "title": "競輪の後払いアプリ利用実態を調査。使いたいアプリ最多はペイディで61.5％",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5Ni0zSVBLNk5aSWRla0hVR0hZSTZWaGJucFlRMU5fNkNwVXJONjBMZ3lINGR3azdwOGdiZW1FMkhSRnoxc0JFcEhjZXF5MnVENks3ZndrdEt0SE53cUZuaEFyVFFrd09XM1pid19XZzFLbjVnN3ZiUF95Zw?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "競輪の後払いアプリ利用実態を調査。使いたいアプリ最多はペイディで61.5％ ニコニコニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T11:45+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "01d27a88ed46f79f",
+   "title": "SBペイメントサービス、海外決済のノムペイと決済基盤を連携 海外企業の日本向け決済に対応",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42S1VDM3ZFajFEYUNIWTRCMGRxbXZjME1Rb0hJcUtOaDhnOWNHbFRCQkdGN1FyUDMyMzJmM2JtVFZQYktvXzVPeE83RkwtQm52NDdDWDhTMW05YXVfTzJvUmk1QWIwc1QxblJaUkpwWmdPbGw5TFFveWVQNExxcjjSAYQBQVVfeXFMTXdnWEp1Z1dmOEhHbTJKbmkyQlpxV25wN2lKU2g5ck9sZmZvYzI5eXRIemV3YkFiY3U0NWZaNWFJdGdva0Z6ZlpPS2JJWVdPS3l3SUVYa3ZrZXE1UHR3ZzhtRkdIX25WV3JTYXQ4dEVnc0dNNXNkQXZYcU5oUDhrdGVwWjNi?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "SBペイメントサービス、海外決済のノムペイと決済基盤を連携 海外企業の日本向け決済に対応 ｄメニューニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:40+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "dc74fe4d705e9b2a",
+   "title": "ネットプロが大幅高、後払い決済が「アニプレックス オンライン」のデジタルコンテンツに対応",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMWpNb3phZWNLZXQwaUhfbkxOUmstdTR0QW5KcTVQOVJhanh5Z0dOeVlyb3dWNkFNUTZQZWxFVGNPN2lwWXRYZnNZRzJxb2ZjeV9BbDQ5VmJIaVd3RmNtTA?oc=5",
+   "source": "株探",
+   "summary": "ネットプロが大幅高、後払い決済が「アニプレックス オンライン」のデジタルコンテンツに対応 株探",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:26+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "57a1cbcaf1cac57e",
+   "title": "アニプレックス オンライン、デジタルコンテンツも「atone」の後払い対象に 会員登録不要のつど払いを追加",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45dVVzQzhhSlBCemZMcUd3bWF4RUtWNUlLcjJkZEM1dGVrekpXUkNOSWNRUW81ZWlDc3BUNDNlV1dyTTJaaXR3Vl93QnZYRWVvdURvLU0tQQ?oc=5",
+   "source": "コマースピック",
+   "summary": "アニプレックス オンライン、デジタルコンテンツも「atone」の後払い対象に 会員登録不要のつど払いを追加 コマースピック",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:25+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "0c3ef68fbcf81185",
+   "title": "「後払い.com」、与信審査の一部に「O-PLUX」を導入 加盟店をまたぐ不正の兆候を判定に活用",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42WDJaWUtVQXVnZ0Ztc3pNdHJwOW9DT0oyZEw2LXN6NXpuMWhxQ0FHWlJNVXA4eHZEMXJzUXJRMm9iVHM4QkJNYVE5bUxRbGxKWE9lS2tpQQ?oc=5",
+   "source": "コマースピック",
+   "summary": "「後払い.com」、与信審査の一部に「O-PLUX」を導入 加盟店をまたぐ不正の兆候を判定に活用 コマースピック",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:25+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "a561d0fdeec9dfcd",
+   "title": "プレスリリース：モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwc1BMc2NYb19sMmt5R1oxOTZ6Vl92OGJlSV81a3g4VG03OUg3eWJJbVgtRXB2THk3WHdyMENoWUlwOTltX3ZScG5FVExrUlRQRlluVlVfajZmUGpEVVdoYzFGM2UyR213?oc=5",
+   "source": "毎日新聞",
+   "summary": "プレスリリース：モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得（PR TIMES） 毎日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T11:23+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "ce7413ab47b46fba",
+   "title": "d払いとファミペイでLUUPの乗り放題パスが購入可能に",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90TnRMRDhPcmdCaW9ickx3SmNIdFRLdktZMUVpemJtZmdfR2h5T2w1QkFnMkRBcWdxVkRnMm5DcVRVNHBIckdNNy1SZVRocUMyblNWUll6eFVLaFl2ODVHYVBTVGp3ajBCc3c?oc=5",
+   "source": "PR TIMES",
+   "summary": "d払いとファミペイでLUUPの乗り放題パスが購入可能に PR TIMES",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-11T11:00+09:00",
+   "via": "PR TIMES（決済）"
+  },
+  {
+   "id": "ce0afeab1e0de7c1",
+   "title": "韓国決済代行会社の代表を書類送検、銀行口座開設のあっせん収賄容疑",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJvUTZjYTFWVXBhTWVoZE5xWU5ZdDlLdzdZVWhWQ0Y2OENWTGg4bzVTVUpNT3VFZklIeDB2WWVFdFA3S0lnM1VvNkNrMWlGVUlXTDRoWEpwdkc1SFFpMDN6NDNULTRpejQwWm54LUlwV3B5TE5XcnlxVS1HQk5xRtIBlAFBVV95cUxOSnRBamhfeFNua2E1bkNKSUZmRlpTRE5tVFp1UnBLSllqbmt6MTV5bUdBVzVtbUhzVnlGVkFYVG40dDV4QlZudHZaem1RTmJMRVlnQUcyckVnMXdNN01HeHRnMDA5V1hRcDltc1dlU1QxVG4tYkpEZERwWFJSZHJtX0JJMHItcGh1TEFNZHVMUzBnaDgy?oc=5",
+   "source": "Chosunbiz",
+   "summary": "韓国決済代行会社の代表を書類送検、銀行口座開設のあっせん収賄容疑 Chosunbiz",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:28+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "588962cb0ee42125",
+   "title": "モビルス－下げ幅縮小 「maestra」でクレジットカード業界の国際セキュリティ基準の準拠認定を取得(トレーダーズ・ウェブ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWtmTFRER0JfSk1pZXB0VVJLelhkZ09xNHNZS1hwWWRnTW9MdGpET3dCekd6cEdWVjB4QjU5LTByeC1OMTlnckd2U1RXSHlwUFdVd3ZiWW5xc195ZjJqekNaaTRDN0ctWjVfdU45Q3ZjREZuQ0dxbGszZHc1SDM2ZlJqX2h1REE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "summary": "モビルス－下げ幅縮小 「maestra」でクレジットカード業界の国際セキュリティ基準の準拠認定を取得(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:17+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5bd3d00f52478deb",
+   "title": "「Mastercard GPS RUN」で「メリクリRUN」を開催（Mastercard）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxcVhIeVg1SWV4cS1fSnVzTG9hNko0ekk0dEU2cklSVWpTMzFERzhQRzIyZ2dNMmVzelRMMW0tSWxQeVQwenJUTWVFZlNZRnAyMkFzUVU3UnFIeFE?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "「Mastercard GPS RUN」で「メリクリRUN」を開催（Mastercard） ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:01+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "de20dcd7e1d581ff",
+   "title": "モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得 投稿日時： 2026/12/11 10:00[適時開示]",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4xWHNIeU5JZGdfVGNOYnozQW5Td2FXR3JhaE9YY0ZLb2JHN0c3N1FWbFo0aHZkTlBQY1VXMUZCSU5KQ2hlS2c?oc=5",
+   "source": "みんかぶ",
+   "summary": "モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得 投稿日時： 2026/12/11 10:00[適時開示] みんかぶ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "de17ce028e0a797c",
+   "title": "ネットプロテクションズの後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYMDNYTzY1bDJEV204cHZ0ZzUzeFVOLTFVS2NfS3J1YmprMEpLRTd4eTNXV1U0YkkzZ3ZNYS1QNnRTQVZHNzFpRnBOMVJWZG4yc0Z2VGQ1OTdIazR1cWJOVjRSRWlyV0ZONHc?oc=5",
+   "source": "PR TIMES",
+   "summary": "ネットプロテクションズの後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-11T10:00+09:00",
+   "via": "Googleニュース「後払い・BNPL」",
+   "company": "株式会社ネットプロテクションズ"
+  },
+  {
+   "id": "28295eac3afa5dc0",
+   "title": "ネットプロテクションズの後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応｜Infoseekニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZzg5Y3BvQnptZC1uSnRNUmNqcUl3azR4UlhrUVU0RXdZcUVxV21CTTYyM1l6TWZYS0dmZllsY2JDTE1MdWRGWkRRMzVucWxfclE5STZaTWo5eW5taFNRWXpuT29xZllDeERCSW9KelNjUQ?oc=5",
+   "source": "Infoseek",
+   "summary": "ネットプロテクションズの後払い決済「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応｜Infoseekニュース Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:00+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "4d650e77b732de1a",
+   "title": "モビルス[4370]：モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得 2026年12月11日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVU9ibnhOUGZtbWEzV3FkTGpmQlc1Mkh0Qm0xOFg2UWoyOWlKQl9qbTNYak9rUVJ3VWV3U1VEYkxZQVFldVp6R1Brd08wTDV4bUlfczBXb25rRVFDU3FRUGpFUjVVMmJhZGc?oc=5",
+   "source": "日本経済新聞",
+   "summary": "モビルス[4370]：モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得 2026年12月11日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "506d2861f67183e2",
+   "title": "モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tTHNzMzBNWGV3ZUhod2NJUHVMa1gzQUtINC1fUXA5NE1VbmhkOVNHN21WYmdGRk5nN2Rha2xDbUJXVFVuTUg5b0JMWnRtTFhxaGhCcUxDUGpqWTJVX3ByLTZ6UnlCVVVfaHc?oc=5",
+   "source": "PR TIMES",
+   "summary": "モビルス、AIエージェントプラットフォーム「maestra」でクレジットカード業界の国際セキュリティ基準「PCI DSS」の準拠認定を取得 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-11T10:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "モビルス株式会社"
+  },
+  {
+   "id": "4fe279319a4bc49c",
+   "title": "キャッチボールと後払い決済の不正利用対策で連携",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0JXSF8yRVBvNTZ0Yjc1bG1kdE1nUmxFSlh3TVRhTDAtbWNVY2lzVnF4RXVfTDVMX1ZNRGthZzJndnlFSlgzUUxZeTZNa0dxVjd6ZEl1S1JGcHVlcmFPSlNDMFF3TFR2RWpPMWJRdTk4WTFDS3VSd25UNEpJRlNBWXFzQnpMUjdZSzRUbk1ibjB2V1FWVWVIdHBBOE0?oc=5",
+   "source": "日本経済新聞",
+   "summary": "キャッチボールと後払い決済の不正利用対策で連携 日本経済新聞",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:58+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "821f66a7da9a64e2",
+   "title": "Fintoカード後払いで三菱UFJニコスのアメックスブランドに対応（トラボックス）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlaG9zd2s1UUxabVRlb21CejJlSnVzMmFOTjljRHEtWk1BRmdySEdvNEsxVEZKanJoY0ViRUs2R2F5V0JuY0NyMjlKc3VVU25OSnk1MzYxNThITUk?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "Fintoカード後払いで三菱UFJニコスのアメックスブランドに対応（トラボックス） ペイメントナビ",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:55+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "f38aa0a651306ed0",
+   "title": "アプラスポイントからステーブルコインJPYSCに交換開始（アプラス/SBI VCトレード）",
+   "link": "https://paymentnavi.com/paymentnews/187908.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月11日9:53（JST） 【日本】SBIホールディングスの連結子会社で、クレジットカード事業等を営むアプラス（日本・東京）と、暗号資産交換業等を営むSBI VCトレード（東京）は連携し、2026年12月1 […] The post アプラスポイントからステーブルコインJPYSCに交換開始（アプラス/SBI VCトレード） first appeared on ペイメントナビ .",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:53+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "9320254251f6ba7c",
+   "title": "2026年7月～9月のクレジットカード不正利用被害額は前期比12.2％減少（JCA）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGcUhIdXJ4cE5RUkMyeXBJNkI1dDdJbVlDN0FNaC1hbzdKOXpuVFhCQU01Y3Z1MXdnRkJJRy05U2h5dmM0YXFCY25rYnM2cWxHakNDQ1pPMGNKUDg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "2026年7月～9月のクレジットカード不正利用被害額は前期比12.2％減少（JCA） ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:45+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "4880741499ac201a",
+   "title": "かっこ[4166]：キャッチボールと後払い決済の不正利用対策で連携 2026年12月11日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QSHY2RGRJcGRpYzZQZ0tkMHlwM0dGRzVDT1RzZmlHeTR4a3UxNFBacllka2JXaFZtUm5QLWhBSlNlaGV3b3BDNnFiRnE1aElLZGt4QU9FRVJuUGgyXzQ5bzM0czFfU1V5ZVE?oc=5",
+   "source": "日本経済新聞",
+   "summary": "かっこ[4166]：キャッチボールと後払い決済の不正利用対策で連携 2026年12月11日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:40+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "22a93a888c72efb6",
+   "title": "競輪のネット投票経験者、利用中の後払い決済アプリはPayPayクレジットが80.8",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mTkFxVTE3QjJTbWdQSXc2eEExenVxTDNIbFdXSVIyMFhKbVVrSnQ3cHVrY3loNGZCem1RXy1xeFhhVlFiYkVB?oc=5",
+   "source": "Dellows News",
+   "summary": "競輪のネット投票経験者、利用中の後払い決済アプリはPayPayクレジットが80.8 Dellows News",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:30+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "8ba54d318fddb05d",
+   "title": "スターバックス韓国、ネイバーペイのQR決済を導入 簡単決済で顧客接点を拡大",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mR1NabmVoRi1rYy1BUzcxWE0zd2ZTaEZUeVZfR2xqbUZLNEJpSXhmcnh2Vl9SMmV4QXRTLVpGcGhFVERRQWFBZnQ1QWhHZ052OWo3ZEw5SU81WWhz?oc=5",
+   "source": "亜州日報",
+   "summary": "スターバックス韓国、ネイバーペイのQR決済を導入 簡単決済で顧客接点を拡大 亜州日報",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:27+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "03a9d184c6103ce3",
+   "title": "韓国スタバ、ネイバーペイのQR決済導入",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TSnRGb2hpQVRETHFsc0QxSkt1Vkszc1lUR0xCdXFoVFVqQXBVaml0Y0x3WkFBV0lrMDhwZnZxUFZXa3hPQlFkY1g4YlBBZV8xUV9LZWtuR19wd1Utanl2clV3eFZUdUt3NHZtaGlLVWhuTnFsNldXUzgzaHIxTUnSAZMBQVVfeXFMTW11MGdUcldITmJITzgyc3lKVnYyc21MSENPZWVhaTd6S0NGMGRFS1c1VzVfa0lhdXVJX1NTSDZJemxOdkZqcXpacHVJTy1Na1lpejJpRlVDaFVWYy11Q0hkZ2o5R2R2bXpoNVFJNVdnTUFXV3JMRW9iS2tzaEZuMmdpZ3dXUjBBS1NxZ2dHUjhEeDIw?oc=5",
+   "source": "Chosunbiz",
+   "summary": "韓国スタバ、ネイバーペイのQR決済導入 Chosunbiz",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T09:21+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "dc30b9429c352bfa",
    "title": "かっこ、キャッチボールの後払い決済に不正検知サービスを提供",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAycnc5MEF0blU4SUlieUNnay1Vc3BGOWE3UTIyRUFMM202QnAyZktLQ2w3RWJZdlNwTUtIYlNXR3puS0NHNko4NDFQaDBfeS0ycXBB?oc=5",
@@ -58,6 +781,21 @@
    "company": "かっこ株式会社"
   },
   {
+   "id": "37a57c4949b64a51",
+   "title": "Cacco、キャッチボールと後払い決済の不正利用対策で連携 | かっこ株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMVZOeE5qSzlZanc4X1JRZDM4cXoydmJ1T2tVMk4tTGFYcHFlOENTMGZwQWUzRnItYThDa0U0VkZrTlZIVFdCZmRmeGNDTEY3YXVFQTNqWC1xNFF4UzBJTUR4dVlNcEhRYmc?oc=5",
+   "source": "PR TIMES",
+   "summary": "Cacco、キャッチボールと後払い決済の不正利用対策で連携 | かっこ株式会社のプレスリリース PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-11T09:13+09:00",
+   "via": "Googleニュース「後払い・BNPL」",
+   "company": "かっこ株式会社"
+  },
+  {
    "id": "e39e2e965bdc3ebe",
    "title": "しげよし加盟店訴訟を検証する（４） キャンセル手数料、契約上の根拠を問う",
    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQRGN4NkJvSURIblVreWhXcEFWaXJjZTRzLVlSU3ZrMDlPR3BaaXNmVVQ2UmV1ZlRLTG1wUmtWMEtORHFyX005TW9oeG9ZWktuQmMzYzJxR3gwSno0MXJqS0MxQUt0M0tPSll5cW9wQm1WM3I0aW15Y01XeThQNjMtS21UajFvSmVUZUVfTUpMdW8zRjFTb2NSMVVZZnliQjNacHZZM2FQOXBRa3BjOGVKOEtGN0JwWWJXM0FMa2FRdnZZcTBYa0toMGhWa25qZlhHZnNsZ2plM3c5V3ZHVE42Yl9HUU44TzRxOHU5dW9KTzZsN3BBbS1YeG1yZjkzZUlENDlHMFBaLWVydFo0NE1WZlBLRmJEUnNyblAxOFR4TENJWERNWjdZZ292Q1VfOE9Sb2pCQXE1WkF5NTVQSFJGYjNETFM5M0R5ZVIxemk4OHF3VGM?oc=5",
@@ -82,6 +820,19 @@
    "type": "news",
    "published": "2026-12-11T05:15+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "daa59b5b835c1f4a",
+   "title": "デジタルユーロ創設合意 キャッシュレス決済対応通貨 ＥＵ、来年から試験運用｜朝刊・夕刊ニュース｜下野新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5INTdReG5VTWZKSnFybXBuaU5Sa3FkbXZpTVVoZk5ScGZQd3FTS2o1UnNaeUxfMmJJNDMtMm5Wc2RBdkRxc2prMWxRcEtjNlppQ0RtbVhad0RBVms?oc=5",
+   "source": "下野新聞社",
+   "summary": "デジタルユーロ創設合意 キャッシュレス決済対応通貨 ＥＵ、来年から試験運用｜朝刊・夕刊ニュース｜下野新聞デジタル 下野新聞社",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T05:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "1ccd1281b8407c5d",
@@ -416,6 +1167,20 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "ec16f973f33fe439",
+   "title": "クレカなしでLUUPに乗れる？ PayPay連携と、初めて乗る人が別に済ませる手続き",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Tc3JHRWNPcHRlTk56X2FtZ3hRMWRHUGNzbkRHRmwzSzJYb0N1RnNXcDZmejdBOHhUQjFKbVJ4OGRLV25oVXFmN0NQNkN0VHBMbzZGbA?oc=5",
+   "source": "DXマガジン",
+   "summary": "クレカなしでLUUPに乗れる？ PayPay連携と、初めて乗る人が別に済ませる手続き DXマガジン",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T07:42+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "9b7b2f25b29a874d",
    "title": "無印、カード番号109万件流出恐れ 発行会社が削除を依頼も実行せず",
    "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001537/",
@@ -676,6 +1441,19 @@
    "type": "news",
    "published": "2026-12-09T17:03+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b88bad892e385895",
+   "title": "市税以外の公金も！便利なキャッシュレス納付がスタート！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wR0ZlaDgzZFJ5d3J0QWpnZkVadmJsVm5VbG1hMUNVX0hhcEk1NVpSOTY0N3k4clhKaGNsaHNNQTNiSURJaWZ2RS01dWZXVDVialFVSU5uREhCa1ZzbGFTbldVVy1XZ1lE?oc=5",
+   "source": "北九州市",
+   "summary": "市税以外の公金も！便利なキャッシュレス納付がスタート！ 北九州市",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-09T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "e2e7a49953c3ec70",
@@ -1488,7 +2266,8 @@
    ],
    "type": "release",
    "published": "2026-12-08T15:09+09:00",
-   "via": "Googleニュース「決済代行」"
+   "via": "Googleニュース「決済代行」",
+   "company": ""
   },
   {
    "id": "e13ec68fd7ff4958",
@@ -1536,6 +2315,19 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YdDBkS3lKLS0tSWZWWmZNWkZ6Y0txZVJNOWlFU0Z2eHFoYTg0M0ZZaG1Zak9rUTYxRzhVUEJxQktjRkxqMjk1TDJtNWNXOUFsN1ZKMUZFejc2UE0?oc=5",
    "source": "ペイメントナビ",
    "summary": "JCBが37回目の「マジカルクリスマス2027」で日常決済を起点に顧客ロイヤルティを強化 飯豊まりえさんが登壇、“今年の漢字”は「深」 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T14:21+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "58451d8c9158a8a8",
+   "title": "JCB Strengthens Customer Loyalty Through Everyday Payments at Its 37th “Magical Christmas 2027”; Marie Iitoyo Takes the Stage; “Kanji of the Year” Is “Deep”",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fVTdmYlBBSGtYZlNGNHRBRjlmaWJmTEM0SjZTWTM4bHlPWkNpQjRkVHJRWUFWSGg4dnI2cHRjdk9hWnc5MmQ2aEdFXzY0N0ZoQ1ZHMVQ0SUxzUGRGcXc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "JCB Strengthens Customer Loyalty Through Everyday Payments at Its 37th “Magical Christmas 2027”; Marie Iitoyo Takes the Stage; “Kanji of the Year” Is “Deep” ペイメントナビ",
    "categories": [
     "credit"
    ],
@@ -1936,6 +2728,19 @@
    "company": "ウェブスターマーケティング株式会社"
   },
   {
+   "id": "26d3ec6594d368d9",
+   "title": "アメックス従業員５％削減 ＡＩ対応へ経営合理化",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nd3ZPOUhaZEh2bnVFeTFQOTJpejl2VER6SHR4Tlh0eG9kNXpwMmpiV0NuRnpXdFlyNjF1TjVsa1JtVHhucS16cFpFaUF4OXMyaV9ZN2VPVUdSLVlSdC1B?oc=5",
+   "source": "山陽新聞",
+   "summary": "アメックス従業員５％削減 ＡＩ対応へ経営合理化 山陽新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-08T07:37+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "32c8ac4cecf2d7aa",
    "title": "駐輪場刺殺事件 クレカで刃物買えず 金に困った状況か",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56MHI5SGtySVV6TzdfZ2tFVUthZnZ3MkdFRVdROEoxZ1h3UlVBMkh6VW1Jb1ZER1c5OGpCbUM1TDVhTzRMLWU0QlkwODJRWEZ3blBkcURCR1RXU0ZDeFhr?oc=5",
@@ -2279,6 +3084,19 @@
    "via": "Googleニュース「決済代行」"
   },
   {
+   "id": "704f35387f79dda3",
+   "title": "TechcombankのQRコード決済で、思いがけない喜びを味わった。",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUVDczdtZXlKcjZZd2xtOFB2OW5kS1hCNkV4VUp3RDR6cUFQQ0EyMFNNNXhld1dtVXg0V1pWUWk4R1BwUXhpbFJaaFJKV1IxLXFxVG1KdWxva3RaOU5xdi1fTFFzU2RhYXZYZmRkSWh5T19vSTY0Y2oyNjZRaWJoWldBRHZJT3prdzM3WmRhLWY0VjA?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "TechcombankのQRコード決済で、思いがけない喜びを味わった。 Vietnam.vn",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "ec275e3333ba3df8",
    "title": "25年間の感謝を込めて、「Suicaのペンギン」が各地の皆さまに会いに行きます！",
    "link": "https://prtimes.jp/main/html/rd/p/000001586.000017557.html",
@@ -2519,6 +3337,32 @@
    "type": "news",
    "published": "2026-12-07T11:48+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "3c5d44e7249a897e",
+   "title": "コナカ・フタタの対象店舗で最大20％割引、au PAYクーポンは12月31日まで",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rQ0FxaDBNZjY1MVNhZUhEaUQxQ3VRU0FlbmVwd2hxSXl4OVlaQ1pvdHFCU0dGS2daREUxbDN4NWNfYUUxTXV1NDcwSzgxOFNqbnA2RDlTcGhOVEM3cXc?oc=5",
+   "source": "au PAY magazine",
+   "summary": "コナカ・フタタの対象店舗で最大20％割引、au PAYクーポンは12月31日まで au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T11:43+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "0c786fcbdb76b2bc",
+   "title": "道の駅しもにたの物産館で最大20％割引、au PAYクーポンは2027年1月31日まで",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81djczenl2ZkFrc1RKMFBkYkRXdHRReG5KSFZZMXJ3a0dkY0drcE9zSHpkODYzUXQ2clVlc1J5VllmRU11M1ZWX2pUTFRnVVV5UURXRGUweGd3VXRnanc?oc=5",
+   "source": "au PAY magazine",
+   "summary": "道の駅しもにたの物産館で最大20％割引、au PAYクーポンは2027年1月31日まで au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T11:43+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "87a5037cf42a217d",
@@ -2819,6 +3663,19 @@
    "type": "news",
    "published": "2026-12-07T07:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5d8fe9d0d6d25eab",
+   "title": "4年で60万ポイント獲得の猛者も！ PayPay・楽天ペイ・d払い…ポイ活専門家が徹底比較する「還元率」と「経済圏」",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXdVSkNBeGQtU1NFdThUT2tQRkpQOGRVcHJmLU8yV19VMWpUZDBCTE5COVUwLVdicHFXdng0NkFwNWhfN2RqYW1XVEc1azBiZzlJV1NmcUNocmVyWFlnRE9zSWZvY1NKaVl4TER3WGVYdVVrRHE3cXdfLXQ4ajBrOEg1cDRyMUR3TzBlWXAxTE1qNXNvOHc?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "4年で60万ポイント獲得の猛者も！ PayPay・楽天ペイ・d払い…ポイ活専門家が徹底比較する「還元率」と「経済圏」 ｄメニューニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-07T06:50+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "74c2398612bbfd3f",
@@ -39076,878 +39933,6 @@
    "type": "news",
    "published": "2026-10-20T19:06+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "22c1b20b4218ec4a",
-   "title": "ＪＲ東、コード決済「テッペイ」開始 スイカのスマホ向けアプリと連携",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CTHpKY0hHOGs5MG9rd3A5WEFvc0N4dDhyMHJod1BnZWJ5NFN1RXp6VnhLZ1dxQ25rR0JjN09nTERYN3pvSjhUcmo4YWZqUjFwUERYMkRDdDRudVNtS2xGNjNNbkw4N0k?oc=5",
-   "source": "デーリー東北",
-   "summary": "ＪＲ東、コード決済「テッペイ」開始 スイカのスマホ向けアプリと連携 デーリー東北",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T19:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d9cd45fa7bdddf2e",
-   "title": "JR東日本が新コード決済サービス「teppay」開始 群雄割拠のコード決済業界で「鉄道会社独自の強み」活かせるか",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OMk5FU2RZR05YUFV6eDBvLWE0WHlhajJEa2R2RFZSZlVWR3JacEJaLUJCREhXNDM1Y2l0dEdfaERSUWRTOVZjc0YyT2VidFlmQ1BYZ0tETQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "JR東日本が新コード決済サービス「teppay」開始 群雄割拠のコード決済業界で「鉄道会社独自の強み」活かせるか TBS NEWS DIG",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:55+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "8bc53dd6ad0c1b63",
-   "title": "【画像】JR東日本が新コード決済サービス「teppay」開始 群雄割拠のコード決済業界で「鉄道会社独自の強み」活かせるか",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lSHVKVmx1ZVYwUjRyLS1zTEsxa2FUOGxYeXluS3dTMjZMWlQyQ2U4WnlBbmpjOHh5Y0ptenhJaTRCRTVYYk0wVVdlU3ZGalN6UVBBY3B4blI4ZnpJR3RmZ0xyUi1kVlFzOV9VRWdZQjZxRlpBTHJGWjJHQVQ?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】JR東日本が新コード決済サービス「teppay」開始 群雄割拠のコード決済業界で「鉄道会社独自の強み」活かせるか ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:55+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "cd281af66e25ea2f",
-   "title": "【2025年キャッシュレス比率58％】手数料引き下げで激変する決済業界！統合・買収が加速する裏側",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xT3RScm9ZMEhfb2lITUIwdHJfTTlOLVNfTVJJZ1VCM3hBSmNlUFpzVDYxRGg4Y21EWUFRN1ZJd2NlaGlaMlBBWDdzMng?oc=5",
-   "source": "DXマガジン",
-   "summary": "【2025年キャッシュレス比率58％】手数料引き下げで激変する決済業界！統合・買収が加速する裏側 DXマガジン",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:02+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "f28af07d6da6970f",
-   "title": "新コード決済サービス「teppay」、本日10月20日スタート（BCN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsMG9kUU91S0lYV25vTnNkWDZ0U1hTak5ZRXVWS3ZrY1p4SUY4VEVWdUZoR1AwM2sxdGhzYXpSNkhmYWhtN1F2Q1dRSU0zMmxraHptY2ZsV1VzSzIxZ0JYQmN2RU9CYmFYVkZvb2h2QTZ1R2NCVnZJZzdJZWt2Nnc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "新コード決済サービス「teppay」、本日10月20日スタート（BCN） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "a9ad0968e454c04d",
-   "title": "なぜJR東日本は今さらコード決済「teppay」を始めたのか 狙いはPayPay対抗ではなかった？（菊地崇仁）｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MdUozdW1NanhzbE9oWkhQMXEtWW56dUt4WVJtNFlSVml1dlhXZUM5QkZMenF3dUtKdG5fZW9IRHBRRFBOZkVlbFJDZnlmZHA1RzA0S2hraENuUHU5S0tz?oc=5",
-   "source": "Infoseek",
-   "summary": "なぜJR東日本は今さらコード決済「teppay」を始めたのか 狙いはPayPay対抗ではなかった？（菊地崇仁）｜Infoseekニュース Infoseek",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "8e983538ba38cfdd",
-   "title": "なぜJR東日本は今さらコード決済「teppay」を始めたのか 狙いはPayPay対抗ではなかった？（菊地崇仁）",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CX2xEMGpnT3diQ2F1SThsM2Vsdm5SOTg4R0otdHNHZ3JHVWZkSU5kNGRIRFlhXzFVWDViT3F3WEE2RnVxOVEwSDJkTnpGUQ?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "なぜJR東日本は今さらコード決済「teppay」を始めたのか 狙いはPayPay対抗ではなかった？（菊地崇仁） ポイ探ニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "64cc49794bd8f771",
-   "title": "【画像】新コード決済サービス「teppay」、本日10月20日スタート",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mNURRTWZ1OGVpT0Nta204eHZkYWs3SnNuRDhneGpBd2hiN0xFU29TbTV0cUU5bEthZFEwTl9LcF82bW0yRWdieG96eDB0N19SMU5JemFJN2R2MHJqelRiVC1IMHBkRHZkT2ZydGNtRXRoQS0wSm9uT3dWbEk?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】新コード決済サービス「teppay」、本日10月20日スタート ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T18:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "60b45113abd5413b",
-   "title": "西鉄・ニモカ・三井住友カードが包括連携協定締結、バスへのクレカ乗車拡大とnimocleカード発行へ",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TaDZlUzF6MC1kRzk3UnppYlp2TzVJbVVrWDhmSDlMY1RNYlZTbmJ0YV80dHFPenpBcFMteG9vZFQ4Z3ltZU5zQ1Z2WVhPNnJoTVl3QnZxNA?oc=5",
-   "source": "Glocal Mission Times",
-   "summary": "西鉄・ニモカ・三井住友カードが包括連携協定締結、バスへのクレカ乗車拡大とnimocleカード発行へ Glocal Mission Times",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f7b524c34eb755ef",
-   "title": "JR東日本、コード決済「teppay」開始 Suica上限2万円超えの支払いに対応",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zWnBHY0RKMlg4UnhGekE5b3NQbFZlUnMzUlNOUkpzNFlEU1pGbTFRa1VCMnhtSFBZOVhYb2I3YmpDczJZM0pJZzBVR2czelNZU3Byd1lDUFdmRTRoeUVUNDlqWl9Mc0ZqcVMwY3BTY0Zic0w5?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "JR東日本、コード決済「teppay」開始 Suica上限2万円超えの支払いに対応 BigGo ファイナンス",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:35+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "eecc7079b61ea1b2",
-   "title": "モバイルSuica新サービス「teppay」始動！河合優実とシソンヌ長谷川のCMも放映開始",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Id0FfTUFwdUZkSlFUR1dIQVdRVWoyZkZOOGJkNDJrQnl3TE85V3pTRTRHMzlSWFVrMEwtRk5sNi1HTFpxV1ladGxkREhoMndneFFISWpBdGlSWHl5anc?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "モバイルSuica新サービス「teppay」始動！河合優実とシソンヌ長谷川のCMも放映開始 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:35+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d1828bc372a8d498",
-   "title": "JR東日本、「teppay」でSuica上限超え30万円決済 170万店で利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zWnBHY0RKMlg4UnhGekE5b3NQbFZlUnMzUlNOUkpzNFlEU1pGbTFRa1VCMnhtSFBZOVhYb2I3YmpDczJZM0pJZzBVR2czelNZU3Byd1lDUFdmRTRoeUVUNDlqWl9Mc0ZqcVMwY3BTY0Zic0w5?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "JR東日本、「teppay」でSuica上限超え30万円決済 170万店で利用可能に BigGo ファイナンス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:35+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "3bb6dd5aad3fea1e",
-   "title": "JR東日本のteppayが全国のSmart Code加盟店で利用開始、便利な決済体験の提供",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9adzJ4eGpqWlNxZkVHZFA2ZU52ZnhJNzh2NnFZeGFRQnhXcVlFbE1XMldCVDJqaXBMWXpLaHV1MlpZTDNydHNIQWRYcFFuaklBYXBwNG9YXzBiUlVLMjdWSm4tOXF0UQ?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "JR東日本のteppayが全国のSmart Code加盟店で利用開始、便利な決済体験の提供 ニュースメディアVOIX",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:33+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "9491ea3da94e3768",
-   "title": "JR東日本、新コード決済「teppay」開始 本人確認で上限30万円 モバイルSuicaで高額決済も可能に",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4QUluY0ZlcG5jdGRmRGZXaUY4a3hSUGhGSWNsSmdNRU1lb0U5RHlyNTNBd3djZDVwUjNpT3dCempxTTNiTk95RWNjTWltMEYzZ1YwczRDS3lWWGdhVlVR?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "JR東日本、新コード決済「teppay」開始 本人確認で上限30万円 モバイルSuicaで高額決済も可能に ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:32+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "25483bed214476fd",
-   "title": "JR東日本が導入した新コード決済「teppay」が開始 本人確認で上限30万円 (2026年10月20日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YZlh3WHZ2QnRtcF9sODdRb3duT2laMVBJdTA5U0g0NmlzYUtHY3BaZXZtV0lqeWZHOEEtYmxJdVJ6djBSUWVzSDJnSnRxazJ4UnR0Wk9yNjZBbGpLaVE?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "JR東日本が導入した新コード決済「teppay」が開始 本人確認で上限30万円 (2026年10月20日掲載) ライブドアニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:32+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "a0a6c9d97fa053f7",
-   "title": "モバイルSuicaで使える新コード決済！JR東日本とJCBが「teppay」のSmart Code加盟店対応を開始",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKbnM4ZFVYaUJycWNEOWktWDBpRnhNeEw1V2ZsSkFtLWRxV211UnhaTE1zdHRGQmowcWZpVlRwcmdwa2psNVlVNkJyR3U?oc=5",
-   "source": "DXマガジン",
-   "summary": "モバイルSuicaで使える新コード決済！JR東日本とJCBが「teppay」のSmart Code加盟店対応を開始 DXマガジン",
-   "categories": [
-    "cashless",
-    "code",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:22+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "1d32c5260197f7c1",
-   "title": "GMOペイメントサービス、「GMO掛け払い」のプラットフォーマー向けAPI連携機能を提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000005596.000000136.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[GMOインターネットグループ] GMOインターネットグループのGMOペイメントサービス株式会社（※1）（代表取締役社長：村上 知行 以下、GMO-PS）は、BtoB取引向け後払い決済サービス「GMO掛け払い」でプラットフォーマー向けAPI連携機能の提供を...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-20T17:15+09:00",
-   "company": "GMOインターネットグループ",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "503e41338a79b150",
-   "title": "ＪＲ東、コード決済「テッペイ」開始（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WVUVoUzlBSDVEd0UwMEQyVWJHV1ZwYmtpRXFvbE5hLUVmY05hNUp1NVFkVHF3aF9meF90RTZuU1N5WC1IUWN0b2d2djB1UTRMeGpabU1oMEtQZU9JNEpTZGY5UUtkbGpCS2pxU0p0ak1mb2JGR3hZSVB5SjNlUHc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ＪＲ東、コード決済「テッペイ」開始（時事通信） Yahoo!ニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:12+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "05def4b63d29fe57",
-   "title": "「こっちのpayでよくない？」 JR東日本が新コード決済「teppay」スタート、「Suicaは2万円まで」を超えるサービスに",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RUo1bEpra1NEaTJuZVRvTlZwMnZnMG1CN1RKelJ5RGNCdmNaZno5Rm9FX1V3cVBuWTl2LWlBRzZzU1FfUFZQZE5SSQ?oc=5",
-   "source": "Tetsudo.com（鉄道コム）",
-   "summary": "「こっちのpayでよくない？」 JR東日本が新コード決済「teppay」スタート、「Suicaは2万円まで」を超えるサービスに Tetsudo.com（鉄道コム）",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:06+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "86e79cb57be3ecb3",
-   "title": "Suicaのコード決済「テッペイ」、開始記念で20%還元キャンペーン 11月4日から（Impress Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Wd2NHYXp2aHlla0dJc2lpTVlmR1otOE40SU91UUlTbEFOTU1GWlp3WHdfQTdzTEdvTm1OYkN0RGhkd005TnE4QmVTUUlIRzkxWWdxdXRnbVc3NmVyX3NPOHNHeWNTVHUxc3FaWWlCNmdwWUxVeXQ1WFhHV20tRFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "Suicaのコード決済「テッペイ」、開始記念で20%還元キャンペーン 11月4日から（Impress Watch） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T17:04+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "89642bc4cb7617d1",
-   "title": "小田急バスの一般路線バスへ「クレカ乗車」サービス拡大2029年度までに全台へ導入し、一般路線バスの完全キャッシュレス化を実現",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5Z0JpbzJkeWxCMWxseC13VW1sTHpJMURWN2hFWm9TbmJSOG5vTVRBSVYwMFRsTUJtaU5PTkJWWGE1QXJPMVBaQWhlT1d3d0YyWGtoZGhtQmVDX0JmTnlNT2dDSWppanJIWFE?oc=5",
-   "source": "PR TIMES",
-   "summary": "小田急バスの一般路線バスへ「クレカ乗車」サービス拡大2029年度までに全台へ導入し、一般路線バスの完全キャッシュレス化を実現 PR TIMES",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-20T17:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "三井住友カード株式会社"
-  },
-  {
-   "id": "b84d4cc539c7abe8",
-   "title": "JR東日本の新たなコード決済「teppay」スタート 「Suica」と連携",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SeW1PdV9FT3NQTFRpQU90S0NkaDRLd0I3QjV2NVh5aEs5NGV2a0F5bG91UmpyVU9odW5ubkJrNW93S09HQjdwWEZ2bzcyR1RiUi1UZlBxVmFVcWtqa0E?oc=5",
-   "source": "テレ東BIZ",
-   "summary": "JR東日本の新たなコード決済「teppay」スタート 「Suica」と連携 テレ東BIZ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:54+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "e2c8f6a22aa533f4",
-   "title": "置賜地方に住む20代女性のクレジットカード情報でポイント約3万2000円分を不正入手か 33歳男を逮捕（YBC山形放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82Vmc2VVpoTkFzY0JlMmY0SjBKc2EtQnk4MnhDZ0pPMEtQam5yb0NrS2s1ZFdYc0tEVllqdkcyZUd4NmJtTVVGelNRMjhTejhuTjVFVm02OGpTV0Rrck1MYi10aUxVSWtoYVNmOXBnckpPTWczLXktT0t6Y0dMNDg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "置賜地方に住む20代女性のクレジットカード情報でポイント約3万2000円分を不正入手か 33歳男を逮捕（YBC山形放送） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:51+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4d68c9223ee998c5",
-   "title": "ローソン銀行、ローソン銀行ATMでJR東日本が運営するコード決済サービス「teppay」への現金チャージが可能に",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HZkc4aUY1TG03dWpreF94eHdQMXgzZGRSajZNcVZFVmY5cWF3eFJBalIwT0l6bWhDbFcxZTZhbHN6Qkxuek8taGxodG02TnhEelJUZmtCYjVicm5PRl9YMkFuM1FTY3NSSFU5ZQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "ローソン銀行、ローソン銀行ATMでJR東日本が運営するコード決済サービス「teppay」への現金チャージが可能に 日本経済新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:41+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "fde1a0aefd3a0847",
-   "title": "本日開始のJR東日本「teppay（テッペイ）」を使ってみた！ チャージやコード決済、送金手順を動画で速報レビュー",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nRm5rTGpnSWR2WVlQOEFZVnh4RkZqMjI3QUYtNnA2Vm16cWYzMDc1NFBsWThCcHFWMkdDWmxLRW1nMWJZbXktTlpUdWItVURPbmkwb3hNWGpFNWpWVEFaVUx6SV9JQ0t2?oc=5",
-   "source": "トラベル Watch",
-   "summary": "本日開始のJR東日本「teppay（テッペイ）」を使ってみた！ チャージやコード決済、送金手順を動画で速報レビュー トラベル Watch",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:38+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "9cf1ad44582a172a",
-   "title": "JR東日本、コード決済「テッペイ」開始 Suicaに機能追加（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01SGZqeFZacExRRlZuUmZzUUxQei1VWi1MUFB4ZkVSc2NWc2ZlMDlmVGlWaW5hRmdvX2R2SHNVR2NFTW1PektuWjVJMTc5OHdnRThfRkJqc3pSZ3BqQWdpTUxqTjdxVVpiSkgzZ3cxZ0VQUmxvZmMwU2dlNlQ4T0k?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "JR東日本、コード決済「テッペイ」開始 Suicaに機能追加（時事通信） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:38+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "0c64d3399af2f597",
-   "title": "ＪＲ東日本、コード決済「テッペイ」開始＝Ｓｕｉｃａに機能追加",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zVDd0aFFQUkwzWWpBTzQwRlVhbFpXVzN2dGFJNkFvYm9wY1NlZnJTcHRBdzVJd0xEZHdBamdPLW8yaXdjWlRtNDRrREZhY00tY3FDMw?oc=5",
-   "source": "時事通信ニュース",
-   "summary": "ＪＲ東日本、コード決済「テッペイ」開始＝Ｓｕｉｃａに機能追加 時事通信ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:37+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "11778ac134f3140d",
-   "title": "ＪＲ東日本、コード決済「テッペイ」開始 Ｓｕｉｃａに機能追加：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HdndjbzNtTDFQTExlaTRDblhNdWRlMnVnbHZROEpwLTlSaFdhMl9mZlJMY2NHS3gxMTJ1R2REUFQ4Zm43RkUtRHNiOVFoSHdEcWZTUU1wS0tGN2dLRHZ3WG9wYw?oc=5",
-   "source": "時事ドットコム",
-   "summary": "ＪＲ東日本、コード決済「テッペイ」開始 Ｓｕｉｃａに機能追加：時事ドットコム 時事ドットコム",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:37+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7424ccdc0c1801d7",
-   "title": "画像・写真：ＪＲ東日本、コード決済「テッペイ」開始 Ｓｕｉｃａに機能追加：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa09SUFFHeWxEUmF5U29CN0phazdkWEJIcGZYUTZqd1E4d241d3ZjcEt0T1VEQjEyc1AxUC1UUFphaVo4X3RrQUVueVNVUFExWUFTbVJJdHgwVGhoUm01RWhHR3BUY2tMX1pnQVNNek9XekNOaTdmclV2eXQ1b0dCdmJn?oc=5",
-   "source": "時事ドットコム",
-   "summary": "画像・写真：ＪＲ東日本、コード決済「テッペイ」開始 Ｓｕｉｃａに機能追加：時事ドットコム 時事ドットコム",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:37+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "ca24907cfde9f16b",
-   "title": "《発表会レポート》JR東の「teppay」が始動、2万円超決済だけでない「Suicaの枠組みを超える」サービスの狙いとは",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2149690.html",
-   "source": "ケータイWatch",
-   "summary": "JR東日本のコード決済サービス「teppay」（テッペイ）の提供が20日に始まった。交通系ICサービス「Suica」とのシームレスな連携が大きな特徴の1つで、同社グループの商業施設でもコード決済が開始されるなど、同社経済圏内のユーザーには大きなインパクトのあるサービスだ。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:36+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "bfb0e0c690d2d72c",
-   "title": "ファンケルとアテニアのECサイトに不正アクセス、個人情報が漏えい。クレジットカードの流出はなし",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oeWFYM2FVd1BZR0NEV2pEWUs3T2VxMHkyb0hIN2JLX29pMFdCWlp4MkxvVk40a25lbDVPNlI0TG83UXRZdWR5VHI0Y3ZjUzBKQ19FaGM3ZEh3VndoR3RiWkFPMVZRNEhFYU12azdGeDJUNXpXeUJWa29qUnpyMzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ファンケルとアテニアのECサイトに不正アクセス、個人情報が漏えい。クレジットカードの流出はなし Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:31+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "381f8c8cda4ead97",
-   "title": "JR東日本のコード決済teppay始動 「PayPayで十分」の壁に挑む",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZDRvaDY4bHc0NHBURHl3dnhJbW9NM2hadDdHc2JHX1FMZlZxdjR4RE1XRUtNOWZhTURmUURCUW5pbG9LWWdPODRGWlZTTHpOVnBMMXFOdEsxS2RhVGE4cFlhckNIZlhSbGhMVQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "JR東日本のコード決済teppay始動 「PayPayで十分」の壁に挑む 日本経済新聞",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:26+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "a81d69cbbdbcb32c",
-   "title": "GMO-PS、BtoB後払い決済のAPI提供開始 freeeと連携",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZanFQSXYzNzB6NkEyUmVWbFRaaVgwUi1ub3l3NTg2Xzhtd2R5VDNRWnZSSnBaUHVtZVloeWhRYkxHN0xvcldoVzhXMlJ4ZEhIYjJR?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "GMO-PS、BtoB後払い決済のAPI提供開始 freeeと連携 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:04+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "d93ba245c779aff3",
-   "title": "〈夕刊トピックス〉ＪＲ東コード決済「テッペイ」が開始｜経済｜全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Mcml4STc5RjZSY1VKQ3lEcnRqa3EtdDlsYnhRMWtIZWM4RVdwVnNZdGZFUHdlbUd4MER3SG91aGx6X3pjMENUckx3MmpjcEJZYU9sejNYNA?oc=5",
-   "source": "北國新聞",
-   "summary": "〈夕刊トピックス〉ＪＲ東コード決済「テッペイ」が開始｜経済｜全国のニュース 北國新聞",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "0a64da2ac66536b8",
-   "title": "限度額1,000万円以上のクレジットカードおすすめ3選｜年収別カード限度額の現実と攻略法",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFRrX1BUaFYyUVRUdnNFWjhfV3Q3MUxBVmh0aG1wQmZCNTlYa2xxLTRTeXlVcUVlaTFZQzBqcmdnUlFobnk0MGdQX3I3QjRlVnQ3d1Y0LVFqVDQxd1RXSVRjVzFrdmxKbjRUSDlCcWkyV2VpNU02Z0xGVVpNd1pMQmdKcVRyN0xpeTB5RFJPdDhoUWM?oc=5",
-   "source": "ライフハッカー・ジャパン",
-   "summary": "限度額1,000万円以上のクレジットカードおすすめ3選｜年収別カード限度額の現実と攻略法 ライフハッカー・ジャパン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "01a6ad91dd6a3e18",
-   "title": "ＷＢＳ【コード決済teppay、PayPayに挑む▼曲がる太陽電池実用化▼欧州で極右台頭】",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGFIM1V0bThNa2s3MWtkMmg3RzdlRnJSMEVKRkdFMm9icGVXYnBUbzZ5eDZhdm9aZnNwck9NQy02Rnl2SXY4bk84amJnTVJmSGI2dElrNERMQXY1ak9nV1BiSW1GU0kySVlSUWMyWmxOb2tMR045SFVNYWE3MTI3anphSEU4WXhEUktneDlIMA?oc=5",
-   "source": "テレビ東京",
-   "summary": "ＷＢＳ【コード決済teppay、PayPayに挑む▼曲がる太陽電池実用化▼欧州で極右台頭】 テレビ東京",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T16:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "91ae4bdc772fe40f",
-   "title": "JR東日本 新コード決済サービス「teppay」開始 ユーザー同士で残高送金も可能に",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CVHcyMVg4T0laTVRmMURIc1VRYm1DRlA2b1hkbUdFMWlzVTJTV3dpbGxVQXpTWjUtb2tsWW5SNi1DeFhuS1VLNlZRRFRncHV6MzRiUzR2bUJwZlE?oc=5",
-   "source": "ABEMA",
-   "summary": "JR東日本 新コード決済サービス「teppay」開始 ユーザー同士で残高送金も可能に ABEMA",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:53+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "8569723dc165bec9",
-   "title": "新たなコード決済サービス「teppay」開始記念！teppay×NewDays「おトクパス」キャンペーン｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldjZWQ3FRUFFqdzVFSVF5TDRwZFk5YUEyNmZ3TUR1aXRRNDd2Wl9YUzY3cjZNTWttMkFWYkJQWEhCNkxhekN5V1dQekFvaDdHLUJ6V0laOTdGWmdrQ3BGMEJRRlhFLVcyV2ZGTWFCQTdFZw?oc=5",
-   "source": "Infoseek",
-   "summary": "新たなコード決済サービス「teppay」開始記念！teppay×NewDays「おトクパス」キャンペーン｜Infoseekニュース Infoseek",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:45+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "af0ba1f0a302c5f5",
-   "title": "日本郵政「ゆうID」、2段階認証を必須化 不正ログイン対策",
-   "link": "https://www.watch.impress.co.jp/docs/news/2149657.html",
-   "source": "Impress Watch",
-   "summary": "日本郵政は、共通IDサービス「ゆうID」で第三者による不正利用と会員情報漏えいの可能性があると発表した。不正ログインされた可能性のあるアカウントは249件。これを受け、10月20日からゆうIDへのログイン時に2段階認証を必須化した。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:42+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "ac0513f34b482f87",
-   "title": "JR東日本、決済サービス「テッペイ」利用スタート＝Suica向け(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1NLamJrRnBZTDNLZk1IbFJfRGIxejM4Z05xZjFCdFk2QWRjZWFWZEF2M1BOZ01PWkJXWEZQUmxiSi1KdEx4X1Q0OG9Xdm82SDBrNmZJbXM3TUxTblBCMVQwSUVVdUtHYnllWXRZZVZoR3Jpc0JmeXV1LVdwcmFKeWJ0LXhoMTQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "summary": "JR東日本、決済サービス「テッペイ」利用スタート＝Suica向け(時事通信) Yahoo!ファイナンス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:33+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "051c22be2183f216",
-   "title": "クレジットカードに依存しない新たな決済サービス「Liberty Point」を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUlRTTGZCazhhLThEVG9pNTVPQ2hybVFhNEZLazJsaVBBZ3EyaWVLM2x4UE1FaHNfYzVDa1FXN2x5MVBfWGotVElRRmFsUzQtdHVFSWR3MjFkRGRpQlFWTjN0UjN1WTdpTUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "クレジットカードに依存しない新たな決済サービス「Liberty Point」を提供開始 PR TIMES",
-   "categories": [
-    "cashless",
-    "credit",
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-20T15:17+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社クリーム"
-  },
-  {
-   "id": "d4edba954daadd02",
-   "title": "クレジットカードに依存しない新たな決済サービス「Liberty Point」を提供開始｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TRXpuZVlZYkZJMTkzd25XUWdXTlZrZlJrWHVnVzZhOXJZcE0xT2pGMTdZbnZ4TzVVenVUcGk5UUJnTmlhYktGQTVLOVV4MkZFYWVNb1JhZGFVZWdIZmhFMExDeHUtbkFWd0pBdURrVE9ndw?oc=5",
-   "source": "Infoseek",
-   "summary": "クレジットカードに依存しない新たな決済サービス「Liberty Point」を提供開始｜Infoseekニュース Infoseek",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:17+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "3a5890a3eaab9b10",
-   "title": "株式会社クリーム、カード不要の決済サービスLiberty Point提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1OaE01c0ktZEJOYlNqZWZlRWtoZmVwQ1lvYnJCUWtjanc4RVZjRTE3WXk0ckFVN2d2d3J1blZJVkl3NEN2Z3c?oc=5",
-   "source": "Dellows News",
-   "summary": "株式会社クリーム、カード不要の決済サービスLiberty Point提供開始 Dellows News",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:17+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "4f2c49bfc5e52e12",
-   "title": "Visa、175Mの加盟店で暗号資産決済を可能に",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdxVEZPVGtpSm1VXzdwYV9CQmdyOWNVaUlNTWF5dkMtY0dQUVZtRDFRYmlFUGxlYUFWTHN5UnQ4LXVqMVRJbEdJN2dERk1BSjE1Tm5TekNLOEJqSmN1YTBxSzlxREFxQXlzcHFvWElTV21Kc0FEdnJEVnRIdXV0TkZjU1hfWUdaNDkzN0FRQTJ1a0FyRThVeTAwN3FyZw?oc=5",
-   "source": "Traders Union",
-   "summary": "Visa、175Mの加盟店で暗号資産決済を可能に Traders Union",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:06+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "2cc2ac300eb29877",
-   "title": "【PayPay】その設定で大丈夫？不正利用対策と「現金のみ」に戻る店の理由などキャッシュレス事情3選",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xOVhZLVQ2WGt0QTJBckhxd2FfZi1Jd0NOY0NnckdUWmhJTTB2QklKZU9xblNEVEU4RG5jUkc5NEhUMkZTV1A4YTJhNk1LaUE?oc=5",
-   "source": "TRILL",
-   "summary": "【PayPay】その設定で大丈夫？不正利用対策と「現金のみ」に戻る店の理由などキャッシュレス事情3選 TRILL",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T15:05+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "ba68b1af89b4fc7a",
-   "title": "JR東が最大30万円のコード決済「teppay」開始",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPb1U0aHZRSkhrRnJfcFBnbUE2NGhhMVY0SUFHekRYNGNPUzFNNl9JMlI2am1xaFJvSXhWT1VDbUNaZ19uWlQtY2ljdTBDcDhyQlY5a05yM3pkcXBGblVlbUctY25zTVQyRGZ2VFJTWWtqRHpXRnc4M05MTmJ2YVNrMWVkWk11bDFqc0N3OTN6WGNGRzBCVWZtQkF2aURhVzlhQzU2TkRYSnRBU05Ua1l5bWFhQlZNRE1rOHhkMXpkLUNCM0MxREFkT0lERXVjekhWRWdER3VoUlNVTnIxSmY5NHFPTU0zdzlhZ0JGQVpwZkhjRGZjeHJfNXRPdUhFRzZqWWxQZGNON044OHZvcVVPX2FEWDN2dGh4cmVxWDdKVWw3aXhIZ2pRV3dnRzh6NzhEaHlZb3RUZVM?oc=5",
-   "source": "SmartNews",
-   "summary": "JR東が最大30万円のコード決済「teppay」開始 SmartNews",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T14:28+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "3e77e3f9f90cad72",
-   "title": "メッシュとVisaが提携、暗号資産残高を世界1億7500万超の加盟店で利用へ",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11S1NVczFETm8xV1NoV3pMSHN4SGNaT3ZTYXhsX0w0TnYwTVdBUWQzUEZPcDIzcWxGOGdGVC1FMXB5SjJqMVFzZnd1SXljbjQ?oc=5",
-   "source": "あたらしい経済",
-   "summary": "メッシュとVisaが提携、暗号資産残高を世界1億7500万超の加盟店で利用へ あたらしい経済",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-20T14:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "1a6937fbe27e4c16",
-   "title": "日本の今すぐ購入後支払い (BNPL) サービス市場規模と動向",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ualhqeGotYUxMQ0s3bWNUaFB4WVhXeGx2TEpzVDN1eGxjY0pDSDlnZFl3bnpVSFB0RWdjUmlDWndESnNTSXg2d2Vn?oc=5",
-   "source": "pando.life",
-   "summary": "日本の今すぐ購入後支払い (BNPL) サービス市場規模と動向 pando.life",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T14:06+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "93e4417cb231f66d",
-   "title": "新たなコード決済サービス「teppay」開始記念！teppay×NewDays「おトクパス」キャンペーン",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pMC03ZjlqLXROSG40Z1prdlVvU0hDLWxKYTlrbmZoOU9mTWlZT1hHa3ptNzNtaklzVGVZTk50bVBEdFUzRmlNTjJxeUVFaTJ6ZEp5M0hkOHRfWEZ6d181b181ZExhU3BsV3c?oc=5",
-   "source": "PR TIMES",
-   "summary": "新たなコード決済サービス「teppay」開始記念！teppay×NewDays「おトクパス」キャンペーン PR TIMES",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-20T14:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "株式会社JR東日本クロスステーション"
-  },
-  {
-   "id": "63d4e62097bb0ae9",
-   "title": "熊本県のバス・市電・鉄道がタッチ決済で運賃半額。福岡行き「ひのくに号」は2500円→1250円（トラベル Watch）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tR3o2Yzl4QjhadEsxX0cycXRuczJqV3NjeGtXdjBJcnBNTVVEWXV2dmNlVVg2UEw1bi01N0VaNlE1bjZFREZ1Ym5zWXF0UEd6QkNRTko0YkxqYUxVRnhpUnFnQ2pHaml4ekxQWFE2OHBkclV5SGlIb0FpejlXem8?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "熊本県のバス・市電・鉄道がタッチ決済で運賃半額。福岡行き「ひのくに号」は2500円→1250円（トラベル Watch） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:56+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "1b3ff04b6872085b",
-   "title": "ＪＲ東日本－4日続伸 モバイルSuicaの新コード決済サービス「teppay」開始(トレーダーズ・ウェブ)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzJOMnpmWUFvLVU4OG1jVTJ4RVQzcXJmcjJpRXlfa1M0elA2WVdvdUNSZGJTcFhrdnBOMGRKRWNLZTlkWGZhUEpZb2Q2UG5jeVlkNnVsUnNQUTdyNGdtU1ZFd0dBM0lqZkE5ZDU4V0dWYVQyakJrUkhoakJIUlhja045X1RFQlk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "summary": "ＪＲ東日本－4日続伸 モバイルSuicaの新コード決済サービス「teppay」開始(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:54+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "1845fd751a42b70f",
-   "title": "Suicaの新コード決済「teppay」開始。使ってわかったPayPayより一手間多い操作",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcEhPWWlvRTdmWlJPekJSNzRheF9wQlVyU2VaN0M5N3l2aFhONm5MWjN5bjVCVjd6cS10bWNXdGYyWDRFQnBxdDhvdm1EWEZ4TlVPLXdBM3dTNDI1Mmd3aUMwM0NkdFFoMEhmM3BReXZiSGtkSlAwbWdLY3RxV2F3cVFFdU5DZw?oc=5",
-   "source": "携帯総合研究所",
-   "summary": "Suicaの新コード決済「teppay」開始。使ってわかったPayPayより一手間多い操作 携帯総合研究所",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:44+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "1d12750cdbd1b3a2",
-   "title": "エポスプラチナ・ゴールド会員限定、マルイで10％OFF Apple Payなどスマホ決済は対象外",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tNk4zWWdQeUYzb1ViQWhUVTRLMUZtVjhHMnpxUVJhUWlaV2pCTG9adTIwVzJLSkNfU0xfNXpZVXl3eG93aHhyaFdOSThIQQ?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "エポスプラチナ・ゴールド会員限定、マルイで10％OFF Apple Payなどスマホ決済は対象外 ポイ探ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:39+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "c5658342a61426df",
-   "title": "JRE BANK、コード決済「teppay」チャージで「JR東日本 鉄道4割引優待券」がもらえる新条件を追加",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fSU5lLWNha0J3dGQySlVSVlBFYmNfYldTMlplSGtHYVZSZG1pMGk0bktvbWp4eWZ6bnNaamVtX0NFd3EtRHJDa2pDelBZLTVhTGlqbGZEY0hYa3BhQXpCSW1lcS1wdG8?oc=5",
-   "source": "ケータイ Watch",
-   "summary": "JRE BANK、コード決済「teppay」チャージで「JR東日本 鉄道4割引優待券」がもらえる新条件を追加 ケータイ Watch",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:36+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "0a602f25a82a9d93",
-   "title": "JR東日本、Suicaのコード決済teppay開始 定期券購入も可能",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zb0FyZXBmbEtHbkhxb1VhUzV5bjczd3pEVHR3emlGYlByazNHRktDZVhwbUE4ZThFNlB0ZGktVVdnSGRmVU1nRTBNR3JqQm1ZMjQ3dGZYTFlqQmNZZFRtdkl4Nms4T1ZOR0Njcg?oc=5",
-   "source": "日本経済新聞",
-   "summary": "JR東日本、Suicaのコード決済teppay開始 定期券購入も可能 日本経済新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:32+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "69af8c65c8c9af11",
-   "title": "◎ＪＲ東日本、決済サービス「テッペイ」利用スタート",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUWnktMXZtdDduejlCSU5ReWZtS3g4SC1adHQtU3duWUJXalo3Skt4Y3Rncks2VXVoQjZoSFJLVEd5S2VqWUlGZ2tHRTM4di1rb09VeQ?oc=5",
-   "source": "時事通信ニュース",
-   "summary": "◎ＪＲ東日本、決済サービス「テッペイ」利用スタート 時事通信ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:32+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "f43c413ec11ba481",
-   "title": "BtoB決済、サービス連携の現在～高いポテンシャル秘める法人の支払い分野は？～",
-   "link": "https://paymentnavi.com/paymentnews/paymentnews01/183696.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月20日13:30（JST） 【日本】クレジットカード会社や国際ブランド、関連プレイヤーが日本でBtoB決済の強化を進めている。法人決済用のカードは、中小企業、個人事業主、スタートアップなどに向けた「ビジネ […] The post BtoB決済、サービス連携の現在～高いポテンシャル秘める法人の支払い分野は？～ first appeared on ペイメントナビ .",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:31+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "efd9842d8968f749",
-   "title": "「弘前城植物園」でキャッシュレス決済を試験的に導入 観光客の利便性向上に向けて 「弘前城菊と紅葉まつり」が10月30日に始まるのにあわせ 青森県弘前市",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5icXlZLXIxSXBTMTg5a29neXRQWFhRZ0hRejlVMFhlbG54aFdfN2Qta0xBTkd2MEw2MWo2cHA3SGt1N19nd0VGa2hXMkNmdnZsLUhkYThBMXRJVFlULTFBRjF6V2E?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「弘前城植物園」でキャッシュレス決済を試験的に導入 観光客の利便性向上に向けて 「弘前城菊と紅葉まつり」が10月30日に始まるのにあわせ 青森県弘前市 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:25+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "4efa4fdfb113d7c6",
-   "title": "JR東日本がコード決済サービス「テッペイ」開始（写真・画像 1/1）",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXZWQ2ZNeU9nSG5sQUUtZHJNVmdDSDBhdloxQ2o4WFFsb0hCSzJtUi1FZWFkWHJuYXpLby05cEtyeldyT2gtNXhhQll0X0F6SDdjb2VSV3lodklZLUU2Z1AwVXktWDdqVG13dWVlbGIxbkltZmJTQWtsRVF1WHBhejN5ZFFLVi1GNW9VYkRlbE4zc0VUYzNlMXZTU2t5TnVjenc?oc=5",
-   "source": "サンスポ",
-   "summary": "JR東日本がコード決済サービス「テッペイ」開始（写真・画像 1/1） サンスポ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:20+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "adf00f6b8b1d924c",
-   "title": "JR東日本が新しいQRコード決済を開始 競争激化へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kbk5UMW1ZaUJQV2JGNHE1Yk80TVpUUFNlYWF4X1hEVExlM013WTlaNTNaM3hPTTJjQXFoa1hQRGVRdWZYR25aYXVjUm5xZWRpQnVyYXQzMHRRRW9xS0hV?oc=5",
-   "source": "NHKニュース",
-   "summary": "JR東日本が新しいQRコード決済を開始 競争激化へ NHKニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "c584168be536acad",
-   "title": "JR東日本が新しいコード決済開始 なぜ鉄道会社が？【Q＆A】",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kbk5UMW1ZaUJQV2JGNHE1Yk80TVpUUFNlYWF4X1hEVExlM013WTlaNTNaM3hPTTJjQXFoa1hQRGVRdWZYR25aYXVjUm5xZWRpQnVyYXQzMHRRRW9xS0hV?oc=5",
-   "source": "NHKニュース",
-   "summary": "JR東日本が新しいコード決済開始 なぜ鉄道会社が？【Q＆A】 NHKニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "545f8c42ccb1a051",
-   "title": "JR東日本「モバイルSuica」に新しいコード決済サービス「teppay」開始 なぜ鉄道会社が【Q＆A】",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kbk5UMW1ZaUJQV2JGNHE1Yk80TVpUUFNlYWF4X1hEVExlM013WTlaNTNaM3hPTTJjQXFoa1hQRGVRdWZYR25aYXVjUm5xZWRpQnVyYXQzMHRRRW9xS0hV?oc=5",
-   "source": "NHKニュース",
-   "summary": "JR東日本「モバイルSuica」に新しいコード決済サービス「teppay」開始 なぜ鉄道会社が【Q＆A】 NHKニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "0f895653cc8366e2",
-   "title": "Suicaコード決済「teppay」提供開始",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82M2FvY3VxMmROTkRjUkF6MlNWenNIdk1xR2dRVGx0RWc3V1A3OXBER3NQLUJZZmlpMzROTjhidmRDSTQwVDRnb2JpaVlZUVFXcTF2MW1rSTNybUFvRE9tN0lQaWU3b1dacVZpdm54R2VhU0dBNFE?oc=5",
-   "source": "Jetstream",
-   "summary": "Suicaコード決済「teppay」提供開始 Jetstream",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:10+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "6af78ed0f2e070a9",
-   "title": "JR東日本の新たなコード決済サービス「teppay」へ「スマホＡＴＭ」を活用した現金チャージサービスの提供を開始",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10VVZBVHE5TEYzWHNzLUpMMHZraW5vb3dSbGhGZThsNHdPcml2T3lDTmZWUUI5T2tHcV8tZFFMN0tpY00?oc=5",
-   "source": "Digital PR Platform",
-   "summary": "JR東日本の新たなコード決済サービス「teppay」へ「スマホＡＴＭ」を活用した現金チャージサービスの提供を開始 Digital PR Platform",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T13:02+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
