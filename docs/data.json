@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:22+09:00",
+ "updated_at": "2026-12-12T09:45+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,85 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "b4e8280d696cb26f",
+   "title": "オートレースの後払いアプリ利用実態を調査。使いたいアプリ最多はペイディで69.4％",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VU2hucHVmVmtxbndjWjJsaUJwdWJ0X3Y1enFOdVAwZjJVLUU5Yi1yY0c4bU5kampVZTg0Ql9jcDFhcUotTkJNOVFqTlEyN0xNUVJ2a0h5Sl9KU1dzZFZWOHU5WEI5aUZBY3c?oc=5",
+   "source": "PR TIMES",
+   "summary": "オートレースの後払いアプリ利用実態を調査。使いたいアプリ最多はペイディで69.4％ PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-12T09:30+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社サイトクリエーション"
+  },
+  {
+   "id": "b3fb34c06d942a2c",
+   "title": "電子マネー20万円分と現金50万円詐取被害 津の男性、生活費や入院費名目 三重（伊勢新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwTmo4Y1NVTnlmaGpNbXhWWkd1eWFvTUZCRFZkQ2ZZWWlaU2xacGpwNGd1TFFfNzhLa0lGRWZlbk9UMHR1M3hEMFRhSTdoNTEtOW5Pbmw4UExZQ212bEFLdng1OWFJbFdZa0M3RzR2NDBoRzUwdFQ4Rms4VTI3M1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "電子マネー20万円分と現金50万円詐取被害 津の男性、生活費や入院費名目 三重（伊勢新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-12T08:01+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "aae7d42c74e7f662",
+   "title": "クレカ手数料、決定権握る国際ブランド 飲食店の負担減らせるか",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUnhOcVFjTlNMcUdtMjZVbjhDWnQyamtQTzlpWGRaYnk5eDZnbDh1QldMd2lNUjczQndHMGF1ZzdvWWJ6dVZ5UnF3R2J1ZFJLM2Z2bE11aE02c0t1QmlGb2tHcTZUVU0?oc=5",
+   "source": "朝日新聞",
+   "summary": "クレカ手数料、決定権握る国際ブランド 飲食店の負担減らせるか 朝日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "890ace2cbf3e76c3",
+   "title": "キャッシュレス手数料、なぜ下がらない？ 政府の関与に限界と余地",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBOC1zY0FXdXU5MDBkSUlsV3NoTEhVbzAxZE9DOVI4NzF2NlhreHplcUR1WkNSRlZ6c2lMcUw5eVFZSTlJT01xdXVRb2RwUnBwenNreVJ2SU45V2g1anlsN3VIckVJbms?oc=5",
+   "source": "朝日新聞",
+   "summary": "キャッシュレス手数料、なぜ下がらない？ 政府の関与に限界と余地 朝日新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "01f0db687ab3ed1a",
+   "title": "キャッシュレス手数料、年6千万円の重荷 訪日客増で飲食店が悲鳴",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iaTczQ1BELVVJSkV2VmNxZWo0Ymo5TEdMM1JNVGhLeDBVRENwZVVMQ3FMZWVIQ3NGVWppYVplMWVLTmZ2SXVkeGdZcnNleUVHSDVLT3ZwUU1BUWxmYkZlSFhjVkdqc1U?oc=5",
+   "source": "朝日新聞",
+   "summary": "キャッシュレス手数料、年6千万円の重荷 訪日客増で飲食店が悲鳴 朝日新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "d67963fe4bd8a3c4",
+   "title": "消費意識と購買行動を調査 AI活用は商品検索や価格比較が中心、8割以上が詐欺被害を懸念（Visa）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ZFdLQm9JSG5QdnR6U0dNMEROYUpQN0hGV1lyeksyOGN4dUZLX1BHVkVJRnUxZzd1bEx1ZEZjMnFHNUZZZ09MLXNkUlNaMDZoa0ttaWR3ZHdaUUU?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "消費意識と購買行動を調査 AI活用は商品検索や価格比較が中心、8割以上が詐欺被害を懸念（Visa） ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-12T07:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
   {
    "id": "cf9330d1a97f48d1",
    "title": "ドコモ「dポイント/d払い」12月キャンペーン、ローソンや花王・モスなど",
@@ -639,6 +718,19 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJvUTZjYTFWVXBhTWVoZE5xWU5ZdDlLdzdZVWhWQ0Y2OENWTGg4bzVTVUpNT3VFZklIeDB2WWVFdFA3S0lnM1VvNkNrMWlGVUlXTDRoWEpwdkc1SFFpMDN6NDNULTRpejQwWm54LUlwV3B5TE5XcnlxVS1HQk5xRtIBlAFBVV95cUxOSnRBamhfeFNua2E1bkNKSUZmRlpTRE5tVFp1UnBLSllqbmt6MTV5bUdBVzVtbUhzVnlGVkFYVG40dDV4QlZudHZaem1RTmJMRVlnQUcyckVnMXdNN01HeHRnMDA5V1hRcDltc1dlU1QxVG4tYkpEZERwWFJSZHJtX0JJMHItcGh1TEFNZHVMUzBnaDgy?oc=5",
    "source": "Chosunbiz",
    "summary": "韓国決済代行会社の代表を書類送検、銀行口座開設のあっせん収賄容疑 Chosunbiz",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-11T10:28+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "9a0dc190fe43f10a",
+   "title": "韓国決済代行の代表を書類送致、銀行口座開設のあっせん収賄容疑",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemJvUTZjYTFWVXBhTWVoZE5xWU5ZdDlLdzdZVWhWQ0Y2OENWTGg4bzVTVUpNT3VFZklIeDB2WWVFdFA3S0lnM1VvNkNrMWlGVUlXTDRoWEpwdkc1SFFpMDN6NDNULTRpejQwWm54LUlwV3B5TE5XcnlxVS1HQk5xRtIBlAFBVV95cUxOSnRBamhfeFNua2E1bkNKSUZmRlpTRE5tVFp1UnBLSllqbmt6MTV5bUdBVzVtbUhzVnlGVkFYVG40dDV4QlZudHZaem1RTmJMRVlnQUcyckVnMXdNN01HeHRnMDA5V1hRcDltc1dlU1QxVG4tYkpEZERwWFJSZHJtX0JJMHItcGh1TEFNZHVMUzBnaDgy?oc=5",
+   "source": "Chosunbiz",
+   "summary": "韓国決済代行の代表を書類送致、銀行口座開設のあっせん収賄容疑 Chosunbiz",
    "categories": [
     "psp"
    ],
@@ -39835,101 +39927,6 @@
    "type": "news",
    "published": "2026-10-21T02:13+09:00",
    "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "9451a9fdc53882f8",
-   "title": "JR東日本『teppay』始動 新たな“コード決済”続々と…参入する事業者メリットは？",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kZXFWdVlmTFNvSmxpVW5jUEp5YzNJdTRWb1UxWGVUM1FUcGlrMm5iWXpBenBQcXVCQm1vT2NEUW56cXBtTnVSZVhOUmRKZVM0NzFPRnZWSXBuN1N1Z3VHanY4N2NWeTRremRrNG55ZFRoQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "JR東日本『teppay』始動 新たな“コード決済”続々と…参入する事業者メリットは？ テレ朝NEWS",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T02:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "752757cdf3cc3543",
-   "title": "【画像まとめ】JR東日本『teppay』始動 新たな“コード決済”続々と…参入する事業者メリットは？",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XMFEwVW5jRU1KcDVZTmZKOW1vbC1maTk2N2lfNjZCalJoTVVOZTMxTkVVRlJTdks5LVVpQ2k0UWxkNVI1VDNCVXh0Tk9ER1BrcmxrT3BmQkZQYWFPbk8zRFRGT1dXdnhSVWdZbUNuSjlBYnIwc3hvQk9KQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "【画像まとめ】JR東日本『teppay』始動 新たな“コード決済”続々と…参入する事業者メリットは？ テレ朝NEWS",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T02:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "2a908b161b21cb4d",
-   "title": "JR東日本“新たな経済圏”誕生？コード決済「teppay」開始 コード決済にあえて参戦した狙いは【news23】",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhbTRsYmt1Q0IxdjJRZF83ajZaR0ZBQWUyNG5wRUNReEtLVzZfVEhBQTNDMktOR1FhZm04d1BxSkV6eEJlaWFHbnpfbkxMazJPRUNYYjQ1VQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "JR東日本“新たな経済圏”誕生？コード決済「teppay」開始 コード決済にあえて参戦した狙いは【news23】 TBS NEWS DIG",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T01:30+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "969b3ea65b8e6ec7",
-   "title": "ローソン銀行ATMから「teppay」への現金チャージが可能に",
-   "link": "https://prtimes.jp/main/html/rd/p/000000217.000038381.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社ローソン銀行] 当行は、JR東日本と「ATMチャージ」※1の利用について連携し、全国のローソン店舗などに設置しているローソン銀行ATMで、JR東日本が運営するコード決済サービス「teppay」※2への現金でのチャージが2026年10月20日...",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-21T01:10+09:00",
-   "company": "株式会社ローソン銀行",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "ba28d92d34201de6",
-   "title": "JR東日本の新コード決済「teppay」始動、モバイルSuicaの2万円上限を突破へ (2026年10月21日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fOXB5M0FZTE5BZ2FCVkhvclktdlBONEY1N3d2N0pjQzZlWmdzWGV3QnZXYzVPYnlWWGFTWHRScWhobTNhNm5Ua3FVNnJRSndJbkxXM3J3YnY3N0g3WlE?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "JR東日本の新コード決済「teppay」始動、モバイルSuicaの2万円上限を突破へ (2026年10月21日掲載) ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T00:40+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "237bc4234f726218",
-   "title": "クルンシィとＪＣＢ、富裕層向けクレカ投入",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VSXZqa1hJVTBpSFJ4ZkM0S1hlNG1yNlk3aUg0M0xlaHhra0t6Rkk3ZE5PckNyOFVheEZvZFVfdVpyLVdUdVE?oc=5",
-   "source": "NNAアジア",
-   "summary": "クルンシィとＪＣＢ、富裕層向けクレカ投入 NNAアジア",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T00:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "9dd9adf3f19157d1",
-   "title": "新コード決済サービス「teppay」利用開始 モバイルSuicaに追加（2026年10月20日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40V2d1QkVDWkJoc3Y2em5WWEw3NVJQaEZLRTh2bXBybmttUjdHbEpjeW56OEdScWNPSUxxR0o0ME1MdFRlQ2Z3X0pPTmpPaHlGcExQckhDaUhtblppdDhyZTlFVWg1TG1TbFdDY1RXZlUzR09ldFlEQ1h4dzU?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "新コード決済サービス「teppay」利用開始 モバイルSuicaに追加（2026年10月20日掲載） 日テレNEWS NNN",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-20T23:49+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
