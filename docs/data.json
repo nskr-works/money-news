@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:27+09:00",
+ "updated_at": "2026-12-13T01:02+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -267,6 +267,19 @@
    "type": "news",
    "published": "2026-12-12T05:44+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "003a49d2aca7c539",
+   "title": "欧州合意案、10ユーロ未満のデジタルユーロ決済で加盟店手数料を免除へ イタリア業界団体",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNWxGMGlhWUd4dTVxa0JQLVNYMG9lNnF3djNQUktwOXY5MnhCSEtOT0JsR2pzYjg0ejFBd0E2dV9COFhVVUROZGNLVDdSY1dqZWx2TzREZzk1T3RJdVFBeTd4R1JuMTRUdXlFWlpLSVM1MnpXaUlHZ1JFYnpXVHUtYS1lRlpPSWptb3AzNW5VYTBLOWRUQWxscjYtVTFVQmphNHJ1dDFLV2I3WXRtM0FrZEhqLTFxOGhsVnVWSzRrX09DSl83R0tjYkVpa3Qtd3Y2LXlDa1VCQ2ZCNUl1dGZuNzVOd9IB6AFBVV95cUxNS201YnBtV1FROEQyV0hJckRKYmJiRUVNWTYzZHdqQlBCc3hCZEFSWlZ2OGQxQlpIOUNHYkxlcHctVmJEUW5Qd1Fic2l4akplczVWZ2IxVmV5dXBLU3h6YWNCdGhyeWVaOE53U1NidXhVRThYbzkxb3pvSDFZOV9Bb0F1N3NBeXY1RWlQWWs5MThwb2pMLTBmX21WRkdnVUN3a0hEU2QyZ2xtaUV6R0F6aHVGQnJMdnRSWnJlMGFKOFRaZFBNX0pJaDB3UHJ0eEdpaXpZZG1MZ0IyNW1jek01SW1GYTNzSlBY?oc=5",
+   "source": "Vinetur",
+   "summary": "欧州合意案、10ユーロ未満のデジタルユーロ決済で加盟店手数料を免除へ イタリア業界団体 Vinetur",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-12T05:35+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "478c4f957c1ee93f",
@@ -39913,19 +39926,6 @@
    "type": "news",
    "published": "2026-10-21T07:10+09:00",
    "via": "ペイメントナビ"
-  },
-  {
-   "id": "b6ed7763651d3d7c",
-   "title": "エージェント型コマース＆AI決済：チェックアウト戦略を向上させる",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFFnRmxGSlpxZGtZYk5Fd0VaVW1YZVdhUmtXZEIzQTUtTXpULVZzYVBQWDJkeXNtYWpTbEJpa3oxa0szbF9nbVB1NVZBUnBOdzNfaUwxZFJLWjRlc1NjVUlMRzFNOHREcmg1aUkzM3lJeXUwNlJQOWtjUGxDeDNmVWRfd0liSnRzaVhuNkJtRENqVV9GbVdyejRrVi10TnY2SVJGald2NXY2cnhpaVA0?oc=5",
-   "source": "Mastercard",
-   "summary": "エージェント型コマース＆AI決済：チェックアウト戦略を向上させる Mastercard",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:04+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
