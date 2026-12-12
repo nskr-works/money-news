@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:04+09:00",
+ "updated_at": "2026-12-13T08:19+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,45 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "b79767d1eddaebca",
+   "title": "クレカ低手数料プラン、利用条件が壁 飲食店「上限額の根拠示して」（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adzRFd3BCczc0SU9RUzNWMTVhZHdMdHRJcUhhVE9DN1ZuZmpISjFQWlU0ZlpKUFhKbFBNSkVra1FsaWE1aUdlZHdZeHpyempSZHlyeGc4N1NPaXdzMlVUZnJYTUg1X1lTbHRHd3ExOHVobUN4QnJEdVphcUVVSVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "クレカ低手数料プラン、利用条件が壁 飲食店「上限額の根拠示して」（朝日新聞） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T07:09+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "09d80dfb978938a8",
+   "title": "【そもそも解説】訪日客増でキャッシュレスに課題 手数料が重荷",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YV05HWlZaQ1h1dzVLOFZ0UlVHb2hXUTNtcEtaNjlLMjlRV2VsTHZ2eGhsUUlnVFgwSFhGOGYwSjFPdkI2cFR6bUxoUGtpdnppSHRfUEliVzZBazdtcEpITUV3WVNXbmM?oc=5",
+   "source": "朝日新聞",
+   "summary": "【そもそも解説】訪日客増でキャッシュレスに課題 手数料が重荷 朝日新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T07:01+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "cc98a539b2f78688",
+   "title": "JR東日本のコード決済teppay、スイっと広がる？ 「利用店拡大を」4割",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jRnowVTB4bU85dHRKemM0OXo2NktiOE9BQVhxNFd1UFozNk5FUnRPRjQwUlBjV1lRYlJXNXBvY3dnNUh0UF8yV255amYxRWZqaEtRRF9UVl9ZSlNsb0dKS0x5bktYbFlReEUzcg?oc=5",
+   "source": "日本経済新聞",
+   "summary": "JR東日本のコード決済teppay、スイっと広がる？ 「利用店拡大を」4割 日本経済新聞",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-13T05:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
   {
    "id": "7ca3c7751e14ce34",
    "title": "クレジットカード＆タッチ決済の話題振り返り！ 2026年11月のトピックス（BCN）",
@@ -3935,6 +3974,20 @@
    "type": "news",
    "published": "2026-12-07T10:24+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "7c495fb0ae5de3ce",
+   "title": "＜報道関係者各位＞ 2026 年 12 月 7 日 株式会社ジェーシービー 株式会社イマーゴ JCB とイマーゴ",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81bk1PRVNCN0tkSlFlbnUwRUM5MndWazZGR054S3VIczF2bTdhSG4yS3FSYzBYd1NIYnFtVWYwRlVHbThNZzNDLVJUZmxuVUl4VlVuV1BVNWtORDhtXzhrZXZSWUd4eHhrX1VOTXE0WHdpRHBScnNfRklZOGE?oc=5",
+   "source": "PR TIMES",
+   "summary": "＜報道関係者各位＞ 2026 年 12 月 7 日 株式会社ジェーシービー 株式会社イマーゴ JCB とイマーゴ PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-07T10:14+09:00",
+   "via": "PR TIMES（決済）",
+   "company": ""
   },
   {
    "id": "bbc9f4ef0ad63265",
@@ -39874,58 +39927,6 @@
    "type": "news",
    "published": "2026-10-21T07:40+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "bd80a66df3cc2a1f",
-   "title": "ウニクレディト銀行のクレジットカードとコメルツ銀行のロゴ（ロイター＝共同） - ドイツ当局、野村HDに制裁金 銀行TOB巡り証取法違反 - 写真・画像(1/1)",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGWGpXMGp4MWVjOVg3VktkNTlPaGNmWWdPUmI2NjVWRVRJZjVZWUtnN1dsX3NRajFxZFlKR2Qyb0JfNWNWNTNjWTlxVUJiaF9vVEt2MmFKNA?oc=5",
-   "source": "西日本新聞me",
-   "summary": "ウニクレディト銀行のクレジットカードとコメルツ銀行のロゴ（ロイター＝共同） - ドイツ当局、野村HDに制裁金 銀行TOB巡り証取法違反 - 写真・画像(1/1) 西日本新聞me",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:38+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5a189140f7d66cdd",
-   "title": "「GMO掛け払い」のプラットフォーマー向けAPI連携機能、freeeから（GMO-PS）",
-   "link": "https://paymentnavi.com/paymentnews/183804.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月21日7:30（JST） 【日本】GMOペイメントサービス（GMO-PS、日本・東京）は、BtoB取引向け後払い決済サービス「GMO掛け払い」でプラットフォーマー向けAPI連携機能の提供を2026年10月 […] The post 「GMO掛け払い」のプラットフォーマー向けAPI連携機能、freeeから（GMO-PS） first appeared on ペイメントナビ .",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:30+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "92bf2a04c0f96e9b",
-   "title": "「会費ペイ」が「クラス・スケジュール管理機能」をリリース（ペイメントフォー）",
-   "link": "https://paymentnavi.com/paymentnews/183812.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月21日7:20（JST） 【日本】ペイメントフォー（日本・東京）が提供する会員管理・決済システム「会費ペイ」は、スクール・教室運営におけるスケジュール作成、出欠管理ができる「クラス・スケジュール管理機能」 […] The post 「会費ペイ」が「クラス・スケジュール管理機能」をリリース（ペイメントフォー） first appeared on ペイメントナビ .",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:20+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "a3b62d52e8333166",
-   "title": "「SURF&SNOW」リフト券販売サービスに不正検知・認証システム「ASUKA」提供（アクル）",
-   "link": "https://paymentnavi.com/paymentnews/183814.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月21日7:10（JST） 【日本】クレジットカード決済などの不正利用対策ソリューションを提供するアクル（日本・東京）は、一般社団法人日本料飲外国人雇用協会が運営する、スキー場・積雪情報サイト「SURF&a […] The post 「SURF&SNOW」リフト券販売サービスに不正検知・認証システム「ASUKA」提供（アクル） first appeared on ペイメントナビ .",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:10+09:00",
-   "via": "ペイメントナビ"
   }
  ]
 }
