@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T04:28+09:00",
+ "updated_at": "2026-12-14T08:02+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,99 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "124cb1a88f5d0ace",
+   "title": "東京駅に体験型店舗「＆found」常設1号店 ― キャッシュレスセルフレジで「試してその場で買う」、生活者の声は出展企業へ還元",
+   "link": "https://paymentnavi.com/paymentnews/187978.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月14日8:00（JST） 【日本】JR東日本クロスステーション（JR-Cross）と大日本印刷（DNP）は、エキナカ ブランド体験型店舗「＆found（アンドファウンド）」の初の常設店を、2026年12月 […] The post 東京駅に体験型店舗「＆found」常設1号店 ― キャッシュレスセルフレジで「試してその場で買う」、生活者の声は出展企業へ還元 first appear",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T08:00+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "4fe0fb6eccf5b771",
+   "title": "Apple Pay/Google Payでの支払いでnanacoポイントが10倍になるキャンペーン（セブン・カードサービス）",
+   "link": "https://paymentnavi.com/paymentnews/188027.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月14日7:50（JST） 【日本】セブン銀行グループのセブン・カードサービス（日本・東京）は、対象のクレジットカードをApple Pay/Google Payによるスマホタッチ決済で利用することで、nan […] The post Apple Pay/Google Payでの支払いでnanacoポイントが10倍になるキャンペーン（セブン・カードサービス） first appeare",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:50+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "2db2f7aaf71abc57",
+   "title": "デジタルプリペイドカード取扱開始、25種類を品揃え（ファミマデジタルワン）",
+   "link": "https://paymentnavi.com/paymentnews/188025.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月14日7:40（JST） 【日本】ファミマデジタルワン（日本・東京）は、インコム・ジャパンと提携しデジタルプリペイドカードの取り扱いを開始した。Apple Gift CardやGoogle Playギフト […] The post デジタルプリペイドカード取扱開始、25種類を品揃え（ファミマデジタルワン） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:40+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "07139495408ef899",
+   "title": "「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応（ネットプロテクションズ）",
+   "link": "https://paymentnavi.com/paymentnews/188014.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月14日7:20（JST） 【日本】ネットプロテクションズ（日本・東京）は、アニプレックスが運営する公式オンラインショップ「アニプレックス オンライン」において、後払い決済サービス「atone（アトネ）」の […] The post 「atone」が「アニプレックス オンライン」のデジタルコンテンツに対応（ネットプロテクションズ） first appeared on ペイメントナビ ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:20+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "8dbe165194230f81",
+   "title": "ステーブルコイン決済サービス「Coincheck Pay」提供（コインチェック）",
+   "link": "https://paymentnavi.com/paymentnews/188012.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月14日7:10（JST） 【日本】暗号資産取引サービス「Coincheck」を運営するコインチェック（日本・東京）は、ステーブルコインで世界第2位の時価総額を持つUSDCで簡単に決済や寄付の受付ができる「 […] The post ステーブルコイン決済サービス「Coincheck Pay」提供（コインチェック） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:10+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "1663a4fd3d19c007",
+   "title": "キャッシュレス手数料、政府に改善要望へ 外食産業協会が実態調査（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xTlhKTTVOaDlkWnhHWUpONWladHMtbVdfQndHNTBSV1pwcnFHUVpfcFpXRmN3aHZDdHI3dE5hV3dzX3BlXzh3MWlxaEYzaURrd29Ka01UNnhzSkN4V1dMSXBpRm13Y2tyQklzbHRJV01sSDZRd2lwVzh4U0U5d28?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "キャッシュレス手数料、政府に改善要望へ 外食産業協会が実態調査（朝日新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:06+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "6a21748a8ff7a0d2",
+   "title": "キャッシュレスお賽銭が全国100カ所に拡大 PayPay、年末年始の利用件数が前年比約2倍に",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRmR2NEp3SzRyLWI4Zll4bWtueGYxR3ZET1JVTXd6eHJRb0lDUDBab3ZvUXQySGNNM3c3RWlKb0tTallxNDljdmhHR25yUWxmY2dRVUs3NFFzRG8?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "キャッシュレスお賽銭が全国100カ所に拡大 PayPay、年末年始の利用件数が前年比約2倍に ペイメントナビ",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-14T07:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "e8971c75162de357",
    "title": "約10,300名分の流出を確認、検知は12月7日 SU-PAY、クレジットカード番号は未確認（ビジネス＋IT）",
@@ -39832,100 +39925,6 @@
    "type": "news",
    "published": "2026-10-21T11:50+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1d046d8dba3e6f14",
-   "title": "刃物持った男が店に押し入り、現金奪って車で逃走する想定…長野市のコンビニで「防犯訓練」特殊詐欺防止へ、高額電子マネー購入の客への声がけ訓練も（ＳＢＣ信越放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03bmQ2MDVPUjZCaW1LRFJsZU5GT1Y1V3QtN3VrWDBnVDlwM2VHMDJqNmhLRzZjRDVaTmdhOVg4djlwcUdVODFIRTZNYXRYZEw3dTR4c3R3cVlENlhXSUlKbW4zTFI1MlVtWTUwZHU2NTAtVjUzWEpJUUlXMFhfUFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "刃物持った男が店に押し入り、現金奪って車で逃走する想定…長野市のコンビニで「防犯訓練」特殊詐欺防止へ、高額電子マネー購入の客への声がけ訓練も（ＳＢＣ信越放送） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T11:47+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f45f5bb1a4f8d4ed",
-   "title": "刃物持った男が店に押し入り、現金奪って車で逃走する想定…長野市のコンビニで「防犯訓練」特殊詐欺防止へ、高額電子マネー購入の客への声がけ訓練も | SBC NEWS | 長野のニュース | SBC信越放送",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lWlBPTWxZS0VNbHo5NlZMZ0RrZkRTNzhNRjdNb0twei1nX3pueklTaW1ybDU5T3NWUHcxSUdyb2xaRktXNXhDVVBZWTExNnpfb0dGVXJhYlEydw?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "刃物持った男が店に押し入り、現金奪って車で逃走する想定…長野市のコンビニで「防犯訓練」特殊詐欺防止へ、高額電子マネー購入の客への声がけ訓練も | SBC NEWS | 長野のニュース | SBC信越放送 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T11:46+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "914a3db99037ae05",
-   "title": "JR東日本の新QR決済「teppay」とは?",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jQWFLcndFbzRIOUd0RWVVbjNNR3Y0dHFQc3B1SVFVZ05RNEp6bTZPdW5ON1RFNUl5WmJ6VjVzYnRtNF83WS0xSHRCWGxkeVU5NUVSNklLOGozQ2JPbXNlRC1yYXJVUHZXSzNuWlBoMmZLdE9HOEt5NWFwRHQ?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "JR東日本の新QR決済「teppay」とは? ニコニコニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T11:42+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "d2ce7300b1112c4c",
-   "title": "「テッペイ」利用始まる ＪＲ東のコード決済先行陣営に対抗",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZcFZjcUJuSEp4QWpNZ2ktUUxYMkEyVnIyTzlVMzlCbjZZeWU4OGV5T3NhdTBobHl5S2pLaTRjcng4cFdSWXZOZWlzWVpCaWs?oc=5",
-   "source": "福島民報デジタル",
-   "summary": "「テッペイ」利用始まる ＪＲ東のコード決済先行陣営に対抗 福島民報デジタル",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T11:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "705f9f682c318071",
-   "title": "ダイナースクラブ、プロアイスホッケー観戦をより特別な体験に 名古屋オルクスのホームゲームに会員限定「ポップアップラウンジ」を開設",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TUZKN1E4VVVGM3V3bXFfTExYU3ZtQnQ2czh3bTVieXhCRnlYM3VNTlZ3c2lZdWVMQUFIVWtFUms5Ym1oc0E5QlFMVWhsZThNY1ppWTVDVi1YMTBWbFh5c0RhbmV0eHczaXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "ダイナースクラブ、プロアイスホッケー観戦をより特別な体験に 名古屋オルクスのホームゲームに会員限定「ポップアップラウンジ」を開設 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-21T10:55+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "三井住友トラストクラブ株式会社"
-  },
-  {
-   "id": "cba5499d46abade2",
-   "title": "JR東日本の新QR決済「teppay」とは? - モバイルSuicaユーザーがアプリのアップデートだけで利用できる、2万円上限も解消",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kaWVPOG9wRm1ETktzemdiMlpBNU40Y1h3cHduRHc4UEtIZHRNbU5vbjFLcDQtTmVKaXdqN3Z2aFVKZTVwS3FoS0t2eklzS1VDQmRRcXhzaFgyanB2QzAycWZWSW9HNHItWHVSemh3?oc=5",
-   "source": "au Webポータル",
-   "summary": "JR東日本の新QR決済「teppay」とは? - モバイルSuicaユーザーがアプリのアップデートだけで利用できる、2万円上限も解消 au Webポータル",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T10:40+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "2f74c855fe42b9c9",
-   "title": "KDDI、au PAY加盟店情報を同意なく掲載か 最大46万人分の住所など",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PbWJ4U3U3akl1RF9OM0YwS25Kc2JCNWpjZzdJVDB2Rml3MmVBYW5sWThuXzRuZmlJVDVsOTBjblB2NEFvUVpLTC1UMThZMDFOTURDbnNqMXZHdzhNT1NfMUJLWElqa1d4WmNKZA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "KDDI、au PAY加盟店情報を同意なく掲載か 最大46万人分の住所など 日本経済新聞",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-21T10:24+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
   }
  ]
 }
