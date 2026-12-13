@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T18:16+09:00",
+ "updated_at": "2026-12-13T23:58+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,19 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "e8971c75162de357",
+   "title": "約10,300名分の流出を確認、検知は12月7日 SU-PAY、クレジットカード番号は未確認（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaGFIQWFXS096dXc5bENnUmRIVzg3MlFpVWQ5S0RHU0N4czVFZE5VOGlNZlVlSnhPNHBGY0dodVROZVg4XzEyRGdESDFFS3pvNmpQVkZpa29NdU1XYldqOHhqRHRZejFNbURIS2RHdi15YXFPZVhscGhNZXRuYjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "約10,300名分の流出を確認、検知は12月7日 SU-PAY、クレジットカード番号は未確認（ビジネス＋IT） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T20:55+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "6f621cc54b84bbfb",
    "title": "松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白（スポニチアネックス）",
@@ -80,6 +93,19 @@
    "type": "news",
    "published": "2026-12-13T13:03+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "6800afd62f753119",
+   "title": "『涼宮ハルヒ』の聖地を守るクレカが誕生 オタクが買い物すると図書館保全の寄付が発生",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fVld4dDhzOE4tQm5VQk55dnJ2YTNtMWFDVl9PU3VHTXRtYjZiUjBTdFhxX3RTOVpGM0xucXNkM2d2dDBJM3BpRA?oc=5",
+   "source": "KAI-YOU",
+   "summary": "『涼宮ハルヒ』の聖地を守るクレカが誕生 オタクが買い物すると図書館保全の寄付が発生 KAI-YOU",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T09:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "b79767d1eddaebca",
@@ -397,6 +423,20 @@
    "type": "news",
    "published": "2026-12-12T00:57+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "effff9655383450f",
+   "title": "NAPASは、ベトナムおよび国際的にQRコード決済の利便性を拡大する決済サービス「VietQRMe」を開始しました。",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWhDbXMyNzJaWHZvenBMN0dIMHhReEpiTURmeWtlczdRZWVBYVVlQl92Zy1VSFdDM2xRWE1keWppbEJuejBra3NhWk9PYl9LSWNjZV9NQVVuX2tvZ1hJeVJtRkNGM2swTDdnQUswSnJrc29LWjZTc1hQZ1VUYkNlUU9HNGZYeHdNQzhqci1PWlphaEtqMUVUbVpZUjdrMElIT2ZTb1E1YVZoV2w1d3R2OS0zdWVWaTZucXFCQ3Bn?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "NAPASは、ベトナムおよび国際的にQRコード決済の利便性を拡大する決済サービス「VietQRMe」を開始しました。 Vietnam.vn",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-11T23:03+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "e928dd5e5436ffdd",
@@ -39886,46 +39926,6 @@
    "type": "news",
    "published": "2026-10-21T10:24+09:00",
    "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "d4b5595980ac02a0",
-   "title": "マスターカード、AIエージェント向け決済サービスでアーリーアクセス開始",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82TFZrN0p6bkFhek5FcmJfR3B3MUQtLTB4blBsR0s5WGJ1OExXQmpZX21YS2c2VmdmYXpXZEI2VDk1dk0?oc=5",
-   "source": "CoinPost",
-   "summary": "マスターカード、AIエージェント向け決済サービスでアーリーアクセス開始 CoinPost",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T09:45+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "31fce8f6fce8d684",
-   "title": "Google Cloud障害で英国が混乱「ATMで引き出せない」「裁判延期」……ロンドン拠点の電源不具合、約8時間にわたり",
-   "link": "https://www.itmedia.co.jp/news/article/2610/21/2000002445/",
-   "source": "ITmedia NEWS",
-   "summary": "障害の影響により、英国の複数の大手銀行で、顧客が送金やカード決済などができなくなった他、裁判所の遠隔審理システムが利用できなくなり、審理が延期されるといった影響が出たという。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T09:32+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "ed3dc2686f52a7d1",
-   "title": "西鉄など3社、キャッシュレス推進およびデータ利活用に関する包括連携協定を締結 バスへのクレカ乗車拡大や新カード発行へ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6NmlTRnJxZmNVRXJPejM0ZFZCX2hIalpIRy1xNXJTUkV3NmxIYm5qOW5vMEtRSUZrS0hWWGZZWi1Ra3Z3d2VINzJIQVBsSEd5R0ZMaTlPbVl0Zw?oc=5",
-   "source": "LIGARE（リガーレ）",
-   "summary": "西鉄など3社、キャッシュレス推進およびデータ利活用に関する包括連携協定を締結 バスへのクレカ乗車拡大や新カード発行へ LIGARE（リガーレ）",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:31+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
