@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T08:19+09:00",
+ "updated_at": "2026-12-13T18:16+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,58 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "6f621cc54b84bbfb",
+   "title": "松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14eDZiMEpJZm1kamE1MHFrMU5UQkIwM1Z2cWJaR1VoUEJoQjhOZl9wTWhpaWRxUmFldjhSZDhJUmdVdkREOHdIS29zV2diS0FZazhudG1WRlh3RTg4Umt4MGZUMWNyNGFhZF9NdzFMcVZ2YU9ZQnFhem1xMVR3OEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T17:17+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "f6bd13e461521713",
+   "title": "PayPal Pay LaterがApple Payの決済オプションに対応、米国ユーザー向けに今後数週間にわたりオンラインおよび実店舗での分割払いを順次提供",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3aWxEa0JtdmNXVGg3UGRJekVvQlc4X1RIeVVxSmQ0VlQtdVUtR0t3ZGhnUElpQVFRU0RDalQwMUQ5aHRCVnIwN1pKdVkwZWctM2drV2dYRGhybFo2Tnp5Vnc5MnJ5WkE1UWRqSWJnbS1qVVhSZXh3?oc=5",
+   "source": "mashdigi.com",
+   "summary": "PayPal Pay LaterがApple Payの決済オプションに対応、米国ユーザー向けに今後数週間にわたりオンラインおよび実店舗での分割払いを順次提供 mashdigi.com",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T14:57+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "1a7a4cd574a3662a",
+   "title": "【総務省調査】電子マネーの利用額、鉄道・バス以外が月2万9340円で10年前の約2.5倍。交通の割合は13.5％に低下（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNnNnbmRScWZBTzItVjlxMFU5aWpoZUxlTXZYa19ORUJrTXpQNEF3T2k1Q0VkMFgwMm1tUHo2eGFWTV9qSjd5OFAyUU5ucklhYUNURDBCX3VKc0dqbXdxd1ZsZk1DOFhlOEwzdmJqd25leFVXT2Npd2NiNVA2d28?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【総務省調査】電子マネーの利用額、鉄道・バス以外が月2万9340円で10年前の約2.5倍。交通の割合は13.5％に低下（LIMO） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T13:03+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "137f1ca0658d11ce",
+   "title": "電子マネーの使い道、2025年1〜12月の平均で鉄道・バス以外が月「2万9340円」。10年前の約2.5倍で、交通の割合は13.5％に",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5V21QY2FIb2hQRFBiWHpXR3Itd3BtYmo2QWRKLVZBUm56V0toaTVPdmlpTnk4bUZvSlBLSXltWmlPSVpmWWU0QnQ1T18?oc=5",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "summary": "電子マネーの使い道、2025年1〜12月の平均で鉄道・バス以外が月「2万9340円」。10年前の約2.5倍で、交通の割合は13.5％に LIMO | くらしとお金の経済メディア",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T13:03+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "b79767d1eddaebca",
    "title": "クレカ低手数料プラン、利用条件が壁 飲食店「上限額の根拠示して」（朝日新聞）",
@@ -80,6 +132,19 @@
    ],
    "type": "news",
    "published": "2026-12-12T19:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "6dbd2bd1a9fdc7cb",
+   "title": "三井住友ＦＧとアマゾン、ポイント事業で提携へ…「Ｖ」で買い物・クレカ利用で還元率上乗せ",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRENRa2NHR3FoSlFmTkNiSnp3RklNcFpXbHUxTzFpQ2YzREQ2NjJ4dmdoODhPUXk1WktyeDZqa0lqZkJ1Z0l5MVY3RFY1blpuaDhaajgwSFJJRDdaMTN1d3Q4Q1Y?oc=5",
+   "source": "読売新聞",
+   "summary": "三井住友ＦＧとアマゾン、ポイント事業で提携へ…「Ｖ」で買い物・クレカ利用で還元率上乗せ 読売新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-12T15:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -737,6 +802,33 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "90e2d8a3defa8472",
+   "title": "nanacoクレジットカードがスマホのタッチ決済で5％還元！ セブンカード・プラスも対象に",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aSkV4QmFDZ3dFQS1yb3ZlQkZiLXZiYXk4bDY1cWhIcWVKVFA1cVNEOGptVXdvU0dRaGlIcGZQN2RzeWIxME13dVZTdnd2UQ?oc=5",
+   "source": "ポイ探ニュース",
+   "summary": "nanacoクレジットカードがスマホのタッチ決済で5％還元！ セブンカード・プラスも対象に ポイ探ニュース",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:43+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "3df857c77eb705e6",
+   "title": "広告・仕入れ費の分割・後払いに対応（2ページ目）",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGdOUkZiQmVKMTBPWHlwOXZ5TWYwVlg3Nm9vUjBKcE53Nnktb2ZwelBpbkk5bElSYWVqRmJhSzAwVUlSMU5hYW9NX216WUhhM0pxc2FiN2pUMXFhX29rT1N3XzAycklRZGR4ZXBsT1Nsb1BxZDNfV05GVXRYU2Z0SUxuYjUwVXlvWEV2NGlSbmk1M2V0VGM5b3JPaUlyVkFvenF3STlILXNIZ0Y5UkxhN3pMaDE2RDJYS2FYZmtUaUNHV2JObHc?oc=5",
+   "source": "日経クロステック",
+   "summary": "広告・仕入れ費の分割・後払いに対応（2ページ目） 日経クロステック",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T12:37+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
    "id": "5970665174d20633",
    "title": "ペイジェント、店舗・MOTO向け決済サービス「Smart TG」と連携開始",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGaWFGZWlPOE1zdGVNV0NER2NnOFhkTUJLREZTYWFOZXRya3Mxa3RqYWpvS0NnM1VNR0VfTmluRU0wM1VHV2EzVTRfei1qenR1SjZhSElHTXhoM2JkM0d0ZGpzTElIRE9fUlNpU0ttamdXb3NuOTc1MGo2NA?oc=5",
@@ -1341,6 +1433,19 @@
    "type": "news",
    "published": "2026-12-10T17:00+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "2f2132a9cd99c57d",
+   "title": "即日発行クレジットカード21選【2026年最新】すぐ使える最短審査のカード紹介",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTEJBNFBPd2dIY09PMXVKNHh2UmlSNDQ5WkRJb2tQWloyOS1qS0hqbi1VMWRfeDAxVjc4N2Q4MmhxTUJMVnJuREhVejNNN0xjOVl5aTF0ZXZ3bG5XVGRGY2diOFU5ektjOXc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "即日発行クレジットカード21選【2026年最新】すぐ使える最短審査のカード紹介 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "6f7f7df899815020",
@@ -39821,112 +39926,6 @@
    "type": "news",
    "published": "2026-10-21T08:31+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "ba6b69860dec83a9",
-   "title": "書籍とWebの連動企画「決済・金融・流通サービスの強化書2027」 協賛企業募集【AD】",
-   "link": "https://paymentnavi.com/paymentnews/183828.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月21日8:30（JST） 【日本】 ■キャッシュレスは浸透へ 国内の決済の事例や注目動向、金融サービス、流通のDX推進を凝縮して紹介 国内最大の流通展示会「リテールテックJAPAN2027」 で配布予定 […] The post 書籍とWebの連動企画「決済・金融・流通サービスの強化書2027」 協賛企業募集【AD】 first appeared on ペイメントナビ .",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:30+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "b3dee0aa6fc57588",
-   "title": "【鈴木淳也のPay Attention】停電でもカードが使える 「オフライン決済」を義務化する欧州の事情",
-   "link": "https://www.watch.impress.co.jp/docs/series/suzukij/2149447.html",
-   "source": "Impress Watch",
-   "summary": "米Mastercardは10月8日(欧州時間)、「Mastercard to keep payments moving during power and network outages across Europe」というプレスリリースを発表した。2027年2月以降、欧州全域で新たに発行されるすべてのMastercardブランドを冠したクレジットカード/デビットカードはオフライン決済に対応し、27年",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:20+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "e271016791e03ff8",
-   "title": "430万円特殊詐欺 四日市の40代会社員 投資名目で電子マネー 三重（伊勢新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jZTg4bjZRcjFFTXp1OTJrYW5BS0ZyVXhON0t1VlMtVjhpV1B4Y0RQVC1PUERWWnFUTkFPWjNDQ3hHTVFSdUxnX3cyQnRNSlBIeU1LSVJZOU9KR3I2YnFPVUk1WmotUEpOMFVfZkxmU2lRSy03YmFac2x6X2FTZzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "430万円特殊詐欺 四日市の40代会社員 投資名目で電子マネー 三重（伊勢新聞） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:03+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "2f2e732b342fc04c",
-   "title": "ほっともっと「牛すき焼き」シリーズ発売記念でSNSプレゼントキャンペーン実施。電子マネー/着脱ハンドル鍋が当たる",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53bmRkaVB0LTg0eFNHZ0pwb1JzcVBSdXh4a2JRTUZSRmFFanRYY0F5cWhqMTh5b3FUUHVmRDl0Z2NqQndkdVUyX3hFSmNjaXBhS25oc1dCR2huZ1ZzZTV2cEVuQWlLcWdRbVE?oc=5",
-   "source": "グルメ Watch",
-   "summary": "ほっともっと「牛すき焼き」シリーズ発売記念でSNSプレゼントキャンペーン実施。電子マネー/着脱ハンドル鍋が当たる グルメ Watch",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "bb459f66c8f4e167",
-   "title": "国内クレジットカード会社合同でのフィッシングサイトの閉鎖取り組み成果について",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PZ2MxLU81ZUdhU1piS2dwWkI5TjdvUDRlOVRsXzE1SmxFd00wZTNJVWNzRk9JV0gwYXdOWklaY2xsMHUzS2Q5V292RmEyNXpLS3NITVdYZFdxOTg?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "国内クレジットカード会社合同でのフィッシングサイトの閉鎖取り組み成果について ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T08:00+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "5990ab8773595ea8",
-   "title": "小田急バスの一般路線バスへ「クレカ乗車」サービス拡大（三井住友カード）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oVkNnLXhTQjAxWXd0ZFZfNXhKTlJKREI0T2V5STdHMW9GQVU3MTI1bkFmMDljTi1zeFNKcWxra0FnWGMxSEUybWtGcEYwbTh4TEg0QUZnVFByX3M?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "小田急バスの一般路線バスへ「クレカ乗車」サービス拡大（三井住友カード） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:55+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "3f222aa79a3599f8",
-   "title": "「ビートレ請求書カード払い」へ決済プラットフォームを提供（ペイジェント）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51V2hrUUFncTV1X3kyY1V2M2xsMFlxb2dCXzdwaXZQV1lSS18yMzNZa3UtTFFPQmUtSW44aHctWUw3MWRZQ1N4R0VZX1hnU2RKRm1DMVpHQ2hGTW8?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「ビートレ請求書カード払い」へ決済プラットフォームを提供（ペイジェント） ペイメントナビ",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:50+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "05df674f894f3a58",
-   "title": "GMO-PG「PGマルチペイメントサービス」で取扱開始（ビットキャッシュ）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNRmIwNnZRZUJnQlgyc2Rtbko0c0RPZmVpYjBvWl9BQ05SOHV6RnJ3TWR5V25GdkN1MHBNQkFPc1RDZ190ajd3NXJIMzUyaVVxa1BxekNlVkVJS28?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "GMO-PG「PGマルチペイメントサービス」で取扱開始（ビットキャッシュ） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-21T07:40+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
   }
  ]
 }
