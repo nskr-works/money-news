@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T23:09+09:00",
+ "updated_at": "2026-12-15T01:18+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,71 @@
  "topics": {},
  "items": [
   {
+   "id": "c0bff1b7bb9f0899",
+   "title": "「au PAY カード」、申込審査の結果通知に遅れ",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2164731.html",
+   "source": "ケータイWatch",
+   "summary": "auフィナンシャルサービスは14日、「au PAY カード」のシステム障害により、一部の申し込みで審査結果の案内に遅れが生じていると発表した。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-15T00:00+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "f64319421650fc78",
+   "title": "実は“名無し”の「Suicaのペンギン」 新キャラ「B案」に名前を付けるのはなぜ？",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news044.html",
+   "source": "ITmedia Mobile",
+   "summary": "JR東日本の「Suica」の新キャラクター「B案」の愛称募集が、12月15日に締め切られます。これでふと思ったのですが、現在の「Suicaのペンギン」には名前があるのでしょうか……？",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-15T00:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "895aa5ff47bb0a2d",
+   "title": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了 決済とチャージが利用不可に - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR0otMmw4NnczMWxGVUFfd045TGJwQ2dZYi02Ny1FcEVaNzA4VGN5ZDI4Xy02RkNILVNOelFoYWttNXpqY2FELW9fUUo1R1ptUkd2M1lycDRYOU9aY3VnZ0VSQlJ5aDV6VWo4T2Fib9IBaEFVX3lxTE1kdTc0X05pS0JCXzAxZFVEam83QjI0bXU3cVBCeTJ6dWZ1RG1UUk4zUUlEZnk5OHF0bjR6ZHJRQkJCc0lUZmdFbE5DZVhTSHBDN0VUY3lOSzQ2SGFpZENlUUM3V25YMk56?oc=5",
+   "source": "ITmedia",
+   "summary": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了 決済とチャージが利用不可に - ITmedia Mobile ITmedia",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T22:43+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e21283a1ea088b06",
+   "title": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了 決済とチャージが利用不可に",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news082.html",
+   "source": "ITmedia Mobile",
+   "summary": "セブン・カードサービスは、西武・そごうにおける電子マネー「nanaco」の取扱いを2027年3月から店舗ごとに順次終了し、同年5月31日に全店で終了すると発表した。取扱終了後は、対象店舗でのnanacoによる支払いやチャージが利用できなくなる。百貨店店舗のユーザーは店舗ごとの終了時期を確認する必要がある。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T22:43+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "0ca694dee3597d1b",
+   "title": "ラコステに不正アクセスで情報流出 クレジットカード下4桁も",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WeGp3M3libXkzTU04NjdhcGtLY29OcXpkRVpCVXlERW95MFZleGhaODVvOFlFUm5kTWtYdVJISDFnVVJTUEF6YmREVU00V0UwN0xneG1oVk8ySFlCSlNDV2I3ZHgzNDhm?oc=5",
+   "source": "毎日新聞",
+   "summary": "ラコステに不正アクセスで情報流出 クレジットカード下4桁も 毎日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-14T22:20+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "7c6b798c1dca1db9",
    "title": "本格格安24時間ジム「FITREX」全国でFC加盟店募集を本格化",
    "link": "https://prtimes.jp/main/html/rd/p/000000007.000114404.html",
@@ -41,8 +106,7 @@
    "type": "release",
    "published": "2026-12-14T22:10+09:00",
    "company": "株式会社ライフウェル",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "1445433f1dfab53f",
@@ -56,8 +120,48 @@
    "type": "release",
    "published": "2026-12-14T21:10+09:00",
    "company": "株式会社オーパス",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "e8cf3e226bad6201",
+   "title": "JCB、訪日外国人向け多通貨決済サービスの提供開始 国内加盟店で自国通貨による支払いが可能に",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1OElqQlo4QnFsbWJuMlljNGVCZ2lCV3NJUjJTM05feEkzT2hCQjM3TjNfNDlnakZVLUNjN2tsWjMxWXB2Zmc1eXFJWUxQa2h4V3c?oc=5",
+   "source": "AMP[アンプ]",
+   "summary": "JCB、訪日外国人向け多通貨決済サービスの提供開始 国内加盟店で自国通貨による支払いが可能に AMP[アンプ]",
+   "categories": [
+    "cashless",
+    "credit",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-14T20:48+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "7f921926be28e2b2",
+   "title": "「teppay」は始まりにすぎない？Suicaが歩む〝生活のデバイス〟までのロードマップ",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DTjYtY1lXN3pwcUs2RTg3YXhURlo2bllhXzBKN0pXaUI4dTJ3VEd6bGs0NmJTRU9SUS1vZ1Jxbmx4SDJp?oc=5",
+   "source": "@DIME アットダイム",
+   "summary": "「teppay」は始まりにすぎない？Suicaが歩む〝生活のデバイス〟までのロードマップ @DIME アットダイム",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T19:04+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "4d2e2e4bf4703386",
+   "title": "広島電鉄｢モビリーデイズ｣端末 交通系ICの“3秒エラー”解消へ（2026年12月14日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVpKSVQ4d04tMEptXzFFOFRMRXlCMGdGZG9Vcm9YVEZ2SjQ0dTVQNkpRRE1UQzNEUmhHek1TUEJnUVBSUkJOeldtTFlfdDRzcVBEWW9XeW8zVnZMeEd0LU4xbEFOSm5yVDJjS3RURnMwUlgtdm5YRlM4T3J3XzQtX09FOUJHcEE?oc=5",
+   "source": "日テレNEWS NNN",
+   "summary": "広島電鉄｢モビリーデイズ｣端末 交通系ICの“3秒エラー”解消へ（2026年12月14日掲載） 日テレNEWS NNN",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T18:52+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "585fc62803d96315",
@@ -130,6 +234,19 @@
    "published": "2026-12-14T15:30+09:00",
    "via": "PR TIMES（決済）",
    "company": "株式会社フライトソリューションズ"
+  },
+  {
+   "id": "bcef793ebff4f1c0",
+   "title": "バイナンスペイ、インドネシアの観光客向けQR決済を可能に",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUi1BRFQ1LWxHTDFKckpISTNqaENYeF9ndFNxekdjaHZBcDlKVUNRU1lHYndSaHJZX1RxUGFTNXNodXRFNzFrUjUxcEpVcEIzOXF6cWI4ZUFSZE0wLW5ENERXN054c0hILTVGWHpqNXozbVdMT3A3Z1dsTmRiVmxkaWFxYw?oc=5",
+   "source": "blockchain.news",
+   "summary": "バイナンスペイ、インドネシアの観光客向けQR決済を可能に blockchain.news",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-14T15:13+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "6795e51fd0a5aba7",
@@ -314,6 +431,20 @@
    "type": "release",
    "published": "2026-12-14T11:00+09:00",
    "via": "PR TIMES（決済）",
+   "company": "株式会社ジェーシービー"
+  },
+  {
+   "id": "721a5b5cb86c75ef",
+   "title": "JCB、デジタルガレージ、キャナルペイメントサービス、松屋が連携し松屋銀座でステーブルコインを用いた店頭決済の実証実験を実施 | 株式会社ジェーシービーのプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NYWo4bXI4YjZGdWhOTGQxem1BcERYeE5QaVJrWlpSVmE1R19IcTFrX1JXVWJwUHJEME15VWRBY3VfeXRweUYzX1k3VlBoS0F5Rlc1N2hkMllwak5DdlN6V1o3RUpnVmdTWlE?oc=5",
+   "source": "PR TIMES",
+   "summary": "JCB、デジタルガレージ、キャナルペイメントサービス、松屋が連携し松屋銀座でステーブルコインを用いた店頭決済の実証実験を実施 | 株式会社ジェーシービーのプレスリリース PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-14T11:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」",
    "company": "株式会社ジェーシービー"
   },
   {
@@ -688,6 +819,19 @@
    ],
    "type": "news",
    "published": "2026-12-12T15:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "93a6c661a65b0115",
+   "title": "「ベイビーシャーク」がクレジットカードに！ 年会費無料のエポスカード、3種類のデザインが登場",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwQmREXzhYTGFNUnhsOGhCbGQzYlU1SFlEb1U0N05VcloyX01RRlFCdzQ2cWlDTFF0TERzbDFtUzFrdXh2NGxxRTVGXzBBUQ?oc=5",
+   "source": "ポイ探ニュース",
+   "summary": "「ベイビーシャーク」がクレジットカードに！ 年会費無料のエポスカード、3種類のデザインが登場 ポイ探ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-12T13:11+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -2493,6 +2637,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "2a6512b885452e72",
+   "title": "モンベル439万件流出 クレカの一部情報も",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GMHJPTnRINmlKMDNkdjAxRHZLaE9WV0FZMDlxOXItZDFnQzBRblRUdHFnX3F5NW5YRnZOMTdrT25oUG42MmhiUmg0QQ?oc=5",
+   "source": "47NEWS",
+   "summary": "モンベル439万件流出 クレカの一部情報も 47NEWS",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-09T17:59+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "12cc89c0e3b047dd",
    "title": "小規模飲食店のキャッシュレス決済導入実態と売上影響の調査結果",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YbTZPWm1FVEZCUTJodmN4Tnc5ZUZ4Z0tGMTNQZEZZdlRhSnBvS1daQUZzNlo2VjU5bTN1dFJCX2FoSzh4Wnl6TTdOaDJUWFVMQWxkRldETTBUZE1nWGJTZVBTM0hoRnhQVFhaT0t3TFNsOG05?oc=5",
@@ -2582,6 +2739,19 @@
    "type": "news",
    "published": "2026-12-09T17:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5cd774c2ee2a798e",
+   "title": "au PAY スマートローンの審査は甘い？審査時間が長いと融資が厳しいのか結果が出るまでの流れと評判を調査",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4MkMyNGVaSnk1Rk01WU9SOXF6M0U2Smc1Y0ZwMGZ2VXFhcTFfeGhZT3Z6LXJjWngtQ0plZ0ZOZjRYZ3NRNm5RcHhoNW1UTW9SYUxwSDV0cHk?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "au PAY スマートローンの審査は甘い？審査時間が長いと融資が厳しいのか結果が出るまでの流れと評判を調査 ペイメントナビ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-09T17:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
    "id": "e2e7a49953c3ec70",
@@ -3384,6 +3554,20 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNVIyalpiMjRtWjZRcXpHM09qSVE4allwdlZXdUZGZ3R5VGo2SDZSTUpoUFRlc3dBdEV4cDdNV25aOXdnSXpjdkZvVnM0RDRsZlhlblpuS1RkYXlJTGtDY3N4eXJ5UmFWMUE?oc=5",
    "source": "PR TIMES",
    "summary": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-08T16:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社スマートバンク"
+  },
+  {
+   "id": "8f8f43d5a7dacb89",
+   "title": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始 | 株式会社スマートバンクのプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNVIyalpiMjRtWjZRcXpHM09qSVE4allwdlZXdUZGZ3R5VGo2SDZSTUpoUFRlc3dBdEV4cDdNV25aOXdnSXpjdkZvVnM0RDRsZlhlblpuS1RkYXlJTGtDY3N4eXJ5UmFWMUE?oc=5",
+   "source": "PR TIMES",
+   "summary": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始 | 株式会社スマートバンクのプレスリリース PR TIMES",
    "categories": [
     "cashless"
    ],
@@ -39743,191 +39927,6 @@
    "type": "news",
    "published": "2026-10-22T07:00+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "ea3f0ac52ef48bc6",
-   "title": "WasabiCard、Open USDパートナーエコシステムに正式参画",
-   "link": "https://prtimes.jp/main/html/rd/p/000000013.000189471.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[WSCD SOLUTION PTE. LTD] WasabiCardはOpen USDパートナーエコシステムに正式に参画しました。既存のUSDTおよびUSDCへの対応を基盤に、OUSDが提供するオープンな米ドル建て決済機能を、グローバル企業のカード決済およびクロスボーダー資...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-22T05:10+09:00",
-   "company": "WSCD SOLUTION PTE. LTD",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "9237a7e1db967e07",
-   "title": "決済代行 未払いで混乱 【経済やわらかゼミ】全東信破産 赤字でも金融機関融資｜朝刊・夕刊ニュース｜下野新聞デジタル",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWxUMFJzdGZZZmNzTTlzd2ZBUTR3T3FaNTlGcUx5UXlFc3FjM3g3dHZqUlpTTm9tTHU5TWhMT25yUkFTM21PSU85VncydndFQmJfMEs0NjdYTU0?oc=5",
-   "source": "下野新聞社",
-   "summary": "決済代行 未払いで混乱 【経済やわらかゼミ】全東信破産 赤字でも金融機関融資｜朝刊・夕刊ニュース｜下野新聞デジタル 下野新聞社",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-22T05:00+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "00db4e8036ceb1c0",
-   "title": "【東京：リモート】エンジニアリングマネージャー候補（AEON Pay）",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JYmtTbEFxcUd4RDRYOHFNa1U4UWJFR1B5NDNVMnhjZ1NuaTNVSkdfYXJqc190LXA1cjNERmtxbFZDQWpjTTJoLVRlVEoyNklSdm1jOVpOT0JtVGtXbWJ3TjlnTQ?oc=5",
-   "source": "日経転職版",
-   "summary": "【東京：リモート】エンジニアリングマネージャー候補（AEON Pay） 日経転職版",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-22T02:45+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "5280f3936b3d8063",
-   "title": "ネットプロテクションズ、BVバンクと後払い決済で連携［日系］",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pRElyWVN0QncwTzVLRlF5NFBoWEdCdkU4Vm9DSVVCN1VERy1ia29XSGdXUFQ2bi1BblpLTEc0RnExMWdMM0pOa19fVFBBYWJCZ3V4RW9tZzlFMk96MDkxQVd3NA?oc=5",
-   "source": "VIETJO",
-   "summary": "ネットプロテクションズ、BVバンクと後払い決済で連携［日系］ VIETJO",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T02:12+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "8881ee9713813dd9",
-   "title": "JR東日本の新決済「teppay」初日の反響は？「決済音が楽しくて…」「交通系ICの残高を移せたら」意見飛び交う",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUUUs4eS0tbTVZVVQ4bXhXWG9lem9RajJGa1ZMaVI0dDB6LTgyczNKQ1FYdjZCZ3VQOTkzUHM1dUtHcUJGWU5SQzFTc3FwZlU?oc=5",
-   "source": "TRILL",
-   "summary": "JR東日本の新決済「teppay」初日の反響は？「決済音が楽しくて…」「交通系ICの残高を移せたら」意見飛び交う TRILL",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T01:05+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "e7ed26e00b5fab56",
-   "title": "[みんなのケータイ]なぜ今までできなかった？ au PAY プリペイドカードがついにAndroidでのタッチ決済に対応",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04cnlCVE5EQjhzdVRNdzE2WFBOUHlWV1V5a2JSdmdWbG1vcmJHWDZLTHNDQWkwQnN2WUl1RXkzQzRLcnFZZmVpWU5iM1VwRjJlcERJRXhoeXRQVlduUDhTNGROd19pZ1NrcDNFZDF6Xzg1QQ?oc=5",
-   "source": "ケータイ Watch",
-   "summary": "[みんなのケータイ]なぜ今までできなかった？ au PAY プリペイドカードがついにAndroidでのタッチ決済に対応 ケータイ Watch",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-22T00:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "54b7a80ecb65321b",
-   "title": "日系後払い大手、地場銀と連携し対象範囲を拡大",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uank3WHN5eF9HUnhVeG5mcVY5U1RVVXFZMTFBc0JjTkU2N2lWMVRpc3dOU1VDck16ZFAwWmU0eF9MY2VVZGc?oc=5",
-   "source": "NNA ASIA",
-   "summary": "日系後払い大手、地場銀と連携し対象範囲を拡大 NNA ASIA",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T00:00+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "895eb5b510be237b",
-   "title": "【2026年10月最新】JCBカードのキャンペーンを紹介！新規入会でもらえる特典は？",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVbXprNS1xbUtrTkh1M3ZtMkNNdlNXSVNuYnBob2FqVFEtMlg2NDZ5dGVOZmVvQ3MxUk1vMjV4LTJuQ1QtS2pkNg?oc=5",
-   "source": "マイベスト",
-   "summary": "【2026年10月最新】JCBカードのキャンペーンを紹介！新規入会でもらえる特典は？ マイベスト",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T00:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "790854547e264d01",
-   "title": "サムスン、スマホ決済で首都圏鉄道の乗車可能に",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1WGlfTDdCeUlnZWd1TFI5NHdUMUc4SDJxS1E2Sm9lSTVPTVhIZk5IV3VjbE9MU2laY0d3bExVVmhXVzlyX2c?oc=5",
-   "source": "NNAアジア",
-   "summary": "サムスン、スマホ決済で首都圏鉄道の乗車可能に NNAアジア",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T00:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "f2c27ab6a9c1ab81",
-   "title": "富士急ハイランドに不正アクセス、一部の会員のクレジットカード情報も漏れた可能性",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90V0pFVmVEQm5BR3JFRUw3RkZUVEJBX2VDby0wSmdybGxFb3N3NU01Y241ZEJQcXo1Y2lZN0N6LWlOQ2VjM2Q5dS1nWXc4U0NoY2lWQ1VpcUg2MFVucHhvNTFnd2Y?oc=5",
-   "source": "読売新聞",
-   "summary": "富士急ハイランドに不正アクセス、一部の会員のクレジットカード情報も漏れた可能性 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T22:38+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7a9245b51011bb9f",
-   "title": "不正取得した楽天電子マネーを現金化して送金 容疑で２８歳男を再逮捕",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ucDZMekpGTGdYT0NSSmFQM21jZmRpVEYtMzFXdlFZcWtnZU5KN01BMTRTbGJGQVBhbHp2TjVPVFRZOWJURHBkeFVVT2lzMXFqeUxLbzBNRVAtWjV5SUF3aWlCbVVBTFlsWHN6aXN3?oc=5",
-   "source": "カナロコ",
-   "summary": "不正取得した楽天電子マネーを現金化して送金 容疑で２８歳男を再逮捕 カナロコ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T22:10+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "74159bc99615d891",
-   "title": "クラーナ、為替手数料なしの越境決済サービスを開始 執筆",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKWlU4dG5ybWUxZXltT3JiekI4UzNPMGd5OEJac0plUXJNUVIxOVZCV2VWMzBFOFE4Y2cyUTdLRWxKMDNxa2JvVldIYVllUGdzTkJpWUNmNWtmQk1KZzJtbTlnV042ZmdhZE9jMDFndWI?oc=5",
-   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "summary": "クラーナ、為替手数料なしの越境決済サービスを開始 執筆 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-21T21:53+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "837d45debf604519",
-   "title": "田中道子、不正アクセスでクレカ被害「解決には半年以上かかりました」（日刊スポーツ）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xejhrcWVCZThKeTRpSHRwZFhiYncxTzNZZk9tcE5PNG9sTVcwcGpVY2xpeG5XSlRnNjJ2aFZkZHRlVVdjN1Z3d2hKbU5oY0M1WE12SkNQT2VIaWx3bE5jNTI0UlVWOFhsWm84b2hiMlh2WXloVnM2SHpiT28xNnM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "田中道子、不正アクセスでクレカ被害「解決には半年以上かかりました」（日刊スポーツ） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-21T21:35+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "380b1788cc9a8752",
-   "title": "PayPay決済サービス メンテナンスのお知らせ※10/23再開しました",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rcGVFU1N3bXpEdkowRWotYWh0VjN4bWdwWUgxSnRvUy1mS1RCZ3kycEFWaGtnYjVHSlNnd0toaVdGYmhzU0dueG1zNmhhU0RKdGxmZA?oc=5",
-   "source": "iFace",
-   "summary": "PayPay決済サービス メンテナンスのお知らせ※10/23再開しました iFace",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-21T20:17+09:00",
-   "via": "Googleニュース「決済代行」"
   }
  ]
 }
