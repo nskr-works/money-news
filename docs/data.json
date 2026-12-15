@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T04:33+09:00",
+ "updated_at": "2026-12-16T05:51+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -41,8 +41,7 @@
    "type": "release",
    "published": "2026-12-16T04:10+09:00",
    "company": "株式会社NyamoWorld",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "faba3b65bb3f21f4",
@@ -56,8 +55,20 @@
    "type": "release",
    "published": "2026-12-16T03:10+09:00",
    "company": "マイボイスコム",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "e8a4fce109c68825",
+   "title": "アメックスの最上位ブラックカード、特典拡充へ－年会費は81万円から",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DV2FLNWRVak9MSTRRZDJrd2duUXItb19lRExmaTZqTjZiOGh3eXZvYmxGc19fTmFITEtMREkzUlp4MTM4WmtTUmQ1aXd5WFpXN1V6S1NySmE4ZTdTMi1qSjY5cnFqR0kzdVdMV2hRLU1lbmc4?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "アメックスの最上位ブラックカード、特典拡充へ－年会費は81万円から TBS NEWS DIG",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T02:34+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "dd58ef1efa21b68e",
@@ -285,6 +296,21 @@
    "type": "release",
    "published": "2026-12-15T14:00+09:00",
    "via": "PR TIMES（決済）",
+   "company": "三井住友カード株式会社"
+  },
+  {
+   "id": "e96338e16b6386ad",
+   "title": "山口県初の高速バス路線導入！サンデン交通が運行する下関～福岡線でクレジットカード等のタッチ決済による乗車サービスを開始します | 三井住友カード株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZOTdvVnByc2UtbC1IcW9NNVBUcS0xc2Y5d0xJRzVHWi1HTWhEWGVNSVk5Qnh1b0NLRFdvTHU3NDhLLVp6dFcxQ0pTbWVNc3FIcWdkUmE1VGRzTVdWMTdmakVXOThfRGRUMFE?oc=5",
+   "source": "PR TIMES",
+   "summary": "山口県初の高速バス路線導入！サンデン交通が運行する下関～福岡線でクレジットカード等のタッチ決済による乗車サービスを開始します | 三井住友カード株式会社のプレスリリース PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-15T14:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
    "company": "三井住友カード株式会社"
   },
   {
@@ -938,9 +964,10 @@
    "categories": [
     "credit"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-14T12:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
+   "via": "Googleニュース「クレジットカード」",
+   "company": "株式会社グローバルインフォメーション"
   },
   {
    "id": "2bf93e99e277d12a",
@@ -1452,6 +1479,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "edf0bda77e363e35",
+   "title": "PayPayカードとは？PayPayクレジット・残高カードとの違いとメリット・デメリット【2026年最新】",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ULWhfeTVyM0JBNG9KcTVhZml0YmUtTERCbFJVNzBtNjR1Mk90RUxfdjA4ai1ub3lRSHQyeVVUOWwtOEZGUW1EaEdjUVNKNWVabFFqRDhnWVg3NC1aTkVR?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "PayPayカードとは？PayPayクレジット・残高カードとの違いとメリット・デメリット【2026年最新】 投資情報のフィスコ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-12T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "6dbd2bd1a9fdc7cb",
    "title": "三井住友ＦＧとアマゾン、ポイント事業で提携へ…「Ｖ」で買い物・クレカ利用で還元率上乗せ",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRENRa2NHR3FoSlFmTkNiSnp3RklNcFpXbHUxTzFpQ2YzREQ2NjJ4dmdoODhPUXk1WktyeDZqa0lqZkJ1Z0l5MVY3RFY1blpuaDhaajgwSFJJRDdaMTN1d3Q4Q1Y?oc=5",
@@ -1954,6 +1994,19 @@
    "type": "news",
    "published": "2026-12-11T15:54+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "47d637a1d3d3c30a",
+   "title": "連邦準備制度理事会（FRB）の金利上昇は、クレジットカード債務の負担をさらに悪化させている。",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDMzaVpFWmdMRVlKWDhWMXJrMmZ0LUpUV3l5YnNxQVNOZkQ5NnhMX3EySS1vWTVReG94SUoxYl9OTHpsSS0xX3NuSzZyWHFTdDMxREFISklFMmtWWUJaU1lnaVpYTFVYN0NvQjJZQzlXYUNxSU9mQXl1T1hKRHR2M0FDNm1IVXpCcmZWNWRn?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "連邦準備制度理事会（FRB）の金利上昇は、クレジットカード債務の負担をさらに悪化させている。 Vietnam.vn",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-11T15:21+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "669569d7f45de725",
@@ -2850,6 +2903,19 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTEJBNFBPd2dIY09PMXVKNHh2UmlSNDQ5WkRJb2tQWloyOS1qS0hqbi1VMWRfeDAxVjc4N2Q4MmhxTUJMVnJuREhVejNNN0xjOVl5aTF0ZXZ3bG5XVGRGY2diOFU5ektjOXc?oc=5",
    "source": "ペイメントナビ",
    "summary": "即日発行クレジットカード21選【2026年最新】すぐ使える最短審査のカード紹介 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-10T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "aa2587be7c246bdf",
+   "title": "【2026年12月】クレカなしで契約できる格安SIM！口座振替・デビットカード対応を比較",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Nbk1oTE54Mm1hOTJ0R1A4UVE2ckJPRUliR0tmUkRiby1mcEhaUzlmdFhBajJ3YURnZzRwNUppVFdOZU82eW5LcDlPSzZDanNDTllmZTY3aw?oc=5",
+   "source": "株式会社ショーケース",
+   "summary": "【2026年12月】クレカなしで契約できる格安SIM！口座振替・デビットカード対応を比較 株式会社ショーケース",
    "categories": [
     "credit"
    ],
@@ -39854,71 +39920,6 @@
    "type": "news",
    "published": "2026-10-22T14:32+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f2efa5d7f6c4d9fc",
-   "title": "青函フェリー ＷＥＢ予約と決済サービスを一時停止（2026年10月21日掲載）｜青森放送NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTlmRC14Qk80VjA2N1FMRDR1OWxGempWdHFwcUY1QnhiR0R5NU9hdlFiNGlvNzJMdUlpMUFXV1dNX3hoQ3gzdFEyR1RLUmNQOXV2clRrQWZBcm1VRGpyZ2JRd21KeU5JQ1NTSWY0RndLZ0g1RTdMeURyeEl2ei13N1VsU1pCRms?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "青函フェリー ＷＥＢ予約と決済サービスを一時停止（2026年10月21日掲載）｜青森放送NEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:19+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "2ec9a4237749ae31",
-   "title": "青函フェリー ＷＥＢ予約と決済サービスを一時停止 (青森放送)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHYxNmp5eFI1SDYxc3diVlV1WGxwd0drMFhCNENVU2h4NnV0cDE5Mk5SOUJ5NFZwYm52a3lBOW5mQTltUnk4aldwTzBHeUIta241ejRubmdYOG15WlRhUjdBd2pFV003Y1kzR19fT05LU0l2VzduUnREYkJzbzlaYW9OWjhJdUF3bWQ0U1Rn?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "青函フェリー ＷＥＢ予約と決済サービスを一時停止 (青森放送) Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:19+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "d4a5be703a1392db",
-   "title": "430万円特殊詐欺 四日市の40代会社員 投資名目で電子マネー",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNMDZKcG9RdTZ0eGgtdG1YbEtuQktCOGRwYzFvSzd1RnQyZGFFMzFnNzdUVkZYZ3FLTy1SVE9uNHVSMUduQ3BtTVRSejVoRFF2N0FvcFJhdkJTdHVJeHpNeGwyOFV6TktWVnVWN2VSd3BYeW1vTGIwYk9GWEQ0Q0ctOVZUUUVPcXlhSDhnYW82OXdMUHlmQXRyYzh3cUNUOTlkQXNYSl81MXpBaENhUG5aUjI3TU1LalFtVlAxX2hqOGx1VkhDX2lZSlA4dWxZMFk1aWo2bTBtdTZtbFpRa21kTmtsMGRhaVlheDNWbk8yeWJPdzB1dHlvUnFXTDMwd2NZMFdwcy1BTUlXam5oRnBKUDFQM1VvNG5UOUs4dUMtV1J6ay1NdmNCRGV6QnNUaEV2NDluXzlmdnFyNUJIZWIwSnBaLXg1d0hrVHhaM0hoUXp6cWd5UnZQcA?oc=5",
-   "source": "伊勢新聞",
-   "summary": "430万円特殊詐欺 四日市の40代会社員 投資名目で電子マネー 伊勢新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:09+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "604f489e8e6e569f",
-   "title": "画像・写真：交通反則金のキャッシュレス納付導入へ：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MQ3pnNlZ4bGQ3a3ZQdTVuYlE1VEFKMWlpT1F5dVRqOHN5ZWh6bGRPWkMtRXRkeDFwTFBNcmZ6bjRfYjY1OW5hVkhDQ3BySDlSd2J5X2xpc1g1X0Y5dTV4Q21RM2E?oc=5",
-   "source": "時事ドットコム",
-   "summary": "画像・写真：交通反則金のキャッシュレス納付導入へ：時事ドットコム 時事ドットコム",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:03+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "41a3f3a76cc61a6d",
-   "title": "KB国民銀行、中国でQR決済開始 現地アプリ不要で為替手数料は100%優遇",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMWtsNUw3enZOOFVCOWZVOEhNRDBveEN4dHVCbjFuTlNrVVVGZHNvUEtydXFzRHNaVTBlMmRxb2ZxTmQ4dWpCUzF4Z0M4UHJvbTlwYXhZcWhUbVEwY3JkdTJYZnRSckMzQUV1V2ZkSzlYR0o1dDV6OHpzQmZzU0V5d0tQWUFoVU45dE5VaVlwTVNfZnZHTzNsSElTbmR1b1Y2X3JJTGlOQWU4aVEwckFWMjY1VlEySldOWnl0ZlVuRGQ4SWJteWdRakdpd2w0SkZteFdDbnlLUnp0Tm9sZklhN080Yi1IekU?oc=5",
-   "source": "디지털투데이",
-   "summary": "KB国民銀行、中国でQR決済開始 現地アプリ不要で為替手数料は100%優遇 디지털투데이",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:52+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
