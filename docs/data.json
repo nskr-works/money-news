@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:39+09:00",
+ "updated_at": "2026-12-16T04:33+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,36 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "9121678757695039",
+   "title": "「お金持ちしか入れない」空港ラウンジの検索が2年で6.6倍に 「SFC修行」は1年で77%減【NyamoWorld調べ】",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000195642.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社NyamoWorld] 株式会社NyamoWorld（クレジットカードと旅行の情報サイト「NyamoWorld」を運営）は、空港ラウンジ・高いクレジットカード・航空会社の上級会員に関する言葉が、日本でどれだけ検索されたかを2年分（2024年11月～...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-16T04:10+09:00",
+   "company": "株式会社NyamoWorld",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
+  {
+   "id": "faba3b65bb3f21f4",
+   "title": "【ドラッグストアに関する調査】ドラッグストアで食料品を買う場面は「ドラッグストアで買い物をするついで」がドラッグストア利用者の4割、「安く済ませたい」が約25％、「近くに店舗がある」が2割強",
+   "link": "https://prtimes.jp/main/html/rd/p/000001865.000007815.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[マイボイスコム] ＜＜ TOPICS ＞＞ ■ドラッグストアを週1回以上利用する人は3割強。そのうち、「ドラッグストア独自のポイント」を貯めている人は6割強、「共通ポイント」が5割強、「決済サービスのポイント」が3割弱 ■ドラッグス...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-16T03:10+09:00",
+   "company": "マイボイスコム",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "dd58ef1efa21b68e",
    "title": "山口県初！ 下関～福岡線の高速バス「ふくふく号」でクレカのタッチ決済乗車が12月22日開始",
@@ -39889,32 +39919,6 @@
    "type": "news",
    "published": "2026-10-22T13:52+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "b4ce66b97a1bf69b",
-   "title": "警察庁、青切符の反則金にキャッシュレス決済導入へ",
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNVm0xX2o5QXotVkRMZThuLUNjdnk3NHVSSldGempsUEVxUnpUMDVkRTRDU2RIbTJfVHVDdlhZUXBpLWhfejZjZTl1bUZxOTlhaV9LbnhrcTIwS0hQYVBFWEgyVklhdUR6S19rLU9hRUlUbVUzclp2bG5ETjJMMVM1ZGkxZXRIbFE3aWVhdmoxbjE1Z3R5al9mTm5leG5WZUYzZklqMnRRMnhNdmVNdkpZdDNoNDh4MTUyaThpT08zOFFIU0JoSWpQTEx5eVBnZUFrOGhoTXgtQ2VNeVdCTmYxYUFrcDY2RkJyd2JxTDQ2SVdCQzBsZVp6UGI3RHB1WVk3VHJ2akU2a3gyd2N4R3FEeEg4ZDR3NzFjXzdwLUNfNC1PYzBsVXU0UmFlZjVEeUJ1X3pxMkROQnZBc2RNWEVzNXBJUEc4UlN5MDh5MlhYWUZWbFZTMUpxX3lESkh1ZHZyWjB4Z2NQaGNXM21LU01xc0hyaS1VbTc5WG5QVEk2djFUSkhCbEJHMTgwNA?oc=5",
-   "source": "SmartNews",
-   "summary": "警察庁、青切符の反則金にキャッシュレス決済導入へ SmartNews",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:37+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "e45272f656810524",
-   "title": "警察庁、青切符の反則金にキャッシュレス決済導入へ | スマートニュース",
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNVm0xX2o5QXotVkRMZThuLUNjdnk3NHVSSldGempsUEVxUnpUMDVkRTRDU2RIbTJfVHVDdlhZUXBpLWhfejZjZTl1bUZxOTlhaV9LbnhrcTIwS0hQYVBFWEgyVklhdUR6S19rLU9hRUlUbVUzclp2bG5ETjJMMVM1ZGkxZXRIbFE3aWVhdmoxbjE1Z3R5al9mTm5leG5WZUYzZklqMnRRMnhNdmVNdkpZdDNoNDh4MTUyaThpT08zOFFIU0JoSWpQTEx5eVBnZUFrOGhoTXgtQ2VNeVdCTmYxYUFrcDY2RkJyd2JxTDQ2SVdCQzBsZVp6UGI3RHB1WVk3VHJ2akU2a3gyd2N4R3FEeEg4ZDR3NzFjXzdwLUNfNC1PYzBsVXU0UmFlZjVEeUJ1X3pxMkROQnZBc2RNWEVzNXBJUEc4UlN5MDh5MlhYWUZWbFZTMUpxX3lESkh1ZHZyWjB4Z2NQaGNXM21LU01xc0hyaS1VbTc5WG5QVEk2djFUSkhCbEJHMTgwNA?oc=5",
-   "source": "SmartNews",
-   "summary": "警察庁、青切符の反則金にキャッシュレス決済導入へ | スマートニュース SmartNews",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T13:37+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
