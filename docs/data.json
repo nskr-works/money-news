@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T09:42+09:00",
+ "updated_at": "2026-12-16T12:06+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,73 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "5f084fc7e7873679",
+   "title": "auフィナンシャルサービス、充電不要の決済リング「TaP RING」発売 au PAY連携",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2165200.html",
+   "source": "ケータイWatch",
+   "summary": "auフィナンシャルサービスは12月16日、指輪型の決済デバイス「TaP RING」を発売した。価格は2万4800円で、Amazon内の「TaP RING」販売ページで取り扱う。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-16T11:48+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "5fecf90a4cdf2ea8",
+   "title": "日本のキャッシュレス決済比率は58％？ それとも46.3％？ 2つの数字が存在する理由とは",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzSW9Fd0p1enBzR01YWnozRjlQMFBaUDBlXzBCNmtNZXpuQWt5V2ZiV1BVWUE4X2NKTXJURWI0dEJvdFRCc0YwU3pnQQ?oc=5",
+   "source": "DXマガジン",
+   "summary": "日本のキャッシュレス決済比率は58％？ それとも46.3％？ 2つの数字が存在する理由とは DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T11:42+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "ea82d3b4d95e5c29",
+   "title": "名勝・渉成園、通常非公開の大寝殿や白書院を拝観 東本願寺 特別参拝をダイナースクラブ会員限定で2027年3月27日に開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000341.000030208.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ダイナースクラブ] ダイナースクラブカードを発行する三井住友トラストクラブ株式会社（代表取締役社長：山口 信明）は、ダイナースクラブ会員を対象とした限定企画「真宗大谷派 東本願寺 特別参拝」を、2027年3月27日（土）に開...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-16T11:40+09:00",
+   "company": "ダイナースクラブ",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "f41d9f22d8100d5f",
+   "title": "交通系ICカードで上高地／乗鞍高原の玄関口へ――アルピコ交通が上高地線に「Suica」導入 Suica／モバイルSuica定期券にも対応（注意点あり）",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html",
+   "source": "ITmedia Mobile",
+   "summary": "アルピコ交通が、長野県松本市を走る上高地線で「Suica」を含む交通系ICカードによる乗車サービスを始める。これに伴い同線で完結する「Suica定期券」「モバイルSuica定期券」も登場するが、Suica定期券についてはJR松本駅でのみ販売する。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T11:15+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "a6f3dd6818dbf72a",
+   "title": "クレジットカード「ローソンPontaプラス」の最大15％還元対象店舗の追加について",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YaDJNdFp3UVY5ZllBM3ZSR1BrWlNyQlo3TklYSFE3aGpfTDZNalI1dUhxN2ljbDE0aGYxU3VTRjBFTldlYUduU2dSb1RDc254d0g0NE1jd3M4cXpoU2NpYk9ULVdtLTJ1Nnc?oc=5",
+   "source": "PR TIMES",
+   "summary": "クレジットカード「ローソンPontaプラス」の最大15％還元対象店舗の追加について PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-16T10:14+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社ローソン銀行"
+  },
   {
    "id": "ebf5ef36ca10d80b",
    "title": "本当にあった「キャッシュレス決済」体験(173) 【漫画】ポイントが二重取りできるから家から遠い店までわざわざ通っていたが……",
@@ -737,6 +804,19 @@
    "via": "ITmedia Mobile"
   },
   {
+   "id": "105678d955a94acd",
+   "title": "【2026年12月最新】ファミペイのキャンペーンまとめ！新規登録でお得な特典がもらえる！",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02YXBoVUVJS3VVSm9YcDBkcjlzSFZ0VTh6U1Rvdm1oMDl6aDhZQ1M1NkR1Rkplb1kwaGJvS3haamp3alJEd1dFUA?oc=5",
+   "source": "マイベスト",
+   "summary": "【2026年12月最新】ファミペイのキャンペーンまとめ！新規登録でお得な特典がもらえる！ マイベスト",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-15T00:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "895aa5ff47bb0a2d",
    "title": "西武・そごうが電子マネー「nanaco」の取扱いを2027年5月末で終了 決済とチャージが利用不可に - ITmedia Mobile",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xR0otMmw4NnczMWxGVUFfd045TGJwQ2dZYi02Ny1FcEVaNzA4VGN5ZDI4Xy02RkNILVNOelFoYWttNXpqY2FELW9fUUo1R1ptUkd2M1lycDRYOU9aY3VnZ0VSQlJ5aDV6VWo4T2Fib9IBaEFVX3lxTE1kdTc0X05pS0JCXzAxZFVEam83QjI0bXU3cVBCeTJ6dWZ1RG1UUk4zUUlEZnk5OHF0bjR6ZHJRQkJCc0lUZmdFbE5DZVhTSHBDN0VUY3lOSzQ2SGFpZENlUUM3V25YMk56?oc=5",
@@ -1251,6 +1331,19 @@
    "via": "Googleニュース「コード決済」"
   },
   {
+   "id": "c48ddf8380fa7148",
+   "title": "トライアル傘下SU-PAY、電子マネーの顧客管理システムに不正アクセス 約1万300人分の情報流出を確認",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZWDVVc25KUS1QV3N2WkdMSXJ5S1Y3d3hkTVFUWkZRc0pwTnBIYTlqMFpNS1IzVkRoYkt0cFVfTGdDSUYxb1ZINA?oc=5",
+   "source": "株式会社アクト",
+   "summary": "トライアル傘下SU-PAY、電子マネーの顧客管理システムに不正アクセス 約1万300人分の情報流出を確認 株式会社アクト",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T09:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "c496f25f412cfb0d",
    "title": "Suicaの経済効果とは？JR東日本が創出した日本のキャッシュレス社会の原点を探る",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mamNUdlhBSG02cGdNSm9uemNQSzZnWmplbWhmekIxMEg4dEJKTXV0MGY4RFEzSmY3Y0xydHN1QnFtMmZo?oc=5",
@@ -1492,6 +1585,20 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "b3fadebadc78c1c7",
+   "title": "LUUPがPayPayに対応！ クレジットカードなしでも利用可能に",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43dEhnMTlwYVJLbl9ZbVpmdzVFaG9DVnA5dWFCM3pRVnkzMjV5bU1CX1N6Z1k0LUhlVjRETzM1MkU4SGpNR1N4T0hGd1pQZw?oc=5",
+   "source": "ポイ探ニュース",
+   "summary": "LUUPがPayPayに対応！ クレジットカードなしでも利用可能に ポイ探ニュース",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T09:21+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "6800afd62f753119",
    "title": "『涼宮ハルヒ』の聖地を守るクレカが誕生 オタクが買い物すると図書館保全の寄付が発生",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fVld4dDhzOE4tQm5VQk55dnJ2YTNtMWFDVl9PU3VHTXRtYjZiUjBTdFhxX3RTOVpGM0xucXNkM2d2dDBJM3BpRA?oc=5",
@@ -1502,6 +1609,19 @@
    ],
    "type": "news",
    "published": "2026-12-13T09:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "f4297e0ac62d0ae7",
+   "title": "「黙ってクレジットカードを取ったって、そっちの控えに書いておいて」新人スタッフに詰め寄る客。だが、冷静な反論に言葉を詰まらせた",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqME1PODJ3aDYwdnlGQ3hDcjhkWUlfRXFjZ0F0VjZCQ2ZVWG5wM0swWlNlci02UGZSbUE2STFDZE1CRzJyYlBPX1dUQ3E4QTZuNzRTdkN2RHpPQlgwaHI2TXdycVU?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "summary": "「黙ってクレジットカードを取ったって、そっちの控えに書いておいて」新人スタッフに詰め寄る客。だが、冷静な反論に言葉を詰まらせた 千葉テレビ放送株式会社",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T08:30+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39792,133 +39912,6 @@
    "type": "news",
    "published": "2026-10-22T17:55+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "7559d8b51ae16142",
-   "title": "「中東の看護師」名乗りインスタで急接近…50代男性がロマンス詐欺の被害、電子マネー2万4000円だまし取られる 富山・上市町",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiYnEyRm4wYUhWcXBGMUxXNnlaQkJzSGM0R0NjM1BGRV9LTUxnV2YtWWoycGczNnVEM0FXbktyMHh6NmtPeFRvQ2hfZXpNY2lpQ1YtQU9fUVp5Zw?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「中東の看護師」名乗りインスタで急接近…50代男性がロマンス詐欺の被害、電子マネー2万4000円だまし取られる 富山・上市町 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:52+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "0fbe53813a214755",
-   "title": "交通違反「青切符」キャッシュレス可能に 来年7月にもクレカやQR決済（FNNプライムオンライン（フジテレビ系））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSUIwQ1Y3MUJiWHBseW83ZXhVS0tkRU1uc1MtcE1hS0ZWai13SFllYVhrV0pUaUdlcE5idktyMDBVamVwTlkzb2xlYWxuQkswR3dzQXl5R0k1UXIyTFN4LU9sQjdsWW1UMldnTHF3T1lHNkpTYklwNTNGOV8zTzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "交通違反「青切符」キャッシュレス可能に 来年7月にもクレカやQR決済（FNNプライムオンライン（フジテレビ系）） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:50+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "ce67b06df2c94c2a",
-   "title": "交通違反「青切符」キャッシュレス可能に 来年7月にもクレカやQR決済",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NX29NQ1c1OVI1Rm03UTR5SVROZjMxX2FQTU5HVTR6dVVXUUh2R3cwa2phdzBscm9QRkN1bDhJLXFNWTZCMjJYUGx4TElKZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "summary": "交通違反「青切符」キャッシュレス可能に 来年7月にもクレカやQR決済 FNNプライムオンライン",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:49+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "66ea8af78a03a754",
-   "title": "毎日の電車移動でお得にポイント還元！普段の買い物まで見据えたクレジットカード活用術",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnZTQxa1Q3ZzdCNUxfZ0pWUmtEZzh6aEZldnpSejFERTJMeXMwMFY3MW1QQTdCalFzMGtteFNEOTdWYVpnaEZ5eUZYOU0?oc=5",
-   "source": "DXマガジン",
-   "summary": "毎日の電車移動でお得にポイント還元！普段の買い物まで見据えたクレジットカード活用術 DXマガジン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:09+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d51e3401b5523be9",
-   "title": "モバイルSuicaの新決済「teppay」を早速試した 店員への伝え方や決済音は？ スムーズに決済できる？",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/20/news079.html",
-   "source": "ITmedia Mobile",
-   "summary": "JR東日本は10月20日、モバイルSuicaの新コード決済サービス「teppay（テッペイ）」の提供を開始した。本記事では体験イベントでの実際の操作感や決済音の仕様についてレポートする。あわせて事前に知っておくべきチャージ方法やオフライン利用時の注意点を解説する。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:00+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "a48c426a51b30f38",
-   "title": "モバイルSuicaの新決済「teppay」を早速試した 店員への伝え方や決済音は？ スムーズに決済できる？ - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpejQ2Y1lQZmV4dld3N2hWT2dMTFJIWXpLb2dDQTBVTDU3MkFKVGozZk5OLXRtQmdRdGtMR1N2ZGFqeC02eXNuRm9WMG9SOFNRMGo0ODZhT21tZ2RNendoZk4wdnAyMGtsU3paLWhOMNIBaEFVX3lxTE5TZndQQk91cU5Tdnp1LWREWmZ3Z0EzZjQyZFljNUs5VTZIa3ZNOEZVdzkxU0RSOWZFd1hRcXFqY1d6d0FOQzBpUDQ3S1lVMjNfUkVYUVRMclc5ejVIbHl0ZEg0VzFHck5a?oc=5",
-   "source": "ITmedia",
-   "summary": "モバイルSuicaの新決済「teppay」を早速試した 店員への伝え方や決済音は？ スムーズに決済できる？ - ITmedia Mobile ITmedia",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T17:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "11406029f425a905",
-   "title": "メルカリ、オンライン専用のJCBカード番号を発行",
-   "link": "https://www.watch.impress.co.jp/docs/news/2150424.html",
-   "source": "Impress Watch",
-   "summary": "メルペイは、オンラインショップで使えるJCBブランドのカード番号「オンライン決済用カード番号」の提供を開始した。「メルカリ」アプリから申込める。",
-   "categories": [
-    "code",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:45+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "c78c79802b343e19",
-   "title": "全国のイエローハットで「AEON Pay」利用開始",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzWEdvSW15OTJnWUNTR3R0cURjd2dzY2xCei1rWFZrQlhxUm9OeFczbENFYU5DdFlVZElwX3kybzV3TThDRmhXWmJRN3FfUQ?oc=5",
-   "source": "アットプレス",
-   "summary": "全国のイエローハットで「AEON Pay」利用開始 アットプレス",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "@Press（決済）",
-   "company": "イオンフィナンシャルサービス株式会社"
-  },
-  {
-   "id": "4b2f895f831bf673",
-   "title": "青切符、キャッシュレス化 警察庁検討、クレカやコード決済｜社会｜全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BT0NaTzFRU0tGYUZxOUhPQ2lGRTRVQUVsQ05Wa1hvbXU2STlFdHZZWkxINk5FMFRybWNOVFlMQTVCUllZaWFWYjYtWHdDa05YU1ZjLXVlOA?oc=5",
-   "source": "北國新聞",
-   "summary": "青切符、キャッシュレス化 警察庁検討、クレカやコード決済｜社会｜全国のニュース 北國新聞",
-   "categories": [
-    "cashless",
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「コード決済」"
   }
  ]
 }
