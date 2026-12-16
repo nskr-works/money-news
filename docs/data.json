@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:36+09:00",
+ "updated_at": "2026-12-16T21:51+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,97 @@
  "topics": {},
  "items": [
   {
+   "id": "d16a944c3a3a7235",
+   "title": "NayaxがSimplePayと提携、ハンガリーでキャッシュレス決済を展開",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9La2t6OUJFb1BxOEpqOHpXd3FhbVEtOWZxM2p4WW1ZMEJMYUx1SERWUXJSZWFLdWtmZGdKQmJEN25NOVhmbFExYVVZZ0xkRy1BYmM1NUZ0Z0l0cXJHTlNpLW9tMm1qWFgyek1SdlNjOEw?oc=5",
+   "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "summary": "NayaxがSimplePayと提携、ハンガリーでキャッシュレス決済を展開 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T21:36+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "851129f2d6d92588",
+   "title": "ソ・イニョンの父、クレジットカード限度額100万ウォン「ぜいたくは罪」",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOC1hUlM3SGkyZVF4YXRyMjVWNmNLTlpzX21pbW1LdDdNVXc4dVd0LUlkM05JUXRFSEhmSEhVbXo5WE45SXJ2UXhMczFuOEVpZWk5d0w2aXdwN3BHMF9qc3diX1kwX3ZvVHVUZUswX1hUZlpHcWo3TGd2VDBtY2V1ZVR6eXN0WEU?oc=5",
+   "source": "조선일보",
+   "summary": "ソ・イニョンの父、クレジットカード限度額100万ウォン「ぜいたくは罪」 조선일보",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T20:34+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "080f203c597f58c4",
+   "title": "六花亭クレカ情報流出 不正利用の被害、新たに7件確認 流出は4897件",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdWtOUTc5TEpPaGctQklDaUgwMGEzMWNta2VNVlFYSnZkZHZ3Vjl2bE1NZTllWG9ZX1BXQU1tbmNpblVxZmU2NnhQV0tuM0FqVFBOSVRUamlNUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "summary": "六花亭クレカ情報流出 不正利用の被害、新たに7件確認 流出は4897件 北海道新聞デジタル",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T20:24+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "82c144211fdde8a8",
+   "title": "アマゾンでVポイント決済サービス開始 三井住友、還元率も高く",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SNFk0U2JCOERfRWhZeFJ5a1ZBTEZLYzh4a1lTcmFnUUFPTjJfRHRpVnhhbGZCZ2hEX2I5Unl2X2dGWmg5NGlCbkRKNTFEOC1SNmVJTldSVk82UmZYd3ZCZm80N3BWbXVJd1U2ZXgzbG9GcTlkWGc?oc=5",
+   "source": "サンスポ",
+   "summary": "アマゾンでVポイント決済サービス開始 三井住友、還元率も高く サンスポ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T19:32+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "ca2a770085739e5f",
+   "title": "「子どもスマホなし？ 時代遅れね」お年玉をキャッシュレスで送る義姉。息子のまさかの『返し』に愕然",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3I2dHAzcGpPMzdZc2FadGhTVmo4UE95amI2bV9reW9tUEZiTnM5cEgtbDljbDViTFc5b2d6U2wyLW56R181ckpUZUEzZ2d2YWo2YnJDblI0SzZPcF9IaWhQZGxDZzhyZnIyS05zTHdiZlRsYldJMlgtdl9QV0tPSnpER19Qc3Y2TllGTkwyTnhJVDU4bS1ZcEduSlptR0s3LUktWFZNWjdXRjdYdXkzT3dLLWfSAboBQVVfeXFMT0dRZ04yblh1MUtrbDNNYUFZclFsME1FU1h0QmVtXy0yZmJxOS1BWWVSSlZZMjJBVkM4bWMyUjBJQlRfbkhlbVc4NVZtbzNBMndPS2VsUUR6bUkzOXZmOURMMXlhdV8tWkdZcFNsR1VmakIwUk1VZEtMT0lCOW9SbjZKaVRQak5zQmhqWngtay0zWEJSMVpLdnQ1akU4SEptb0ticktzX1dGS3MyYksyLWdHZENidGg3eXd3?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "「子どもスマホなし？ 時代遅れね」お年玉をキャッシュレスで送る義姉。息子のまさかの『返し』に愕然 ｄメニューニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T19:31+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "8a09dc84de246307",
+   "title": "AmazonでVポイントが利用可能に 三井住友カード決済なら最大1.6％還元",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news102.html",
+   "source": "ITmedia Mobile",
+   "summary": "アマゾンジャパン、Vポイントマーケティング、三井住友カードは12月16日にAmazon.co.jpでVポイントサービスの提供を開始した。AmazonアカウントとV会員番号を連携すると1ポイント＝1円相当で利用できる。対象の三井住友カードやOliveフレキシブルペイの決済では通常のポイントに0.6％分が上乗せされる。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T18:59+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "5c47ec8a81f053da",
+   "title": "六花亭、クレカ情報流出は4897件に確定 不正利用疑い8件、検知体制の不備認める",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTDVnNjdXa0dOZGVKbHdwbDFCeHpMdl9xWHNzdnB2aXoyN29zY2NFd09ZX0w4ZkE0TWJJLVBFMGhJejFpODNpQ2k1ZzQ4MTczZEUyZHBNZnVLM3k2c2VDamhuNFdEbjdUcXZCVFNOU0hEbElD?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "六花亭、クレカ情報流出は4897件に確定 不正利用疑い8件、検知体制の不備認める BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T18:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "5cf515dfedb79a30",
    "title": "愛犬や愛猫の写真がクレジットカードに！ オリコから「アニコムふぁみりぃカード」登場",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12SThrRlRLdEs5UUNaMXFWUGU4WGxRSl9YeFhYWG1GbVhRbTd4XzY3YUhpT3UtUVNkSlVQNVlCSkRybVo0d1dZeW1meElIdw?oc=5",
@@ -41,6 +132,21 @@
    "type": "news",
    "published": "2026-12-16T17:20+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "4e60b2fd36353e79",
+   "title": "指輪をかざして決済できる「TaP RING」発売 au PAY プリペイドカードと連携、Pontaポイント還元も",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news094.html",
+   "source": "ITmedia Mobile",
+   "summary": "auフィナンシャルサービスは、決済リング「TaP RING」を販売開始。au PAY プリペイドカードと連携し、国内外のMastercardタッチ決済で支払いできる。チャージした残高の支払いに応じて200円ごとに1Pontaポイントがたまる。",
+   "categories": [
+    "cashless",
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T17:03+09:00",
+   "via": "ITmedia Mobile"
   },
   {
    "id": "3d164f324c46f300",
@@ -456,6 +562,19 @@
    "type": "news",
    "published": "2026-12-16T10:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "3819ecc025396545",
+   "title": "六花亭、不正利用疑い8件確認 4897件のカード情報全桁・セキュリティコード流出 再発行呼びかけ（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84V1NQeGFPYi1EaHg5YmVFTVpyUkZxb2FyM0R6cjY4TlUzQmNvcE41S0tvV3lhcmRvSFFwN2d0VklGRzlZZFFHWlpXWm90TndicWxEZENsa3ZYem1mazB4TE55aHBTSk9aRnprWFJuSEdwdFk3OTBkQi1WMTlkQXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "六花亭、不正利用疑い8件確認 4897件のカード情報全桁・セキュリティコード流出 再発行呼びかけ（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T09:39+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "ebf5ef36ca10d80b",
@@ -39785,127 +39904,6 @@
    "type": "news",
    "published": "2026-10-23T12:16+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "4bfae26a8044baf6",
-   "title": "「セカイカート」が決済サービスとの連携機能強化",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qNHI5My1RcU4xaWp2VVA1alpveUdpVFh3ZTR2Q3JadUtZRm9mdlIyUFpQUW9SWWFGRk5tSnplODc3RWtMTzJabmNiV0JfWEhfM0ctQ0g5ZHN4X3hVZ0hEdkJ5WXhEeGJ5clE?oc=5",
-   "source": "PR TIMES",
-   "summary": "「セカイカート」が決済サービスとの連携機能強化 PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-23T11:33+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ジェーエムエーシステムズ"
-  },
-  {
-   "id": "fe578749aab91d3f",
-   "title": "「セカイカート」が決済サービスとの連携機能強化 | 株式会社ジェーエムエーシステムズのプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qNHI5My1RcU4xaWp2VVA1alpveUdpVFh3ZTR2Q3JadUtZRm9mdlIyUFpQUW9SWWFGRk5tSnplODc3RWtMTzJabmNiV0JfWEhfM0ctQ0g5ZHN4X3hVZ0hEdkJ5WXhEeGJ5clE?oc=5",
-   "source": "PR TIMES",
-   "summary": "「セカイカート」が決済サービスとの連携機能強化 | 株式会社ジェーエムエーシステムズのプレスリリース PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-23T11:33+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "株式会社ジェーエムエーシステムズ"
-  },
-  {
-   "id": "8570506e3be59703",
-   "title": "電子マネー購入「待った！」 特殊詐欺被害を阻止、ローソン二戸福岡店に感謝状",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BUUZKR3c4b0JLXzBMbW9hNUY1Tm1jYXJORUZWYlp1UmtNV3ZFWFBzakJyS3dlQmxTYmNpS0ZCRGFLTmZWcXNONy1JaVdSSlNENDdWeG1SbkYzNENBTUttLVZaLXFtMTA?oc=5",
-   "source": "デーリー東北",
-   "summary": "電子マネー購入「待った！」 特殊詐欺被害を阻止、ローソン二戸福岡店に感謝状 デーリー東北",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T11:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3863d536c23e2b21",
-   "title": "【エムディー株式会社】開業後3ヶ月以内の黒字化率64％の実績に学ぶ歯科開業・経営をテーマにSBペイメントサービス株式会社と共催オンラインセミナー開催",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00RDhHWGJRSjVEcWwxUk55WFpWdW9BT0ppejdZX3EwVjhkd29wVThhUW8wT3RFX2RLb19pal9RTkNaN1hEQnNWYUFQWm5iUTFVeXlqRDhIREM3VzQxS0I5cVNrRF9WMmJZa3c?oc=5",
-   "source": "PR TIMES",
-   "summary": "【エムディー株式会社】開業後3ヶ月以内の黒字化率64％の実績に学ぶ歯科開業・経営をテーマにSBペイメントサービス株式会社と共催オンラインセミナー開催 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-23T11:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "エムディー株式会社"
-  },
-  {
-   "id": "4560cd33bc2c9523",
-   "title": "韓国金融当局、与信専門金融会社の不動産・建設融資に30%上限を新設…カード会社にPGリスク評価を義務化",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1bWhmWGhjekJDaGw2TWpDdjVXbEFNSjdFUVRsaWkzVGdVcks2bUpyYmZrblE0SzFmSjdYZngyRXhRa18xUU1CLVBYUkhialk5T0FrUllpUUFnaWsxVlZJREpLYW1RNkZEWlRYNlhGNU9xTHdl?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "韓国金融当局、与信専門金融会社の不動産・建設融資に30%上限を新設…カード会社にPGリスク評価を義務化 BigGo ファイナンス",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T10:55+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "a5cd6d54e3f3ce05",
-   "title": "入園料決済サービスご利用についてのお知らせ｜ニュース＆トピックス",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uOXBIQUNqNGVGUkV2U1hlcllHOTdFYllPSW03bkwzMG9sY045N0dMaWpDQW4zc1c0cGRUNlRDUFU3ZU1ncDNFVFpDYzN3bHN3R19Dd3VIQ0NuS2M?oc=5",
-   "source": "到津の森公園",
-   "summary": "入園料決済サービスご利用についてのお知らせ｜ニュース＆トピックス 到津の森公園",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T10:31+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "4d1e939e72411b62",
-   "title": "「GMO後払い」、後払いからクレカ切り換えのオプション機能を提供（日本ネット経済新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fMWREWmg4Y1dSZW9hUlhqdExyaFFwNlJGZkxwcDhoaE1Dc0l6UV9WQ0RTbkNFd2d3azBBYno4RTZiN3h3b3RPb19neloydzI1ZEw1WTNrTmRYSEtHeTE5aWZxLXNaYjdLcnlqUU9zem84REpoQ1NWRzRWMXB0eGc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "「GMO後払い」、後払いからクレカ切り換えのオプション機能を提供（日本ネット経済新聞） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T10:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "96e7ecffdbebfd24",
-   "title": "【画像】プログラミング言語「PHP」 デジタル商品券や電子マネー使えず 空港のホームページも閲覧できず 大分",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGQ0Z1YWY2THBzUGVzd1FnV0hxb0xaOG9rTW1UR2VJVm1sRFlXRWFrYVZsN19Ock9seUd1aWlLV1QyY1BpUkk0TnlUS3FidEtVMmRLb3MwOGVNSG9TRElhelZOcnlhb2Uxc053Rjh2NjZsdkltdGVqM0g5WjI?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】プログラミング言語「PHP」 デジタル商品券や電子マネー使えず 空港のホームページも閲覧できず 大分 ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T10:22+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "8c277cb1ceef10c0",
-   "title": "金融委員会、与信専門金融会社の不動産融資規制を強化 カード会社にPG事業者のリスクの四半期点検義務",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYzBWYXQ5WmpwVGVpS2FXMzNaRVNFYmFpa0RBaWZHMmIwT3dTb1pQbkNyeDMwaDU5dVdhZHBZZC1iU0Z6dFQzUElGc3R0dTd4TVA3Ml91UGwxQzJTNHJfaFFIb2lTcEVPa2doUGFBTXlNTG5lbUozQ2hkNTlQMzRvMFU1Zm0ycE1mZWttbHJfUklrNHI2RkszVDIwQUhnMkNTcnhORkE2c1VCUEtyUjNYZzJnS3lRVlA0TkpNR3pNdkI5V3U4UjNOSWg5ZEgyVFFTMkdGQVNON1VVLTRITnJxNg?oc=5",
-   "source": "디지털투데이",
-   "summary": "金融委員会、与信専門金融会社の不動産融資規制を強化 カード会社にPG事業者のリスクの四半期点検義務 디지털투데이",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T10:19+09:00",
-   "via": "Googleニュース「決済代行」"
   }
  ]
 }
