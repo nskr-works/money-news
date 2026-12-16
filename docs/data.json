@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T05:51+09:00",
+ "updated_at": "2026-12-16T09:42+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,98 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "ebf5ef36ca10d80b",
+   "title": "本当にあった「キャッシュレス決済」体験(173) 【漫画】ポイントが二重取りできるから家から遠い店までわざわざ通っていたが……",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXNUd1MjhvOUppUkpWZG5pTEZGMjJnMngxYnV3c3hnQnVHOTVtdHl3djFhVWh4QkhRZGV1NHA4cjFMUGJmVmF5V2ZjS19hb09UMFVPTkZDUWRrbmNFeFo5SA?oc=5",
+   "source": "マイナビニュース",
+   "summary": "本当にあった「キャッシュレス決済」体験(173) 【漫画】ポイントが二重取りできるから家から遠い店までわざわざ通っていたが…… マイナビニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T08:23+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "33749023f4f28d6b",
+   "title": "売上がそのまま信用力に、「PayPay資金調達」と「PayPay店舗専用ローン」が描くデータ与信の未来",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zallzY2hONV9OVjhLN2JYOERiTk1JSXJiMFdZbGhvbFlPWHZ1MTVhV3NnNGliN2xHbHFTb1BPY09CMnNEN2JCa2MyWkxsZnZhaVJIUVdXdzhjd2M?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "売上がそのまま信用力に、「PayPay資金調達」と「PayPay店舗専用ローン」が描くデータ与信の未来 ペイメントナビ",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-16T08:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "4a8d96e00df65bb6",
+   "title": "リボ払いの恐怖をゲームで体験！『スカイリム』にクレジットカード追加Mod登場（Game Spark）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tcS1zeFREa19uZ2tOUFB3dnFEREs0dFpKOXdXVjZLRlkzVUQtdmpEbk1SUzc0SThKYURhQjBYVEJJamtyY2ZWcjJ6ZjZVNGI3SVBSLW12bjVkaFg3QzcySmFLSTg1ZXdzaVM0VXNKOEN0c2JNcWN3dzRBYUdQcTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "リボ払いの恐怖をゲームで体験！『スカイリム』にクレジットカード追加Mod登場（Game Spark） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T07:22+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b3c1d0afad418b91",
+   "title": "電子マネーコード伝達67回、計700万円の被害…40代男性が「SNS型ロマンス詐欺」被害に 好意を持たせて投資に引きずり込むワナ（山形）",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Wd201ZzBaTWwycUZ3LU9meHVQSmRnRWJ3bXNPVlI4c3RNajdZU0JaT1hNMVFIU0c3VjJ3S0FBWHdkQVFKeExvRktXcG5IY0MwNVgxREFQN1Vsdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "電子マネーコード伝達67回、計700万円の被害…40代男性が「SNS型ロマンス詐欺」被害に 好意を持たせて投資に引きずり込むワナ（山形） TBS NEWS DIG",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T07:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "4851462dcb1db00a",
+   "title": "バイナンスペイ、インドネシアの外国人観光客向けにQRコード決済を開始 導入記念で10%割引",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GM3h4bGx0MXVhbktTWnNmUkJDVGdYdnRWbktpQXg3dnZuTzFtZVcyVkpnZ0lGVmxEUzE5TGQyVDlEd2ZuNExPbGl3SUxxY2NWYmY2YzBlM1hpSzlQX1FQa1JpQjBDN3ZCQkVyTktfdDlYd0Vv?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "バイナンスペイ、インドネシアの外国人観光客向けにQRコード決済を開始 導入記念で10%割引 BigGo ファイナンス",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-16T06:25+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "ec8d8c98aa3e398c",
+   "title": "クレカ手数料は重荷、でも二重価格は嫌 大阪の商売人が語る本音 [大阪府]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGdGwydUsyM1d5SVVTaDg1MllXWC1wTW0zeGN2ZGd6T1NHVmlwbnNHamFySUxOVk93V3lrUzJIaTlTM3lNWFdUb0NzdTBNWHJ0OVg2NDFZRHNLeXZlRjE0SkNVMURRSzg?oc=5",
+   "source": "朝日新聞",
+   "summary": "クレカ手数料は重荷、でも二重価格は嫌 大阪の商売人が語る本音 [大阪府] 朝日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T06:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "6f279a688b28c00c",
+   "title": "「利益がはぎ取られる」キャッシュレス手数料の重荷、商店街の訴え（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZm95bExNQkxiNThCZ1BSX1Q5LTF2am5IY2RJNDd5TVFfZ2hwQUg3MVFjOGtwUmNBZnNJT2JpNU1rN2JrRXpKT1NhSHhWcTY4TTF1N1cyZFhCUUFqUXZJNm5UOUVJOS1kMnZ4dGwzS2pMd2JEbXR2Zlh1ZlBYOGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「利益がはぎ取られる」キャッシュレス手数料の重荷、商店街の訴え（朝日新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T06:00+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
   {
    "id": "9121678757695039",
    "title": "「お金持ちしか入れない」空港ラウンジの検索が2年で6.6倍に 「SFC修行」は1年で77%減【NyamoWorld調べ】",
@@ -231,6 +323,19 @@
    "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
+   "id": "25b9bbbe61a575e5",
+   "title": "カード不正利用の申告をAIが「不正」「要確認」に仕分け、約75％は判定をもとに補償対応へ ドコモFGがdカードの調査業務に導入（テクノエッジ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95Z254aFdIa21seDJVOEt2clhLcXF0VzlJSnBXZS1ONGdhVWFLUWUyTGE0anhsQ21qT24wTEJmSDU3YVFpMGs3NWxDR1h3aUJOdklqbklIT0tZUUJycHVzRDRmWGtyRXFmWldRcFUxVGdUSmEtS3kzZTdRYW14bjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "カード不正利用の申告をAIが「不正」「要確認」に仕分け、約75％は判定をもとに補償対応へ ドコモFGがdカードの調査業務に導入（テクノエッジ） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-15T15:06+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "81f08ad09a594f6b",
    "title": "SuicaとPASMO、27年3月13日に「新しい改札システム」に移行 サーバー型",
    "link": "https://www.watch.impress.co.jp/docs/news/2164934.html",
@@ -407,6 +512,19 @@
    "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
+   "id": "ebbcc9d6f0bb1d63",
+   "title": "【11月27日第二報】au PAY カードなどの情報3万6416件が漏えい。年収帯や利用限度額も対象、カード番号や氏名は含まれず",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSkdBUmpTZ3I2TlhBQTlKZlhHTmJNYnJCUk9JU0Z2UWtVM2QzVzktZ3Mwd3BucW9GNWdETEdET2xGOE1IM3lVY2FXcVlRY0VjSUJZZ05qU2hUTUNnZTFCWms2WHpKT0Q4SjRlYWRZeHlGNHpPN1Q4aGFxeGh6dEU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【11月27日第二報】au PAY カードなどの情報3万6416件が漏えい。年収帯や利用限度額も対象、カード番号や氏名は含まれず Yahoo!ニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-15T11:03+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "f52b9a3b7db9883d",
    "title": "職場の決済、約8割が不便を実感 スマホ決済を84.2％が希望",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11SVQzMzR3aDV1Y09waERKRUVtX3pmSDBIRmh0N2dzSkZfZW15Rm1acDZpWWJhNnlWcjFPR2hJaUZtTU5EVW5V?oc=5",
@@ -498,6 +616,19 @@
    "type": "news",
    "published": "2026-12-15T08:05+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "ce293d6c9e2171e0",
+   "title": "ECサイトからのクレカ情報漏えいが相次ぐなかで「うちは大丈夫」は誰が決めたのか。いま、経営層に問いかけたいこと",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FTWlTWWZIVmM5VnNXRmlWOENZamlkcTdfTHhGdFpnWmJmZDJFSkdOOUo4VWZEeFh0NjA4WDVNODdNVzhGZjg3Z09Tb091SVJka2kwOHQ1ZkV6QWlB?oc=5",
+   "source": "ネットショップ担当者フォーラム",
+   "summary": "ECサイトからのクレカ情報漏えいが相次ぐなかで「うちは大丈夫」は誰が決めたのか。いま、経営層に問いかけたいこと ネットショップ担当者フォーラム",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-15T08:01+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "6daf1a6e849e6a6f",
@@ -39788,138 +39919,6 @@
    "type": "news",
    "published": "2026-10-22T16:00+09:00",
    "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "93fec9ea523f427a",
-   "title": "全国のイエローハットで「AEON Pay」利用開始 | イオンフィナンシャルサービス株式会社",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzWEdvSW15OTJnWUNTR3R0cURjd2dzY2xCei1rWFZrQlhxUm9OeFczbENFYU5DdFlVZElwX3kybzV3TThDRmhXWmJRN3FfUQ?oc=5",
-   "source": "アットプレス",
-   "summary": "全国のイエローハットで「AEON Pay」利用開始 | イオンフィナンシャルサービス株式会社 アットプレス",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "@Press（決済）",
-   "company": "イオンフィナンシャルサービス株式会社"
-  },
-  {
-   "id": "41c302a1f40c28d9",
-   "title": "空港ラウンジ無料のクレジットカード17選｜海外・同伴者も比較【2026年】",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMUI4cWIxYTY5d2QzSG5NM0xKaXlBWi1JaDF5QWo2QkttVWxRR2lTN2FoMDJycjdGeVRrM0NMbExadk4yRGg2WUs2UUc0SlZocEUxcy15NmtoemFhM2JMOUZB?oc=5",
-   "source": "株探",
-   "summary": "空港ラウンジ無料のクレジットカード17選｜海外・同伴者も比較【2026年】 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5aeee5599e9c4e69",
-   "title": "ガソリンスタンドでおすすめクレジットカード！最強にお得なガソリンカードは？",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WUDlfQzhEQUFfdjlhdEt6bW43Z3g3SjFJV0tpZmhhdTZOWnl1ZjlHeHNTemdkRWtjUExFRm9jOVF2cllQSjN4Z0tRUVNacFFJd3NtZQ?oc=5",
-   "source": "株探",
-   "summary": "ガソリンスタンドでおすすめクレジットカード！最強にお得なガソリンカードは？ 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8b0b5825b8aacebb",
-   "title": "中島ヨシキ、クレジットカードが乗っ取られてしまった事態について語る～10月22日放送「中島ヨ式²」",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iVlFsdmNDeXJHdy1PUUJIT3pRbjFkWWlZZTBVR1JUQ1ducHhZeE1yUWEtRndTeTJYY2dYcVpkQlBkTlVoeDF4MWZyRkdDaG9VYXc?oc=5",
-   "source": "文化放送",
-   "summary": "中島ヨシキ、クレジットカードが乗っ取られてしまった事態について語る～10月22日放送「中島ヨ式²」 文化放送",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "9b9b5fbd60501f7f",
-   "title": "クレジットカードは土日でも発行できる？受け取り方も解説",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FU3QtMWRkMlU0SlZ3UEhCVVVYY19SbWJVNkZSS2RQWVBfNDExTGlDTlpFOGlQOENsV0xtUXgwUHVXTnlYaTY4NHoxN2FjT05aZkZhajF0anU?oc=5",
-   "source": "みんかぶ",
-   "summary": "クレジットカードは土日でも発行できる？受け取り方も解説 みんかぶ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "20d5330884030941",
-   "title": "カー用品店イエローハットでスマホ決済「AEON Pay」が利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rX1RnR2wyQjI4Yms1UHFmdmhnbk1oOUEtRnBEREcySHdEcE9ESmZYVlVqcFRtRDc0U2RKLXJWejZ0Y3dCUWx3ZVFhTVh1bnRMMjFsMXBFdEIxTF9kWkRkVU5kdXpGX0lo?oc=5",
-   "source": "J-CAST ニュース",
-   "summary": "カー用品店イエローハットでスマホ決済「AEON Pay」が利用可能に J-CAST ニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-22T16:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "dcceb10574e1ca88",
-   "title": "「なぜSuica Payじゃない？」 新決済「teppay」ネーミングの裏側と話題のコピーの狙い - Page 2",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LX3JHMERZeUtFSWctXy1IZTNlRVR6NERoX0NtTWxTX2Z2WmhEaVV2aUNhaGRnY0hXSmJpQU9YT00xbWJPLTkwcHZ4UDlJaHlKUF9Qbi1GakV5eV9ld1VEZWNR?oc=5",
-   "source": "AdverTimes.（アドタイ） by 宣伝会議",
-   "summary": "「なぜSuica Payじゃない？」 新決済「teppay」ネーミングの裏側と話題のコピーの狙い - Page 2 AdverTimes.（アドタイ） by 宣伝会議",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-22T15:31+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "b3cfea6b53dd0622",
-   "title": "お金を盗られたら戻るのか｜不正利用・不正送金・詐欺の補償の地図",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sSHV2WWRSWTRYMllMMXR2d3F6LWJpYTNDWUdFdzU2TzhVaF9xZVVMdWRueWVxQldBT0dYd0RaRTUySW5pUTRJalo5S1R3M1k4Z0k2SXpQakhVbWlKMTlZeWFTQUVsR0t3RUtKNUlNRVQtUk0?oc=5",
-   "source": "innovaTopia",
-   "summary": "お金を盗られたら戻るのか｜不正利用・不正送金・詐欺の補償の地図 innovaTopia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T15:24+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "f8a4ed125cc1c3b0",
-   "title": "決済代行 未払いで混乱",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWxUMFJzdGZZZmNzTTlzd2ZBUTR3T3FaNTlGcUx5UXlFc3FjM3g3dHZqUlpTTm9tTHU5TWhMT25yUkFTM21PSU85VncydndFQmJfMEs0NjdYTU0?oc=5",
-   "source": "下野新聞社",
-   "summary": "決済代行 未払いで混乱 下野新聞社",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:47+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "237ac162d3ddea70",
-   "title": "チケット販売サービス「GETTIIS」でクレジットカード関連情報含む会員情報の約31万件が漏えい 不正アクセスを受け発表",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajRkTkFuUFRZUGdJYzNCNmtZQndBWTFadTlwMEg0VDdXdVFQNTJFcFpFcTF6VEhsbkN4dTg1QS04TkpXbmNhUEQ2VFFRd01yVWNIRHE2UFlGdGVSRll4MG45eXh2akQ0VnFhdmJGZmxfN2NfOS1Wd041dDNibGFvWnFSVXRxNDg?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "チケット販売サービス「GETTIIS」でクレジットカード関連情報含む会員情報の約31万件が漏えい 不正アクセスを受け発表 日テレNEWS NNN",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-22T14:32+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
