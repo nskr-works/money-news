@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:37+09:00",
+ "updated_at": "2026-12-17T03:17+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,20 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "64f5ecb24e8686bb",
+   "title": "【動画活用】シャディ株式会社様が加盟店向けプラットフォームの刷新で利便性向上と業務標準化を実現｜メディア博士活用事例",
+   "link": "https://prtimes.jp/main/html/rd/p/000000131.000036279.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社博士.com] [画像1: https://prcdn.freetls.fastly.net/release_image/36279/131/36279-131-fba90d2611ca975ace5137b91ffb57ab-775x366.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-17T02:10+09:00",
+   "company": "株式会社博士.com",
+   "via": "PR TIMES 新着（直接）"
+  },
   {
    "id": "d16a944c3a3a7235",
    "title": "NayaxがSimplePayと提携、ハンガリーでキャッシュレス決済を展開",
@@ -1793,6 +1807,20 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "a43ccb528f6513bc",
+   "title": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携し松屋銀座でステーブルコインを用いた店頭決済の実証実験を実施",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNemNWZ1lqWVg2YUQ1V3BLWno4U1RMZHptT0FZNVlzY1FpVk5mem82S3RnRXhjWXE3QzZSNWZzTjRlbHpFOUxWeDF6Z2JtQzN2ekhEbVZSVmd2OWI3Um1Qb3pZcE5rNzZRRkE?oc=5",
+   "source": "PR TIMES",
+   "summary": "デジタルガレージ、JCB、キャナルペイメントサービス、松屋が連携し松屋銀座でステーブルコインを用いた店頭決済の実証実験を実施 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-14T11:20+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社デジタルガレージ"
+  },
+  {
    "id": "d11b94ca436ea208",
    "title": "店舗・MOTO向け決済サービス「Smart TG」と連携（ペイジェント）",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaF80dzdpb3djWFFKNTVIQTM0dHd0MlJyclBJV3Z1QnZjalluQldFSEhHNzFvZXpLRFV2T01saVVVVVJiRkZWVXVFM0JGM3dpV1NGRWpDMl9uQTQ?oc=5",
@@ -2124,6 +2152,19 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UcHFnb0hrV3M5VW5TbkU3aEFLWDFaVWhmZUQ1VjlacDFUWFB6OFk4WHc2RDhIUUpnWllQcUZhY1M5T3E3TU16NUlfSXJydmxkY19wWlUwbDlUWkU4LU9YdXJ3dHM?oc=5",
    "source": "投資情報のフィスコ",
    "summary": "ホテル優待クレジットカードおすすめ8選【2026年最新】無料宿泊の条件と朝食・アップグレードを比較 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-13T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8995964cc4f5b3f0",
+   "title": "還元率2パーセント以上の最強クレジットカードランキング10選！各カードのスペックや年会費の有無を徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zWkVnYjIzc3laWGtlTDJVblRYVXl6UHZmcUxuYzR6TDRWQmlQRFZzdmkzMEtxd0p2S1pFdUhEeXlUX2tXdWJFTHc1OUNJblgtT0RoVnlwcmcxU1R6NHhrQWNn?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "還元率2パーセント以上の最強クレジットカードランキング10選！各カードのスペックや年会費の有無を徹底比較 投資情報のフィスコ",
    "categories": [
     "credit"
    ],
@@ -39864,46 +39905,6 @@
    "type": "news",
    "published": "2026-10-23T12:59+09:00",
    "via": "ITmedia NEWS"
-  },
-  {
-   "id": "9032b39d7a7dc425",
-   "title": "ソフトバンク、最大2860円引きの「おうちスマホ割」開始 20周年の感謝企画",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2150639.html",
-   "source": "ケータイWatch",
-   "summary": "ソフトバンクは、モバイル事業20周年、ブロードバンド事業25周年、でんき事業10周年を記念した「SUPER ARIGATO YEAR」を開始した。スマートフォンの月額料金割引やクーポンの提供、PayPayポイントが当たる抽選会などが順次実施される。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T12:53+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "82b58ff8496f6aed",
-   "title": "お名前.comデスクトップクラウドで不正アクセス FXで不正利用も発生",
-   "link": "https://www.watch.impress.co.jp/docs/news/2150663.html",
-   "source": "Impress Watch",
-   "summary": "GMOインターネットグループは22日、VPSサービス「お名前.com デスクトップクラウド」において発生した第三者からの不正アクセスに関連して、顧客に対しパスワード変更およびログオフの実施を呼びかけた。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T12:46+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "2916b720e2368bb6",
-   "title": "「新生『三井住友トラストクラブ』誕生」を伝えた統合広告が初の広告賞受賞 ～第75回 日経広告賞 コーポレート変革部門 優秀賞を受賞～",
-   "link": "https://prtimes.jp/main/html/rd/p/000000021.000081043.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[三井住友トラストクラブ] ダイナースクラブカード、TRUST CLUBカードを発行する三井住友トラストクラブ株式会社（代表取締役社長：山口 信明。以下、当社）は、日本経済新聞社が主催する「第75回 日経広告賞」において、コーポレート変...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-23T12:41+09:00",
-   "company": "三井住友トラストクラブ",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
