@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:54+09:00",
+ "updated_at": "2026-12-17T14:54+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,36 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "263948cbb31f7769",
+   "title": "Stripe インサイト：急成長する AI 企業上位 100 社のデータが示す 6 つのビジネスとその特徴",
+   "link": "https://prtimes.jp/main/html/rd/p/000000150.000077879.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ストライプジャパン株式会社] プログラマブルな金融サービスを提供する Stripe は、Stripe を利用する AI 企業の取引データを分析し、上位 100 社の成長を支える要因を明らかにしました。 今回の調査では、どのようなプロダクトやビジネスモ...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-17T14:41+09:00",
+   "company": "ストライプジャパン株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
+  {
+   "id": "c01d9f13dcea157f",
+   "title": "トップ営業の「営業知財」を組織全体の武器へ 住宅営業向けプラットフォーム「Archi Insight Partner（AIP／アイピー）」を提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000022.000179566.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[パナソニック ハウジングソリューションズ株式会社] パナソニック ハウジングソリューションズ株式会社（代表取締役 社長執行役員：山田 昌司、本社：大阪府門真市、以下、当社）は、パナソニック ビルダーズ グループ（以下、PBG）（※2）加盟店向けに、住宅営業向...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-17T14:41+09:00",
+   "company": "パナソニック ハウジングソリューションズ株式会社",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "bda72fdf1628bb99",
    "title": "キャッシュレス時代でも「お札も小銭も持ち歩く」が8割超。それでも「財布を別に持つのが面倒」。身軽派365名に聞いた、小さなバッグとお金の持ち方",
@@ -39875,32 +39905,6 @@
    "type": "news",
    "published": "2026-10-23T16:55+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "f3601b0c0802ae28",
-   "title": "JR九州、タッチ決済乗車サービスを本格導入 福北ゆたか線などでも利用可能に、久大本線などでは提供終了 画像（2/3ページ）",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5dktlWTBPM0x5TkdkOXpGSXBmRTRYdEhLaDJnVF9PVm5oZVJFQVNpRWJNLUZGcW5jTzFmbC1nS0YwdHFwSFp0RDhWTnFiQzdQeTA2U28tTThpWXBLdDBwUUFCMVpRVGtfUDM1MGZNd3FVZEMw?oc=5",
-   "source": "Tetsudo.com（鉄道コム）",
-   "summary": "JR九州、タッチ決済乗車サービスを本格導入 福北ゆたか線などでも利用可能に、久大本線などでは提供終了 画像（2/3ページ） Tetsudo.com（鉄道コム）",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T16:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a3f1d2fb2c4d54e3",
-   "title": "西武 タッチ決済乗車サービス 提供（2024年12月16日～）",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LUHczeDU4YVluWFNaWE1tYTBRcjFtN0djY1pYTF9YejJsUVFic3FLNzVVSFlWSVcxcWRycGo4bW82aFlGOGhfeHYtRlQ?oc=5",
-   "source": "Tetsudo.com（鉄道コム）",
-   "summary": "西武 タッチ決済乗車サービス 提供（2024年12月16日～） Tetsudo.com（鉄道コム）",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T16:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
