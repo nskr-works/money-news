@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:17+09:00",
+ "updated_at": "2026-12-17T10:54+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,164 @@
  "topics": {},
  "items": [
   {
+   "id": "bda72fdf1628bb99",
+   "title": "キャッシュレス時代でも「お札も小銭も持ち歩く」が8割超。それでも「財布を別に持つのが面倒」。身軽派365名に聞いた、小さなバッグとお金の持ち方",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zS29sck05RTQ1YTE3cEg4UTFZZndfWU4yWTktOGhEZC1VNnhBV3Jfcm83QlBCRkcyWjFIQjFtVUp4Zm8wZE5wRk54WVJjcXJCSWNJY2N6bjAzNGttaDF5OEJoVXppYmNYaGc?oc=5",
+   "source": "PR TIMES",
+   "summary": "キャッシュレス時代でも「お札も小銭も持ち歩く」が8割超。それでも「財布を別に持つのが面倒」。身軽派365名に聞いた、小さなバッグとお金の持ち方 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-17T10:10+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "合同会社NIG"
+  },
+  {
+   "id": "56286e15ce04d22e",
+   "title": "「タッチ決済」ができずに泣きながら帰った、80代の従姉妹の“リアルな体験”がもとに…脚本家・中園ミホが明かす『アナログナース』誕生のきっかけ",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GZmlLZHQxWnc0Y0ozWkRFbElGaVo5bS12Qi1ONVRoSnVUc292bnF4SEtqck1QLXcycnFuU1J3Qm8wemNwcU1tYklKQQ?oc=5",
+   "source": "文春オンライン",
+   "summary": "「タッチ決済」ができずに泣きながら帰った、80代の従姉妹の“リアルな体験”がもとに…脚本家・中園ミホが明かす『アナログナース』誕生のきっかけ 文春オンライン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "90c6411060f7c066",
+   "title": "ネットプロテクションズの後払い決済「atone」、「アニプレックス オンライン」のデジタルコンテンツに対応（日本ネット経済新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GWTdqSVBNV2MzcDcyWWtqY0NTX0w1bjRwVW5DRVZrVVhaU2toazh3QUNqbVRUMDVkX3gzajR6bmlyd3ltU2dIdWJIcjRLVEtWQWItdXZLMjRjYTZ0SzZjYkt0cFQzUXZGMWR3b1lDSXFsQW9FazAzeVY4LVVoeEk?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ネットプロテクションズの後払い決済「atone」、「アニプレックス オンライン」のデジタルコンテンツに対応（日本ネット経済新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T10:00+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "5c4a0bfbbce078cc",
+   "title": "Naver Pay、海外向けNFCタッチ決済を開始へ 2027年1〜3月に正式提供",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFVFa1cxbFJQMjJzZjlGZmtuTE1ZN1ZudzRUTnJXcVA0ZFpiSm9meDg5dEJrTV8zZUxTTXBDUDBZSEtYR0VzQk1BMHd2X1JjQnU0X21NbWNsUF82eDQwc0VwZ2ZqS0dFd04wOVA0NVFwNlg5QzVic2kwU3FKMTZyNHFVaXQ1NDg3bi1mbi13ZEk2anktNEgzTXNTdWluakFWZHlLQzZkTnJuZU9YY3BjLVpNbFc?oc=5",
+   "source": "디지털투데이",
+   "summary": "Naver Pay、海外向けNFCタッチ決済を開始へ 2027年1〜3月に正式提供 디지털투데이",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T09:22+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "f2d3a2cfe970bad7",
+   "title": "決済リングは本格的に普及するのか？ WearToPayが描くウェアラブル決済の新たな可能性",
+   "link": "https://paymentnavi.com/paymentnews/188231.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月17日7:10（JST） 【日本】スマートフォンやスマートウォッチによるタッチ決済が定着する一方、指輪型デバイスを活用したウェアラブル決済はこれまで大きな普及には至らなかった。利用シーンや対応サービスの限 […] The post 決済リングは本格的に普及するのか？ WearToPayが描くウェアラブル決済の新たな可能性 first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:10+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "4424120a76d645fd",
+   "title": "楽天カード、UPSIDERと組んだ「法人カード発行」と「加盟店開拓」の両輪でBtoB決済市場の創出へ",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cThTTFBfamF1akpWR1ZpazBTYlFYRkRWZWcxZzc4UFlTOTk0Rk5TbUlLckZjVWJEa1RjTGJoMnE5Sk1VWFJIckdOcGxhLVlfeU1OdEx5VDZZV28?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "楽天カード、UPSIDERと組んだ「法人カード発行」と「加盟店開拓」の両輪でBtoB決済市場の創出へ ペイメントナビ",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:05+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "7578d07907fd038b",
+   "title": "ウーバー、クレジットカード再導入を計画 有料会員向け | The Wall Street Journal発",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Lc3VHYnlVTkpCYUxZdURxT1Z0Nm56b1ZZYl9veVc5RTdPWEFScnNmdHJNYU5xV0k0enJsZnVRR01Zc2I0RE1Xa0lqTkw?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "ウーバー、クレジットカード再導入を計画 有料会員向け | The Wall Street Journal発 ダイヤモンド・オンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:29+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0073b5ffd89baeba",
+   "title": "「使う」から「使い分ける」へ。キャッシュレスが定着した日常に起きていたこと",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZMHVJeHJ1TzFGMjJOazF4blJuWHpWSWE2V0NDUGVDbkVqbG16SkxoanhpNUh5MEMxQ2VpeFFtT2JoNS1HeUpBMGlkTk8?oc=5",
+   "source": "電通報",
+   "summary": "「使う」から「使い分ける」へ。キャッシュレスが定着した日常に起きていたこと 電通報",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "031e84b3a1fcdaed",
+   "title": "クレカ低手数料、普及には壁 キャッシュレス推進の課題と政府の役割",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBic29SaXpyb0RlLVdpaE5IZm1qT0RGTDdKREFIS2ozQXF1NzYzMUt6LWt5ZldsMXJMZGwzalJZMTJJUFduX1YyYm8tWWh6ZFhzaFJNSW5TYWFqUFphZkZGcjNTLUNwVFk?oc=5",
+   "source": "朝日新聞",
+   "summary": "クレカ低手数料、普及には壁 キャッシュレス推進の課題と政府の役割 朝日新聞",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "96468f6b9358ed99",
+   "title": "下関市上下水道局 個人情報漏えいか/決済サービスに不正アクセスで",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mU2JncU8taWY2c0FGRGJjZkhEcGhGYTVHZmZGOFNkdmtpdUJPdk9VTnVNY3YzOEdaX1g5U0cySE5uMXhsSTJSamlIbFdoY3hqZUxEODdLd252eXo4dk5WU3J1XzlPNWFRb1E?oc=5",
+   "source": "山口新聞 電子版",
+   "summary": "下関市上下水道局 個人情報漏えいか/決済サービスに不正アクセスで 山口新聞 電子版",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "09483f1f1268fcaf",
+   "title": "連載「キャッシュレス・インサイト2026：日本のキャッシュレスは「普及」から「深化」へ」",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xWlVtSXVKRlNkdVFtMGpfd1hWZHN4WkxSTHc0eHNjNmllc3E4a1NZR1RVLTB4QXFSNUVwTmYtbThWbkNoVzZlLXZB?oc=5",
+   "source": "電通報",
+   "summary": "連載「キャッシュレス・インサイト2026：日本のキャッシュレスは「普及」から「深化」へ」 電通報",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "dc828142d0c8a65d",
+   "title": "アジアは世界のキャッシュレス決済の波を牽引している。",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTkw0Z0gzOGJVMUp3Q0l3V0tSQlBNdDk2RWNHOG15ckNtcGlwR3NvQkdkbGZGdzA2clhiNmNaU0NsanlXM0hvVHFjc2VnLXZ1eWNGcVkzdjNZR2h4aUF2a0lDUHhWTTRzVzQ5RHZmbHZOeV9uOXdncERnYjB5ZkJsNlYzclBXS2pJbWg4cg?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "アジアは世界のキャッシュレス決済の波を牽引している。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T03:55+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "64f5ecb24e8686bb",
    "title": "【動画活用】シャディ株式会社様が加盟店向けプラットフォームの刷新で利便性向上と業務標準化を実現｜メディア博士活用事例",
    "link": "https://prtimes.jp/main/html/rd/p/000000131.000036279.html",
@@ -42,6 +200,19 @@
    "published": "2026-12-17T02:10+09:00",
    "company": "株式会社博士.com",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "22c9f8a96f2905c4",
+   "title": "アメリカン・エキスプレスとフィサーブ、小規模事業者向けクレジットカードを発行",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc2JSdHYyRUlVdUsyQ0s4VFZ3eU95OVFoTDhiRWpKZFZNSHR0ZDNWOGV0elk2YjZsOWc0WmllOF9ETWxza3U2N3YyZWVHZUxwcFd4YW91d0pNZU1hNF9LbWpsVGNyNVdEUmozTWRLSEl0Vi1uUjY0Rlh1MVFPSXJXMXdPSDRaQTNBdnhTbF9IUGpnY2cyUF9HWmZub0NOM3ZjRUs2WHczcUdiVHVPc3k2VENKaw?oc=5",
+   "source": "Moomoo",
+   "summary": "アメリカン・エキスプレスとフィサーブ、小規模事業者向けクレジットカードを発行 Moomoo",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T01:41+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "d16a944c3a3a7235",
@@ -133,6 +304,32 @@
    "type": "news",
    "published": "2026-12-16T18:59+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "a303303885c51860",
+   "title": "六花亭のカード情報流出、不正利用疑い計8件に 届け先住所・氏名も",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kVWF5VF9NQXNPWGp6Mm9oSUNZd3dCVWdPRE9zTV81SFRpQ3k5MlRZT0h0UzlkUXFtWUo4SzZ1U29nMFBzeGFKbG8tSEhUOFhZaU5xNHR5cThVS2paLWtlUVU1a1BSNG1YX0tKVw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "六花亭のカード情報流出、不正利用疑い計8件に 届け先住所・氏名も 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T18:55+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8ced9353229dbc98",
+   "title": "アマゾンでの買い物にVポイント 三井住友、対象クレカ決済で還元率も高く",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaSktnemRCZUVKSEVjdzlxamtwaGRQTWpSMjR1Szd3MVFJYTQ0RzlHNmxEczM1Qm5nSFlHbXhfY3RySW1WQ3dTMEZSZGVVcHNjWXdwVzc3d1RHcndVc1piWFliclZ3LWEzV1dJQ1NvbUFEc3oteVE?oc=5",
+   "source": "産経ニュース",
+   "summary": "アマゾンでの買い物にVポイント 三井住友、対象クレカ決済で還元率も高く 産経ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T18:42+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "5c47ec8a81f053da",
@@ -2991,6 +3188,19 @@
    "type": "news",
    "published": "2026-12-11T14:03+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "67f814f3632653cd",
+   "title": "電子決済サービス 氏名など漏えいか",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Vd0ZKdnNNcEFGWkVwWllCSDNsbWdhdjRrNnkybEVlOU5lLUpEbmtCOExrX3BIaUNwUTU1TUFDWi1NUG80TlFCRDJuNXdNYkFXc0t3WERNSTR3dkk?oc=5",
+   "source": "下野新聞社",
+   "summary": "電子決済サービス 氏名など漏えいか 下野新聞社",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-11T14:03+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "2fda1ccde477a445",
@@ -39691,220 +39901,6 @@
    "type": "news",
    "published": "2026-10-23T16:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "760b41be4c565b80",
-   "title": "teppay、本人確認はなぜマイナンバーカードだけ？ JR東に理由を聞いた",
-   "link": "https://www.itmedia.co.jp/news/article/2610/23/2000002547/",
-   "source": "ITmedia NEWS",
-   "summary": "JR東日本のコード決済「teppay」は、本人確認に使える書類がマイナンバーカードのみで、運転免許証やパスポートには対応しない。その理由を同社に聞いた。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T15:56+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "9bb6697644362086",
-   "title": "Stripe と Anthropic、Claude Duet 内でビジネス運営を支援",
-   "link": "https://prtimes.jp/main/html/rd/p/000000135.000077879.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[ストライプジャパン株式会社] [画像: https://prcdn.freetls.fastly.net/release_image/77879/135/77879-135-517062902719305f5603a2d561f68ddb-1024x512.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-23T15:45+09:00",
-   "company": "ストライプジャパン株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "ad987c5c61791c2a",
-   "title": "JACCA第40回トークイベント：海外消費者の決済動向 2026 ～購入率を高める決済の工夫とBNPL（後払い）活用法～",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zalFrRVpmRVdpbkxsV0FydTNHbzBuVC1qNl9ITjBwRENVbm11al9udUloc1BvdHdSTk1pV0d1aEw2RHhWUWlUVEs0UEFmMXBmNEZB?oc=5",
-   "source": "ドリームニュース",
-   "summary": "JACCA第40回トークイベント：海外消費者の決済動向 2026 ～購入率を高める決済の工夫とBNPL（後払い）活用法～ ドリームニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T15:30+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "e9e56546d0536dfd",
-   "title": "Stripe と Anthropic、Claude Duet 内でビジネス運営を支援 | ストライプジャパン株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mZWhoLXNKODZCSExIUVNmdy1LRkQ2TThkVC1fdnAzT3Z0Zjhaa0RBZXFUaWxEb1NJYkxWSHN5bjEyM1hxTXBZallvY0Jwdkd4eHJINzRkU21Pd0c4TUprZVBmdGVIb2J5OXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "Stripe と Anthropic、Claude Duet 内でビジネス運営を支援 | ストライプジャパン株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-23T15:30+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ストライプジャパン株式会社"
-  },
-  {
-   "id": "6345b3f557660b65",
-   "title": "JACCA第40回トークイベント：海外消費者の決済動向 2026 ～購入率を高める決済の工夫とBNPL（後払い）活用法",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybnkzUE9DY3l3aUgxbXh4SUp0NzhhUC1LMFR1OTU1eW5ya1o3R0JSR01ZNElETVBuaTd0MVozYm5fUEhGMDM2S3Z1Q01rMzNmSWhtY3RYUkdndm0zazNfcEZwdUtXTEo1QmFn?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "JACCA第40回トークイベント：海外消費者の決済動向 2026 ～購入率を高める決済の工夫とBNPL（後払い）活用法 Excite エキサイト",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T15:30+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "031cbd2169ed3cf7",
-   "title": "モビリーデイズに不具合 広島市中心に電車やバス、キャッシュレス決済できず（中国新聞デジタル）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWUZHamlNS3pBQU55VjJHbFBvT2tYQ1pzWHNXdU1obDVsd1MwS3lhckNwaE51TEg0WlZHaGVpcGtkUzZyZTNyaFI0dmdlMXdtQ1lCVGxkTmNhUWZuQU4wTk54NGZHMXFmcmZHUDFEUlVjYUNKSWpTUXFNNlpxODg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "モビリーデイズに不具合 広島市中心に電車やバス、キャッシュレス決済できず（中国新聞デジタル） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T15:09+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "ecbae2ca5e030929",
-   "title": "『Wesmo!推しトクキャンペーン』11月1日～12月29日の対象企業のお知らせ",
-   "link": "https://prtimes.jp/main/html/rd/p/000002421.000095753.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[JR西日本] 西日本旅客鉄道株式会社（本社：大阪府大阪市、代表取締役社長：倉坂昇治）は、9月1日から開催しているJR西日本のスマホ決済アプリWesmo!のキャンペーン『Wesmo!推しトクキャンペーン』について、2026年11月1日（...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-23T14:41+09:00",
-   "company": "JR西日本",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "7c8882e2fd19dca9",
-   "title": "日々の移動にアートとの出会いを。作家のアートで彩るモバイルSuica限定カードフェイスが登場！先着5,000名本日10/23～エントリー開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000625.000039365.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[ヘラルボニー] [画像1: https://prcdn.freetls.fastly.net/release_image/39365/625/39365-625-11a238f42a1d5039721dce7efd5ac838-1671x941.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-23T14:37+09:00",
-   "company": "ヘラルボニー",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "b6538103f6168014",
-   "title": "モビリーデイズに不具合 広島・廿日市・呉市の電車やバス、キャッシュレス決済できず 通信障害か",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWFlzdmtwZ0xyWVRRT3BIOFNwVWFIeHgyNDNDZlk5VXpKeVRnOWd3N0JCVjhSUm5xdkNRNS1XZFBiOFFNS3I2VHFWWm02dW90WUNGdkEwZnlqdw?oc=5",
-   "source": "中国新聞デジタル",
-   "summary": "モビリーデイズに不具合 広島・廿日市・呉市の電車やバス、キャッシュレス決済できず 通信障害か 中国新聞デジタル",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T14:37+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "33e891774ecbc67a",
-   "title": "15歳・高1の息子が「Amazonでクレジットカード」を発行し“数十万円”の買い物!? SNS投稿に「年齢詐称した？」「審査ガバガバ」の声も、なぜ“未成年”がクレカを作れたのか―「今後のクレカ発行」の注意点も確認（ファイナンシャルフィールド）",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRFJ4blNTaDNXQ3lBYWtJWi1FelNoeWF0djFKTVk4T2JDOEZDNzhKeXRfT2dac1FFREV4LTN6dS1zYzhhQWJWZE9TNmo1S1laZ3BjSlRVei1xY3Q1YVpmSXJUUlIwYTRUU0pSUVZHVmlHQnBya3pFdE1YWnhnTndBWHhBdjBZTnBX?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "15歳・高1の息子が「Amazonでクレジットカード」を発行し“数十万円”の買い物!? SNS投稿に「年齢詐称した？」「審査ガバガバ」の声も、なぜ“未成年”がクレカを作れたのか―「今後のクレカ発行」の注意点も確認（ファイナンシャルフィールド） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T14:20+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8f2d1c75f0ecb6c4",
-   "title": "【かたに商店】 一部店舗の「QRコード決済サービス」取扱終了のお知らせ。｜新着情報",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fWlh2UklRWVVLZWhOM3BTSzlYcEZDV0ZaeW1TY0dqUEFZODRqSkN2eXNseVpKb3JzeF9GWHlscDhLMzgxeGxIUTdaSHhqV0xCTmVQSDR6Z1c?oc=5",
-   "source": "株式会社ふじや",
-   "summary": "【かたに商店】 一部店舗の「QRコード決済サービス」取扱終了のお知らせ。｜新着情報 株式会社ふじや",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T14:20+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "c9a44286fba40ac3",
-   "title": "画像3 / 9＞「電子マネーでって言ってるじゃない！分からないの!?」複雑化したキャッシュレス決済に客もレジも大混乱",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56RGhCdU9fRVZjNWRfVVNISUstZmFrRU5qZ00zemVwa2t0MjQ1ZlplQ3VBbURBbjVDWXFsM0J6a192Wnp3Zl9UalB4TUNCbUhLTmRjb0JIMmJEUEZQTVVZbTlodmdIaUYtOFotejhB?oc=5",
-   "source": "ウォーカープラス",
-   "summary": "画像3 / 9＞「電子マネーでって言ってるじゃない！分からないの!?」複雑化したキャッシュレス決済に客もレジも大混乱 ウォーカープラス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T14:04+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "6c9c13d0679a20f4",
-   "title": "全国のイエローハットでAEON Pay利用可能に コード決済なら1.5％還元｜Infoseekニュース",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JT0pmMElfQ292aFlrVVJZLWR1bzNOTnJ5VXFJMWlZUjJkTnBnRjRaRVd2bjhOb0stTlo1VkQwdkxBb3RuZHlEVDAxa3l1Z3MwUGp5TzdnOXRoa1VzTUsw?oc=5",
-   "source": "Infoseek",
-   "summary": "全国のイエローハットでAEON Pay利用可能に コード決済なら1.5％還元｜Infoseekニュース Infoseek",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T13:02+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7c295635835d5f3a",
-   "title": "全国のイエローハットでAEON Pay利用可能に コード決済なら1.5％還元",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JT0pmMElfQ292aFlrVVJZLWR1bzNOTnJ5VXFJMWlZUjJkTnBnRjRaRVd2bjhOb0stTlo1VkQwdkxBb3RuZHlEVDAxa3l1Z3MwUGp5TzdnOXRoa1VzTUsw?oc=5",
-   "source": "Infoseek",
-   "summary": "全国のイエローハットでAEON Pay利用可能に コード決済なら1.5％還元 Infoseek",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T13:02+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "29245830ff0fc74b",
-   "title": "PayPay、本人確認はICチップのみに 来春の法対応を前倒し",
-   "link": "https://www.watch.impress.co.jp/docs/news/2150668.html",
-   "source": "Impress Watch",
-   "summary": "PayPayは、キャッシュレス決済「PayPay」の本人確認において、本人確認書類の「撮影」による申請を廃止し、「ICチップ」を読み取る申請方法に統一する。改正犯収法で求められる対応を前倒しで導入する。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T12:59+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "fc594c92591763ed",
-   "title": "PayPay、「免許証画像で本人確認」廃止 ICチップ読み取りに統一",
-   "link": "https://www.itmedia.co.jp/news/article/2610/23/2000002540/",
-   "source": "ITmedia NEWS",
-   "summary": "運転免許証かマイナンバーカードのICチップをユーザーがスマートフォンで読み取り、本人確認申請する方法に統一する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T12:59+09:00",
-   "via": "ITmedia NEWS"
   }
  ]
 }
