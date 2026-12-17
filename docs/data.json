@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T20:14+09:00",
+ "updated_at": "2026-12-17T23:33+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,59 @@
  "topics": {},
  "items": [
   {
+   "id": "2cbbb58b1406ba50",
+   "title": "電子マネーの利用額、世帯主が40歳未満の二人以上の世帯だけ前年より減って月「3万306円」。2025年1〜12月の平均で、ほかの年代は増えた",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nZEtrd0hrUGdkemZ0RUx2SFJRaWRmTWFrZ054THQzSXFVMDR0ckVobWMxWVQxOTBOUXF2UW8yMWhVVTNYRHdSNFFmc0Y?oc=5",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "summary": "電子マネーの利用額、世帯主が40歳未満の二人以上の世帯だけ前年より減って月「3万306円」。2025年1〜12月の平均で、ほかの年代は増えた LIMO | くらしとお金の経済メディア",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T22:03+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "9abbd081985bfc6f",
+   "title": "世帯主が40歳未満の二人以上の世帯、電子マネー利用世帯の利用額は月3万306円。年齢別で唯一0.7％減り、使う世帯の割合も低下（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50VW5tMUQ4TUNuMWVvODZhRU9NTmZDMm1PRmdlbXp5SGpFSURFMm1TeE9GalVYSFRiSE83Sll4VTFXdUpJRXNkZ0NsX3ZnQVdRZWxseUxoWmJPYUdrNk5tekl4V1BXRGxTR3EtQjZKRlh3SHlURXk4LWtzZWc2OWc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "世帯主が40歳未満の二人以上の世帯、電子マネー利用世帯の利用額は月3万306円。年齢別で唯一0.7％減り、使う世帯の割合も低下（LIMO） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T22:03+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "6c748add5d72e45e",
+   "title": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mZFZidmhwb0RXQ2Jvb2ExNzlyN3RMemdMcTByc2NFeDlrbk9BUGRCRk10d1c5TmpyZTFoZkZ6cEI0MUJKWGxrM28wa0xjbWFDYi1ZaURhMzJjdTlFQUJV?oc=5",
+   "source": "NHKニュース",
+   "summary": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか NHKニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T21:31+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5c59dca151e0c5f7",
+   "title": "トー・スアン空港でキャッシュレス決済システムが正式に導入されました。",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXBFd0daQmYwT0laaHJfOVdHUDZJcVdMWUEzMGN1dUNEQVBkNjdVandFTzNmeDZfVkt6YWQtanpELXVGZ29CRjRKRmVCcXEyc1A0cXBneWlxWHlEVGE5VXdlNW1RYWkwaWJQZWhpeDNFQ0V0VzZ1R2F0Z2pJUWFiNkthekd4bEZCdXNKYnBneURXZjN4MHdMWDJHWUQ5Q2pkVGtTYg?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "トー・スアン空港でキャッシュレス決済システムが正式に導入されました。 Vietnam.vn",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T20:22+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "049304b1be65c37a",
    "title": "特殊詐欺の被害を水際で防ぐ！角田市のコンビニで高額電子マネー購入客への対応訓練",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBucVhsSVFyUV9mdDU4dUcwWmgtdTV0d0hoczNJNERhVlNscEhhNEx2MEVXeHhRaDRHOTVjbHNGOFNTMHk1QjRRa3oyZjJGaUg1LTNzUU8yY2VhSkQyb2JCaHEzVEdRVlFkZTd5SnpmUFBuQQ?oc=5",
@@ -41,6 +94,33 @@
    "type": "news",
    "published": "2026-12-17T19:46+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e2823be90da66a8a",
+   "title": "140万円と電子マネー利用権20万円相当をだまし取られる 掛川市の30代女性",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qWFVWRzg3eHJpcHk5MzJGa0pzdzV6OHVGaENfdFBlMmZUOUZjQ1BHUXNhU1kxZUlmWWJxYWlqbTNpYjQxdTE1ZG9QblZGQQ?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "summary": "140万円と電子マネー利用権20万円相当をだまし取られる 掛川市の30代女性 静岡新聞DIGITAL",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T19:43+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b41508dd7a79a159",
+   "title": "クレカ・QR・交通系ICに対応 青い森鉄道が券売機を更新へ、改札のIC通過は引き続き不可",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeE5iNmRXOUhwOUhsc1lzLWh1OTFrTEhsR3FDeU1ZRzhpdTYtUHE0VXp5THFxUDhsVmlVUTNfUXlPcDhJZlpxb0xvR3VkbFJ6UzB0WVRyMGdDWV93RzB5d1VtUlFQcEZleG1zem0tOElWWW1keVF6NUFMTWd4dVR0V1F6anllX1k?oc=5",
+   "source": "日テレNEWS NNN",
+   "summary": "クレカ・QR・交通系ICに対応 青い森鉄道が券売機を更新へ、改札のIC通過は引き続き不可 日テレNEWS NNN",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T19:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "c3ef6aa3a1d55c05",
@@ -826,6 +906,19 @@
    "type": "news",
    "published": "2026-12-16T17:03+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e4a8ee31ad29bd13",
+   "title": "My Thuanがマーケット4.0モデル、すなわちキャッシュレス決済を導入。",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFFla1ZOUWIxV3ItU3NwejFQNm41U3Ffa0FmTjBXWGlkTVBGc2M0RHUzQ0djcTVPY2tXdmE4bE5Rb3h2SkFUT3BYVHRCeUp6V2NMUGdDbk5uY1UxSXZGVXpRTjd3MG9ZNmVsb1ptcUpEN3R3cjlaWkVCdUNPR0JfeVNDenBld1NTejFJYW9Tc296dw?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "My Thuanがマーケット4.0モデル、すなわちキャッシュレス決済を導入。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T17:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "3d164f324c46f300",
@@ -2118,6 +2211,19 @@
    "type": "news",
    "published": "2026-12-15T00:00+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "d8dff3fd9dfc0b5d",
+   "title": "【徹底比較】電子マネー対応スマートウォッチのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5uSUFJb3htb2JtRW03WmdYQ2dJNkJOVUU4VzRtcnlLVzl3Q2lVdWtHandIREc2MnJiUF95SlBB?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】電子マネー対応スマートウォッチのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-15T00:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "895aa5ff47bb0a2d",
@@ -39800,111 +39906,6 @@
    "type": "news",
    "published": "2026-10-24T21:07+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "90913b57228371b5",
-   "title": "JR東日本の新コード決済「teppay」はどれほど便利か…ポイント率・還元キャンペーン・Suica連携を検証してみた",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yU3RHZU9GUERfczNaVjJKNXRvdXJ0NnNqQlFVVjJzNW1TeEktTWdhWkNHZXZfVWZwX1BxZ25OSlR0aENZZ2ZWYzc0LXNBYmV6cTZIUnhSOE9FTUI3dkRGdGxoQWpzRGhoaHpjVjR3?oc=5",
-   "source": "au Webポータル",
-   "summary": "JR東日本の新コード決済「teppay」はどれほど便利か…ポイント率・還元キャンペーン・Suica連携を検証してみた au Webポータル",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-24T21:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "7fe5482e6988c6b3",
-   "title": "Mastercardのクレジットカードおすすめ12選【2026年最新】年会費無料・還元率・コストコ対応で比較",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16T3pRREFzanFadGo4QVlYZFlmUHJ1UTFrNTRIUGUtelRZSmRnaWg4d0NXQkJIMGhqUG5hV2pmbEZzNzE0aHBRVVIzVzBZMVdjUlF0SXpuY1gyZU1ZaXhLZ0wwNjVxcGZVd1B5N0RVWQ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "Mastercardのクレジットカードおすすめ12選【2026年最新】年会費無料・還元率・コストコ対応で比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T20:53+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b828510b68289e6a",
-   "title": "クレジットカード会社をかたる不審なメール 双葉町のメール配信サービス 町「絶対に対応しないでほしい」 福島",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdU9neG1tOGpnTndVTmlEUXlhZlJRUXdtV0FJdnJVTDZhaU1hWUNJRmRqTUJZRDhjOGZWeGt3YXRQclB3REdNcTVGclFaai05VUJ3X0hmY2RvRVJuNXIwM2t2RUtxUC1WMlp4VHFDRnlYUWp6eEhwMUdQYVNqNTNNRWV6UlhQMUE?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "クレジットカード会社をかたる不審なメール 双葉町のメール配信サービス 町「絶対に対応しないでほしい」 福島 日テレNEWS NNN",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T17:41+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "822d0b916a4bc1f7",
-   "title": "熊本県内のバス・市電など、タッチ決済で運賃半額 10月29日から",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwOWppTDZkTXN3akFtS2tDMVNJamE3NmhYZURTcUZBekI5MllieHR0UUtudV91dU1DcW1WNHVYZEtld0g0aUxB?oc=5",
-   "source": "TRAICY（トライシー）",
-   "summary": "熊本県内のバス・市電など、タッチ決済で運賃半額 10月29日から TRAICY（トライシー）",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T16:20+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "22e30cd1eaf1123a",
-   "title": "同棲カップルにおすすめのクレジットカード12選｜家族カードと共同口座で生活費をまとめる【2026年最新】",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LSU51YnR2Q1o0RXY5RkVmZ2tuV2dYelZNR3RPajdBT3M3dm9fYjlwV0l5S3NWbFBGZ1ZleGZIMHgyYzZFMmFPX0ZFQU43RjdCTkVRMEQ0XzducktOR3hYMmkxVHVzNXk4M0VjME9GUkNoVE1FVXZfZQ?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "同棲カップルにおすすめのクレジットカード12選｜家族カードと共同口座で生活費をまとめる【2026年最新】 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "ad88d2af2f623967",
-   "title": "【2026年最新】法人クレジットカードおすすめランキングTOP8！失敗しない選び方とニーズ別の徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZWFJQZXJLcnBiZVlMLVNsd0pCeFBPeG5rZ2VBaHJPbTVTNVAzRkdWVkt3amdBalJoby1aLW5oV2dIWFZqQVJjZkZOc3F6aWJRMXU1TkZ3ZkVKWkJOVm1nVXBrd3VENGRXZmpSOFJB?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】法人クレジットカードおすすめランキングTOP8！失敗しない選び方とニーズ別の徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "df65cbd38bd76ebf",
-   "title": "ベトコムバンク、Sóng Festival 2026に「キャッシュレスストリート」を導入",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHpQczRWYklGZmVOM3p2QzVscDF1QV8tckx1TkVWQnptaVhNc3RWQjlaZWhqaWtWMVRhTGRrM0p3ZlFENXRtU0RvcmpPUk9mUjQ3NnBsVEJtRTkyS0thaVU5U1J5UHNJLXZueU1RRlBJdlN2cDVLVzYtREgtd2Rzb0NuWVIyTkZfRnhvLQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "ベトコムバンク、Sóng Festival 2026に「キャッシュレスストリート」を導入 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "08dd0409ce8a9280",
-   "title": "【2026年最新】個人事業主向けクレジットカードおすすめランキング！選び方・審査・メリットを徹底解説",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdzZTamltS2VkeUpUcHFSbzhTZXFVNVNmMHVoenV4enB1a3VKNm81VVBtcnlYaXR4c0pQX09CWGpMQkxET19GLW8wY3pmd1k0QzZ6d2RuTEM1aUw5a0wtMFFPdnJDcUh4NkwxN05HaHRpQkZMLXc?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】個人事業主向けクレジットカードおすすめランキング！選び方・審査・メリットを徹底解説 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T15:51+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
