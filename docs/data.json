@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T23:33+09:00",
+ "updated_at": "2026-12-18T03:27+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "8bb44fca8f28430f",
+   "title": "不動産売買仲介FC「SUMiTAS」、AIを活用した加盟店向け業務支援ツールを拡充",
+   "link": "https://prtimes.jp/main/html/rd/p/000000047.000054287.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社SUMiTAS] 不動産売買仲介フランチャイズ「SUMiTAS（スミタス）」を展開する株式会社SUMiTASは、加盟店の業務効率化を目的として、2026年10月22日（木）に「物件情報抽出シート」、同年12月3日（木）に「SUMiTAS doc（不動...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-18T02:10+09:00",
+   "company": "株式会社SUMiTAS",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "2cbbb58b1406ba50",
    "title": "電子マネーの利用額、世帯主が40歳未満の二人以上の世帯だけ前年より減って月「3万306円」。2025年1〜12月の平均で、ほかの年代は増えた",
@@ -39892,19 +39907,6 @@
    ],
    "type": "news",
    "published": "2026-10-24T23:09+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "bfe861c3b6bb47ca",
-   "title": "【電子マネーWAON チャージキャンペーン】10000Pが1500名 ※50000Pが100名（4日間限り） Richard Gere (qls4OUVovc)",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2ZwU0tlVUpqeU5jRlJiRXpDSVY0N0RvbFlyc0pKTFdiUXg3MnNYOF91N1hDLVhHNnNwd09uZlBoWVVmTzBldWZXN29sWlBSOXNzTGl1OVFVaXF1WnhLa2U2UFhsVk84TEhvVl9URGZRRG1VQXdaOHVwSEZTZGVDdjlFNA?oc=5",
-   "source": "Unisba Media",
-   "summary": "【電子マネーWAON チャージキャンペーン】10000Pが1500名 ※50000Pが100名（4日間限り） Richard Gere (qls4OUVovc) Unisba Media",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T21:07+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
