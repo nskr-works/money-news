@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:54+09:00",
+ "updated_at": "2026-12-17T16:43+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,114 @@
  "topics": {},
  "items": [
   {
+   "id": "b9b4037d60d7ebc3",
+   "title": "ピザハット、不正アクセスで約407万件の情報漏えい クレカ情報の一部も",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2165706.html",
+   "source": "ケータイWatch",
+   "summary": "日本ピザハットは16日、国内向けオンライン注文サービスへの不正アクセスにより、407万4382件の情報が外部に漏えいしたと発表した。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T16:19+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "0a350d9934d70dd7",
+   "title": "クレジットカードを持つ人が多い国は？低・中所得93経済の保有割合を比較",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2VHhDYWpEVHh0YUdMLWpQUVljcU1TZTl5WlFTOHdINnZqeTFXdE9iZnJBUmo1VldfQVUyQVJKMUNPcnpONTFMRHRNRWdLZw?oc=5",
+   "source": "DXマガジン",
+   "summary": "クレジットカードを持つ人が多い国は？低・中所得93経済の保有割合を比較 DXマガジン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:43+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "da9d32dcc7ee9729",
+   "title": "２０２７年国際園芸博覧会におけるキャッシュレス決済環境の構築に参画",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UR3k0X0lqVkplYmxvUHRVa01yXzNXbTcwNFJoYTYzRE5OQ3RsamVBaGdISUxrdEZ6akVNZUcwMV9uMFhTM3g3WEE3enI1NF9LbVJ0SnlZc2g5Nk1iRmZxRUFFbWhMUjByWnZNUU1hSUpFdw?oc=5",
+   "source": "Infoseek",
+   "summary": "２０２７年国際園芸博覧会におけるキャッシュレス決済環境の構築に参画 Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-17T15:29+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": "株式会社トランザクション・メディア・ネットワークス"
+  },
+  {
+   "id": "de6da419a489fd6a",
+   "title": "TMNの決済端末など、GREEN×EXPO 2027で採用",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KQTQtSFE3UFVMSDEtVkNMakZzbVhwY3ZkRkRWT0toeEx5TTVYYVRBWUFDZ1BaZWppSlFXa2o3OGFjNzNPUkpR?oc=5",
+   "source": "Dellows News",
+   "summary": "TMNの決済端末など、GREEN×EXPO 2027で採用 Dellows News",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:29+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b9aa943212cd31d8",
+   "title": "NAVER Pay、海外Visa加盟店でタッチ決済 事前申し込み開始",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNak9yTmV1bHVvMkNyVGpubzFFZ2JTaGk0cWoyVGJZcG5jR2VrQUJLa0FLN3JDRmVVbXpxYjlsNEtzbWdtZTN2THBxc3hDUGpDWnM4MFBBajFTYVFtRG03dUtHZnl6R1dZbDhnbllhWGZGOWJTa2JkWG5XMXVLSUVTRNIBlAFBVV95cUxPTDUzMG5oNXhZcXlXaTdOeGRBRU5FWEFJTVJRSVlrU0o0aWtuQVpUejJmc25mWm43VEtHRzZGYTNTc01LSDdXVG9TRUxOMjUtRnJtSGFwX1Q0SFo2akwtZlFTMnZLc0JNeC01eEdBOVlOLUtrNy1WWDNOX3dSR2tibzVTYi03RldxblpLZDNuYU9BZENW?oc=5",
+   "source": "Chosunbiz",
+   "summary": "NAVER Pay、海外Visa加盟店でタッチ決済 事前申し込み開始 Chosunbiz",
+   "categories": [
+    "cashless",
+    "credit",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:06+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b55f459ae95e7295",
+   "title": "【マンション管理組合クラウド】共用施設のキャッシュレス決済に対応。管理費の口座振替の受付を開始",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiOFJpWGFhd0w2TS1nQ19QQ0x6bHg2MVpIeEFqN0FHbFJ2dXhtVEJNTG91ZzBmeC1haDF5Q1FoMVZxNzRPV2Q3ZjUxejRTRjVnSjBsVUIxMFpLN3NYNmQyRG9kNm1zYzFaZ0E?oc=5",
+   "source": "健美家",
+   "summary": "【マンション管理組合クラウド】共用施設のキャッシュレス決済に対応。管理費の口座振替の受付を開始 健美家",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:04+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f0d7485dfcf82145",
+   "title": "ビジコムのPOSレジ『BCPOS』が三井住友カードの決済端末「stera terminal unit」と連動開始",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdTZBU2pxVkEwWGpQMnBHcGJSWFA2dzlINjZUZWt6LUswRGlUSzVKRmNoUlVvOEdZSUZ3LVYyb2s4ZTBHMEVsNnJONURnZHNJSTZpUTNobU8zU0o4OGRFNVQ0MUVNZ3Z0ZVdUdUNLVmhJZw?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "summary": "ビジコムのPOSレジ『BCPOS』が三井住友カードの決済端末「stera terminal unit」と連動開始 テクノエッジ TechnoEdge",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-17T15:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": "株式会社ビジコム"
+  },
+  {
+   "id": "0012e5c7a850a313",
+   "title": "「みせるモバイル定期券」はなぜ自動精算に対応しない？ モバイルSuicaの新サービスにまつわる疑問をJR東日本に聞いてみた",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news066.html",
+   "source": "ITmedia Mobile",
+   "summary": "2027年3月13日から、JR東日本の「モバイルSuica」が「みせるモバイル定期券」と「TOICAエリアをまたぐ定期券」に対応します……が、ニュースリリースを見ているといくつか「なんで？」という疑問が湧いてきます。そこでJR東日本の広報担当に疑問をぶつけてみました。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T14:45+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
    "id": "263948cbb31f7769",
    "title": "Stripe インサイト：急成長する AI 企業上位 100 社のデータが示す 6 つのビジネスとその特徴",
    "link": "https://prtimes.jp/main/html/rd/p/000000150.000077879.html",
@@ -41,8 +149,7 @@
    "type": "release",
    "published": "2026-12-17T14:41+09:00",
    "company": "ストライプジャパン株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "c01d9f13dcea157f",
@@ -56,8 +163,88 @@
    "type": "release",
    "published": "2026-12-17T14:41+09:00",
    "company": "パナソニック ハウジングソリューションズ株式会社",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "a0a118a4e41768d5",
+   "title": "エム・ピー・ソリューション、決済端末「S-Pitt Mobile」向けに「エクスプレスモード」を初実装",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MU0xhczV6dzlRbldKU013R1RKNF9ObW5keUlfdElRUWZFeEFxOWd1TmRJOHBCcU5PVEN2bnYtZWNUY09TN3ZTNWZtOEFvcUFTLV81dmt3dTgzS3VYU0xSdEtpZU0zTDVEN0E?oc=5",
+   "source": "PR TIMES",
+   "summary": "エム・ピー・ソリューション、決済端末「S-Pitt Mobile」向けに「エクスプレスモード」を初実装 PR TIMES",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-17T14:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "株式会社エム・ピー・ソリューション"
+  },
+  {
+   "id": "58f2e2d563616866",
+   "title": "dカード、不正利用調査にAIを導入 調査期間の短縮や迅速な補償を目指す",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news071.html",
+   "source": "ITmedia Mobile",
+   "summary": "NTTドコモは「dカード」で身に覚えのないカード利用について申告を受けた際、不正利用調査業務の一部へAIを活用した新たな仕組みを導入。これにより担当者の作業負担、調査期間の短縮、迅速な補償の実現を目指すという。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T14:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "740dedbd39a6c98a",
+   "title": "コンビニでおすすめのクレジットカード12選｜還元率比較と払えないものも解説",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qMGc3X1h0cWZZdWxSQjdwVThIT0lkTHRTcDg2WHg4aUJ5NXgwRTI4YWZDa1dCX2VSWlhSd1JpVjFrLVhMSnBkd0JrT21qYlJEYzZqclVsZUtOTS1oU0ZOd2tNczJjZw?oc=5",
+   "source": "株探",
+   "summary": "コンビニでおすすめのクレジットカード12選｜還元率比較と払えないものも解説 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T13:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "696e576d89560edd",
+   "title": "ChatGPTに「PayPay」プラグイン クーポン」の検索・獲得が可能に",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165586.html",
+   "source": "Impress Watch",
+   "summary": "PayPayは、ChatGPTでの会話内容に応じて「PayPayクーポン」を提案するプラグインの提供を開始した。PayPayアカウントを連携することで、ChatGPT上でクーポンを獲得できる。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-17T12:14+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "3bee7e8af4b029e8",
+   "title": "ChatGPTで「PayPayクーポン」が獲得可能に、会話に合わせて店舗を提案",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2165575.html",
+   "source": "ケータイWatch",
+   "summary": "PayPayは17日、OpenAIの生成AIサービス「ChatGPT」上で「PayPayクーポン」を検索・獲得できるプラグインの提供を開始したと発表した。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-17T12:12+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "aee46136ffdb01bd",
+   "title": "訪日外国人の約9割が、自国の決済サービスを通してPayPay加盟店での決済が可能に！",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XSVIwOVVtYnpIVXF3aURweV9Ea25ibVVmTk00NWpBYmM5dXBsSzZrVW1BclpmakZaQlphd19pREU5SXZNZzN5UGZkbnJLdURVM0ZUVw?oc=5",
+   "source": "PayPay株式会社",
+   "summary": "訪日外国人の約9割が、自国の決済サービスを通してPayPay加盟店での決済が可能に！ PayPay株式会社",
+   "categories": [
+    "cashless",
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T11:05+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "bda72fdf1628bb99",
@@ -100,6 +287,20 @@
    "via": "Googleニュース「後払い・BNPL」"
   },
   {
+   "id": "f78d3739add5ea5f",
+   "title": "無限の可能性が、無限の価値を生み出す。三井住友カード Visa Infinite 2027年2月開催の限定イベントラインアップ公開。",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51b0c3VkZZSG1IYkRuTFB6ZXItcTRQTzF0VUVCanN6WXNiNnFsQUs1TmFSQnB5NDJFS1N4alpGRVFxdVIzOU4tTW92dGc4NDRRUzBtXzA1Zl93WlpKdHg0RVZhRHFub2xHRFE?oc=5",
+   "source": "PR TIMES",
+   "summary": "無限の可能性が、無限の価値を生み出す。三井住友カード Visa Infinite 2027年2月開催の限定イベントラインアップ公開。 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-17T10:00+09:00",
+   "via": "PR TIMES（決済）",
+   "company": "三井住友カード株式会社"
+  },
+  {
    "id": "5c4a0bfbbce078cc",
    "title": "Naver Pay、海外向けNFCタッチ決済を開始へ 2027年1〜3月に正式提供",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFVFa1cxbFJQMjJzZjlGZmtuTE1ZN1ZudzRUTnJXcVA0ZFpiSm9meDg5dEJrTV8zZUxTTXBDUDBZSEtYR0VzQk1BMHd2X1JjQnU0X21NbWNsUF82eDQwc0VwZ2ZqS0dFd04wOVA0NVFwNlg5QzVic2kwU3FKMTZyNHFVaXQ1NDg3bi1mbi13ZEk2anktNEgzTXNTdWluakFWZHlLQzZkTnJuZU9YY3BjLVpNbFc?oc=5",
@@ -113,6 +314,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "095c77aefba78c2a",
+   "title": "小田急バス、一般路線バス全台にクレカ乗車を導入へ",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtaV9YRjk3bW9RbUVYN1VrS2JHV2dDZElUQ3F2SmZFMjdvZTc0X282ZkVKSEItQ2NHMFgtbUgxR0RkVHlWWHk5ekZlSTc4cFFrSUpaUl9CZw?oc=5",
+   "source": "TRAICY（トライシー）",
+   "summary": "小田急バス、一般路線バス全台にクレカ乗車を導入へ TRAICY（トライシー）",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:16+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "f2d3a2cfe970bad7",
    "title": "決済リングは本格的に普及するのか？ WearToPayが描くウェアラブル決済の新たな可能性",
    "link": "https://paymentnavi.com/paymentnews/188231.html",
@@ -124,6 +338,19 @@
    "type": "news",
    "published": "2026-12-17T07:10+09:00",
    "via": "ペイメントナビ"
+  },
+  {
+   "id": "1c541975ca12b91b",
+   "title": "ウーバー、クレジットカード再導入を計画 有料会員向け",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSG9Zc3lvNzFmN1gtY2k0TzFfODNHWHU4MVNPczhOdWh6U2dnU3FDMTM0aVNiX3pTdE5OdzNPS1pVckhRc1NsVjVLVWNqbU9ySWlvMk54eVhQejd0LTdtSFlLUzVUNWR3WEw3RG5pb2FRMFJUd2xoSGk3N1lsckJ3V0VWbnBvc2RDUjN5MXNma1ZxanBMdVg0d3hFelJLV0lSUW1B?oc=5",
+   "source": "WSJ",
+   "summary": "ウーバー、クレジットカード再導入を計画 有料会員向け WSJ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:07+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "4424120a76d645fd",
@@ -150,6 +377,19 @@
    "type": "news",
    "published": "2026-12-17T06:29+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b366ca239bfb2211",
+   "title": "キャッシュレス80％の社会とは 現金なしでも暮らせる未来と課題（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2LXJLZkxaY0RLckhELWR6OTZWMnA1YlkzRUpYVUtqa0hiZ3cxMGJ5dC1OUkpXWG5Bbmhua0w2V3FLWElDWXhWcFNzQU9lbEdleGhSWUVqMFNIZjBoQ2J4OXk4d2gzaUhHZEJtanpoMVVXSVdUVDNQWmpGSURWWGc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "キャッシュレス80％の社会とは 現金なしでも暮らせる未来と課題（朝日新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T06:24+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "0073b5ffd89baeba",
@@ -203,6 +443,19 @@
    "type": "news",
    "published": "2026-12-17T06:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "087f5f694ddd58fa",
+   "title": "県の決済アプリ利用停止、４市で地域電子マネーなど使えず システムに脆弱性",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzNEY1a2xXMG16c1A2OTZZdGJzZi1URjRPZW1CZEZ1MDdaSVd3WDBFdTZjTHEtN1FfRjdFdUhKTDk2czRDcm1lU1VlTQ?oc=5",
+   "source": "北日本新聞webunプラス",
+   "summary": "県の決済アプリ利用停止、４市で地域電子マネーなど使えず システムに脆弱性 北日本新聞webunプラス",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T05:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "dc828142d0c8a65d",
@@ -668,6 +921,19 @@
    "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
+   "id": "3e837cd2cf07b7cd",
+   "title": "【クレカ情報の流出は4897件】『六花亭』オンラインショップへの不正アクセス被害…購入者1781件・届け先1083件の個人情報も＿カード不正利用疑いは8件に＿対象者にカード再発行を呼びかけ＜北海道＞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DbTlCRW1samxqRUkyaTBMSGxEYk1SZVNtZ3NjTDZoX2l3ZHh4Y3NiRl90c1ItY2Rja0lRWUtfUl9Cb0tQWXRUMGNkbXYwVG10TUVxWFFTaw?oc=5",
+   "source": "UHB 北海道文化放送",
+   "summary": "【クレカ情報の流出は4897件】『六花亭』オンラインショップへの不正アクセス被害…購入者1781件・届け先1083件の個人情報も＿カード不正利用疑いは8件に＿対象者にカード再発行を呼びかけ＜北海道＞ UHB 北海道文化放送",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T13:37+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "efdb7858986a9083",
    "title": "au PAYの決済リング「TaP RING」 24800円",
    "link": "https://www.watch.impress.co.jp/docs/news/2165287.html",
@@ -923,6 +1189,19 @@
    "type": "news",
    "published": "2026-12-16T07:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ad624b3727d58e14",
+   "title": "リボ払いの恐怖をゲームで体験！『スカイリム』にクレジットカード追加Mod登場 6枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51TWc0VEx4MmRCeVBxZEI4dVpBcGtKVHhVcTNPQ3FOalpjUUU1US1zb0lZQzQ4OEJSNnY0STF6RlVvS3hyUUY0eEtjYTNUbkVkcWxZRmY3OHEyakJfYkhVeHEtR25HN3g3bEtuQlpFb0RNSFB4?oc=5",
+   "source": "Game*Spark",
+   "summary": "リボ払いの恐怖をゲームで体験！『スカイリム』にクレジットカード追加Mod登場 6枚目の写真・画像 Game*Spark",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T07:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "4c65c1a18bc35c9c",
@@ -2346,6 +2625,19 @@
    "type": "news",
    "published": "2026-12-14T07:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "dd7496027bcc0c26",
+   "title": "「涼宮ハルヒ」クレカ登場 利用額の0.1％、聖地・西宮の図書館基金に寄付 市「温かい応援を」",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8ydllKUkZYOXN5VGdwRXdVdjUwcmZEVE52MnJab25OY1lZbzdRbVBiYVU3U3IzS0pWNEZQaFRGMWZmQVZISjNvaWZEVQ?oc=5",
+   "source": "47NEWS",
+   "summary": "「涼宮ハルヒ」クレカ登場 利用額の0.1％、聖地・西宮の図書館基金に寄付 市「温かい応援を」 47NEWS",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-14T05:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "e8971c75162de357",
@@ -39616,295 +39908,6 @@
    "type": "news",
    "published": "2026-10-24T09:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c91a43f63c706c9f",
-   "title": "JR東日本のコード決済アプリ『teppay』は「シェア獲得」「ポイ活」ともに絶望？PayPay・楽天ペイの現状から見えた“リアル”な使われ方",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wYkZOLUpscHczRTZVUjJ5bGNGd1JzYU5UM1hOcUpRZ2JhTV9YOU1pUnNlV0pyY05paFQ5TERuaV8xeHFGbElMQlBRaTN4T3hRZGdtM2FjbEIwekdv?oc=5",
-   "source": "週刊女性PRIME",
-   "summary": "JR東日本のコード決済アプリ『teppay』は「シェア獲得」「ポイ活」ともに絶望？PayPay・楽天ペイの現状から見えた“リアル”な使われ方 週刊女性PRIME",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-24T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "cc49a084bd0f043e",
-   "title": "「起動バカ遅い」「10年遅い」JRコード決済・teppayに意見相次ぐ (2026年10月24日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FUHpUdHZIMF85amlmdlg1dnJBbUZnZmExX1ZzMTB5RmtyLVh2bkxiZFVuakdua0U0ZEwtNmVCMEdDREc3SWpaOWtVcXRJMTdVS0E2YldfVS1iZ1Q3VWc?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "「起動バカ遅い」「10年遅い」JRコード決済・teppayに意見相次ぐ (2026年10月24日掲載) ライブドアニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-24T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "a18c3862079755dc",
-   "title": "【画像・写真】JR東日本のコード決済アプリ『teppay』は「シェア獲得」「ポイ活」ともに絶望？PayPay・楽天ペイの現状から見えた“リアル”な使われ方",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HWWFpeWlQekZPdDhIbUFCemwteXcxZm00VWdRc0RzMVoxZDAxelJtdDZLc0w0dE10cmZNQmVjUmpxVFozVm1idUZ2d0NZeDg0RUh6Sg?oc=5",
-   "source": "週刊女性PRIME",
-   "summary": "【画像・写真】JR東日本のコード決済アプリ『teppay』は「シェア獲得」「ポイ活」ともに絶望？PayPay・楽天ペイの現状から見えた“リアル”な使われ方 週刊女性PRIME",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-24T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "499a09a368c9a76a",
-   "title": "【画像】「起動バカ遅い」「10年遅い」JRコード決済・teppayに意見相次ぐ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uYlZhWTRib1JRWkwxOUd4QmRGbjlOSC1ZVXFJdjVKSHhRbFJ6TjNkcVZ0UmxSZlpkYWRoWHhQV3BxWVlORXVsei1YY2VSajg0TEdWam9pckhDVVJOTThmem5FSGd2UjJBenNiWjFteVlHLXh1c3BxV1VjY3E?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】「起動バカ遅い」「10年遅い」JRコード決済・teppayに意見相次ぐ ライブドアニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-24T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "ccc11e0de9d7ba64",
-   "title": "松本四賀 ｢福祉100円バス｣キャッシュレス化に備え ICカードで乗車体験",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lZ09vQWJPckt5S1ZzaktMdmpKYVNJc0xraklKc2xKRi1ZMHJidkg4WTJjT29MOW5ZZU1uZ3lDWV9YT2NvcGxhZk9hb0NERkt5NHFMRy11MmpXWmNIRWl5SXBhdw?oc=5",
-   "source": "MGプレス",
-   "summary": "松本四賀 ｢福祉100円バス｣キャッシュレス化に備え ICカードで乗車体験 MGプレス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T08:48+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "e391b3c230b1094b",
-   "title": "アメックス、従業員5％削減 米クレカ大手、AI対応へ経営合理化",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fTjlaNkc5SnFRUFNUb29PX1E4RUZ1Tl9rZnRFekdscTQxTjRFZ3F0VFhnX1BWcEIwWG5vb0t1R24tUWllZUNQb1ZMRW16OHlIQmVua1hCMUJydDQxZDNpcjFjOThQNWZpelBVSHV1TWdPMVBPTlE?oc=5",
-   "source": "産経ニュース",
-   "summary": "アメックス、従業員5％削減 米クレカ大手、AI対応へ経営合理化 産経ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T07:09+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6a59162116bba2e7",
-   "title": "（4）スマホ決済を家計管理に生かす方法｜今さら聞けない🉐スマホ決済利用術",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fbGgzdWpNTXczMXF3NXVfQnl5dDVBYjBaeFBCcG1EMzdWaGw2RVRMQWJQN2RsMzRRR05ic2FJcUY3LTZnSXhZVjAxOFRsWjlzWFJDTkVZRTBybXA4MjZQRC1iNmxEdw?oc=5",
-   "source": "日刊ゲンダイDIGITAL",
-   "summary": "（4）スマホ決済を家計管理に生かす方法｜今さら聞けない🉐スマホ決済利用術 日刊ゲンダイDIGITAL",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T06:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "2d2c8e56de019792",
-   "title": "HSBC初の香港ドル建てステーブルコイン「RedCoin」がPayMeに登場、330万ユーザーと10万加盟店をカバー",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EOGNySTNOVEV0TTNDbTN1MU9HOExwVllQd29HdDBJQ0p6LUowMTJFRjFHV2hjUDZrUG96cVBpclYzemVVVkdCWk1kNUxCTnB1VjIxMWVtcFVfSFM4OVViMldZNU5EbUZSSXJGTXp5N0tLNTN6?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "HSBC初の香港ドル建てステーブルコイン「RedCoin」がPayMeに登場、330万ユーザーと10万加盟店をカバー BigGo ファイナンス",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-24T03:25+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "197efc4eac3b2163",
-   "title": "アメックス、26年利益見通し上方修正 世界で5％人員削減へ",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzTkttTUFYb0YybUtWRWJybjNZT2JpLWNUMFc3SzMzM2hQbENWMkhad01iZ05wbzVLaFhqX1RkanFrOG1QTjVYOU9rR0RET2l5T01nSEhsTldJMlU5M21CZjE1ZFdjLWk1SEFmZy1KdkNGZjVlWXdHNmhna2Q2UQ?oc=5",
-   "source": "Reuters",
-   "summary": "アメックス、26年利益見通し上方修正 世界で5％人員削減へ Reuters",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-24T00:36+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7d6fd28f907dfc70",
-   "title": "ホンハは5つの通りでキャッシュレス決済を導入した。",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmZMeUR5QmFOb095N3I5aGRDVzdYcW1PWDBjOXlJN1VueHFQeDlJMXJHNE11Zk1tbmIxaHBXWGJJTzEzVVhwbHEteGRVQmhaSnBhbEFYREN4N1dZUG1UZ3dERnI4bXFLUmdlYmdGX1JsUWU4SFhzdFFIV0QxNjRVYy1uZGxzMlNiTzE3MWJmcklpeEw0Mmc?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "ホンハは5つの通りでキャッシュレス決済を導入した。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-24T00:18+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "12655b74c391c1ba",
-   "title": "「iPhone Duo」はLINEもポケモンGOも“黒い”余白だらけ？ 日本の定番アプリは未対応が多く",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/23/news074.html",
-   "source": "ITmedia Mobile",
-   "summary": "10月23日に発売された「iPhone Duo」。LINEやPayPayなど日本の定番アプリの多くは、まだ内側の7.6型ディスプレイに最適化されていない。例えばLINEは、開いてもiPhoneと同じサイズのまま画面中央に表示され、周囲を黒い余白が囲む。対応が進むまで、当面は我慢が続きそうだ。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T23:55+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "17cef7dda1b0e06b",
-   "title": "JR東日本のコード決済「teppay」開始。モバイルSuicaで最大30万円の支払い、残高の送金にも対応",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zamdCQlFySldJUzh3dnFHM1ZqVG00RjcwYkRiRVlrQ1VxN21IMVhpZm94SFhfOUt5QzhfcnJkUFpTcDB2OGV4cEY4dk9vbC02Zk1zenp5NTlmLVJ6Z3JwYnJwQV9aUVZJb0w40gFwQVVfeXFMT3NoRDJoZ21KX0Fyb2NGd3FqcS0zRm5ZM3ZXN0JYMjk4ZGpjTGRKLXIyVzdjcFdQYnE3QUFRNnNrcUt5SmI4OEtlbE1HTlJPTnMxc21mU2R2WUc5dmNRQTN2cHRVMUczY2dqUm5EX1MzbA?oc=5",
-   "source": "すまほん!!",
-   "summary": "JR東日本のコード決済「teppay」開始。モバイルSuicaで最大30万円の支払い、残高の送金にも対応 すまほん!!",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-23T23:30+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "5eeb3a754450ec71",
-   "title": "交通系ICカードとは 最新ニュースと解説",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fM1FHYU01WFNjM2ZZdzRHQ0NBam50X1ZGTDBMQVcydFlFMFpMaWtZeWhrWkc1QzVaZ3FKRElqclV2SUhPOG1IaTFKczVWdW90MFFZQ2FhYmZrUQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "交通系ICカードとは 最新ニュースと解説 日本経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T21:00+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "9bc55a6af7504a98",
-   "title": "アンドエスティ不正アクセスで会員情報250万件など外部に流出の可能性 クレカ情報やパスワードは含まれず 会員ポイント使えない状態（TBS NEWS DIG Powered by JNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56ZVlmUUdxcjhVbkZab2NKV25Wc0dmR2tfbFh4eGNfRjlmcTkwTDdZLVltVFY1TTcwTzczTmtHcTViNVdIeElJeTZ3al9hMnZBQ01DLVYzTXZoWkttOWF1VC1yLTlCLVVGYUhwaDRrdHFzUEJYWFM3b09wYkozaU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "アンドエスティ不正アクセスで会員情報250万件など外部に流出の可能性 クレカ情報やパスワードは含まれず 会員ポイント使えない状態（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T20:44+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c0209f1451d5c490",
-   "title": "当社自動販売機の一部決済端末におけるQRコード決済の利用停止について",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBySm9uU2ZtcG9sMDhpT1cteV90VkNRTTFKY0pCbDdCVFFTT2pkWExJQWZWZnZZcERYaThKc3BESE9BaVBpYVN2N3RlYw?oc=5",
-   "source": "伊藤園 企業情報",
-   "summary": "当社自動販売機の一部決済端末におけるQRコード決済の利用停止について 伊藤園 企業情報",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:46+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "a1b5dc654262529c",
-   "title": "モバイルSuica × ヘラルボニー キャンペーン",
-   "link": "https://prtimes.jp/main/html/rd/p/000001559.000017557.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[東日本旅客鉄道株式会社] 〇JR東日本グループは、勇翔2034で掲げる「すべての人の心豊かな生活」の実現に向け、誰もが自分らしく生きられる共生社会の実現に向けた取組みを進めています。その一環として、株式会社ヘラルボニー（本社：岩...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-23T18:40+09:00",
-   "company": "東日本旅客鉄道株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "189d0b401b2a59df",
-   "title": "紅下区は「ストリート4.0 - キャッシュレス決済」モデルを導入している。",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMExVMEN4ZjFQYm1zN2QzTHpVcFJjVnNGOGhaWUVBOGd3TzYwbXRSMk5YR1FZVmNDdjQwWjJOdURzaExfa2ZpRG9OVEdkUFlOVXFBSExUUm1lOVZ0WEN1MUhMbXdfWWRYQlFfMlhHemhBdUNqTUtjOEpBMlljeVFlR1YxUFNhR19GeDJmWVlIa0xDcTBDdXNsRDJ6U1o4bDY3VFEwckxGQQ?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "紅下区は「ストリート4.0 - キャッシュレス決済」モデルを導入している。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:08+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "34b98628278043c6",
-   "title": "AIを活用したサイバー攻撃が急増。「3Dセキュア2.0」導入義務化後、不正の発生件数「増加した」が32％、手口は「クレジットカードのなりすまし利用」が最多（ネットショップ担当者フォーラム）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wZkhTSFJraGlMVWxQaXFsV25YOVV3aGY3YlJhTTl1cUJITkdCMFNoLVYxX2x0MW11Vy16WFVFQVFXZVM3UXI4RGJhR09wdmRzNERDaEVsQjg3ajJCVl8ydWdFbmhfOHc5eFpmajhLU3dJX3p6X2htdHNsMFVWRFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "AIを活用したサイバー攻撃が急増。「3Dセキュア2.0」導入義務化後、不正の発生件数「増加した」が32％、手口は「クレジットカードのなりすまし利用」が最多（ネットショップ担当者フォーラム） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T18:01+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8470e1701c5054ad",
-   "title": "【2026年最新】韓国旅行におすすめのクレジットカードランキングTOP8｜手数料・保険で徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qSm9iZnhnT0pOMXRWRmRsT1ZYMWpCUERXSTlPSVBxb1hoNGRBbGFjbGxYTFUybXNWbG9vblRuWmwxTDlsemtudU5Rc0ViMkRLS2ozUHBQVUdYYXg3MlpYOERXeHhUZ1I0?oc=5",
-   "source": "新日本保険新聞社",
-   "summary": "【2026年最新】韓国旅行におすすめのクレジットカードランキングTOP8｜手数料・保険で徹底比較 新日本保険新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-23T17:51+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7ac8ab09f2929bb2",
-   "title": "カード流出事件数・流出件数は2020年以降で最低水準 かっこ・リンク【キャッシュレスセキュリティレポート 2026】",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hOVNWcTNhZ0pvbjVaRzluZmJZX25fV0dQcko4QUdVVHZmazhDcUhvTER6WXVlSzN5bGExRDlNTXJEbkFnUUNBOUVRZjhpeGU1ZFp5Z01Ec0EwdFdVQzZWOElncWo?oc=5",
-   "source": "ECのミカタ",
-   "summary": "カード流出事件数・流出件数は2020年以降で最低水準 かっこ・リンク【キャッシュレスセキュリティレポート 2026】 ECのミカタ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T17:30+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "1f7fc06c66ee9b03",
-   "title": "キャッシュレス決済が！ 広島電鉄の「モビリーデイズ」に不具合 復旧見込み立たず 支払いは現金のみで（テレビ新広島）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MMm5QX3hEUU9jZ3BQMFY5cDFiZFNSaWhRREQ3VXpoVFhxMk9VZjJiUUZBSnQtYU9rcDlsQjRENUdISVlMYzNSUnROUjFSTDlzSlhWRDdjcWFYSGhFYVY5SF8yREJIZjdfMm9HSEVMT0pFeDVCQjJBQlEtLU9hcFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "キャッシュレス決済が！ 広島電鉄の「モビリーデイズ」に不具合 復旧見込み立たず 支払いは現金のみで（テレビ新広島） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-23T17:25+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "6d00125e14b06235",
-   "title": "韓国のHana Financial Group、Upbitウォレット連携のステーブルコイン決済を実証…加盟店精算の「リアルタイム」化を推進",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1haXVMMGZmMnBXWUE0M2cxNXB4RWhNWmdpSk5seTZlRzR6VWo2YTdNckhiaVd4SHZiUEpJaEN0Y3JZTld6NWxiRzhZblJ6Y1hkWUZ5UUV1RElTNzFZM0xxdUFneVowcE02d3RBWXRzUGJOWEhw?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "韓国のHana Financial Group、Upbitウォレット連携のステーブルコイン決済を実証…加盟店精算の「リアルタイム」化を推進 BigGo ファイナンス",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-23T16:55+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
