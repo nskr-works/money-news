@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:48+09:00",
+ "updated_at": "2026-12-18T23:18+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,19 @@
  "topics": {},
  "items": [
   {
+   "id": "ff8b4494f7d4924b",
+   "title": "インターネット見ていたら警告音…パソコン修理費名目で電子マネー9万円分だまし取られる 十日町市の50代男性",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkT1JHUFVpbUcyS0NweEQ2MG5xYzBkNVdnS1dRbGMyb3liNjVZdmd4b29qWk9OU3pYT2ZiSG1hX2pNX1h1bGRCVjkxY2NMNlZ0Qmx2TDc3M1dKUEVpYWc?oc=5",
+   "source": "新潟日報",
+   "summary": "インターネット見ていたら警告音…パソコン修理費名目で電子マネー9万円分だまし取られる 十日町市の50代男性 新潟日報",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-18T21:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "d6c0561f082bde41",
    "title": "株式会社THE H、決済プラットフォーム「KOMOJU」とパートナーシップを構築",
    "link": "https://prtimes.jp/main/html/rd/p/000000018.000075495.html",
@@ -41,8 +54,7 @@
    "type": "release",
    "published": "2026-12-18T21:10+09:00",
    "company": "株式会社THE H",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "933c1e7983b5d4f3",
@@ -56,6 +68,19 @@
    "type": "news",
    "published": "2026-12-18T18:36+09:00",
    "via": "ITmedia NEWS"
+  },
+  {
+   "id": "743dce69c8d69df3",
+   "title": "化粧品「シロ」でクレカ全ケタやセキュリティーコードなど流出か 公式ECとアプリを一時停止",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZTJZYUJ3NU5leUx0RlUzMmJhMmM3TlRvX25pMUxOY1Q5Q2RNQ1BoMWdpWHRtMnV5QUVTUVI3WVkzX3hoNG11bzA1bHRZZnlGeFZvaWpxSjhlWDFDdzV6SlhsNHVJUk1RT0kzTVJxMm51dlZSSzU4WFVObERadHc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "化粧品「シロ」でクレカ全ケタやセキュリティーコードなど流出か 公式ECとアプリを一時停止 Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T18:14+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "abd03f5b6a0fe30c",
@@ -164,6 +189,33 @@
    "via": "Googleニュース「後払い・BNPL」"
   },
   {
+   "id": "99f782a922c23c99",
+   "title": "日本の「今すぐ購入、後で支払い」（BNPL）市場の規模・シェアおよび2026年〜2036年に向けた予測",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TTFRQLW9raTczM3FCSnF4TU9XUUIyTEZUR2ZjVWE3dFEyMHRQeEFjanVUcjRSNENiSDBOSmZjSWlJVlZwanNnbFFjMEVkaXRkNE5v?oc=5",
+   "source": "ドリームニュース",
+   "summary": "日本の「今すぐ購入、後で支払い」（BNPL）市場の規模・シェアおよび2026年〜2036年に向けた予測 ドリームニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:00+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "3e0f875974c2b481",
+   "title": "訪日客の約9割をカバー！ PayPay加盟店で「Google ウォレット」など海外決済15サービスが利用可能に",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRelBvVndxNmljN09pYVJqYXkxTHRBZEpCWnA1NDE1UUZKQ2N3S2lHQUJGdzgydHZIM1ItSzgwTnhyMzRiTXJZbGdEaFd3YmJGd2tWQ0RsVjYwU1EtNjMxaFo3ZkpGYTdLTkE?oc=5",
+   "source": "AppBank",
+   "summary": "訪日客の約9割をカバー！ PayPay加盟店で「Google ウォレット」など海外決済15サービスが利用可能に AppBank",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-18T16:30+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "09670b227ac6519f",
    "title": "J-Quants DataCubeの決済サービスにおける不正アクセスについて",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCVjVNQTVfY1gzbUNJeVZoTUhwa0hMbUstYmYxMWVFS0xrTWlxZU41RW5DTUo3SlQzMFVKbF9kWnhXLVpGUVRwTWtHdVROWTdRZklPcl9vN3ZnN1l5V2lwTFVOamFIZWh4Y1J5SFpmUU5FWjlNZ25rOU1rTUQ?oc=5",
@@ -189,6 +241,20 @@
    "type": "news",
    "published": "2026-12-18T15:11+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "51afabf07e619023",
+   "title": "モバイルSuica利用者内のteppay利用率は？ ポイント還元率で行動変化も ICT総研のコード決済調査 - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14OVRfOGx6eEFDcG9JQnZ6R29HMVNrS3U5RlI5eHk3UFdiWUVmTFNHeXRobFg0dkdQY0hDckZDNGx3cS1WUXJubHNYcnV3aEV3ZlZSc0ZPM1pENHN0SnFoOXI2Y3oxbTg00gFoQVVfeXFMTlJfbUp1SldTVjlRcWZna3dNWjVTZ2hXTGFwTmZqX2w1b2V4LUg2bXFDVEM3WkV0WnU4SkFVUE44WjFkUFo0Y0U2TXJkQVVMRHc4M1NUbVIzT3h4Q2NCdFZvYnZTRkcxazI?oc=5",
+   "source": "ITmedia",
+   "summary": "モバイルSuica利用者内のteppay利用率は？ ポイント還元率で行動変化も ICT総研のコード決済調査 - ITmedia Mobile ITmedia",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-18T15:11+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "c7400246c7ee1312",
@@ -508,6 +574,19 @@
    "type": "news",
    "published": "2026-12-18T06:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "10ae2084a178c437",
+   "title": "ACIワールドワイドとAIEが提携、カード発行と加盟店決済を統合",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vUjNlenBRN1ZEck9YY1pZbUNsSmZFdzJmUGYyTkplRFhlc2ZmSDJHNlZkRVVWUFlVNHl5SU5jVE9mX2d1SV9wbVJaQWpUa0FuaE1mZVpncjVQRkJEVHJqN0trbkY?oc=5",
+   "source": "とれまがニュース",
+   "summary": "ACIワールドワイドとAIEが提携、カード発行と加盟店決済を統合 とれまがニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-18T05:17+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "4cc52ab51eedd21c",
@@ -909,6 +988,19 @@
    "company": "株式会社ビジコム"
   },
   {
+   "id": "fe0fc2c3df49d604",
+   "title": "【画像】ビジコムのPOSレジ『BCPOS』が三井住友カードの決済端末「stera terminal unit」と連動開始 1/3",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00cnUycFBLbjFmY1pOWS0yWFVBR0VWcGZyMWlTSFVfbUItdXAtSlQ2QU1DYW5reTBqQXR5ZUJRQjRMU0p3WEZmMmRoVnJzWnc1Q1BzTjFiQU9YaU1YVDBFUXIwWFh6bkdrR1FKUFo1dWRIWUt5ZzFJ?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】ビジコムのPOSレジ『BCPOS』が三井住友カードの決済端末「stera terminal unit」と連動開始 1/3 ライブドアニュース",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "c05fbd0042ce7aae",
    "title": "ChatGPTで「PayPayクーポン」を提案可能に ワンタップで獲得も",
    "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news067.html",
@@ -1162,6 +1254,19 @@
    "type": "news",
    "published": "2026-12-17T09:22+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "593632199a2b9209",
+   "title": "WSJ日本版：ウーバー、クレジットカード再導入を計画 有料会員向け",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEenpkSzhUMy1BSy1nWGpNUU9MLS0wVDRUOXdUbF9scTd3VU5VN1czWEFWQTJrWVY4VlpkQnNyYlhFU0FGZS1oVDRRVnJMSnZRc0tZUHA3WHNzanNKRkpURFNJcWFCT0d0?oc=5",
+   "source": "毎日新聞",
+   "summary": "WSJ日本版：ウーバー、クレジットカード再導入を計画 有料会員向け 毎日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T07:42+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "095c77aefba78c2a",
@@ -39797,112 +39902,6 @@
    "type": "news",
    "published": "2026-10-26T13:04+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6607b104a08f8871",
-   "title": "ラーメン店でキャッシュレス決済希望する客が7割超と圧倒的に！【エム・ピー・ソリューション調べ】",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44MnlsSjdWbE50aEtON0tFSlM3RTBSenAySG55Wnk1ZkFOazc0Q3dER0R6emd6T0NYYXItdVlteE5VTUQtZWF3OFZR?oc=5",
-   "source": "株式会社外食産業新聞社",
-   "summary": "ラーメン店でキャッシュレス決済希望する客が7割超と圧倒的に！【エム・ピー・ソリューション調べ】 株式会社外食産業新聞社",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:56+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "a229cb4e8a676047",
-   "title": "20～30代限定の「ダイナースクラブ ゴールド」登場 スタバやスマホで10倍還元、「食べログプレミアム」が実質無料",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/26/news057.html",
-   "source": "ITmedia Mobile",
-   "summary": "ダイナースクラブが20代・30代を対象とした新カード「ダイナースクラブ ゴールド」の発行を開始した。初年度無料で年間100万円利用なら翌年も無料となり、若年層の生活様式に即した限定特典を多数付帯する。新カードを契機に上位カードへ誘導する階層を整え、ハイステータスブランドの若年層開拓を本格化させる。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:55+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "3b227455be67043e",
-   "title": "20～30代限定の「ダイナースクラブ ゴールド」登場 スタバやスマホで10倍還元、「食べログプレミアム」が実質無料 - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSTYyTDVyWU02SVFIektXRmltODM1clpxbU9GSlZmbjdTVkZFWlRBMG1tYWJOT0JNaHlFZTBTZUlFY24xaWxvRlpTSlpnLUhnTnltbUpvMzRtRjloUjhiNDUxbkxBSGtFTElXenZPa9IBaEFVX3lxTE5xUlBsU1IzbDFqN0xfbDhsZENzMDZBc0Uyd01lVUJhUHoyNHhkdHIzQUVZSERtTWpaNlVUalJQM29FaXgxZFVFOXhrTm51blZWbHhwdzB0YXRVRGRlelhTWnNWdEJSMXV3?oc=5",
-   "source": "ITmedia",
-   "summary": "20～30代限定の「ダイナースクラブ ゴールド」登場 スタバやスマホで10倍還元、「食べログプレミアム」が実質無料 - ITmedia Mobile ITmedia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:55+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4c07389ca8d237a0",
-   "title": "cotta（コッタ）、不正アクセスの可能性でクレジットカード決済を一時停止 Yahoo!ウォレットや一部Web機能も停止",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1dXbEpsdTVoRmdKdmdPQVN4QWFMbVVhWUNOdEhEQU5fZ0NyRVFGdGx5NU14NmtrNUFOenJEb1dYRHY0QlNZVFAzSUk2MDlQdzYteDU1QnpBaDVwMnU3SVFsZ0p2NHUwUG1yQ2Rzb3N0ZWwwX3FMLWNZTDhjMEJoQTJlbTNYVFRGdUFQYVFGSmh5b1NuTWxrek1NbGlwUDZ3V0NYQVZCbw?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "summary": "cotta（コッタ）、不正アクセスの可能性でクレジットカード決済を一時停止 Yahoo!ウォレットや一部Web機能も停止 合同会社ロケットボーイズ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:16+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "932ea0ceb5f65612",
-   "title": "AnyFone JAPAN、羽田空港第2ターミナル地下1階に「プリペイドSIM自動販売機」と「eSIM販売機 / WiFi貸出機」を新設しました",
-   "link": "https://prtimes.jp/main/html/rd/p/000000004.000190808.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[GSM Rentafone Pty Ltd. 日本支店] 20年以上に渡り国内外で通信サービスを提供し、国内累計170万人以上の利用者を有するグローバル企業GSM Rentafone Pty Ltd.日本支店（ブランド名：AnyFone JAPAN）は、10月15日より、さらなる利便性向上と多様化...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T12:15+09:00",
-   "company": "GSM Rentafone Pty Ltd. 日本支店",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "ea83380bee4e8d6e",
-   "title": "LINEMO、料金プラン契約でPayPayポイントを最大8000円相当増額 契約事務手数料3850円も無料に",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2151085.html",
-   "source": "ケータイWatch",
-   "summary": "ソフトバンクは、オンライン専用ブランド「LINEMO」で、PayPayポイントを上乗せして還元する「PayPay増額キャンペーン」および「契約事務手数料無料キャンペーン」を開始した。「LINEMO5周年大週穫祭」の10月第4弾で、申込期間は10月24日～11月3日。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:14+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "5cc6a84060c84b68",
-   "title": "Xの「いいね」長押しで1ドル送金 マスク氏が“投げ銭”機能を予告",
-   "link": "https://www.itmedia.co.jp/news/article/2610/26/2000002579/",
-   "source": "ITmedia NEWS",
-   "summary": "イーロン・マスク氏は10月25日（現地時間）、Xの「いいね」ボタンに、長押しで決済サービス「X Money」を通じて相手に1ドルを送れる機能を追加すると明らかにした。X Moneyは米国で提供中のサービスで、日本では現在利用できない。",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:05+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "65974e23aba2e873",
-   "title": "PayPayが本人確認（eKYC）のセキュリティ強化 撮影廃止でICチップ読み取り方式へ統一",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/26/news053.html",
-   "source": "ITmedia Mobile",
-   "summary": "キャッシュレス決済サービス「PayPay」が本人確認（eKYC）のセキュリティ強化を発表。11月上旬までに本人確認書類の撮影での申請を廃止し、本人確認書類のICチップを読み取った申請方法に統一する。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:04+09:00",
-   "via": "ITmedia Mobile"
   }
  ]
 }
