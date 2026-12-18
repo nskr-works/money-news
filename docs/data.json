@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T19:46+09:00",
+ "updated_at": "2026-12-18T21:48+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "d6c0561f082bde41",
+   "title": "株式会社THE H、決済プラットフォーム「KOMOJU」とパートナーシップを構築",
+   "link": "https://prtimes.jp/main/html/rd/p/000000018.000075495.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社THE H] 日中双方向のビジネスアドバイザリーサービスを展開する株式会社THE H（本社：東京都港区、代表取締役：濱一郎、以下「THE H」）は、国内外の多様な決済手段に対応する決済プラットフォーム「KOMOJU」とパートナ...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-18T21:10+09:00",
+   "company": "株式会社THE H",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "933c1e7983b5d4f3",
    "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
@@ -39888,19 +39903,6 @@
    "type": "news",
    "published": "2026-10-26T12:04+09:00",
    "via": "ITmedia Mobile"
-  },
-  {
-   "id": "5e7f14e86f4262dc",
-   "title": "PayPayが本人確認（eKYC）のセキュリティ強化 撮影廃止でICチップ読み取り方式へ統一 - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81WTNPNjkweEZSV0xaVkFCeTJsQ3pxQ3dLbU9WUjIzUkc5Y2xrYjY5T2trWVlobU41anJfZTNILS1iN2RLRDYzek01MnVwdjV6WGtKR1d2dUliTHRLT3Y2c3J1RXlmeWVySlFuTWJTUdIBaEFVX3lxTE10cDRRX2h6YWVkMWV3NU10NDJpQXN1Zk9adDg3N1pOam9tcEpWWnlUUF9JRGVyM0FHbUZJNjVvVjVyd2NIX1QwVXJWcWxLNjNxOG5fekpxQkE0cENWOXBHLVloaUhnLVU3?oc=5",
-   "source": "ITmedia",
-   "summary": "PayPayが本人確認（eKYC）のセキュリティ強化 撮影廃止でICチップ読み取り方式へ統一 - ITmedia Mobile ITmedia",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-26T12:04+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
