@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T14:14+09:00",
+ "updated_at": "2026-12-19T15:54+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -41,8 +41,86 @@
    "type": "release",
    "published": "2026-12-19T13:15+09:00",
    "company": "深川清澄白河共栄会協同組合",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "17fc123b562df3b5",
+   "title": "利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は?",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tZ05Wc0E4Z0VNSlFlWEYxclR0YUM1WWNoWml5R05Bbk5FeGMyRFRDVXV2Ylo5dHZQLUo2V1QwakJSWG5lVXRIT2lpTTRBQ1FTMWlxaldDX0I4dVZW?oc=5",
+   "source": "マイナビニュース",
+   "summary": "利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? マイナビニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-19T12:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "d0308c5160d53894",
+   "title": "PVcomBankはGoogle Payを導入し、Mastercardカード保有者向けのデジタル決済体験を拡大する。",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMy1qY1l0NXAzNFY4RXp1Y0xwT0ZzUUNOdUhST2dTb1ppYnZXUGNIemYtajA1SVlrTGtYdzVVN0VDNkVRc3l2T3kxZHl4VDJkNkRDRThWVG5BUnRtbm84bHZBdEJKWHdRLUNPallFMm9GQks3N0l5TEdYMm91YmZULUZELTVTekw4ZHV0aWRFZTAxVzNkeFBKX3BZNTM3aXVTTEVmVEwyYzZXcU4ySEI0?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "PVcomBankはGoogle Payを導入し、Mastercardカード保有者向けのデジタル決済体験を拡大する。 Vietnam.vn",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T12:01+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "eb8df8491edad782",
+   "title": "Suicaの新キャラ「B案」紫のうさぎを描いたのは誰？ 原案者・世戸ヒロアキ氏は「みんなの銀行」アプリのイラストも手掛けていた",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html",
+   "source": "ITmedia Mobile",
+   "summary": "Suicaのペンギンの後継に決まった「B案」の紫のうさぎ。その原案者である世戸ヒロアキ氏は、デジタルバンク「みんなの銀行」のアプリを彩るイラストも手掛けている。同氏のこれまでの仕事を振り返る。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T12:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "c808d5d8c322a8a2",
+   "title": "｢ビューカード(Visa)｣を使うと、最大10万円相当のJRE POINTが当たるキャンペーンが開催！｢ビューカード ゴールド｣会員などは抽選口数が10倍にアップ！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SbjFHNTFrYW1NVjBfSmRYZnBrQnI3cEYxX3JPZlZzQmRBckx2S1dPdnFTZDB2ZmFKTm1iNUZselNSWmZEOTBLNFlmN2dPTE45ZHFj?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "｢ビューカード(Visa)｣を使うと、最大10万円相当のJRE POINTが当たるキャンペーンが開催！｢ビューカード ゴールド｣会員などは抽選口数が10倍にアップ！ ダイヤモンド・オンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T11:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "65d652064f8376f6",
+   "title": "買った洋服を返品した直後、使っていたクレジットカードを解約！ 後日ショップから「カードに返金しました」と連絡が来ましたが、もうカードは使えません…。返金されたお金はどうなるのでしょうか？ (ファイナンシャルフィールド)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLVZjeGpGeDduMlBFcWs5ZXJlWC1YZjNZZFlDMVhRZFIyY2VlR3pOOTFPbGF0cmpFSE90V1dOQWgxeXowUC1wVFRXSHhNejYyMkFwWlhZNFY4SjlfSFE1eTI0dGU1QXlRY09JTEFCNmIwSU1ta0NMa202UFVvS2dVTGdZT3NoUzBFUG1GVmNR?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "買った洋服を返品した直後、使っていたクレジットカードを解約！ 後日ショップから「カードに返金しました」と連絡が来ましたが、もうカードは使えません…。返金されたお金はどうなるのでしょうか？ (ファイナンシャルフィールド) Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T08:34+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "77541830505c6100",
+   "title": "TNG Digitalの加盟店QRで受けた支払い、2027年1月から店側に手数料0.5% 月RM4,000以下は全額返金",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15NkNaaDltV0NyUlIyZFFmN0dqMjJ0OG9kSndjM2VEN1Q0dHpZc2dvZnpyOTg2R3BYR0pV?oc=5",
+   "source": "Howl.link",
+   "summary": "TNG Digitalの加盟店QRで受けた支払い、2027年1月から店側に手数料0.5% 月RM4,000以下は全額返金 Howl.link",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-19T06:30+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "7b79834466964726",
@@ -776,6 +854,19 @@
    "type": "news",
    "published": "2026-12-18T00:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "2ca4390051141221",
+   "title": "【2026年12月】楽天ペイのキャンペーンまとめ！還元率アップの方法も紹介",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40RXU4ZTZ0Y3YwN2VNOG9XaUFRQUJPZnVRSkd0cFFaX05Hc2pRdVVhQVZ5b1h4UUtVSlR1Uk1fRVphYUdFVmVEag?oc=5",
+   "source": "マイベスト",
+   "summary": "【2026年12月】楽天ペイのキャンペーンまとめ！還元率アップの方法も紹介 マイベスト",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-18T00:00+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "2cbbb58b1406ba50",
@@ -1758,6 +1849,19 @@
    "type": "news",
    "published": "2026-12-16T17:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "41c302a1f40c28d9",
+   "title": "空港ラウンジ無料のクレジットカード17選｜海外・同伴者も比較【2026年】",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMUI4cWIxYTY5d2QzSG5NM0xKaXlBWi1JaDF5QWo2QkttVWxRR2lTN2FoMDJycjdGeVRrM0NMbExadk4yRGg2WUs2UUc0SlZocEUxcy15NmtoemFhM2JMOUZB?oc=5",
+   "source": "株探",
+   "summary": "空港ラウンジ無料のクレジットカード17選｜海外・同伴者も比較【2026年】 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-16T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3d164f324c46f300",
@@ -3879,6 +3983,19 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14eDZiMEpJZm1kamE1MHFrMU5UQkIwM1Z2cWJaR1VoUEJoQjhOZl9wTWhpaWRxUmFldjhSZDhJUmdVdkREOHdIS29zV2diS0FZazhudG1WRlh3RTg4Umt4MGZUMWNyNGFhZF9NdzFMcVZ2YU9ZQnFhem1xMVR3OEU?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-13T17:17+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "2b457af323d782cd",
+   "title": "【画像】松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TV1dfb1VxZkNaeFN2OGFkcXV1WjVIZ2ZZVmJ2em4zTlRzekhJVDBhdEtXeG9sNlJnY1E3ZDRZRXRGZzA5cnJqUmVLMklYNUZDX001ZmRuZzYxaWhXWUc2NXhGcGpQcElYQkNRNzRqa1NUSXRsbjc0WVp2eWQ?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】松岡昌宏、スマホ決済愛用も「ポケットに現金」のワケ 新幹線搭乗での“天然”な勘違いも告白 ライブドアニュース",
    "categories": [
     "cashless"
    ],
@@ -39781,126 +39898,6 @@
    ],
    "type": "news",
    "published": "2026-10-26T19:50+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d87c002fa8bbf718",
-   "title": "アイフルが年会費無料の『aiカード』発行開始！ リボ払い専用クレジットカード",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54eVZMTkpfd1FLQnRGT1Y0bXFjdnZWU1B2WXVxdHlDZk4xWlVlLVhWeWtUSlRYbnY3TUc5b0duUXpHS3puRDNjcjZVUGdtY1g3WS1TSEpFanFCQXJQazNLUkVVcFpId19oRUE?oc=5",
-   "source": "AppBank",
-   "summary": "アイフルが年会費無料の『aiカード』発行開始！ リボ払い専用クレジットカード AppBank",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T18:16+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8d09746890e50907",
-   "title": "「不正アクセス被害に遭わないように」 エブリイがセキュリティー強化で電子マネーなど利用停止 広島（テレビ新広島）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uRFdEbk15bWFWMnBnZWEtLXp5VXR5QWpYTVNlN3k3MzNGUmRpLVFwTlFxMkEybTYwd1E4cWlUYml6ZzFreHVaeEphbHliOHpWSm5DanVLRnc1emJxUUFhbXFHM3ZsWmg5T1RHOUhJYU5ieFZLTGU0WTVfNDJVQ28?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "「不正アクセス被害に遭わないように」 エブリイがセキュリティー強化で電子マネーなど利用停止 広島（テレビ新広島） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T17:30+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f7ee1a7af356428f",
-   "title": "eL-QR付き納付書で市税以外の公金のキャッシュレスができます",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JcUJ4SUI3b1l0RTByWFZpblVtZlJUYXdhVE1KdmlLWjk4cEt0S3IzbXNTMkR1M0l2WTJiY1R4a1BkckNPa3RPRkwyZVRKbE9KdzdCN2FYZW90YXBhRjhGSkd4UQ?oc=5",
-   "source": "加須市",
-   "summary": "eL-QR付き納付書で市税以外の公金のキャッシュレスができます 加須市",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T16:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "08d76b9f6db2cadc",
-   "title": "後払いサービス「Paidy」新社長に橋本知周氏。加藤龍司氏は会長 兼 CEOに",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94a3JnR0hqbGo2Tk93MTEyUDVsc3VNVG9kWW1IeXFWWlVYVjV4Y1U5YVcwYjlXeTBXNzl3VW96QW4temR5blRBbmI5T3ZPaHl6R0RpMU41RGFJUHN2WEFXaFBIYk5BWld0Sm80SQ?oc=5",
-   "source": "CoRRiENTE.top",
-   "summary": "後払いサービス「Paidy」新社長に橋本知周氏。加藤龍司氏は会長 兼 CEOに CoRRiENTE.top",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T15:36+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "7a0163f30916676a",
-   "title": "DLsiteの「みんなの銀行直接決済」取扱高1億円突破、クレカ会社“決済停止”の懸念受けない手段として注目（オタク総研）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRY3lveVlEbXZNajRxM2h2aFZTd2NQSGdJZ0xCT1VrX00wOVk1ZHloNzRHSE9lZmdwQWJfTk1ycWhvckJCYXkwSTlDcWhBZzY0Qk9qVkkxX3Awc08zczlNR3BoeUtwbXhDRFlNZjZUcVdwTVpCaC0tSERMT01WUXM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "DLsiteの「みんなの銀行直接決済」取扱高1億円突破、クレカ会社“決済停止”の懸念受けない手段として注目（オタク総研） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T15:32+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "18bc9581fc637849",
-   "title": "アイフルがクレジットカード「aiカード」の発行を開始！",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MElKd0lyYldmU2F6NTBMN2Myb1ZZRUVNckRzYkkzcVNCMWpBVmloUlBmR1NES2NrOXNubE1tZVZMUXNqYzNMU296Y0haUFlaYmhnSU0tSDN1R1JILWM4cE9Gbm1KN2lCd2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "アイフルがクレジットカード「aiカード」の発行を開始！ PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-26T15:30+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ムニノバホールディングス株式会社"
-  },
-  {
-   "id": "f40c246a7872de69",
-   "title": "アイフルがクレジットカード「aiカード」の発行を開始！ | ムニノバホールディングス株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MElKd0lyYldmU2F6NTBMN2Myb1ZZRUVNckRzYkkzcVNCMWpBVmloUlBmR1NES2NrOXNubE1tZVZMUXNqYzNMU296Y0haUFlaYmhnSU0tSDN1R1JILWM4cE9Gbm1KN2lCd2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "アイフルがクレジットカード「aiカード」の発行を開始！ | ムニノバホールディングス株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-26T15:30+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "ムニノバホールディングス株式会社"
-  },
-  {
-   "id": "1120f3148e3e9a4c",
-   "title": "京都仏教会監修の寺院・神社専用キャッシュレス決済「おまいりPay(R)」、お賽銭、本堂修復などの目的別寄進でのキャッシュレス決済に対応",
-   "link": "https://prtimes.jp/main/html/rd/p/000000539.000004318.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[ペイクラウドホールディングス株式会社] ペイクラウドホールディングス株式会社（東証グロース：4015）の傘下でキャッシュレスサービス事業を展開する株式会社バリューデザイン（本社：東京都中央区、代表取締役社長：林 秀治、以下「バリューデザイン」...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T15:15+09:00",
-   "company": "ペイクラウドホールディングス株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "e672dae42d6261c5",
-   "title": "最大2%還元のクレジットカード登場 上手に使いこなすには",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FWjNDYU1DbkxkSkJsLWI0V1JGOXJtcEZNZm5ieVhJdHY1djJncXRKenQtOXgwcEZjTFZvOE5ORnNhTHdGOXNlb2ptejFxVDVIWUp5MnVEbzlIcGhKZDZ6QmluZTZ0am5oZmxhWg?oc=5",
-   "source": "日本経済新聞",
-   "summary": "最大2%還元のクレジットカード登場 上手に使いこなすには 日本経済新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T15:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
