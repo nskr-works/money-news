@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:16+09:00",
+ "updated_at": "2026-12-19T22:31+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,111 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "22c9b45e43e561d8",
+   "title": "PPIH、電子マネー「majica」で顧客情報漏洩 約75万件",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWmZubF9vUUdiazQtVnhJLXo2Z0l6Q1I2Nk1qN1BReWpmMEpxV0ZQRWlFdTA1M0hRckdiYnpOYk96bm9DUElxVWJOZzhNOGpfLV9LOTY1cUhuZHFrRkNhY2ItM1c2U3hfUkJMOQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "PPIH、電子マネー「majica」で顧客情報漏洩 約75万件 日本経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T21:52+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "23fdf30ec414c47c",
+   "title": "ドンキの電子マネーに不正アクセス 約75万件の顧客情報漏えい パスポート番号や銀行口座番号も（2026年12月19日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aTS1rWFJndDVPM2hRSnVwV0plRFA1Rk1STkgwRlptRGlublhOb3VhTkwwc0IteUFxeVZ4TkdudkluUFZBNGlQRXdVQkQtSG10TURnZjBEUnF5TjBJM1B5c2V3T3ptVTVzUWhGR2owUlV2RnJTV0FENzlnczQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "summary": "ドンキの電子マネーに不正アクセス 約75万件の顧客情報漏えい パスポート番号や銀行口座番号も（2026年12月19日掲載） 日テレNEWS NNN",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T20:26+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "14ba15fa995aff3b",
+   "title": "ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい (2026年12月19日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdlBJX3JwLVIyUjM5aTZtQ3FfNUlaMEpvYTFMWDFNbWpNNEFvazlkbzF0QkRPTklPdUpjVVFhNVFlVm1fNm83azVJY0kybGJuQ3NVMzUteEJsUXQwV0E?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい (2026年12月19日掲載) ライブドアニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T20:26+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e8261e56f6d65c17",
+   "title": "鈴木拓、クレカ乗っ取り被害を報告「この年末の忙しい中…本当に今年はついてない」（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iWGhfb05Wa0pNWjd3TmtjVzktQkUyeDZULW42TjdheFFnUE94TDZCWUt4X3R5YzVXcDVadDFlX2ZfeWdHY2s1Yk1oSms1NmpfTE5kV3NxNy1QcmlNYjZWRUpUcUhmM3BiQTE3aVRrbVV4UzJRREtzdWxCOEhSM1k?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "鈴木拓、クレカ乗っ取り被害を報告「この年末の忙しい中…本当に今年はついてない」（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T20:16+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "ae4096872ed32a37",
+   "title": "ノブコブ吉村崇 今年ショックだったのは「クレジットカードの審査に落ちた」と告白（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2b211b2xONmpWU0hCTmw3RzI4cEJyRmh6ZTdUdUhPOUh3Q3B4SE5WWGdDZ0lseWE0VnJkT3h6aGxsaTFXcE1qRlp3Zko2WGdKS29RVTNuUGE1WVVjSlh4SG5DNWNQV2JNazBxX0htSkhOWTk3cXg2cklKU3BTWW8?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ノブコブ吉村崇 今年ショックだったのは「クレジットカードの審査に落ちた」と告白（スポニチアネックス） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T19:59+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5e78d1a0377e4146",
+   "title": "ドンキ系電子マネー「majica」に不正侵入、顧客情報74万件超が流出 クレカ番号547件も",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wLWVubVhzLWl6VHJhQ2RNZnRRQ196THhsc3BuaEdFVVktTmk1NDBTSi1FR0Z4aWVORDN2OTVzUlFESkJtZTBnWEExZmdtMUMyc3VGbEh0aE92ejFhN2U3Y2FRM3Q0SUpra2VpNlROLWw4V2k4?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "ドンキ系電子マネー「majica」に不正侵入、顧客情報74万件超が流出 クレカ番号547件も BigGo ファイナンス",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T19:55+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "c7c016476bfd3011",
+   "title": "物価高で約6割がクレカのポイントを意識 20代と50代で異なるカードの使い方【コラム】（福井新聞ＯＮＬＩＮＥ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZbTk3OEJzeHlUYWJ0UFNTRkM1VTEyVHlTYUpDM2FMMmpDcFFqeUVPR0hSUFZwY1BCbURDOHVEWUIyRUZDTXR3U256eVI3VkJ3VDdpV1BFRFE2a1JNUG4xWWNROEtDMk1meHg5NWVMb0ZWTnRBVGE3T3JWN2lJSXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "物価高で約6割がクレカのポイントを意識 20代と50代で異なるカードの使い方【コラム】（福井新聞ＯＮＬＩＮＥ） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T19:50+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "2a4ece1e0fe64442",
+   "title": "ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CZ2xnTldaeGpVaE1qdjJROEtPSFJLbG1CZDNjNGZiUGNYWl9QYlhGUFB3UEs2czF0LUJ5U0JmZnZZWXp3TGZnVmxHUGhINklpaU5JVndKLWdyVmNxbk1mYzFhU0JpWGFUamJpVV9TUlhMMGFSQUNxaG5sSnZaTGc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ドンキ「majica」に不正アクセス、顧客情報約75万件流出 クレカ番号547件も Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T19:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "e9011a3c49f80a9a",
    "title": "キャッシュレス化でもポチ袋 形やデザイン多様化で人気に 図書カードも…変化するお年玉のスタイル",
@@ -3824,6 +3929,19 @@
    "type": "news",
    "published": "2026-12-14T11:00+09:00",
    "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "328c629c037eccfb",
+   "title": "決済できるスマートリングまとめ、EVERINGはVisa、RINGO PAYは楽天Edyで払えて充電不要",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kcW02QTlVLUp3Y2wzbGhjblZYTGRSX3dZZlhlUmhVcnpqSUljV0hiMWc1UjRueVBqZVozMWx6ZGk3TVVldkZuX3pPVGY?oc=5",
+   "source": "スマートウォッチライフ",
+   "summary": "決済できるスマートリングまとめ、EVERINGはVisa、RINGO PAYは楽天Edyで払えて充電不要 スマートウォッチライフ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-14T11:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "6b1bb3542476c825",
@@ -39782,124 +39900,6 @@
    "type": "news",
    "published": "2026-10-27T00:41+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a7f1586ffa5933a7",
-   "title": "楽天トラベル 不正アクセスで氏名やクレカ番号の一部など流出",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fd3VYQWFxaVZnWlNVVXZDWUI1TVdxSUYxZ0VaWVo1RTgyTWRaTVE3bDhWcmtBYWxpcEJJSW05YWhYTmZBOTZZS0FzbzJYYnR4a1Y0d2VYNkxRTDB3M1kw?oc=5",
-   "source": "NHKニュース",
-   "summary": "楽天トラベル 不正アクセスで氏名やクレカ番号の一部など流出 NHKニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T00:32+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "786cf6a3e7a23df9",
-   "title": "【2026年10月】楽天ペイのキャンペーンまとめ！還元率アップの方法も紹介",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE40RXU4ZTZ0Y3YwN2VNOG9XaUFRQUJPZnVRSkd0cFFaX05Hc2pRdVVhQVZ5b1h4UUtVSlR1Uk1fRVphYUdFVmVEag?oc=5",
-   "source": "マイベスト",
-   "summary": "【2026年10月】楽天ペイのキャンペーンまとめ！還元率アップの方法も紹介 マイベスト",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T00:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7233ed40202c81f0",
-   "title": "【2026年10月】d払いのキャンペーンまとめ！dポイントをお得に貯めよう",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lS0NzS3dDbTNtU0lhcGhVN2VFTXRqbWJRMTJXeFRhMEE5d2FzZzY3M2VCNk8zRGkwZjl3Q3dXOUdwb0g4TFprVQ?oc=5",
-   "source": "マイベスト",
-   "summary": "【2026年10月】d払いのキャンペーンまとめ！dポイントをお得に貯めよう マイベスト",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T00:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "d88d3f9c988cfcee",
-   "title": "〈小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIWmVXeHd4ZzdLSm1MZzJRc0psMWFlTE1YUVk5SzRMNzBIN2c0R1JXMXZiRmJXeDJ4ZnpLTHgxWk9SM2FJNEN6RTNBdjh0UQ?oc=5",
-   "source": "STORY",
-   "summary": "〈小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？ STORY",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T23:37+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "7ebe100719372790",
-   "title": "楽天トラベルに不正アクセス、２６０万件の顧客情報が流出か…３万６０００件はクレジットカード情報も",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oMGtjQ0E5cnQxdWpGZDZDNm9VWlliTHhDLTdiM3c2d1RtUmU4VEJ1VXhhb2t3Qi1aWkdMQURnQXctMUpLeFZORnd4ZmtjYTZaWlkwN09wbVpudGNZTGZaOVptY3BYZw?oc=5",
-   "source": "読売新聞",
-   "summary": "楽天トラベルに不正アクセス、２６０万件の顧客情報が流出か…３万６０００件はクレジットカード情報も 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T23:22+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6141762cb09b6405",
-   "title": "Visa、タッチ決済利用で2026 MAMA AWARDSへペア265組招待へ",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81UlpsUnQtR2VmbnZGOVhjM1dNSGNPV3o2elMycGZPTGhUa2RSUnRUS3dMNXF4TzFXTjkwOC1jR3d6UU1fbFp0d3lFRWRDYXd5TUN6TXhvNENUOTdTNkE?oc=5",
-   "source": "Dellows News",
-   "summary": "Visa、タッチ決済利用で2026 MAMA AWARDSへペア265組招待へ Dellows News",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T23:04+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "31f493c827d44f0c",
-   "title": "楽天トラベル情報流出か 260万件、クレジットカードも（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53SkhlRHNKcWpXaFJDWnRJWXhoQXVTaGcxYmc0Vkc2bjNaZnJHVHlSYmtuMEJTZUpOeVZKMmZXTGJ0bFFQajMtbVlYZW8tb1Y3UHVKRngzb0o3anhPOW1ZaG1HdUsyODlnQ3ZvMnJFTTdxNWx5ZHFTa1pfYW9laDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "楽天トラベル情報流出か 260万件、クレジットカードも（共同通信） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T22:53+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6545b9f2cbfa254c",
-   "title": "楽天トラベル情報流出か ２６０万件、クレジットカードも | 全国のニュース",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01YzIxQnFLVXpUNVdsMzRlRTluX3UtMFBGVnUwRWlTSDduYmpHbEF6UDlicVJEdEM0R041TWJYUnJ1dEZZbk9sTC1pdzNOVF93MVFLaVg1clBISDExSnc?oc=5",
-   "source": "福井新聞社",
-   "summary": "楽天トラベル情報流出か ２６０万件、クレジットカードも | 全国のニュース 福井新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T22:53+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "efdc3e89bfb2bebf",
-   "title": "楽天トラベル、最大260万件の個人情報流出か 氏名やメールアドレスなど…最大3万6000件のクレジットカード情報も",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10cEo1V012X0stUk80MHhtazB3ay1aVWRZZVJ6dXFqakNueklaT09FR2kyY0xmLUxZc19GUmdqcU01M0loanlCSGwwQUl4dmFvd1lUYm5rNlpqelFHZlE?oc=5",
-   "source": "新潟日報",
-   "summary": "楽天トラベル、最大260万件の個人情報流出か 氏名やメールアドレスなど…最大3万6000件のクレジットカード情報も 新潟日報",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T22:22+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
