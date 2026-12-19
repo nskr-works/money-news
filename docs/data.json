@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:52+09:00",
+ "updated_at": "2026-12-19T14:14+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "d5ad400fc752837b",
+   "title": "清澄白河の商店街「深川清澄白河共栄会」、新ロゴ公募106件から最終4案を発表。一般からの意見を2027年1月15日まで募集。",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000185723.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[深川清澄白河共栄会協同組合] 東京都江東区・清澄白河エリアの商店街「深川清澄白河共栄会」（加盟店約200店）は、2026年に一般公募した新しいロゴについて、応募総数106件の中から最終候補4案を決定し、特設サイトで発表しました。特設サイト...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-19T13:15+09:00",
+   "company": "深川清澄白河共栄会協同組合",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "7b79834466964726",
    "title": "海外15のキャッシュレス決済サービスが順次利用可能に（PayPay）",
@@ -39887,20 +39902,6 @@
    "type": "news",
    "published": "2026-10-26T15:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "757ae3923058eefa",
-   "title": "京都仏教会監修の寺院・神社専用キャッシュレス決済「おまいりPay®」、お賽銭、本堂修復などの目的別寄進でのキャッシュレス決済に対応 | ペイクラウドホールディングス株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYW5ZTlFZYnpqalBVNTlYdFBTVFlDLXpsRG1xZGZ2V0c3Z2VvdTVlUWxRSXh2STNfUXR3czVkNm1kYVlXak53ZmpqanRZXy14QjRqdkd3R284X2pCQS1nWi1ublVhOV9Ha2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "京都仏教会監修の寺院・神社専用キャッシュレス決済「おまいりPay®」、お賽銭、本堂修復などの目的別寄進でのキャッシュレス決済に対応 | ペイクラウドホールディングス株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T14:50+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "ペイクラウドホールディングス株式会社"
   }
  ]
 }
