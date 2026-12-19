@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:18+09:00",
+ "updated_at": "2026-12-19T09:52+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,61 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "7b79834466964726",
+   "title": "海外15のキャッシュレス決済サービスが順次利用可能に（PayPay）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ZmZSN1IzdDNPR2FveVE3YmQtYlNnMnhGN2NhSkhqUlZtakxYaGlCc0hqLWRmaDNEaW5mc2Y5eEVkR1JFV0lwUTljZUUySklSdFBsWTdnU0JnNFk?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "海外15のキャッシュレス決済サービスが順次利用可能に（PayPay） ペイメントナビ",
+   "categories": [
+    "cashless",
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-19T00:20+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "2474d5157a433834",
+   "title": "15项海外无现金支付服务将陆续上线（PayPay）",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94SFNzTGotMWpVSFVFOEJlaGJQQUpaOVE1SmZTbm1Pb1ZFS3dzcmJPb1AxelBGLXZpeGxWQUt0Q2VieHRwbE11SXpMOTNManlBQ1VoTlluWWhxOUh2d1NtYkV3Zw?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "15项海外无现金支付服务将陆续上线（PayPay） ペイメントナビ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-19T00:20+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "a3c98a22d5473d45",
+   "title": "三重交通、南紀エリアの路線バスにもタッチ決済を拡大！ 全110路線で利用可能に、12月24日から",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yZnhWSnFJUC1zWkYydlhnaWNyT1N3YkVvYmFtSHBPMmxRdHZmQ3NVbWtKVVB2TFYyYmlqSkxoLXpEZmJCVEUzSEQ1MlBla0d4TmFLMWZRbFR5YXVyVEkxeHhnbHVYSkljS3c?oc=5",
+   "source": "AppBank",
+   "summary": "三重交通、南紀エリアの路線バスにもタッチ決済を拡大！ 全110路線で利用可能に、12月24日から AppBank",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-18T23:50+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ce56efea50a2a78c",
+   "title": "【画像】クレジットカード等のタッチ決済サービスの拡大について 1/2",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfeElkZXluZDlYeG1rUWJHRGVIZnlJWDBoYW9aYWFLMnBWdXZoWU5vX2RJUk1KS0JuVVR4bTdCaktoNGpGdFh3Mkg1R2YzeEFSRi1wUmJrNC1QOEk4eUdudFRLdGVJenk5c2pTX0tQazg3cDVhSFBV?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】クレジットカード等のタッチ決済サービスの拡大について 1/2 ライブドアニュース",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T23:49+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "ff8b4494f7d4924b",
    "title": "インターネット見ていたら警告音…パソコン修理費名目で電子マネー9万円分だまし取られる 十日町市の50代男性",
@@ -293,6 +348,19 @@
    ],
    "type": "news",
    "published": "2026-12-18T14:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "48184e0bcbdf3aee",
+   "title": "きっかけは「パソコンに突然の警告画面…」表示された電話番号に連絡すると「修理代」を要求 電子マネー9万円詐欺被害＜新潟＞",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTm4xOGRVVmZpRzBHNnRKTHVqZzgwc0RtS1MyeVp0NFZyX3ZPLUJrUERYS0w4Tkl6SmstQ0tNZHlMSlNLWC1sOUFnQzlEcjVMVThuMnhmZ2NWMGZjZFRZNFlTdHF4NFZRZVcweklsT3lrMVNfclZjajZjbE9xRmw2U2ZqZUQzVnFJQjlXV3pQb0tVM1ctcExnSk05MEtXUFRrbGVGbjVLdkU2ZzJ1OUZ1QzJHVUlmamZhMVNubEFhYlFqazZWYnRv0gF3QVVfeXFMUGxFbGNOWUR4N2hia1JtdHRhVXh2NWlNM29YcF9zMk1mM2FWSlIxVE0wQk05ZldQZVhnd2lnRXdyQWNsX0h1b25TSVpVVHhSSG5LcS1GOU1LbUVvSzhjbU9pT1lSdFI2TmhXOXM4OVB0X0dpVkxjNGc?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "きっかけは「パソコンに突然の警告画面…」表示された電話番号に連絡すると「修理代」を要求 電子マネー9万円詐欺被害＜新潟＞ ｄメニューニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-18T14:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
@@ -667,6 +735,32 @@
    "type": "news",
    "published": "2026-12-18T00:23+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "8bd3e354dde27208",
+   "title": "【2026年12月】d払いのキャンペーンまとめ！dポイントをお得に貯めよう",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lS0NzS3dDbTNtU0lhcGhVN2VFTXRqbWJRMTJXeFRhMEE5d2FzZzY3M2VCNk8zRGkwZjl3Q3dXOUdwb0g4TFprVQ?oc=5",
+   "source": "マイベスト",
+   "summary": "【2026年12月】d払いのキャンペーンまとめ！dポイントをお得に貯めよう マイベスト",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-18T00:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f90a606529550065",
+   "title": "【2026年12月】WAON・AEON Payのキャンペーン！ポイント10倍になるお得な日を紹介",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56ODhSQ1B3OXdESWViUURFOEZOeTdQNEVWNE9zUzVNOUlYeDVnczFMVy0xem5hU2kwRmdCN0VuMUZ4NEIzYTBfeg?oc=5",
+   "source": "マイベスト",
+   "summary": "【2026年12月】WAON・AEON Payのキャンペーン！ポイント10倍になるお得な日を紹介 マイベスト",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-18T00:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "2cbbb58b1406ba50",
@@ -1159,6 +1253,19 @@
    "type": "news",
    "published": "2026-12-17T12:12+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "1de27284e35418db",
+   "title": "「タッチ決済」ができずに泣きながら帰った、80代の従姉妹の“リアルな体験”がもとに…脚本家・中園ミホが明かす『アナログ",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZUo1VDVXdC1YWERmMmVDUlh5d3RyLWE1NFlzVkN5X2JGeENnX21fZUoxdGR3WEZpRXlfYlVwQ1lEZTNRaXBKcEdCbUJtcXk3bUpiUA?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "「タッチ決済」ができずに泣きながら帰った、80代の従姉妹の“リアルな体験”がもとに…脚本家・中園ミホが明かす『アナログ ニコニコニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T11:09+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "fced75690fb0ab69",
@@ -2023,6 +2130,20 @@
    "type": "news",
    "published": "2026-12-16T12:20+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "8c471bbb2cb83e82",
+   "title": "【2027年】台湾旅行はキャッシュレスでOK？PayPay・Apple Pay・悠遊カードの使い方",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNzRLWnYwMzViSlgxNjBuN2J0QnBSVFdvMkVvYkloZldhVWx2eHdkTjJuRFlUTzdxS1F3eEx4dFVzTl9rQ2hhcUwxUUtvWGcyQkt2TWxFN0FULXlZMnJmOG9wbWxKZGZaQzVOYTE5TUQ1LWdINnFja0plZkppUQ?oc=5",
+   "source": "Funliday",
+   "summary": "【2027年】台湾旅行はキャッシュレスでOK？PayPay・Apple Pay・悠遊カードの使い方 Funliday",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-16T11:50+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "5f084fc7e7873679",
@@ -39780,128 +39901,6 @@
    "published": "2026-10-26T14:50+09:00",
    "via": "Googleニュース「キャッシュレス決済」",
    "company": "ペイクラウドホールディングス株式会社"
-  },
-  {
-   "id": "d427a882b4f85231",
-   "title": "京都仏教会監修の寺院・神社専用キャッシュレス決済「おまいりPay®」、お賽銭、本堂修復などの目的別寄進でのキャッシュレス決済に対応",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYW5ZTlFZYnpqalBVNTlYdFBTVFlDLXpsRG1xZGZ2V0c3Z2VvdTVlUWxRSXh2STNfUXR3czVkNm1kYVlXak53ZmpqanRZXy14QjRqdkd3R284X2pCQS1nWi1ublVhOV9Ha2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "京都仏教会監修の寺院・神社専用キャッシュレス決済「おまいりPay®」、お賽銭、本堂修復などの目的別寄進でのキャッシュレス決済に対応 PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T14:50+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "ペイクラウドホールディングス株式会社"
-  },
-  {
-   "id": "e7ca7bac2228d9b7",
-   "title": "【電子マネーWAON チャージキャンペーン】10000Pが1500名 ※50000Pが100名（4日間限り） Wnba Games (pmvWRR3TEn)",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHJIUHFtS3MzRjI1OWlRVm9VZkZ2M21YTDZOX090YXVZVVZHclA1MTNnT1JmeVpmUnZacmwxZmljbVJCOGxFNnhYd2JUM2JxcU45Q2ZLY0dvNVM4SjVOcWIybFJBOXdVamV6U3B2Wm8wMW1LZnlZTjVEaDJtaktBQTF3?oc=5",
-   "source": "Unisba Media",
-   "summary": "【電子マネーWAON チャージキャンペーン】10000Pが1500名 ※50000Pが100名（4日間限り） Wnba Games (pmvWRR3TEn) Unisba Media",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T14:48+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "99763a2ff3ca2080",
-   "title": "「ビューカードでSuicaチャージしようキャンペーン！」を実施します！",
-   "link": "https://prtimes.jp/main/html/rd/p/000001560.000017557.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[東日本旅客鉄道株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/17557/1560/17557-1560-b57d05194f819cf1032df46079ebcf1e-894x147.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T14:40+09:00",
-   "company": "東日本旅客鉄道株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "c4c5a69b3c85e00c",
-   "title": "モバイルSuicaでヘラルボニー作家を支援 限定カードフェイス",
-   "link": "https://www.watch.impress.co.jp/docs/news/2151117.html",
-   "source": "Impress Watch",
-   "summary": "JR東日本は、日々のSuicaの利用でアート作家を支援できる期間限定の「モバイルSuica×ヘラルボニー キャンペーン」を開始した。申込期間は10月31日までで、先着5,000名限定。",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T14:23+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "2b02961f74acaa1f",
-   "title": "25周年を迎えたNewDaysが、Suicaの誕生25周年をお祝い！「Suicaのペンギンキャンペーン」開催！",
-   "link": "https://prtimes.jp/main/html/rd/p/000001265.000082978.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[JR-Cross] [画像1: https://prcdn.freetls.fastly.net/release_image/82978/1265/82978-1265-b0fca3f54c7047af5509335f45086a43-1000x1000.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-26T14:15+09:00",
-   "company": "JR-Cross",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "46c2f58dbdc0f002",
-   "title": "病院料金のキャッシュレス決済を推進する。",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FWGZ6VEtXNUFFTVZsV3lSTWYyZk9VdnJHaWw1blNJc0VFbHhNQU9abjN5MFJwNnVWbWhvdnpQWk55UDR2QXZncDZhaWI4ZWw3M0ZILWpjUFlFbERxbXVDZHBFc2E5WGppWk1XT0FsNVVTTmpSNEFfb3QyS2lzV0k?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "病院料金のキャッシュレス決済を推進する。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:59+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "7150c9cff8d286cb",
-   "title": "メガネトップが楽天ペイ導入、眼鏡市場でのキャッシュレス決済が可能に",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RXN3emNSa0ZJdFJXalZnaUR6UXNUQmNpU2R6eXpsb0RZZE4xbS1LTmZvNllQS2gxOFh0bHlhNU1NMkVkWE5pY2lXZjVBSDVXVlpwVkNQaGtmNEhYMlY0YUkzQ1RwbEJyU0M4VzNnc2Q?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "メガネトップが楽天ペイ導入、眼鏡市場でのキャッシュレス決済が可能に ニュースメディアVOIX",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:16+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "2c7dd283067287ee",
-   "title": "JR東日本、コード決済「teppay」でSuicaの利便性アップ 未成年含めた幅広い既存接点強みに",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwdEZ4cWFBSWluOWFHN2Iwb0VVaXVYUHZOanRoUkFQVWNUVmU2bnpMOXRZRWo0cGpLWEhva3ZoMjNqMjVwVWNzZnFIcE5Nc0t1ZlE?oc=5",
-   "source": "激流オンライン",
-   "summary": "JR東日本、コード決済「teppay」でSuicaの利便性アップ 未成年含めた幅広い既存接点強みに 激流オンライン",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:06+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "2fdd6af53698fd78",
-   "title": "ダイナースクラブが提供する金融教育フェスで学ぶクレジットカードの重要性",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8taUc3R25rZC1KNXVIRVFybUNLLVZpSzZ4cXlMckFHSXE5VGwwRUNOYnJBX0RoQ2hMVGhXbkx6SVpscWZoVTRTazV2cG00b3F6T0stN2wtNS1ydklfN3pBQ2cxaWdqM2dLVHN0NEZXWmluSVJGUjdBVUx6LUI?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "ダイナースクラブが提供する金融教育フェスで学ぶクレジットカードの重要性 ニュースメディアVOIX",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-26T13:04+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
