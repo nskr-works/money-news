@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T22:31+09:00",
+ "updated_at": "2026-12-20T08:59+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,33 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "c3a71e1f63de1f2f",
+   "title": "決済端末「S-Pitt Mobile」向けに「エクスプレスモード」を初実装（エム・ピー・ソリューション）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSlUxZzduMzNuZ0ZIMXE2QmYyVmk3U2RvUnFHc2UzOFI1aVJYY05tZUozVkEzd1NFdkFncDlKdm9jTlVwczJxR1FwNkNubU12T2hpd1ltU3NWMk0?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "決済端末「S-Pitt Mobile」向けに「エクスプレスモード」を初実装（エム・ピー・ソリューション） ペイメントナビ",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-20T07:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b6735dc46d87255c",
+   "title": "【江東区】潮見駅前に24時間キャッシュレスのコインランドリー「MAX WASH 東京潮見駅前店」が12月17日オープン！ マツキヨのすぐ近く",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NbEhlSzVTT1RmT29hUGtxUENELU9fQkh6UER1VUlhOVhPUndSRHV6bDNUdGJyMXN2a2FlM1Q3VTZ5QklyRTNHS3UtRmg5REJPemE1NVNzb2F5OEpVMEVLRw?oc=5",
+   "source": "号外NET 江東区",
+   "summary": "【江東区】潮見駅前に24時間キャッシュレスのコインランドリー「MAX WASH 東京潮見駅前店」が12月17日オープン！ マツキヨのすぐ近く 号外NET 江東区",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T23:49+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "22c9b45e43e561d8",
    "title": "PPIH、電子マネー「majica」で顧客情報漏洩 約75万件",
@@ -61,6 +88,19 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdlBJX3JwLVIyUjM5aTZtQ3FfNUlaMEpvYTFMWDFNbWpNNEFvazlkbzF0QkRPTklPdUpjVVFhNVFlVm1fNm83azVJY0kybGJuQ3NVMzUteEJsUXQwV0E?oc=5",
    "source": "ライブドアニュース",
    "summary": "ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい (2026年12月19日掲載) ライブドアニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T20:26+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "3c241123bcdd72f6",
+   "title": "【画像】ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HSTlkcktKRGNCamYtak1lN3doZ0Z1dmhQRDk4LWF4N1FCd3dPdDZLU0t1NGltY0RocUJ0cnlBMGFST0RZZ3l1aVdONC04ZVUyMXI0aC1HYVdVUEZEWHFhME8yZ0lEV1pXaERfTkJ4ekp4X0FNS1JYYlBKMVY?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】ドンキ電子マネーmajicaに不正アクセス 約75万件の顧客情報漏えい ライブドアニュース",
    "categories": [
     "cashless"
    ],
@@ -292,6 +332,19 @@
    "type": "news",
    "published": "2026-12-19T06:30+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "31f493c827d44f0c",
+   "title": "楽天トラベル情報流出か ２６０万件、クレジットカードも",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Dc3BIcmFzdWVrV19GdzFpTjhBLWRoNnA2UHM0eHg3aUxEeWhQSl9tMGg3RWNsTUpvTk1sYjZBQ21iRk4xUXVJZ0tWYmN6WFl2UFdRZjFsZmt0bXBHdHc?oc=5",
+   "source": "山陽新聞",
+   "summary": "楽天トラベル情報流出か ２６０万件、クレジットカードも 山陽新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-19T04:57+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "7b79834466964726",
@@ -1264,6 +1317,32 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "140c4cb332d93026",
+   "title": "クレジットカードおすすめランキング41選【2026年最新】人気カードの年会費も比較",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xcmVYcXJOc2ZLUHJ0TUxQTDUxTTJkSzNSbF94NHVWY21fbkU3VlRCMFNjb1VMWG56VTVsZUJCWFJ1dzdYYWxIbkZ5YWdzaFplZXduM0JSZmFud3RhTUtaOGdsdlg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "クレジットカードおすすめランキング41選【2026年最新】人気カードの年会費も比較 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "9684e0e6fdaa066e",
+   "title": "VISAクレジットカードを比較！JCBやMastercardとの違いも紹介",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DcWgxdlg4ckt1T3U2bzBaR0JfTF9sVm8tSHBhR1hObzVNS1k2Y1VTbGRFX01KdHNieEJOalNGYnl4Z0RKdE55YlhmZw?oc=5",
+   "source": "みんかぶ",
+   "summary": "VISAクレジットカードを比較！JCBやMastercardとの違いも紹介 みんかぶ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "ea8904e37735361f",
    "title": "Tmoney MobilityのPG決済サービスがハッキング…顧客の決済情報8万6000件が流出",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GclZfVTQ5emUwTFliTzNudUxVVmZLTFdHbjRUT3RpcFRUUkRKdkdmQzFjSDJNb2JMRkdJaGd2SG1JSHdRNG1OU2NVOA?oc=5",
@@ -1354,6 +1433,19 @@
    "type": "news",
    "published": "2026-12-17T15:29+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "e2656a0f02464c39",
+   "title": "【画像】２０２７年国際園芸博覧会におけるキャッシュレス決済環境の構築に参画 1/2",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVVjdkbm5SM3NZWi1QM3JjWTJ2bG1jb0xzeW1nT2J0OUptTWlNXzJGY2R2QThzV1N4OUoyNWNJQmpHTktnSHpkMUhndWJKaHVJSFJWRmtLNjUybkVRRkN3a1NKQ0lsb0J2OVl1ZTgteEtHRWtHWllv?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】２０２７年国際園芸博覧会におけるキャッシュレス決済環境の構築に参画 1/2 ライブドアニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-17T15:29+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "b9aa943212cd31d8",
@@ -1887,6 +1979,19 @@
    "type": "news",
    "published": "2026-12-16T21:36+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "97b5624729ffbc4a",
+   "title": "VISAのタッチ決済スマートリング「EVERING」に新シリーズ「Designs」登場。6つの個性で“指一本のキャッシュレス”をもっと自由に",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJVXVtcXotVXVJQXdvWVFadnZua0JhQWZOVGVGUzJzY1B0U3c3VUxEcmxkWlhnVVhIMWtLbHplVW1HNlVFRDVDQ2VfZ2M?oc=5",
+   "source": "スマートウォッチライフ",
+   "summary": "VISAのタッチ決済スマートリング「EVERING」に新シリーズ「Designs」登場。6つの個性で“指一本のキャッシュレス”をもっと自由に スマートウォッチライフ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-16T21:01+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "2c8532f93b7249f7",
@@ -3609,6 +3714,19 @@
    "via": "Googleニュース「コード決済」"
   },
   {
+   "id": "61e1800193120358",
+   "title": "バンドルカードとはどんなアプリ？危険性がなく安全なのか後払いの使い方や必要な手数料について解説",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94VWZ6VEItT0RHTDlqWmxjT3B2cUFEczFjVmg0THdUV1k2LVhWSEtac29qMWdtOG1MTEZxYzBfYUpaRmdtaWRUNnU2N1FfekhxdUctWg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "バンドルカードとはどんなアプリ？危険性がなく安全なのか後払いの使い方や必要な手数料について解説 ペイメントナビ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-14T17:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
    "id": "f8fad2e6396cb47e",
    "title": "ヨドバシカメラ 不正アクセス受け約1043万件の顧客メールアドレス流出 氏名・住所・パスワード・クレジットカード情報などの流出なし（TBS NEWS DIG Powered by JNN）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xOVRqaURLbXRPdjNxdEdVR3NmYmxLVTJlZVVPYnJOTnViQnpnWmxoWVJBLWF1amNFM2gzTG0zeGFaTzZJcWJTbFFSNHZ6YnFaRlYwODN2SXFLZ3N2dE5sZV9McGNvSjRySVNtU2VWbnkwQnJLb1dqWGhxN0lzRXc?oc=5",
@@ -4185,6 +4303,19 @@
    ],
    "type": "news",
    "published": "2026-12-14T05:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "aef24e771d254726",
+   "title": "SBI証券で「三井住友カード」を登録してクレカ積立の設定をする方法【月10万円までOK】｜資産形成ゴールドオンライン",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sbjhnalpzLTVTakc0X2FHZUs5Q1o5Znc1NVc3Y0E3c3d5MkxWb3ZlM2tiOG1PeDZQQ1dGSlJ1VWp5aE5talJYcDJEVUwwaVhzWlE?oc=5",
+   "source": "ゴールドオンライン",
+   "summary": "SBI証券で「三井住友カード」を登録してクレカ積立の設定をする方法【月10万円までOK】｜資産形成ゴールドオンライン ゴールドオンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-14T04:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39767,138 +39898,6 @@
    ],
    "type": "news",
    "published": "2026-10-27T10:38+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "d7cec3547bfc5666",
-   "title": "11/9、11/12 クレジットカード決済システムメンテナンスのお知らせ",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vT0N0cEtlOTdZUVRLT2FpMlpTeXhvZ1QxTzRneTdxMGw0R3hhRWJPRnhKZjZ5OUJMeDNxU1RkMzg5XzIzeDdlWkdiSzZ4bUZYOTlYTmxR0gFmQVVfeXFMUFczMzIwYXlKNWo3YUVIVUdlWThNTFg3Y2p2bG45OGk5UVAwb0FZSlNBWEw0eXdIX1lHMG5KYlVRQVVUVWdLTWFtbUU5MWtLNzFOTC10VU1YWGZvR0J5alEwNnI3NmlR?oc=5",
-   "source": "Zaif",
-   "summary": "11/9、11/12 クレジットカード決済システムメンテナンスのお知らせ Zaif",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-27T09:55+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0e5c579a97b6c5a6",
-   "title": "「ツクツク!!!」でクレカ情報1万9115件が漏えいした可能性 セキュリティコードも対象",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IamtNMmJMcVV1VFQ4S3YxR0xoSVh3YWdDQkliQy00UGZWYm5na0l3MWZkd0U0RjBDQ0lVUjUtNXBJVTd4SUluTzZ6THphUQ?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "「ツクツク!!!」でクレカ情報1万9115件が漏えいした可能性 セキュリティコードも対象 ポイ探ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T09:34+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7f663af039ea1e24",
-   "title": "タイのプラットフォームが外国人旅行者向け暗号資産QR決済アプリを発表",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWhDNW5mLU0zeW1sb1ZyYWxZSFljLUd2V1VVbGJjLXVELTZWNjFCNHg0Qk5xV3paMEVIeXMyZUhGYTVWbzhOZERrUlJMZTF0ZldmaUtKZzJ5UXVVMy1jbGtESmNNcTlkbUdKc2RHOXNUcjVwWnVqLTFnc081ekpyZ24zU1pNcE9FRkFfX3R4WERxWl9BTUJ2ekNQc2g1WFo3dEpUMmJoRlJuQTVzbzYxVnhSbDdHYlF2VFd0UGY4Y1lvTHc?oc=5",
-   "source": "Bitcoin News",
-   "summary": "タイのプラットフォームが外国人旅行者向け暗号資産QR決済アプリを発表 Bitcoin News",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T09:30+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "b2c9d54826c442d2",
-   "title": "中国でWeChat Payなしでも決済可能に、Samsung Walletが海外決済サービスを拡大",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YNGtqTnE4TTV0UEM3T190N3hDdThJcDNKT05nVk9POUFEZ05ZYjJGUGxzWU04d1hUNHVlS094VlhEM1FES0x0Z1U5X1NaRUhEam9rQ3BXRERIS0k?oc=5",
-   "source": "亜州日報",
-   "summary": "中国でWeChat Payなしでも決済可能に、Samsung Walletが海外決済サービスを拡大 亜州日報",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-27T08:16+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "fe76e9c60f263380",
-   "title": "クレジットカード「aiカード」提供、カードローン契約後すぐに利用可能（アイフル）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DTnRWNVd6ZTh6TWZMVkt5TUtPaVp0azhrUWRGVEdvaGtxUHNWaWQzN0h4aC1pQnY0RGwtVmZEN2o0RWFxZWJTNllnYko4VXdjWXBlTnVwaTluOGc?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "クレジットカード「aiカード」提供、カードローン契約後すぐに利用可能（アイフル） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T08:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "e1781fa2f1e1d874",
-   "title": "「楽天トラベル」に不正アクセス 顧客情報最大約260万件など流出か 予約者約3.6万件のクレカ情報も",
-   "link": "https://www.itmedia.co.jp/news/article/2610/27/2000002606/",
-   "source": "ITmedia NEWS",
-   "summary": "海外予約サイトの一部ページと、楽天グループが運営する多言語予約サイトが対象。最大約3万6000件の予約者のクレジットカード下4ケタや名義、有効期限などの情報が流出した可能性。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T07:44+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "f56b749efcf56060",
-   "title": "エブリイがセキュリティー強化で電子マネーなど利用停止「不正アクセス被害に遭わないように」 広島",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CMXlRU1lFZXQ4c1N0QnZPRTFiM0NuTnVCN2h6djhFaWZxeF9WTTV4aUR5eUdIRkJQTFZLMHRHZ0wzc2N4OTJnenZzWEpJTUtWMDE0UlJfQnczcHNnUEV2ZGtQdXlVV3JuSkZrOWNR?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "エブリイがセキュリティー強化で電子マネーなど利用停止「不正アクセス被害に遭わないように」 広島 Excite エキサイト",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-27T07:42+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f0d68fa579fcf8be",
-   "title": "楽天トラベルでクレカを含めた情報漏洩",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VdUFvX0Z1amlfemI5RTRQdVhONjRPNWc0bVVzMXRSUUY0dE9BTFRHcWdqNEhjdXdKc0J1aGZ6TFF1OXktRUpjaFBtWHpzS0lIU3hJcUtB?oc=5",
-   "source": "村上知也",
-   "summary": "楽天トラベルでクレカを含めた情報漏洩 村上知也",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T07:27+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b7157c7da726aff2",
-   "title": "「おまいりPay」が賽銭、本堂修復などでキャッシュレス決済に対応（バリューデザイン）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PRmxlcDZMTHNZRUlDc0JuNVp4b190ZFNSaGt6Yy1qa2FPcHVuR0dTcDBzSnVaSGJiZEtnR0diOFRkNEJvbXl2S3ExYjVBT25MS0FxVFFNTjJBeVU?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「おまいりPay」が賽銭、本堂修復などでキャッシュレス決済に対応（バリューデザイン） ペイメントナビ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-27T07:10+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "209ef7311ab7d90c",
-   "title": "電子マネー決済が使えるスマートウォッチ15選｜PayPay・楽天ペイ・Suica対応表つき【2026年10月】",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1USVdMalo3LUN3UWVsdjdtNkhJdE1wdnl2WnQwZjVLM25IS1pKOElFYmdCRjlUMm1icG5kbHdKM0tEWHFjdEw5MkpZTmFnX24zYkMw?oc=5",
-   "source": "FUNQ",
-   "summary": "電子マネー決済が使えるスマートウォッチ15選｜PayPay・楽天ペイ・Suica対応表つき【2026年10月】 FUNQ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T00:41+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
