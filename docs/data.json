@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:01+09:00",
+ "updated_at": "2026-12-20T19:23+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,33 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "7f532fd96ee9ba35",
+   "title": "ドンキの電子マネー「majica」で顧客情報約75万件漏えい（Impress Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HbGdMN01ucnBHNndiZE1FbzhvdFlURXNKclNRQV9pS19MZ2tIaC1BY2FYOXJ6c0tzd2lMS1BHUTg4MGh2ZkozMS1KcXRIdmdESFc2anZVeC05dVRJTlMyRHlZZ2lFdF8wUWlVM2VSYnRnV1djdmM1VWUwbkluVUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ドンキの電子マネー「majica」で顧客情報約75万件漏えい（Impress Watch） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-20T18:53+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "51620df7a854c5e5",
+   "title": "ドンキ系74万件の情報漏えい クレカ、パスポート番号も…電子マネー「ｍａｊｉｃａ」のサーバーに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12ZjQ0Sm9jcVg2bjJyNUk4ZWl1c3FVd0tqSXJoNXItU3JIQXlnUW91OEx3UDVvdDRrOEo1ekJCc0VTemNhSGJhRTk5OTZYRDBxOHd6ZTFKT2txTVNibUE?oc=5",
+   "source": "新潟日報",
+   "summary": "ドンキ系74万件の情報漏えい クレカ、パスポート番号も…電子マネー「ｍａｊｉｃａ」のサーバーに不正アクセス 新潟日報",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T16:20+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "f7aa478d8ebaf6f9",
    "title": "モバイルSuicaの新決済「teppay」はPayPayとどう違う？ 送金・クレカ連携で考える「コード決済」の選び方",
@@ -124,11 +151,37 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "7e3a02e3e389ceb1",
+   "title": "【写真・画像】決済代行機能の提供開始 米国で、オープンＡＩ | | 全国のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5cEtlMGVhSFFsSGo0UmFSZ1d0Q0ViZ2lDdl8tOWxpcFd2UlE0a0pLNFVNLXduUlFHaUpFN1BxWlNUQlpGdENid1h5cXE4NFFzbmNmNnJ1cVF4NFRDVDRoWHptSlg?oc=5",
+   "source": "佐賀新聞",
+   "summary": "【写真・画像】決済代行機能の提供開始 米国で、オープンＡＩ | | 全国のニュース 佐賀新聞",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-19T22:31+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "22c9b45e43e561d8",
    "title": "PPIH、電子マネー「majica」で顧客情報漏洩 約75万件",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWmZubF9vUUdiazQtVnhJLXo2Z0l6Q1I2Nk1qN1BReWpmMEpxV0ZQRWlFdTA1M0hRckdiYnpOYk96bm9DUElxVWJOZzhNOGpfLV9LOTY1cUhuZHFrRkNhY2ItM1c2U3hfUkJMOQ?oc=5",
    "source": "日本経済新聞",
    "summary": "PPIH、電子マネー「majica」で顧客情報漏洩 約75万件 日本経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T21:52+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "45fa4890fdd83676",
+   "title": "「ドンキ」のPPIH、電子マネーmajicaで顧客情報漏洩 約75万件",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWmZubF9vUUdiazQtVnhJLXo2Z0l6Q1I2Nk1qN1BReWpmMEpxV0ZQRWlFdTA1M0hRckdiYnpOYk96bm9DUElxVWJOZzhNOGpfLV9LOTY1cUhuZHFrRkNhY2ItM1c2U3hfUkJMOQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "「ドンキ」のPPIH、電子マネーmajicaで顧客情報漏洩 約75万件 日本経済新聞",
    "categories": [
     "cashless"
    ],
@@ -306,6 +359,19 @@
    "type": "news",
    "published": "2026-12-19T16:35+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "a30944f4c02a695d",
+   "title": "PPIH、電子マネー「majica」への不正アクセスで顧客・取引先情報約75万件流出",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWlBkR21aOFpQYVZWNDR2RHJ1SzBhaVZrdFpHWDNTNWNHQnlpQTNaVkFFN0dvc0paM3ltQ3V1LWRUSmpjaWFxTm5hRWdwYVNnM3ZBejh1QU9yRENSNHpiLXRrcEJNaWdHYk5HZF85OEFmTDE4VXV0bHBUNi11RXFra0JGc2k?oc=5",
+   "source": "Traders Union",
+   "summary": "PPIH、電子マネー「majica」への不正アクセスで顧客・取引先情報約75万件流出 Traders Union",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-19T16:05+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "d5ad400fc752837b",
@@ -704,6 +770,20 @@
    "type": "news",
    "published": "2026-12-18T17:00+09:00",
    "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
+   "id": "80c77dc6e32e4671",
+   "title": "ドンキの電子マネー「majica」にサイバー攻撃、74万8,515件の情報漏洩 クレジットカード・銀行口座・パスポート番号も",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakxIU0lVUlNOTFZDUkhWLWsyUHVNdFN3Sm1oY2hOTmQ2S1hFb05pZHB2VlRBY3dPMjB1eENOa0ZtV3Z3Qkp3Sm1xVE84b01WWGJUNkhoZkFoUXdlQkhBSkt3OG5xM0Nxb2NZRDV2Vl9ZWWlMejVOSngwWkVIejNDeGtqM0pFTjVnQ3Z0T0ZXdzRTX0E?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "summary": "ドンキの電子マネー「majica」にサイバー攻撃、74万8,515件の情報漏洩 クレジットカード・銀行口座・パスポート番号も 合同会社ロケットボーイズ",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "3e0f875974c2b481",
@@ -39813,88 +39893,6 @@
    "type": "news",
    "published": "2026-10-27T15:09+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "816591685a407073",
-   "title": "Apple Watchで使える電子マネー・QRコード決済一覧｜PayPay・楽天ペイ・au PAYの対応と使い方【2026年10月版】",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtbVhkZkp4bW45MEJhX0tROWdkdjE2R0lYRlFoTUxDUzNpYUVVTVhYcFM4N1A0LUNaanZLcmRETXFrV0psNnQwaHB3aw?oc=5",
-   "source": "Smart Watch Life",
-   "summary": "Apple Watchで使える電子マネー・QRコード決済一覧｜PayPay・楽天ペイ・au PAYの対応と使い方【2026年10月版】 Smart Watch Life",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T15:05+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "aab69118361ee0b3",
-   "title": "ソフトバンクとY!mobileがFree Styleで「Nothing Phone (4b)」発売 約6万円、3000円相当の還元も",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2610/27/news076.html",
-   "source": "ITmedia Mobile",
-   "summary": "ソフトバンクは、10月27日に「SoftBank Free Style」「Y!mobile Free Style」で「Nothing Phone (4b)」を販売開始。価格は5万9808円で、3000円相当のPayPayポイント還元も行う。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T14:12+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "d8ae4e29bdd01553",
-   "title": "JRE POINTを使って、ポイントバックのチャンスまたはSuicaのペンギングッズが抽選で当たる！「JRE POINT全額ポイントバック祭り」を開催します！",
-   "link": "https://prtimes.jp/main/html/rd/p/000001272.000082978.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[JR-Cross] 株式会社JR東日本クロスステーション（所在地：東京都渋谷区、代表取締役社長：伊藤 敦子、以下「JR-Cross」）は、2026年11月1日から11月30日までの期間、「JRE POINT全額ポイントバック祭り」を開催します。 [...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-27T14:10+09:00",
-   "company": "JR-Cross",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "956259cb46a0b170",
-   "title": "【子どもの電子マネー】必要な時に都度チャージするから総額が曖昧……「使いすぎ」防ぐ管理方法は？",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1SnA1ZnRxM2JiUHV0N0pnV3h2cXB4dVU0X2hKYTJfS0ZhQzFqT3RjYTFDbUN1UlhsUkNiRVlBZVR2RkRSLThDT2xwZlFmQQ?oc=5",
-   "source": "STORY",
-   "summary": "【子どもの電子マネー】必要な時に都度チャージするから総額が曖昧……「使いすぎ」防ぐ管理方法は？ STORY",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-27T14:01+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b199bc110d439ad7",
-   "title": "【Visa】タッチ決済利用でK-POP授賞式「2026 MAMA AWARDS」に抽選で265組530名を招待 - 応募期間、条件は?",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CQ3B6NXpkY2thaVNiWTY3c0JCYmlON01iUnd5dV9lbVVzd0IwRGl5bGhON3VINzV5ZDU4RUwyUEZJU1JxV1R6WllQeVhMWXFVb0xmOXExMF8zQURH?oc=5",
-   "source": "マイナビニュース",
-   "summary": "【Visa】タッチ決済利用でK-POP授賞式「2026 MAMA AWARDS」に抽選で265組530名を招待 - 応募期間、条件は? マイナビニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T13:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "97713181704a0270",
-   "title": "【画像】【Visa】タッチ決済利用でK-POP授賞式「2026 MAMA AWARDS」に抽選で265組530名を招待 - 応募期間、条件は?",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xLVRlY2F5dHpJYUpMSXU2cXFjbjlpdUhCZnVmdTdTUjdtZEgyNV93UjFYREpGNGVkVS1QSHdtZWczMWtqT3BvSE03S0xiMFN2d2JTRjNQelpTTDczcjBNZDBoMW40aHppVHJabmN2ZDdZVWhTY2VEeGwzNlU?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】【Visa】タッチ決済利用でK-POP授賞式「2026 MAMA AWARDS」に抽選で265組530名を招待 - 応募期間、条件は? ライブドアニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T13:45+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
