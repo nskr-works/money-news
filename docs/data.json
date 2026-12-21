@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T16:49+09:00",
+ "updated_at": "2026-12-21T21:18+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,58 @@
  "topics": {},
  "items": [
   {
+   "id": "56ec3a31559deac4",
+   "title": "無職の女(２２)が「必ず返済する」などとウソ ２人の男性から現金や電子マネーをだまし取った疑い 宮崎北警察署",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54ZUZGWW5ZSE4zRjVvZFNTQnd6UzdRenFYNEp0T09uMjVETWxqeXpsR0NjaUNUVXVETGhqa1MxcVE0MTlZNllsRXlheXNtYXVRS1JVbEFrNVlNQQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "無職の女(２２)が「必ず返済する」などとウソ ２人の男性から現金や電子マネーをだまし取った疑い 宮崎北警察署 TBS NEWS DIG",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T19:32+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "2884e4aa517563be",
+   "title": "インプレス、「CLUB Impress」「GANREF」で不正アクセスを確認 個人情報漏洩の可能性",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2166669.html",
+   "source": "ケータイWatch",
+   "summary": "インプレスは21日、インプレスホールディングスが管理する会員管理サーバーが第三者による不正アクセスを受け、の会員情報が外部に漏洩した可能性があると発表した。対象となるのは、同社の会員サービス「CLUB Impress」および写真共有サービス「GANREF」の利用者。クレジットカード情報や口座情報などの決済情報はサーバーに保存しておらず、漏洩の対象には含まれていないとしている。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T19:27+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "748cf50b66a30835",
+   "title": "25歳以下は地下鉄タッチ決済が実質タダ？ 三井住友カードで月3万円利用＋乗車還元、上限月6,000円を狙う活用術",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YcmQyTGk3MUp0TzBraldDNEtWNy1wNzJqemRqVE4tSnVBaDZWN2lxZWdIRVROeEl2Z1hObnJIQnF1YkRrYS00VFQ1di0?oc=5",
+   "source": "DXマガジン",
+   "summary": "25歳以下は地下鉄タッチ決済が実質タダ？ 三井住友カードで月3万円利用＋乗車還元、上限月6,000円を狙う活用術 DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:42+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "09adf462a75c4f5b",
+   "title": "「Wesmo!」アプリがアップデート、QRコード送金機能が拡充",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2166619.html",
+   "source": "ケータイWatch",
+   "summary": "JR西日本は21日、キャッシュレス決済サービス「Wesmo!」のスマートフォンアプリをアップデートした。送金機能が拡充されるほか、決済バーコード画面にサービスロゴが表示されるようになる。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:19+09:00",
+   "via": "ケータイWatch"
+  },
+  {
    "id": "3e590acea89ee3de",
    "title": "非接触型決済市場、2033年に1,961億8,000万米ドルへ拡大予測｜タッチ決済が切り開く次世代キャッシュレス経済",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qeF9RUGhWdWpYeDZYY3U2VmhMYWJxNWw4WUYzR0x4d192SE9XdnI5a2NESjFiWWN2WldMMW02clpJSTFwSUQ4S25RbXJsQWt5SXU4?oc=5",
@@ -41,6 +93,32 @@
    "type": "news",
    "published": "2026-12-21T16:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "7a459ba69ed322a4",
+   "title": "銀行間送金やQRコード決済、1回当たり1万リンギに制限 サイバー攻撃への予防措置",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZUEpUS0Z1NWNGUGZNMzNMRjJ5RVo0YTdfRG5UYnhONFVaSUhYdEdIY29zVmVfU0t0ajhjV3RsTl9kRXI0MTk4UW9ZR0pWeW1yd0JvUllsZGlIMVZzRUdMVGdlUHZ3YUpGa1phZg?oc=5",
+   "source": "mtown.my",
+   "summary": "銀行間送金やQRコード決済、1回当たり1万リンギに制限 サイバー攻撃への予防措置 mtown.my",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-21T15:52+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "6cf813194b894e94",
+   "title": "セブン-イレブン、最大全額（10万円相当）ポイント還元の「PayPayジャンボ」実施 12月26日から",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news072.html",
+   "source": "ITmedia Mobile",
+   "summary": "PayPayは、12月26日から「セブン-イレブンで税込700円以上決済すると1等最大全額戻ってくるPayPayジャンボ」を実施。1等の当選者には、最大全額（上限10万ポイント）のPayPayポイントが付与される。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-21T15:14+09:00",
+   "via": "ITmedia Mobile"
   },
   {
    "id": "6ff2d273b30ae1d8",
@@ -132,6 +210,20 @@
    "type": "news",
    "published": "2026-12-21T13:35+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "91f52683900cc866",
+   "title": "6人組メンズアイドルグループ「19Si.」の公式クレジットカードを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBWThnOGI3ZjNLeEpRN2I5VGlMTk9sRzZfbEZqVUZJZ2ljLXlBb0Z2MHVQUndEbDdMekg0MDZjWV82Mm8yVDRwV1BZTldTZHI4RnV1U3RhQnZ1TF9kdHc4SkJGQlpaSkdiNm9F?oc=5",
+   "source": "PR TIMES",
+   "summary": "6人組メンズアイドルグループ「19Si.」の公式クレジットカードを提供開始 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-21T13:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "ナッジ株式会社"
   },
   {
    "id": "c4e44c3e36f61c01",
@@ -242,11 +334,37 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "a7d37b7199bdca49",
+   "title": "ドンキ運営のPPIH／個人情報およそ75万件が漏えい、クレジットカード・銀行口座の番号も",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PQkwtWFQ0MFh6VjM4cEwxelZsTXNFb3dGOWZuckNzY2hwYVQ1czNhQkNnNVdOMVlyaHVqSlktckQ2OTFIWm11OVhMRE5XUzFUaWV1MGluaVA?oc=5",
+   "source": "流通ニュース",
+   "summary": "ドンキ運営のPPIH／個人情報およそ75万件が漏えい、クレジットカード・銀行口座の番号も 流通ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T11:23+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "98fa953b5df56d87",
    "title": "ドンキの電子マネー「majica」に不正アクセス 約75万件の情報漏えい",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwUVYxaUNZcnVQRHZ3RExnLTFXQzIxdEhMLVliZElEbW9mY3AwSjcteGRiSVY0ZjlwamdaWjNmWGJ3VXdLNnNiRXJMUjd1TjQ?oc=5",
    "source": "khb東日本放送",
    "summary": "ドンキの電子マネー「majica」に不正アクセス 約75万件の情報漏えい khb東日本放送",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T11:13+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b8c8e3ddf0eb5de7",
+   "title": "ドンキの電子マネー「majica」に不正アクセス 約75万件の情報漏えい（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tU3FwYXp1WjZRVTcxUFlyMU9ENTFQbWQtbm5GQlkyWG1vUzE0T0IyT25SbGVZSUNFWFlHUHMyNDV3dHkzMW1Qc2dBR3U1bFhtQTVjQnZNcHJ2ZUtTaGMwNWN5MWZWM1NNdDZyWXJuTHBwRlpjWnUweUNuZEVLbjg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "ドンキの電子マネー「majica」に不正アクセス 約75万件の情報漏えい（テレビ朝日系（ANN）） Yahoo!ニュース",
    "categories": [
     "cashless"
    ],
@@ -300,6 +418,20 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CSnVQNkpaSjBzMG1MYkZYTDlWYUxQTGo2Tm9ORXdidGxSNFNCYUR0bGh4S3N6LURNb0otRlRwYS1aMy1CX0EwTURfSFBIUQ?oc=5",
    "source": "アットプレス",
    "summary": "貸切招待「JCB マジカル クリスマス 2027」本格始動！ 約13,000名様をご招待！2026年の開催レポート公開。 限定装飾で彩られた、一夜限りの特別なパーク体験 | 株式会社ジェーシービー アットプレス",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-21T11:00+09:00",
+   "via": "@Press（決済）",
+   "company": "株式会社ジェーシービー"
+  },
+  {
+   "id": "3e9f56b1abb0ead5",
+   "title": "貸切招待「JCB マジカル クリスマス 2027」本格始動！ 約13,000名様をご招待！2026年の開催レポート公開。 限定装飾で彩られた、一夜限りの特別なパーク体...",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CSnVQNkpaSjBzMG1MYkZYTDlWYUxQTGo2Tm9ORXdidGxSNFNCYUR0bGh4S3N6LURNb0otRlRwYS1aMy1CX0EwTURfSFBIUQ?oc=5",
+   "source": "アットプレス",
+   "summary": "貸切招待「JCB マジカル クリスマス 2027」本格始動！ 約13,000名様をご招待！2026年の開催レポート公開。 限定装飾で彩られた、一夜限りの特別なパーク体... アットプレス",
    "categories": [
     "credit"
    ],
@@ -397,6 +529,19 @@
    ],
    "type": "news",
    "published": "2026-12-21T07:05+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "296cd06fa3ddedde",
+   "title": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(6) | 【長崎】21市町いまコレ！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kSHBkQ1hjYU1OXzROZndBdVlQekpSQjFGRTBWSFRGaXFWMnYySHlQQlF0SWFYZTYtNVVzeFZxV2lWN0ltSjhXcFJuTnEzd21QaGJOVmNWcjVGNmJMQUktNlR0N0l6SzU2?oc=5",
+   "source": "NCC長崎文化放送",
+   "summary": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(6) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T07:02+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
@@ -1234,6 +1379,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "aa34715e00577e39",
+   "title": "マイナポイント第2弾の事務局にサイバー攻撃、延べ65,139件の個人情報漏洩を確認 決済サービスIDにも流出の恐れ",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmhiX1lWQXVMZ3JvRFZiQXFMUUQtaGdrSlNhZ3hZbWlXUkNjaE1EUU91YkxiNmxGOEdreVJnMExkLWFzdUs0RWtHOHF2MjFnT0lYNkd1b2ZKSGdEanBvY1dGRDVqbV8yeW9FdlNFYjY5M213d2RQV1BIZVhOUXhWY2VMbzJSMW9GUVl4aDJScGZvNkNXc2RKeFdMc1M2cUtoYko1eHhiUkYwczF2N0xfNmNQajRRaGM?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "summary": "マイナポイント第2弾の事務局にサイバー攻撃、延べ65,139件の個人情報漏洩を確認 決済サービスIDにも流出の恐れ 合同会社ロケットボーイズ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "3e0f875974c2b481",
    "title": "訪日客の約9割をカバー！ PayPay加盟店で「Google ウォレット」など海外決済15サービスが利用可能に",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRelBvVndxNmljN09pYVJqYXkxTHRBZEpCWnA1NDE1UUZKQ2N3S2lHQUJGdzgydHZIM1ItSzgwTnhyMzRiTXJZbGdEaFd3YmJGd2tWQ0RsVjYwU1EtNjMxaFo3ZkpGYTdLTkE?oc=5",
@@ -1352,6 +1510,20 @@
    "type": "news",
    "published": "2026-12-18T14:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "be6c91cb0c3669cc",
+   "title": "JCB、お客様ご自身のカード利用をショート動画で振り返る「MyJCB年間レポート2026」を公開！",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oSGdrUmtvSlM5MU9IRFhiTjFuOWNYV0hVeHNuakhVYTNIUWhyZ0VfMkcxV0poRFRRZnFObS1BUmNRNU9pS3hDN0ZEWGFkTUNhTEt6NlZab1VjSXVzUHRhNjVxaVBVRDVKTlNF?oc=5",
+   "source": "PR TIMES",
+   "summary": "JCB、お客様ご自身のカード利用をショート動画で振り返る「MyJCB年間レポート2026」を公開！ PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-18T14:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "株式会社ジェーシービー"
   },
   {
    "id": "ff4031b7e09bbd5f",
@@ -1806,6 +1978,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "8672a64156923813",
+   "title": "【徹底比較】海外旅行保険付きクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBDc2ZBai1XaEtVQlpuMm9YaW9DRTR3TFpoRnhhWDBkMWVzYkptc2ZXRzJWa3EyeDhWbjlzVWdR?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】海外旅行保険付きクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "2cbbb58b1406ba50",
    "title": "電子マネーの利用額、世帯主が40歳未満の二人以上の世帯だけ前年より減って月「3万306円」。2025年1〜12月の平均で、ほかの年代は増えた",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nZEtrd0hrUGdkemZ0RUx2SFJRaWRmTWFrZ054THQzSXFVMDR0ckVobWMxWVQxOTBOUXF2UW8yMWhVVTNYRHdSNFFmc0Y?oc=5",
@@ -2009,6 +2194,19 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DcWgxdlg4ckt1T3U2bzBaR0JfTF9sVm8tSHBhR1hObzVNS1k2Y1VTbGRFX01KdHNieEJOalNGYnl4Z0RKdE55YlhmZw?oc=5",
    "source": "みんかぶ",
    "summary": "VISAクレジットカードを比較！JCBやMastercardとの違いも紹介 みんかぶ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-17T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "4a736b146bedad63",
+   "title": "クレジットカードおすすめランキング【2026最新】人気クレカを徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE41SkEtcFN6VzhYT1VteHZkcExsZkZEczlpRnRoSTJBY3ZsUHZYbTdoazlVTFdmcVdHaUh5MjNmX2ZQNkZ0?oc=5",
+   "source": "みんかぶ",
+   "summary": "クレジットカードおすすめランキング【2026最新】人気クレカを徹底比較 みんかぶ",
    "categories": [
     "credit"
    ],
@@ -3662,6 +3860,19 @@
    "type": "news",
    "published": "2026-12-15T18:00+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "445d9556067df39c",
+   "title": "SuicaとPASMOの運賃計算、改札からサーバー処理に JR東日本など",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xd3pNYjF2LUtUeEFMMjdaWFJHUTRXQzNOUDVES0RmSkttQ2VuZmduVk9aNDJPeHJaeFJOTU5NRlpkdmFTeUNSektoYlRka3VPcFVWbzRVR3J3akRfTFhHNFdydTBMYV81ZVRnNg?oc=5",
+   "source": "日本経済新聞",
+   "summary": "SuicaとPASMOの運賃計算、改札からサーバー処理に JR東日本など 日本経済新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-15T17:36+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
   },
   {
    "id": "3208fb42d38ad73b",
@@ -39678,222 +39889,6 @@
    "type": "news",
    "published": "2026-10-28T12:39+09:00",
    "via": "ケータイWatch"
-  },
-  {
-   "id": "290c8fff5b15881f",
-   "title": "楽天トラベルにサイバー攻撃、個人情報340万件流出 クレジットカード情報3.6万件も",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUUGExbWlWLTExSG9JMFpEY3dVNW5zdHBvVnRNVnB1QU9fSWx5ektLLTlfLTJxN1dHcWZ4eENDU19aOTlBV0NiT0dJSXZsOGh4ZklXaW1iSm9FckdEOUl6X2dBVFZWRkNmWVA0eVNYMTdKUGFK?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "楽天トラベルにサイバー攻撃、個人情報340万件流出 クレジットカード情報3.6万件も BigGo ファイナンス",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-28T12:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "78835006dc864222",
-   "title": "デジタルガレージの決済プラットフォーム「Cloud Pay」「Cloud Pay Neo」、KONAMIの電子マネー「PASELI」と連携",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUnhaUnlxN2MzNVBzbzhPTUVBQ1ZvYW1lbjRhUEcwV0pacnRPSi1oVkFTb3Q5Vk9IaUFGNkZBVUlDTVZnQTBqN0dwNWxCN0d3OGNGNGtibU5UQTg?oc=5",
-   "source": "valuepress",
-   "summary": "デジタルガレージの決済プラットフォーム「Cloud Pay」「Cloud Pay Neo」、KONAMIの電子マネー「PASELI」と連携 valuepress",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-28T12:20+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "6457a55dd109409e",
-   "title": "システム障害でカード決済が1日停止→客が取る行動は……スイス国立銀行が約2400店を調査",
-   "link": "https://www.itmedia.co.jp/news/article/2610/28/2000002613/",
-   "source": "ITmedia NEWS",
-   "summary": "スイス国立銀行などに所属する研究者らが発表した論文「Cash saves the day: How cash infrastructure enhances resilience during a card payment system outage」は、小売店でシステム障害が起きてカード決済が使えなくなった場合における消費者の行動を分析した研究報告だ。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-28T12:00+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "6f255d98aac5fc15",
-   "title": "PayPay、6銀行からのチャージなど一時停止 10月30日23時から",
-   "link": "https://www.watch.impress.co.jp/docs/news/2151810.html",
-   "source": "Impress Watch",
-   "summary": "PayPayは、金融機関の計画メンテナンスに伴い、10月30日23時～31日23時59分まで、一部の金融機関口座からのチャージと口座の新規登録を停止する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:55+09:00",
-   "via": "Impress Watch"
-  },
-  {
-   "id": "81ade4c2ae12ad3b",
-   "title": "野球日本代表･侍ジャパンの｢サイン入りユニホーム｣などが当たる｢JCBオリジナルシリーズ｣のキャンペーンを紹介！ 2027年1月末までに新規入会して申し込もう",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiZnlGTHJYVHY2TnBIeldLNjFCdjRFSjRFeE1hYTN2Y1V3YXdhT2dvLURvZFltQnNVZmd4Sm5jN0o2REIyaGJGazlJS25SZ09hejRj?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "summary": "野球日本代表･侍ジャパンの｢サイン入りユニホーム｣などが当たる｢JCBオリジナルシリーズ｣のキャンペーンを紹介！ 2027年1月末までに新規入会して申し込もう ダイヤモンド・オンライン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4d6c0cae0daee614",
-   "title": "静岡市職員1240人にカード会社かたる不審なメール 情報漏洩で",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01cUowem1JbzF0MGczeExwRFhRckR3R2RKc3dKdGdBWVFxSzR5WDZUVTlmM1BYamYxMEFYeXNkWWF3NHJtblRoMzBSTXlvaVpCU19jaFdXUlpFaENqSkhSdHduV29EMTQ?oc=5",
-   "source": "朝日新聞",
-   "summary": "静岡市職員1240人にカード会社かたる不審なメール 情報漏洩で 朝日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-28T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "a194c5904aa4ae55",
-   "title": "熊本のバス・電鉄・市電で使える新共通定期サービス「ふらピッと」、2027年4月1日（予定）から提供開始へ",
-   "link": "https://prtimes.jp/main/html/rd/p/000001493.000011361.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[JCB] 九州産交バス株式会社、産交バス株式会社、熊本電気鉄道株式会社、熊本バス株式会社、熊本都市バス株式会社、熊本市交通局、三井住友カード株式会社、株式会社ジェーシービーは、2027年4月1日（木）（予定）より...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-28T11:00+09:00",
-   "company": "JCB",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "cd28753404c0eb6c",
-   "title": "プラチナカード利用者アンケートで約8割が継続利用意向 “特別な体験”を求める傾向が明らかに",
-   "link": "https://prtimes.jp/main/html/rd/p/000000417.000004442.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社クレディセゾン] 株式会社クレディセゾン（本社：東京都豊島区、代表取締役（兼）社長執行役員COO：水野克己、以下：当社）は、セゾンプラチナ・アメリカン・エキスプレス(R)・カードおよびセゾンプラチナ・ビジネス・アメリカン...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-28T10:45+09:00",
-   "company": "株式会社クレディセゾン",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "60096e040bcd6805",
-   "title": "三井住友カード Visa Infinite、 Olive フレキシブルペイ Visa Infinite 会員さまを 「2026 MAMA AWARDS」にご",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOczc5dDRBYzcyckppREN5UVEtdTF6ektsaFF6Q0tzbkRMZ2c1Tkl6bmdHYU1HTmxkQjRUSkhiazdIZDM2b2xmWnFBUGhQVjctbnEwenRaX1NwakZpelhhaVRIMGZiUDF3SnVKTjFoZFJnanRXRk5DUDctSWFTam9tck5ORllvZ3pEMjM4?oc=5",
-   "source": "PR TIMES",
-   "summary": "三井住友カード Visa Infinite、 Olive フレキシブルペイ Visa Infinite 会員さまを 「2026 MAMA AWARDS」にご PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-28T10:41+09:00",
-   "via": "PR TIMES（決済）",
-   "company": ""
-  },
-  {
-   "id": "660bcb80e34ed431",
-   "title": "＜額面に対し20%OFF！＞コストコ限定のディズニープラス プリペイドカードが販売開始！​",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmU2QlNHeG1TOHlhdUhnbTRCMnNGMmxua2loY3RWOU5ITXgzY1JoNW40WkFjRFJqN3RZQ3pOZXBNSHpBUDlmTFVVQWlDN3pLMjE4QjNlZDJhd2FkNVZ3YWRJaHVPeUlDTEpPWWhxT1N2bzJQYlBtLXdLeVlIOG1vUnMwY2dnUW13?oc=5",
-   "source": "Disney Plus",
-   "summary": "＜額面に対し20%OFF！＞コストコ限定のディズニープラス プリペイドカードが販売開始！​ Disney Plus",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-28T10:20+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "a7143c704891a26c",
-   "title": "インタセクト、多言語・キャッシュレス決済対応のイベント統合管理システム「IntaEvent」の提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Md1ZKdWlVR0FBQTl3bjVBVEF6OFZwelNGRUZkUzBkZW1udEl3Z2dkaEdETEVPY05pMExjeXV0aXR1dHlWMFpVbGUzRUJYc0VsSUtFVkxMZnhSZlBJaFEyZnVGSjd5ZjN4?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "インタセクト、多言語・キャッシュレス決済対応のイベント統合管理システム「IntaEvent」の提供開始 ニコニコニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-28T10:15+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "00d36bf4117d07de",
-   "title": "【ロック中のiPhoneでも危険】 今すぐオフにすべき「スマホの危険設定」とキャッシュレスの防犯術",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZVDVEUVE0QVZoVUN2Vm1kVkRCMVJUTE10RHVlVV9XR01NbjBtZ2Z0aGR6UzUzRmpKOWN1QzhkUzY2TkNNcXBTNmR2VFhOdkk?oc=5",
-   "source": "TRILL【トリル】",
-   "summary": "【ロック中のiPhoneでも危険】 今すぐオフにすべき「スマホの危険設定」とキャッシュレスの防犯術 TRILL【トリル】",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-28T10:05+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "1532422bc664d184",
-   "title": "ＪＲ東日本、新たなコード決済サービス「ｔｅｐｐａｙ」開始",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xZkFIdEtSUmowUUdpMlpkNEJxR2wyT3lVUm5GMkJra0k4clQwNndOTVRhREtTSVhrOURzejcxYnAtNXRWUVNFaWlnS1RuLUg0bEcyTA?oc=5",
-   "source": "観光経済新聞",
-   "summary": "ＪＲ東日本、新たなコード決済サービス「ｔｅｐｐａｙ」開始 観光経済新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-28T10:03+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "b1b75a4f7737411a",
-   "title": "ゼウス、BtoB事業者向けクレジットカード決済の新規稼働加盟店が7,000社を突破！ ～売上機会の拡大・未回収リスクの低減・業務効率化を通じて企業間取引の課題解決を支援",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JNVFWMm9HcmxxMGlrUlVwV1FyVE1ZS2JjOFhydy1ZSDdOcUJQVm5BaHhacEhnSkF0Q1FNZlBpSVpTNXZ3allZ?oc=5",
-   "source": "ECのミカタ",
-   "summary": "ゼウス、BtoB事業者向けクレジットカード決済の新規稼働加盟店が7,000社を突破！ ～売上機会の拡大・未回収リスクの低減・業務効率化を通じて企業間取引の課題解決を支援 ECのミカタ",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-28T10:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "642bf9b0eded644e",
-   "title": "メインのクレジットカード選び、50代は「年会費」重視が5割近くで最多。20〜30代は「還元率」が4割超【468人実態調査】",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PbmItOWNaRk4tMG9lS1gzay01cUNJbWJCREpvelpGUjdQeWFWcjc3OTNSTFN3OThGdUlVVnFRMTd2bzJqQkt2MXdmMHFSZnN0dkFTSnZBUkI0cmkwVDJUU0FrUmZvenNvWWc?oc=5",
-   "source": "PR TIMES",
-   "summary": "メインのクレジットカード選び、50代は「年会費」重視が5割近くで最多。20〜30代は「還元率」が4割超【468人実態調査】 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-28T10:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ゼロアクセル"
-  },
-  {
-   "id": "2688b4d7718d5cae",
-   "title": "全国22万台以上のサントリー「ジハンピ」対応自販機で、Mastercard決済の「チケットレストラン」が利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LcklrQ2pxYzdNdFBUOGFOelRnVm1BdVhUV3pJb1ljQ2t6XzJFS1JmRkh6dVJFTng0R2JfSWhaa0wtT01zTkxxWUFfQjlhc1VUSmNWaGtwUjBqNWZzUWgybjFrUkkyNlhCdFE?oc=5",
-   "source": "PR TIMES",
-   "summary": "全国22万台以上のサントリー「ジハンピ」対応自販機で、Mastercard決済の「チケットレストラン」が利用可能に PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-28T10:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社エデンレッドジャパン"
   }
  ]
 }
