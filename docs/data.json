@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:41+09:00",
+ "updated_at": "2026-12-21T14:42+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,22 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "807833002857e73b",
+   "title": "「GMOアプリ外課金」がPayPayに対応",
+   "link": "https://prtimes.jp/main/html/rd/p/000005636.000000136.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[GMOインターネットグループ] GMOインターネットグループのGMO TECH株式会社（代表取締役社長：鈴木 亮一 以下、GMO TECH）は、アプリ外課金サービス「GMOアプリ外課金」において、2026年11月16日（月）より、キャッシュレス決済サービスPa...",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-21T12:00+09:00",
+   "company": "GMOインターネットグループ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "02e2ac8aaf50acb5",
    "title": "「AIにはAIで対抗せよ」。Visaが展開する最新のセキュリティ対策とは？",
@@ -39880,19 +39896,6 @@
    "type": "news",
    "published": "2026-10-27T16:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "3c7208f52ed403dc",
-   "title": "d払い基幹システム開発 PMO担当（SDB022-2026）",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRVplcktEelBMTDVrS0tzcnVqNGR3TXMxRUVSTmthWmtOdmhsS1NhVlVHZy1LRkZvQzh1M3hDNWktRmxMbFJJLTRMSDlRdmZHdzRXaHZVbmJmbUdTTEJfeHBSRQ?oc=5",
-   "source": "日経転職版",
-   "summary": "d払い基幹システム開発 PMO担当（SDB022-2026） 日経転職版",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-27T16:00+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
   }
  ]
 }
