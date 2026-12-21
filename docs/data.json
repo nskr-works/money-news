@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T21:18+09:00",
+ "updated_at": "2026-12-22T00:26+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "50fbcc6dc831695a",
+   "title": "年末年始はセブン‐イレブンで「PayPayジャンボ」開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000001444.000155396.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社セブン‐イレブン・ジャパン] [画像1: https://prcdn.freetls.fastly.net/release_image/155396/1444/155396-1444-129721e0ca44614506a129d8f27d1328-750x299.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound.",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-21T23:40+09:00",
+   "company": "株式会社セブン‐イレブン・ジャパン",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "56ec3a31559deac4",
    "title": "無職の女(２２)が「必ず返済する」などとウソ ２人の男性から現金や電子マネーをだまし取った疑い 宮崎北警察署",
@@ -39876,19 +39891,6 @@
    "published": "2026-10-28T12:40+09:00",
    "company": "株式会社セブン‐イレブン・ジャパン",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "bb45577d3aa75189",
-   "title": "PayPayとセブン‐イレブン、「セブンカフェ」半額など 11月1日～",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2151837.html",
-   "source": "ケータイWatch",
-   "summary": "PayPayとセブン‐イレブン・ジャパンは、全国のセブン‐イレブンで各種割引やポイント還元の施策を11月1日から順次開始する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-28T12:39+09:00",
-   "via": "ケータイWatch"
   }
  ]
 }
