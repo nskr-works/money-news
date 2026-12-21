@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T00:26+09:00",
+ "updated_at": "2026-12-22T02:07+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -41,8 +41,7 @@
    "type": "release",
    "published": "2026-12-21T23:40+09:00",
    "company": "株式会社セブン‐イレブン・ジャパン",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "56ec3a31559deac4",
@@ -199,6 +198,19 @@
    "type": "news",
    "published": "2026-12-21T14:22+09:00",
    "via": "ITmedia Mobile"
+  },
+  {
+   "id": "d2ab05826d944d49",
+   "title": "年収「600万円」の夫がクレジットカードの審査に落ちてしまいました！ パートで年収「120万円」の私は発行できたのですが…。カードの審査は年収だけで決まるわけではないのでしょうか？ (ファイナンシャルフィールド)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS1V5TUNOdnV1LU04VW9ubVJrekgzVGwwUzNyNXJEREowVlhxNnhEUkI5LV9sM1ZKSHVaeXpyR0FLalZncVNFN3pJWHVtOEFiMDF4eHZLci1yY1pUZWZHQkxxU01QcmpVMHBOUDlORHBjTnNVUnpVWl9wVzBtTmc4RzIyUmhsTmZqcngxc3Fn?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "年収「600万円」の夫がクレジットカードの審査に落ちてしまいました！ パートで年収「120万円」の私は発行できたのですが…。カードの審査は年収だけで決まるわけではないのでしょうか？ (ファイナンシャルフィールド) Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T14:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "8dea62629d869277",
@@ -1014,6 +1026,19 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ib3VIY0lRR2tZSkNPT2xGU2xTYTVHOTRpX2hYV2NvdjlkSzJWcTdCUW45cUo5elE4MnZEZDFCV0JfNTl2dUpQdzFmZ0NrV3hhcHktMXl3U1pXZVBkRnJRVzhzcXNCcnhveWFDeDY1VXBhMWlUTXphQzdYaHY?oc=5",
    "source": "ライブドアニュース",
    "summary": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 1/4 ライブドアニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-19T12:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "ee7783080d2f6f34",
+   "title": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 3/4",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jc1NKV0I2SXdjdWc3ZzFBR3VBR3hKZ1hQNUdwUjNSX0hQNk5qbDlDLU1RS0txT1NqMDc3RHd3VXRRZUxYOWxNcFRWWEZYeUpLN0k4bnVicmtBd3NCWnlfU0RVR044ZW1KQTdDVW4xUWZ5U3Q0NzIxMzdtazg?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 3/4 ライブドアニュース",
    "categories": [
     "code"
    ],
@@ -39864,33 +39889,6 @@
    "published": "2026-10-28T13:00+09:00",
    "via": "@Press（決済）",
    "company": "株式会社グローバルインフォメーション"
-  },
-  {
-   "id": "1fda084557e6898a",
-   "title": "「熊本応援プロジェクト」バス・市電・鉄道が半額！タッチ決済でお得に熊本旅行",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZV9SYWtvMWNxd0lWSWFZTjAzc3IySmlaZzQyeklPblRweFlPeWRPTER2LVR1MV9ReGVHVEtFZWZwY3dJNVJ4MWFfQW1ub1locmx4Y3BLS0M?oc=5",
-   "source": "トラベラーズナビ",
-   "summary": "「熊本応援プロジェクト」バス・市電・鉄道が半額！タッチ決済でお得に熊本旅行 トラベラーズナビ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-28T12:51+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "03ffdd2c3c171b1a",
-   "title": "セブン‐イレブンとPayPay、11月からおトクなキャンペーンを続々開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000001308.000155396.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社セブン‐イレブン・ジャパン] [画像1: https://prcdn.freetls.fastly.net/release_image/155396/1308/155396-1308-0ceac3048939f24a047abd2b9bab8871-1772x901.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=boun.",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-28T12:40+09:00",
-   "company": "株式会社セブン‐イレブン・ジャパン",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
