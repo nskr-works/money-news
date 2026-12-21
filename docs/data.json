@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T22:41+09:00",
+ "updated_at": "2026-12-21T09:41+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,58 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "02e2ac8aaf50acb5",
+   "title": "「AIにはAIで対抗せよ」。Visaが展開する最新のセキュリティ対策とは？",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5va2JiWWhRNUt1VUI1N2FXR2l6R185MVlLTG1ZSlhyN0JRVm02cnJOdFZ5RkNvWXJlS0cxTkdfbEFCbXpLY2JoSWZtazF3cGY3NUpMR0IyYV92bFE?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "「AIにはAIで対抗せよ」。Visaが展開する最新のセキュリティ対策とは？ ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T08:30+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "f20d8a3232c5db67",
+   "title": "1月22日（金曜日）開催「スマホ操作体験 スマホ決済の使い方」",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnNVVDRmM1luMXBMenRMRFhNbVh1czU3TFhQcW5zb0tfR1ZjWEhuX3hleWRYQnBZZ2s2SEpLT2FFTWtOMkUxWHB5MGdQUGc5Ql9YQW81RkFmdHIxN1ZHVEJiMFQtZU93eER2bk80VG54T045c29mel9mLUZtdmFneU5BMA?oc=5",
+   "source": "豊中市",
+   "summary": "1月22日（金曜日）開催「スマホ操作体験 スマホ決済の使い方」 豊中市",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T08:08+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "1c7af3c3146b027d",
+   "title": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(7) | 【長崎】21市町いまコレ！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HYndodXhRUHhQMElYNHNUT1Y1SXc1VlM3VXhxSDJleEtLdUJhVXdQMEIzWmlwTTg4RHM4bmxaN2tiV3ZWWi1TNGZsbmpTbGNWSHowdTBzbnljUmJXNk0ydDlpdkM2czU1?oc=5",
+   "source": "NCC長崎文化放送",
+   "summary": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(7) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T07:05+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "77a00cb2a1080e1d",
+   "title": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5icGxwRUdyQXhVRC0xOV94NjZybzlkM1U4VDBkUXhnUEtpV3dGRk5PY3B1M0Y0WXNKTzhjY0NWRUtoT2ZFNC1GQkMzN0xBamhLMzliQ3FfWWJlemVYYmNNbmtFcnUySVNGRkdBbw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "JCB、Googleと「AIショッピング」開発 商品選びから決済まで一任 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T05:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
   {
    "id": "c2a7ff188adb334b",
    "title": "「年末年始」休み「前」に見ておきたい！「お得」に旅したいなら「クレジットカード」選びから。旅行に利く「旅クレカ」5選【旅モノグランプリ2026】（GoodsPress Web）",
@@ -39841,58 +39893,6 @@
    "type": "news",
    "published": "2026-10-27T16:00+09:00",
    "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "ab2bc70335a88306",
-   "title": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sY0duZ3hCWkp6WUhVR1F5Vk1wQzBjZ0c3Q2xBY0daelhzT3hmX0loVHdCZ0E1bmhuOU8wcXp0a1F6SF9WZTB5OXhOTWVXcjB5M19taFk3bGFuSWhpT3JyMlVGNzFYN000andVX244TGxQUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件 テレ朝NEWS",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T15:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "51f25415d22db9e8",
-   "title": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件｜Quebee キュエビー",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9veXZlTF9CbUtISTBJc1BIMFMzYWNqRHJMQ2k1NkpkeGVCT2xqLTJtM1V0YzVaV0lBNUxISlJqem5qSjN4RmtfYkNkaVpYTnRhcl80d0lHWC0?oc=5",
-   "source": "QAB 琉球朝日放送",
-   "summary": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件｜Quebee キュエビー QAB 琉球朝日放送",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T15:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "656cf2b5bdf56dd6",
-   "title": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOS1KUFNpUDU4bmthYk94MzRhaEtmVnpVM3AwQTktSTlOdmt4ajNrNW9EZGp4M1JFN2t2cmpUZzlLVXdKSTY0aXktb0FLMGplY3RVNVZ4dWlvbkdwWTBDVk1mWVVLUWpyRjNDdHZnbTVXNGJFSEpqcnZQWWFkNmc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ECモール「ツクツク！！！」 クレカ情報大量漏洩 セキュリティーコード含む約2万件（テレビ朝日系（ANN）） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-27T15:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "2c6f1369983a3f32",
-   "title": "京都仏教会監修のキャッシュレス決済「おまいりPay®」が寄進に対応する意義",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fWWl2T3ZhVTNMYkN5OFdnR1ZnM2RiMEF0LTRmUnJmalQyVHU0aDFITW1sSTcycmtJdmVZbmVlaW1uZnFEMGRqREFycW95M3JURWxDVDQ3THE3RURyTy1BM1huRS1KQl80WUE?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "京都仏教会監修のキャッシュレス決済「おまいりPay®」が寄進に対応する意義 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-27T15:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
