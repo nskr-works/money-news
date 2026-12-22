@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T21:03+09:00",
+ "updated_at": "2026-12-23T00:16+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,33 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "a723de21718a5493",
+   "title": "キンドリル、イオンフィナンシャルサービスの新クレジットカードシステムを支えるクラウド基盤をAWS上に構築",
+   "link": "https://prtimes.jp/main/html/rd/p/000000213.000089286.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[キンドリルジャパン株式会社] キンドリルジャパン株式会社（以下、キンドリル）は本日、イオンフィナンシャルサービス株式会社（以下、イオンフィナンシャルサービス）の新クレジットカードシステム「AEON Credit Card System（以下、ACCS）」...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-23T00:10+09:00",
+   "company": "キンドリルジャパン株式会社",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "5c4e439ece556a1d",
+   "title": "渋谷に巨大な“ミラーデザイン”のカードが出現！ 今、世界中で話題になっているクレジットカードを見て触って遊んできた！",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ad0FGSmZvUUFxQUFlSl9IU3lYMlFlY1ZILXRZNHVUaWJKX25Xc0VZR3JtNkhfVlc0WW04NVZoNjFrVlJJVF9TbXh2ZFIwQU1RbnpvVVk2bjN1YjlRV3ZmYTFVMkI3Y3ZYOTcxQVRhc1VHaDZQanNGaHRwUFlLbnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "渋谷に巨大な“ミラーデザイン”のカードが出現！ 今、世界中で話題になっているクレジットカードを見て触って遊んできた！ Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T22:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "7159346abf924e05",
    "title": "PayPayが海外決済連携を計49サービスへ拡大！15追加で訪日客の約9割圏をカバー、欧米・欧州へも拡張",
@@ -134,6 +161,19 @@
    "type": "news",
    "published": "2026-12-22T15:56+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "ecd1eccbbf064cdc",
+   "title": "みんな銀、家族間で口座情報共有 クレカ代金の即時精算も検討",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWbUhyb1g5eGRBc1VBT3pBSFB0eTFVTktyZkNWOEhnQnB4MlFYeHpVa1VtV0ZLZ0RtcmtrTDNXMVZXNGlTb0k0dkVJSkJEM3hBMHdXNUZB?oc=5",
+   "source": "ニッキンONLINE",
+   "summary": "みんな銀、家族間で口座情報共有 クレカ代金の即時精算も検討 ニッキンONLINE",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T15:52+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "7de94a4101135fd6",
@@ -498,7 +538,7 @@
    "categories": [
     "cashless"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-22T10:30+09:00",
    "via": "Googleニュース「決済代行」"
   },
@@ -1504,6 +1544,58 @@
    "type": "news",
    "published": "2026-12-20T07:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "f48eafecef128313",
+   "title": "【徹底比較】主婦向けのクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5WbWRBdmVGUFZsU21yN3NVS1lqNnFTYmVRbzlTUHZFa0tPZ0xjVjdKcE8xU29MMWNZUWVtNzF3?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】主婦向けのクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "187582c1b7e9bb42",
+   "title": "【徹底比較】Mastercardのクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5PcmtqTkxZQ2RyQi1qQ29PcXRlMTB6QjEzNGZGTGtQSk5EbU5SLUwzZVNZUy1TZ0xpdHFOWjFR?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】Mastercardのクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "975b553bbaf1e875",
+   "title": "学生向けクレジットカードのおすすめ人気ランキング【大学生のはじめての1枚に！2026年11月徹底比較】",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE15dTUwclpKYS1aRjRLRzR4aDBVNFBDWHVYSnpnTTh2WUxKQUNNNmlrbHZaRnh3NUNkV2plUA?oc=5",
+   "source": "マイベスト",
+   "summary": "学生向けクレジットカードのおすすめ人気ランキング【大学生のはじめての1枚に！2026年11月徹底比較】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5ca1bda876af424c",
+   "title": "クレジットカード最強の2枚の組み合わせは？【ゴールドカードとの組み合わせも紹介！2026年】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1yNHIwRWlGUU40ZWFNTGw2ZldkX1JKNVgwNDlCMmVOR21md1I3WU1NT2RsQy1IRS13ZHEwdHJR?oc=5",
+   "source": "マイベスト",
+   "summary": "クレジットカード最強の2枚の組み合わせは？【ゴールドカードとの組み合わせも紹介！2026年】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "b6735dc46d87255c",
@@ -39784,102 +39876,6 @@
    "published": "2026-10-29T09:40+09:00",
    "company": "SB C&S株式会社",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "5047ef290a2ff8a4",
-   "title": "【TechSuite株式会社】【業界特化調査 第28弾】AI検索パートナーズ、決済代行会社選びのAI検索対策（LLMO/AIO/GEO/AEO）調査を実施｜上位2社が各58.3%で並ぶ",
-   "link": "https://prtimes.jp/main/html/rd/p/000000197.000118298.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[TechSuite株式会社] TechSuite株式会社（本社：東京、代表：畠山夏輝）が運営するAI検索最適化（LLMO/AIO/GEO/AEO）支援サービス「AI検索パートナーズ」は、主要3つのAI（ChatGPT・Google AI Overviews・Microsoft Copilot）に対し、...",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-29T09:00+09:00",
-   "company": "TechSuite株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "495d1e308e4db2bd",
-   "title": "BNPL特有の不正利用とFraud（詐欺・不正利用）の最前線（日本後払い決済サービス協会）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53MHVrVTRwLUFDR1ppc2JqY0g2M3VFZjJpekNqbzViUDdYcklwQTlkdHVlM2FLMGFiZnF4c3NBRDc2YzRSbXQyc1hoS1U2Ri1BMng5aDZYZVRXY0E?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "BNPL特有の不正利用とFraud（詐欺・不正利用）の最前線（日本後払い決済サービス協会） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T09:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "cb98015a47f4aa6f",
-   "title": "インドネシアでQR決済が簡単に…信韓カード、決済サービスを拡大",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BZm9ZWXg2Y2pYUmJoVVEza2R4U2V6VndJcEg2S0R0bF9GMndBRzRWVi1VZ2t3NTJuT0l6STFFRzM5QmRHVWFiel80cEYtc1BUZXNERUhCUFFRclk?oc=5",
-   "source": "亜州日報",
-   "summary": "インドネシアでQR決済が簡単に…信韓カード、決済サービスを拡大 亜州日報",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:52+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "fcfd3007fa2822c3",
-   "title": "熊本のバス・電鉄・市電で使える新共通定期サービス「ふらピッと」提供へ",
-   "link": "https://paymentnavi.com/paymentnews/184388.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月29日8:35（JST） 【日本】九州産交バス、産交バス、熊本電気鉄道、熊本バス、熊本都市バス、熊本市交通局、三井住友カード、ジェーシービーは、2027年4月1日よりタッチ決済を活用した新共通定期サービス […] The post 熊本のバス・電鉄・市電で使える新共通定期サービス「ふらピッと」提供へ first appeared on ペイメントナビ .",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:35+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "e12c7ab8bb876478",
-   "title": "BtoB事業者向けクレジットカード決済の新規稼働加盟店が7,000社を突破（ゼウス）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdk96cEJkTVBwYTl4SXZNZVA0SkduNjdTM3ZUbTcycTFUTk5sR0dQMXNYSDhSRG56MnpTbFJTVjJjalhUOVVxQ2V1Q1VhRzhmVERIdmVoOHNnRms?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "BtoB事業者向けクレジットカード決済の新規稼働加盟店が7,000社を突破（ゼウス） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:24+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c017243f935c2106",
-   "title": "三井住友カード Visa Infinite、Oliveフレキシブルペイ Visa Infinite会員を「2026 MAMA AWARDS」に招待（三井住友カード/Visa）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yYUtWbWFjM0EtcE5fZUJLWVNnR2w2VTJrcjVOS05VYm96MGprUXk1elBCQ1Ywb3VmU0FtVU5oWnBfYzBSWWNTZmNybGc0cktQd21uNnQtSC1sRTg?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "三井住友カード Visa Infinite、Oliveフレキシブルペイ Visa Infinite会員を「2026 MAMA AWARDS」に招待（三井住友カード/Visa） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:21+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "fa0f93cbe5c03de0",
-   "title": "新韓カードおよび西鉄グループと共同で「福岡インバウンドプロモーション」（JCB）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oM0h1aVYyNTVXWUotekpOU05iMWFiVm1xa2J3bVc0MTd2T2NLeUNBc2xMdlZCdUNpOVNlWmhWZUVjU1VQZGpJb1dBbVMxak5oWWVLT0JleGxfT1U?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "新韓カードおよび西鉄グループと共同で「福岡インバウンドプロモーション」（JCB） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:17+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
   }
  ]
 }
