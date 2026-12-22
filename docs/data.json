@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:50+09:00",
+ "updated_at": "2026-12-22T15:45+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "cee7c3f695e084c1",
+   "title": "新コンテンツ『タネあかし』をコーポレートサイトに開設",
+   "link": "https://prtimes.jp/main/html/rd/p/000001183.000005720.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[ダスキン] 株式会社ダスキン（本社：大阪府吹田市、社長：大久保 裕行）は、当社グループおよびフランチャイズ加盟店の取り組みや活動の背景にある想いやストーリーを紹介する新コンテンツ『タネあかし』（https://www.du...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-22T13:00+09:00",
+   "company": "ダスキン",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "f39584178d3267ce",
    "title": "【25歳以下限定】三井住友カード、スマホのタッチ決済乗車が実質無料に - 東京メトロ・都営地下鉄・Osaka Metroが対象",
@@ -39868,19 +39883,6 @@
    "published": "2026-10-28T16:41+09:00",
    "company": "株式会社　ハートスタッフ",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "ef2ff950f13ef9fd",
-   "title": "京王バス、路線バス全エリアで完全キャッシュレス実証運行へ 2027年1月16日から",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sbW1pQ2c4eGNqVXl4R3dqUmd6SUs1c0ZiNTAyMUkzaUdXOEN0bldaNjYtY2NpRG1qclhaRERxQkxpT0d4VFRZdGdvdG1tQ3NlQzROVk84N1FzMmM1cVg1T2RLTmpjQ25jWmc?oc=5",
-   "source": "AppBank",
-   "summary": "京王バス、路線バス全エリアで完全キャッシュレス実証運行へ 2027年1月16日から AppBank",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-28T16:22+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
