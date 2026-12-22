@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:54+09:00",
+ "updated_at": "2026-12-22T21:03+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,45 @@
  "topics": {},
  "items": [
   {
+   "id": "7159346abf924e05",
+   "title": "PayPayが海外決済連携を計49サービスへ拡大！15追加で訪日客の約9割圏をカバー、欧米・欧州へも拡張",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBULThKNWZvSE0yQjNTelJNeU9QenRGV0JIek1adHZ6VDNDeFBJck1wc2ZEQXBQRjBQWGFZYzFIR2JqZFlRUFNXTW5hbGswdw?oc=5",
+   "source": "DXマガジン",
+   "summary": "PayPayが海外決済連携を計49サービスへ拡大！15追加で訪日客の約9割圏をカバー、欧米・欧州へも拡張 DXマガジン",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-22T20:42+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "5227f253def37199",
+   "title": "お年玉いくら包む？ 予算は平均１万６４９２円 キャッシュレス時代も現金派９６％ 大分（ＯＡＢ大分朝日放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZVTk2QlZ3UFdFdTE4VkZncTNxTzExcDNQYWNRLVVUVzJaOG41Qmlmak5YMzJvWlhzeVUyUTJYbGZHRC1IRURlSFFLTzVEaXVRTnpnVDNmTTZGN2ZZV3R4cHU4NFpUUHF6T3RhVE53ajNpU09CMHZSTDNNN2tsQjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "お年玉いくら包む？ 予算は平均１万６４９２円 キャッシュレス時代も現金派９６％ 大分（ＯＡＢ大分朝日放送） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-22T19:30+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "58e94d0f166f8213",
+   "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+   "source": "ITmedia NEWS",
+   "summary": "スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。店側がAIの決済をbotと判定して断るケースや、どのAIが払ったのかを明細で区別できない問題があるという。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-22T19:02+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
    "id": "087ef3fe16b059c3",
    "title": "暴力団組員の男性を不起訴処分 身分を隠してキャッシュレス決済アプリのアカウントを開設した疑いで逮捕 「適正な判決が得られるか否かという観点から慎重に判断」大津地検",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Od1RWNWNnRjVYcUFhTlFHSlVWZmc0V2xTcjdvc2dxSlZIcVl6ZEItZ1ZyZng4Z2x2bGJQY3R3N3pVUEdpb0VsSHBUTGdjb01peF9SWA?oc=5",
@@ -43,6 +82,21 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "da70e12bb61f7dbd",
+   "title": "「dポイント」 「d払い」加盟店が拡大",
+   "link": "https://prtimes.jp/main/html/rd/p/000000241.000141840.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社NTTドコモ dポイント] 株式会社NTTドコモ（以下、ドコモ）は、「dポイント」 「d払い(R)」において、街のお店やネットのお買物でポイントがたまる・つかえる店舗「ポイント提携店」「d払い加盟店（街のお店）」を拡大いたします。詳細...",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-22T16:15+09:00",
+   "company": "株式会社NTTドコモ dポイント",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
    "id": "28f7e749366e6f1b",
    "title": "ユナイテッドアローズ、約542万人分の個人情報が流出 不正アクセスでクレジットカード情報の一部も（WWDJAPAN.com）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3SFJ4emEyeU5ic2hrUVJER0JzTFVUbW0teXUwMTFqUjV0eTF6WTNFNnhnQUh5MDd2anYydXA2dU11MHQ1dEhzbGxxTzBqVENPXzE0ZkNnaGtJWTh1NDBkUVRqR3FSSDBBR0k0ZTNRcVVfa0RyOWg0NTlTcTdpWFk?oc=5",
@@ -54,6 +108,19 @@
    "type": "news",
    "published": "2026-12-22T16:10+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "7e5da23580fc39c8",
+   "title": "決済代行会社向け、2027年のマーケティング予測資料を無償公開",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QNVZva3haczlIcldQUnNCM1RpRFFzeUUwcGp3SjM0YmV4WHBleDB6ak9KUENqdHVEa21teHQxVGdXWmZJZUlV?oc=5",
+   "source": "Dellows News",
+   "summary": "決済代行会社向け、2027年のマーケティング予測資料を無償公開 Dellows News",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-22T16:10+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "bed5415026006e52",
@@ -1206,6 +1273,19 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5va2JiWWhRNUt1VUI1N2FXR2l6R185MVlLTG1ZSlhyN0JRVm02cnJOdFZ5RkNvWXJlS0cxTkdfbEFCbXpLY2JoSWZtazF3cGY3NUpMR0IyYV92bFE?oc=5",
    "source": "ペイメントナビ",
    "summary": "「AIにはAIで対抗せよ」。Visaが展開する最新のセキュリティ対策とは？ ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T08:30+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "1ca3dc033ac2f5bd",
+   "title": "“Fight AI with AI.” What Are Visa’s Latest Security Measures?",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wMEx5RUtTeExHeWxuOTRBUXNRbjNqSGc2V3ZpakkwUTR1WTNpd1JDM0dieElDTmFYWFlxbnVyUDUxZ1E5ZmROb3VqbUlPMERwU0o5Znp3bTV4Vk9RTWc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "“Fight AI with AI.” What Are Visa’s Latest Security Measures? ペイメントナビ",
    "categories": [
     "credit"
    ],
@@ -39800,86 +39880,6 @@
    "type": "news",
    "published": "2026-10-29T08:17+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "1ba19c6eaf8293f0",
-   "title": "「Cloud Pay」「Cloud Pay Neo」と電子マネー「PASELI」が連携（デジタルガージ/DGFT）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nRzVVSEJ5SDcwaEhMaHpEcEhrMVVqdmVxUEpBU2ptTEFsR01YREtBNEF0TlF3aFZDdFJwT2xjc1Z0eVYtc0xoLWhqdTc1R2JlLWVlTkNjLVdiVk0?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「Cloud Pay」「Cloud Pay Neo」と電子マネー「PASELI」が連携（デジタルガージ/DGFT） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:14+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "d67b8c23c1347001",
-   "title": "りそな「りそなプラス」、11月に位置情報によるクーポン検索機能を追加 JCBとの連携や地域金融機関への展開も視野に",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hY01JdVN0UmlNa0EwbTRkWDNyUkk2THRxMzhvMm5wVDlnaWtEa0N1Qlp6T1pOdXdTb2VISndZYjFnZk43R05iZ29VVWlLUGtxSU9DQ1BnN0VmXzg?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "りそな「りそなプラス」、11月に位置情報によるクーポン検索機能を追加 JCBとの連携や地域金融機関への展開も視野に ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:03+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "c1af7f592ce90002",
-   "title": "Resona's \"Resona Plus\" to Add Location-Based Coupon Search Feature in November; Partnership with JCB and Expansion to Regional Financial Institutions Also Under Consideration",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nWkxmcUVOQ2x6TjJ5bkEtdXBoUGk5d2FPN21DSFRKM2dqTC1zLTBoNjFMQ1Q3UVVJOXRLS0RBdVFmdHFhd1MzRWhNZ09YdmxZRzJxR3NSQU53SW9Banc?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "Resona's \"Resona Plus\" to Add Location-Based Coupon Search Feature in November; Partnership with JCB and Expansion to Regional Financial Institutions Also Under Consideration ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T08:03+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "6032067f81ccbd02",
-   "title": "【dカード】VISAタッチ決済とiDは何が違う？どちらがお得かや効率よくポイントをためる方法など解説！ Asteroide (Spr6MZxubr)",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04LWx5aXVORHU0ejV1NEFwLTRoWnNOb2w3N3kzQm1Pc2tVTHphSktDUkNuVDhBdG9GSlU3bkcxbG5ZNWMzS1pzODFxQWZzNG1YcG53UjdOUHEyVng0Q0lPSFQydWNOZy1ZdGo0?oc=5",
-   "source": "Unisba Media",
-   "summary": "【dカード】VISAタッチ決済とiDは何が違う？どちらがお得かや効率よくポイントをためる方法など解説！ Asteroide (Spr6MZxubr) Unisba Media",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T07:37+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "2c7d006127b673c1",
-   "title": "AIエージェント決済で主導権争い Stripeの仮想カードがVisa・Mastercardに圧力",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUdnSzQ5QllKSC1zWDE1aFlobFpBZjlwVEFmR3k1WkVKTExwVjNMSHRXY2dqRGp0SWR4RXZPUWE1akZDYW5Qdkg2X0ZYOGNnOHJQaGt0TDhuNWt3Vi1TN3p0cW1FbGtqVlZpRjlIdzhZLU4zb2Zzb3M5MGN6MU5Yc3BSVi13cEk1VnYzN0ZZTXpjeDNTNEkwSWppemQxSVRIV0d5ZE9B?oc=5",
-   "source": "디지털투데이",
-   "summary": "AIエージェント決済で主導権争い Stripeの仮想カードがVisa・Mastercardに圧力 디지털투데이",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-29T07:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "30c9d42263d59084",
-   "title": "チャージから店舗・ネット・請求書の⽀払いまで「au PAY」をAndroidスマートフォンやiPhone&Apple Watchでつかいこなす基本＆活⽤術[Sponsored]",
-   "link": "https://k-tai.watch.impress.co.jp/docs/topic/special/2143713.html",
-   "source": "ケータイWatch",
-   "summary": "スマートフォンは、通話やインターネットでの情報収集だけでなく、買い物や銀⾏、ポイント、マネ活、保険など、⽇々のお⾦に関わるさまざまなサービス利用や支払い管理をまとめて考える場⾯も増えてきた。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T06:30+09:00",
-   "via": "ケータイWatch"
   }
  ]
 }
