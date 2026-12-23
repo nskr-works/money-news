@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:47+09:00",
+ "updated_at": "2026-12-24T00:07+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,46 @@
  "topics": {},
  "items": [
   {
+   "id": "fc2a498f0df1c613",
+   "title": "財務省、後払い決済サービス事業者への規制強化",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PWHhIU243d2xUVFA5SndqUWZsRkg1c0l0SjJfZEVKWVNOMzhFWkl5dXhIQjNib3B4WXRCYXZCUTlqTXdab3c?oc=5",
+   "source": "NNAアジア",
+   "summary": "財務省、後払い決済サービス事業者への規制強化 NNAアジア",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T00:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "3d0e5d21f317ab01",
+   "title": "JCBオリジナルシリーズの新規入会者限定、写真・動画共有アプリ「家族アルバム みてね」コラボキャンペーン実施",
+   "link": "https://prtimes.jp/main/html/rd/p/000001528.000011361.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[JCB] 株式会社ジェーシービー (本社：東京都港区、代表取締役会長 兼 執行役員社長：二重 孝好、以下：JCB)は、2026年12月23日（水）から2027年1月22日（金）の間、JCBオリジナルシリーズに新規入会されたお客様を対...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-23T23:15+09:00",
+   "company": "JCB",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "a81cc0c5ed7da0fd",
+   "title": "今すぐ購入、後払い：多くの人が他の借金を返済するために借金をする。",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGRMNlVLSFktb3NPY3hkMlBaNlQyazVpbmt3X0lIRHhhNDdqSER1b0ZEYndzUG11Zko1d0xSanZKT3NIY2pLU3p1T29CNXA2Q2R2ekZrSkdjRGhjMzczUVhpRE1iSEM4R0hiWElpNnBTSU9TMEhhY0NkNkdNckRQeE9vX2pBaWFCc1U5QQ?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "今すぐ購入、後払い：多くの人が他の借金を返済するために借金をする。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T22:02+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
    "id": "8096ed285671d204",
    "title": "Andoridの「楽天カードタッチ決済」2月15日に終了 Google Payへの移行呼びかけ",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOFlfVy1RWW1ZYl8yMjF4TFJ3Y1BlNHlGa01YbFRLa3NjYlVpeEFqZDBYTDlCUGFIaVRrZ0FDYlVFWEEzdUdsTjJVNFFzR3BUeFE?oc=5",
@@ -41,6 +81,32 @@
    "type": "news",
    "published": "2026-12-23T19:52+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "3f03aa3448015b30",
+   "title": "Androidの「楽天カードタッチ決済」2月15日に終了 Google Payへの移行呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOFlfVy1RWW1ZYl8yMjF4TFJ3Y1BlNHlGa01YbFRLa3NjYlVpeEFqZDBYTDlCUGFIaVRrZ0FDYlVFWEEzdUdsTjJVNFFzR3BUeFE?oc=5",
+   "source": "CNET Japan",
+   "summary": "Androidの「楽天カードタッチ決済」2月15日に終了 Google Payへの移行呼びかけ CNET Japan",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T19:52+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "f8ff38ee35cfb3a1",
+   "title": "韓国カード決済網KOCESにハッキング…カード番号・患者情報まで流出",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43RGVKZHVKdnlxVkRiZnplVGZjQjN1VmJBVU90TW1rVnJKQmpTUVAyQkJrQnpZVzgySXZ4RDdpaXFFZHdEc2xOYXBYNUF3WVh6UWpoaHdLelpLTzk3LUhQa3pyT1JYcDBmYWl4RkIzbjg3anNu?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "韓国カード決済網KOCESにハッキング…カード番号・患者情報まで流出 BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T19:35+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "dc4224ee1394bf01",
@@ -255,6 +321,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "a14350ffeb55ce14",
+   "title": "「楽天カードタッチ決済」終了へ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hNlRaVzJlbzhHVXYySll0VUd1Y1QwVmZGeERSLVB5aHd3U1dQbGtxVVYyTUpMV012WTlFNWxIRGZ0TVFmSVF0YzNIdDZidmFxWl92S3hKYlVaYmdmZ1VKLUUzaEFHTDFHbEpPNmRnd2FQNTRSemhuSjNHbw?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「楽天カードタッチ決済」終了へ Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T12:39+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "09aa2f8008276eba",
    "title": "楽天カードタッチ決済、27年2月15日終了 Google Payに移行を（Impress Watch）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04LWlleENPNHRSOHNRVUQ4V3FuM2dQeWJJMzY3a3VVdmFiOU1BOFhoVEdocUQ2ZTRmRVJVTDVrQVF1MXQ1bG80bndNd1FpeW02SThLTEpZSHZlRElaYVduVUlFVnRVZGluRW1aMk5ZemE5LTluZlczaFNKUHFVd1k?oc=5",
@@ -318,9 +397,10 @@
     "cashless",
     "psp"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-23T11:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": "株式会社エム・ピー・ソリューション"
   },
   {
    "id": "1466ccd1039eaf02",
@@ -329,6 +409,20 @@
    "source": "Dellows News",
    "summary": "超薄型決済端末「S-Pitt Air」、12月23日から提供開始 Dellows News",
    "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "5b52b94cabfc6a38",
+   "title": "【画像】クラウド集約型決済サービス『MPAC』対応 厚さ9.9mmの超薄型決済端末「S-Pitt Air」を正式提供開始 1/7",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14amlKYVlub1BUd3l1YnMyOVRiUEVTUUlGb015Y0pqWTgwM2o0X2xhR2xyZTJSN1pQaDZEN2tKV0d4QkVYUjZDdjNRclExNF9wUTllY3lXV2FlSDhSdEZMWFFGd1N3dE9CVU5iSTdpcFRVeDdQanE0?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】クラウド集約型決済サービス『MPAC』対応 厚さ9.9mmの超薄型決済端末「S-Pitt Air」を正式提供開始 1/7 ライブドアニュース",
+   "categories": [
+    "cashless",
     "psp"
    ],
    "type": "news",
@@ -39771,101 +39865,6 @@
    "type": "news",
    "published": "2026-10-29T15:32+09:00",
    "via": "ITmedia NEWS"
-  },
-  {
-   "id": "a792d22b731135c2",
-   "title": "フィギュア製作のグッドスマイルカンパニー、顧客クレカ情報が流出か",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBN3JOZXp3TjFoOUhZZ1hTdHFjM2FiOUVQN2RJZ0NLWHA3cWNOdmpjc3R6Q011Y01mcmFHZHo5OFNITGV5UXc4UHVFNUd2NXNyUFNHOVNnLVpXd09BNktXSjZwVm52R28?oc=5",
-   "source": "朝日新聞",
-   "summary": "フィギュア製作のグッドスマイルカンパニー、顧客クレカ情報が流出か 朝日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:19+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8fdce2f5f00eb486",
-   "title": "11月開始の「d払い」エリアキャンペーン",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQdl9GMVRlSl9ITFNhMDZFT1NMRm5XdE84Z2pkcmh3bjEzUFBJSDVFbHBtTzJ6dl9VT3FWTUdLeFVodUlod2hXaVNucW9GblRlT1p0V1RRNzNqbS1kV2VQN3RpbTRXS2syTHc?oc=5",
-   "source": "PR TIMES",
-   "summary": "11月開始の「d払い」エリアキャンペーン PR TIMES",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:10+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社NTTドコモ・フィナンシャルグループ"
-  },
-  {
-   "id": "a7a9f3217af4afdc",
-   "title": "道南バスが11月10日から新たなキャッシュレス決済に対応",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oRkJuakh1eks4eWlHQS1RZHhjMzRfbzh6andVMERjWGFaaDFWRjl2U0tCVXU4Y3J2M2ZCZGJZWHNFYmFaQm1RcUZOVTJDUzJMX1J6blRyYlBEMU9RT0tabnRlNGY?oc=5",
-   "source": "北海道新聞デジタル",
-   "summary": "道南バスが11月10日から新たなキャッシュレス決済に対応 北海道新聞デジタル",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:04+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "5a57f6dca04446ca",
-   "title": "クレジットカードの情報2800人分漏えいか フィギュア販売企業",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjaVY4dzRPMnlVSVJVZm42S1BkcS1CVFk3ZWVFX01kcHUwWDVQQWNDZXFmaXRDRXR4bVlzLVFnTi1IV0RlM3pmdDlOTzE3U1lTT2hWNlJ4UU5JbWtaU0I4?oc=5",
-   "source": "NHKニュース",
-   "summary": "クレジットカードの情報2800人分漏えいか フィギュア販売企業 NHKニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:01+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d5ce3c2c1cd13bc4",
-   "title": "「d払い」アプリおよび「dポイントクラブ」アプリで群馬クレインサンダーズのオリジナルきせかえデザインを提供開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000954.000118641.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社NTTドコモ] 株式会社NTTドコモ 関信越支社（以下、ドコモ）は、地域におけるスポーツ振興および地域活性化の推進を目的に、プロバスケットボールクラブ「群馬クレインサンダーズ」とサポーティングカンパニー契約を締結し...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:00+09:00",
-   "company": "株式会社NTTドコモ",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "8d3a44fd6d1fd661",
-   "title": "11月開始の「dポイント」「d払い」キャンペーン",
-   "link": "https://prtimes.jp/main/html/rd/p/000000227.000141840.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社NTTドコモ dポイント] 株式会社NTTドコモ（以下、ドコモ）は、「dポイント」「d払い(R)」においておトクなキャンペーンを開催いたします。詳細は、下表のとおりです。 ＊キャンペーンには諸条件や注意事項がございます。詳細はキャンペ...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:00+09:00",
-   "company": "株式会社NTTドコモ dポイント",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "1b28f86601ae8e5e",
-   "title": "キャッシュレス10％OFFキャンペーン中！「ぐるっと浅草クルーズ」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUMHdqVGVJT2l6d0p2WnRpak9QX0xwclpHdDdBeHpxX3BfVjlmWGlVY2J0MFpFYTdkS0lFTEVqVU1vYlJzaWRqbGZPeG1iOVE?oc=5",
-   "source": "アットプレス",
-   "summary": "キャッシュレス10％OFFキャンペーン中！「ぐるっと浅草クルーズ」 アットプレス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "公益財団法人 東京都公園協会"
   }
  ]
 }
