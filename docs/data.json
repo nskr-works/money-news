@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T16:47+09:00",
+ "updated_at": "2026-12-23T20:47+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,97 @@
  "topics": {},
  "items": [
   {
+   "id": "8096ed285671d204",
+   "title": "Andoridの「楽天カードタッチ決済」2月15日に終了 Google Payへの移行呼びかけ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FOFlfVy1RWW1ZYl8yMjF4TFJ3Y1BlNHlGa01YbFRLa3NjYlVpeEFqZDBYTDlCUGFIaVRrZ0FDYlVFWEEzdUdsTjJVNFFzR3BUeFE?oc=5",
+   "source": "CNET Japan",
+   "summary": "Andoridの「楽天カードタッチ決済」2月15日に終了 Google Payへの移行呼びかけ CNET Japan",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T19:52+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "dc4224ee1394bf01",
+   "title": "PayPay、iOSの推奨環境をiOS 18以上に より安全に利用するため",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news081.html",
+   "source": "ITmedia Mobile",
+   "summary": "PayPayは、iPhoneでPayPayアプリを利用する場合の推奨環境をiOS 18以上の最新バージョンへ引き上げ。より安全に利用するため利用中のiOSのバージョンを確認し、推奨バージョン未満の場合はアップデートするよう呼び掛けている。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T19:02+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "dc4e274efbcf1763",
+   "title": "Android版楽天カードタッチ決済、2月15日終了、Google Payへ移行",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVdpWUtsSDFqakNabmZNZFNuWllFb290REJ3aHc4cnhYRGVsUV9hX0FyV2NzSUdaMktLc2VwbnlPQmxaVUVxOGJsZUI5UHNQUUUtOHJOOHFheHhtd3cwRVNVWXlfQkw5Mm9XaHg0NWhwLTlSUHZlM2FKTGxhNHFzdnpLUHJUbldMVFdmVnktZU12TW0wT2wyWXJvS0Fab2tnV014Sg?oc=5",
+   "source": "オトクレ",
+   "summary": "Android版楽天カードタッチ決済、2月15日終了、Google Payへ移行 オトクレ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T19:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "20baa37ad1e012a0",
+   "title": "SMS付きデータSIMの本人確認義務化 6回線目以降の契約は拒否――携帯不正利用防止の省令案",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news080.html",
+   "source": "ITmedia Mobile",
+   "summary": "総務省は12月21日、携帯電話の不正利用防止に向けた省令案のパブリックコメントを開始すると発表した。SMS機能付きデータ通信専用SIMを本人確認の対象に追加するほか、個人の契約上限を音声・データともに原則5回線に統一する。既存のデータSIMにも2028年4月1日を期限とした事後確認を義務付ける方針だ。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T18:05+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "84a8beb8068fe8cb",
+   "title": "OCBはNapas DPPデジタル決済プラットフォームを統合し、オンライン決済体験を向上させます。",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNlp1RWx5UXNDVXZ4aGtUaUtzd0UxNi1kcm1LXzR1Sndkc0tsam00TTd0QXdsNi1TYWs2M2prd3k5RHR2RTZac1I1Y0ZVVmtoclpuekJ2dkxqN2RsUTFqcXdXZTBKZ0lId2pwSmZfX2tJWVVJak9zU2FWc3dTTkM2Mm42eWllVWJ3ZHFzSll0eWdpck8wSVlWM29ScG4xWWN4RUZESGVTZWhKdm5nNUp0MVBENEs?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "OCBはNapas DPPデジタル決済プラットフォームを統合し、オンライン決済体験を向上させます。 Vietnam.vn",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:44+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "cd45b816b2fd70d9",
+   "title": "「4万円が16万円になる」ネット広告から投資話に誘導 電子マネーとクレジット決済で約70万円分の詐欺被害（NBC長崎放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFREhhbzlwVjRiLUU1YkR3UnNXcTdKLWptbThERW1uSmI5YVZDNVFVbEtIandRRHhfd3czRVBzWmxySUw3cTJNZWwyVW1iUGJSeTBLRmlsYTQ4MzB4TkQtaXd1UVZ5a3lBclJPZ0NuYXl6Vk9zWVJ5R0pRZVp4eWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「4万円が16万円になる」ネット広告から投資話に誘導 電子マネーとクレジット決済で約70万円分の詐欺被害（NBC長崎放送） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:13+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "7ffe8a1f5dba20c0",
+   "title": "「au PAY」27年1月の自治体還元は秋田市30％・枚方市15％、上限最大6000円",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167373.html",
+   "source": "ケータイWatch",
+   "summary": "KDDIは、2027年1月に実施する「あなたの街のau PAY キャンペーン」を発表した。2府県2自治体で最大30％の還元が実施される。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:06+09:00",
+   "via": "ケータイWatch"
+  },
+  {
    "id": "30406c2bf931e014",
    "title": "「みずほPayPayドーム福岡」コンサートのアクセスはJRを！ 臨時特急列車を運転します！",
    "link": "https://prtimes.jp/main/html/rd/p/000001501.000037933.html",
@@ -55,6 +146,19 @@
    "type": "news",
    "published": "2026-12-23T16:36+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "bde3d0c5431c0956",
+   "title": "三重・いなべ市の妻遺棄事件 遺体見つからぬまま夫を起訴 クレジットカード使用歴などから死亡と判断",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDRoZU1leThLZ2dWU21OcDZHcXlrRUhDckJ3YlgyX3hkUzZpdTZ0Q1c1Wl9JTWVFbmxaR2wxSElCMm5GeXpWM3I2RzhHU3pOZGFSa3VqWVdvaHgyYjJnOGtvSDUyclpZdDVZRVVxaEtLWVR1eDVDRlNadENoWEw2bEQzZUlyT2c?oc=5",
+   "source": "日テレNEWS NNN",
+   "summary": "三重・いなべ市の妻遺棄事件 遺体見つからぬまま夫を起訴 クレジットカード使用歴などから死亡と判断 日テレNEWS NNN",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T16:30+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "47d91a0440912f3b",
@@ -374,6 +478,32 @@
    "type": "news",
    "published": "2026-12-22T20:42+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "aab9112f3fcced10",
+   "title": "東京都のQR決済ポイント還元キャンペーン 予定より3日前倒し今月24日に終了へ 予算額139億円に達する見込みとなったため",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DOFBlTm9OUzcxZkhQWUtkOWxEaXBacnpObHBwRVRJbmlmRV9Hcm9aUlpHYk1fMXF2TENPT2xyVHVCLVluZXk2S3E5bGZkSXMxZ2ljWmt2ck11c0R5?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "東京都のQR決済ポイント還元キャンペーン 予定より3日前倒し今月24日に終了へ 予算額139億円に達する見込みとなったため TBS NEWS DIG",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-22T20:18+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "0ef9bbf9d557e8ae",
+   "title": "楽天カードタッチ決済、2027年2月15日に終了へ",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TLXdtb2lzV1Y1TFZ4ZzRySkRFSmdMRjhnVXNWU2p6X3FnLTBsWjlZdmNSOGNpQ2lESHJhV0R3OXo4ZU93ZVJxZlVfaF9mVEU4bnQ4Vlc4LWNweFRoUEhQaUNyOXJOZXVmVzV3?oc=5",
+   "source": "Dosya Haber",
+   "summary": "楽天カードタッチ決済、2027年2月15日に終了へ Dosya Haber",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-22T19:42+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "5227f253def37199",
@@ -2513,6 +2643,20 @@
    "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
+   "id": "bc209f3163aa1b5b",
+   "title": "スタバカードはどうチャージする？アプリ・クレジットカード・PayPayの手順とメリットを解説",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhVU04dFFfZ21heUNzYWFKajlUa205VEtmaVVQeEQtdTFkNnlHMmVvdVY5eUVrQ1dLNjNxdU5seFRIMUk3TUZBNFU0RUdmR083WE1fUDIwbkk2dXR2c092ZVF3dW4ySkRXMThyQncwTQ?oc=5",
+   "source": "www.abvmucet25.co.in",
+   "summary": "スタバカードはどうチャージする？アプリ・クレジットカード・PayPayの手順とメリットを解説 www.abvmucet25.co.in",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T23:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "ff8b4494f7d4924b",
    "title": "インターネット見ていたら警告音…パソコン修理費名目で電子マネー9万円分だまし取られる 十日町市の50代男性",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkT1JHUFVpbUcyS0NweEQ2MG5xYzBkNVdnS1dRbGMyb3liNjVZdmd4b29qWk9OU3pYT2ZiSG1hX2pNX1h1bGRCVjkxY2NMNlZ0Qmx2TDc3M1dKUEVpYWc?oc=5",
@@ -2749,6 +2893,19 @@
    "type": "news",
    "published": "2026-12-18T17:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "d17df382cc1cbd72",
+   "title": "クレカ積立のおすすめの組み合わせとポイントを効率良く貯めるコツ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3U2pyaE5LQy1laUxZb2dlc2dSQ21ZVll4dnNTTjNVRTlsMVZKUl9aa0xLVmY5WUZHNEk1Qk9Vc0pYdG9lQzdDZU1lNzB3V2VsRTBOQWlzMUJVTU1fcVI5RUtQVjBNZ19Ubl9iS2FpWHFkdw?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "クレカ積立のおすすめの組み合わせとポイントを効率良く貯めるコツ ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-18T17:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
    "id": "3e0f875974c2b481",
@@ -39709,165 +39866,6 @@
    "published": "2026-10-29T15:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」",
    "company": "公益財団法人 東京都公園協会"
-  },
-  {
-   "id": "9a6dcfd3b0fd1929",
-   "title": "グッスマ不正アクセスで「クレカ情報」トレンド入り 「全16桁」流出に激震",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGNHVmdLWjRScDVMZXNvQnR6bHNJOGgwazFqc2V6cHdTM2t1UXg4TWdSWWVMbTVVVFRoQ2dUbnFEX0R1MnVwbmFfaUFMcGVacFlDdGtHT3loSlQ2N3JBNkJyalFvZXhmOUlNRFRvYzRUNkZoZU1YQlBEbzV4R1VYS2Y5eGlOWVRnQlRnWkZZNk51bHEtQ1VPLUNLMzZmbXlfWjRN0gGoAUFVX3lxTE1zY0RJRjdpNENZcGluOGpVRHlUVlVZY0FfbWVhMGFmWk9ZYi0zQkprMFVSdFRoMl82c3FILW9aZGk0WGNHNkUxOGpOb2llUTdzLUd6dVdocHJuNlkwblJwRnQzajRHcG94RkNtc0ZpSnA1TG5VS1plTzhlbWZ0NDlQNWNHUnRreS11enpRMEdRdVZqdTJNeWFQeTNVYmtlNXh6UVJpOEJkYQ?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "グッスマ不正アクセスで「クレカ情報」トレンド入り 「全16桁」流出に激震 ｄメニューニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T14:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1b57ebe181b00ae6",
-   "title": "グッスマ、顧客の2800人のカード番号全16桁＋セキュリティコードなど流出か 下4桁は40万枚分",
-   "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002716/",
-   "source": "ITmedia NEWS",
-   "summary": "カード決済ページに不正プログラム設置され、顧客2800人のカード名義人名、カード番号（全16桁）、有効期限、セキュリティコードが漏えいした可能性があるという。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T14:56+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "518b87a56d5d0259",
-   "title": "au PAY アプリで「ちょいのせ入院ほけん」の募集を開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000169.000020989.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[auフィナンシャルサービス株式会社] auフィナンシャルサービス株式会社（本社：東京都港区、代表取締役社長：長野 敦史、以下「auフィナンシャルサービス」）とau少額短期保険株式会社（本社：東京都港区、代表取締役社長：林 祐介、以下「au少額...",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T14:41+09:00",
-   "company": "auフィナンシャルサービス株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "52771f1500bc0d5d",
-   "title": "楽天カード、Google Payのタッチ決済に対応 楽天ペイの「カードタッチ決済」は終了へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40V1M5UTBhaXhFRDBQdjRGYzVydkxlS0EzMTJsc0ZQS1lfbWZ1WUtUcG9oUG5PR3diaXFUb3pKSEgwMHdHc085SUkzNlJxVG1zU2tsTWpqWmJURFZXWHpN?oc=5",
-   "source": "Infoseek",
-   "summary": "楽天カード、Google Payのタッチ決済に対応 楽天ペイの「カードタッチ決済」は終了へ Infoseek",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T14:15+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "1139853ade4b5a45",
-   "title": "【画像】運賃が半額に！ 「タッチ決済」で公共交通がお得 予算がなくなり次第終了 熊本",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSeXJibUFLTUdpbTlCMjdBdFhNUnExVk9rTWlvRHRlWlNSYWlrellGa1lWQVVoTm93X2JWSVQ1dGhIN3VYS3duSmNGMTQtU3VIc2tKVHo2Y2lHSjJkMkdGdW5EZmJwaVI1UWREdHgxamtaTzBrUlN0NU9ob3M?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】運賃が半額に！ 「タッチ決済」で公共交通がお得 予算がなくなり次第終了 熊本 ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T14:05+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "dbba602110fbc74a",
-   "title": "フィギュアメーカー大手「グッドスマイルカンパニー」販売サイトに不正プログラム設置が判明 2800人のクレカ番号やセキュリティコードまで情報漏洩の可能性（KAI-YOU）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tN3lpM21EVjN0c2h3S1Bod2hSYkZQUmFSa2Zyam9zTmFrX1BRQTJmTkRoUW5GbV96bDd3RzBvQS1CdEZ1eVdIQWhtWk16bm5RTkMzUkt6ZEltVDJ5NG1ETWtwaWNPblNXcmNVSXJEUUdBYkk1YmU1SnloZHFhUm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "フィギュアメーカー大手「グッドスマイルカンパニー」販売サイトに不正プログラム設置が判明 2800人のクレカ番号やセキュリティコードまで情報漏洩の可能性（KAI-YOU） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T14:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "133d4bb9fa763247",
-   "title": "クレカ番号全16桁、セキュリティコードまで漏えいの可能性ーグッドスマイルカンパニーの不正アクセス問題、対象となる2,800名に個別連絡（インサイド）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RRzdEY0RhX01BRWNrODhKTlB0bW51YUQzYlcxbFFSYW8tY25saTYxb00zZmkyZ1RzbHpoU0tDaXl4bFo1MjRoaXhnX1FSRDN3NFI3R251WU50aDNzdkZXalp0SDFCWG9Cc1BSMDZQVnhxSXN0SlB4Q3N5Z1loalk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "クレカ番号全16桁、セキュリティコードまで漏えいの可能性ーグッドスマイルカンパニーの不正アクセス問題、対象となる2,800名に個別連絡（インサイド） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:50+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "33aa1f6f78d28932",
-   "title": "SBペイメントサービスがUCP活用の「AIコマースシミュレータ」を開発、エージェンティックコマースの実用性を検証",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3OHBGVERBUGgzNU00eDZLNnlqSk1Xem5sMUZYeUdyQ2hIaDhhUzRjTE5zeFcxS19sU29BaFdoVWxmUEJUSUdJd19fV09wSHhIUDFwY25Jbw?oc=5",
-   "source": "コマースピック",
-   "summary": "SBペイメントサービスがUCP活用の「AIコマースシミュレータ」を開発、エージェンティックコマースの実用性を検証 コマースピック",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:38+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "101ba9fcb9f70683",
-   "title": "グッドスマイルカンパニーの公式ECサイトに不正アクセス。10月21日〜23日の利用者はクレジットカード情報漏洩の可能性あり",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vV1J4TElSM3lCbjRpUVlBTVlpNVVDNmhLcWd5VHloZEhDUnlaZlJicVpFWnpfc2hIZGNjOHRiUnEwcUtrRXV4T2RhNlN6ZVA2dXlrYUJFLW9ZeTdNMExiZnl4RQ?oc=5",
-   "source": "4Gamer.net",
-   "summary": "グッドスマイルカンパニーの公式ECサイトに不正アクセス。10月21日〜23日の利用者はクレジットカード情報漏洩の可能性あり 4Gamer.net",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:38+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4ee98d7c994b3697",
-   "title": "グッドスマイルカンパニー、クレカ番号全16桁が情報漏洩か 該当者は2800人のユーザー",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OSzFGdFpEaHJlcjB2MHp2RVFCTWo5ZDZOVlFZVUFmZi1uWU5ha3JvMVUyTnFZcmZKaFpuSVNIT0d1MkYwMDltNQ?oc=5",
-   "source": "KAI-YOU",
-   "summary": "グッドスマイルカンパニー、クレカ番号全16桁が情報漏洩か 該当者は2800人のユーザー KAI-YOU",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:37+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "443a6a2aebdbda1b",
-   "title": "グッドスマイルカンパニーに不正アクセス、2800人分のクレカ番号全桁やCVCが漏洩の可能性 決済ページに不正プログラム仕掛けられていた",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96MXozQzRzZEk3SjVFTXZ3el9TQnB6dHVwejBHUW1oMlBmUUdzU0RBbFI4UDdCRF8tV295c0lOYXk1ZDBNWGM2ZnBKRE5MSEE1UWZTZUJsUHBNRE5YanZfWXRB0gFnQVVfeXFMT1E2M0NZa1VJdDZjUW9zQjkxaTRkYkwtWWhjRWFNX2w1WkUtc3lwQWxJd2dzcXFERlNEdlpkR1daOE1FTUpsNDhkbjl6ZF9aS1NiamF6SEp6NXhJMnFUbWN0b1FBVmkxaw?oc=5",
-   "source": "Infoseek",
-   "summary": "グッドスマイルカンパニーに不正アクセス、2800人分のクレカ番号全桁やCVCが漏洩の可能性 決済ページに不正プログラム仕掛けられていた Infoseek",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:35+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "9d2088e8b233f6b5",
-   "title": "グッドスマイルカンパニー、2800人分のクレカ番号全桁やCVCが漏洩した可能性 決済ページに不正プログラムが仕掛けられていた（オタク総研）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MUUtGVFRVNnRlbmZmUDA0UGk4Nk9pYTZ1MElIc0ZrVnRzTDBzM2FBVVdZQUZzdFQyZjRGWl9iQ3NqRG5EazVpLWpGbWNpWG41MFI3c3MzYkFWSEI1VXVOODdBMW1vdEZRUmxTNUJVSVRuMXJaM0tUWXBwT3JMTFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "グッドスマイルカンパニー、2800人分のクレカ番号全桁やCVCが漏洩した可能性 決済ページに不正プログラムが仕掛けられていた（オタク総研） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:35+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
