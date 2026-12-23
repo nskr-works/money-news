@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:41+09:00",
+ "updated_at": "2026-12-23T16:47+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,221 @@
  "topics": {},
  "items": [
   {
+   "id": "30406c2bf931e014",
+   "title": "「みずほPayPayドーム福岡」コンサートのアクセスはJRを！ 臨時特急列車を運転します！",
+   "link": "https://prtimes.jp/main/html/rd/p/000001501.000037933.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[九州旅客鉄道株式会社] JR九州では、2月に「みずほPayPayドーム福岡」で開催されるコンサートに合わせて、臨時特急列車を運転します。コンサート終了の時間帯に合わせた小倉・大分方面の臨時特急列車で安心してお帰りいただけます。ぜひ...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-23T16:40+09:00",
+   "company": "九州旅客鉄道株式会社",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "18b10e39e341a801",
+   "title": "携帯電話、6回線目以降の契約は拒否可能に 総務省が省令案",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167353.html",
+   "source": "ケータイWatch",
+   "summary": "総務省は21日、携帯電話不正利用防止法施行規則などの一部を改正する省令案の概要を示した。音声SIMとSMS機能付きデータ通信専用SIMについて、正当な利用用途が確認できない個人への5回線を超える契約を事業者が拒否できるようにするほか、本人確認義務の対象にSMS機能付きデータ通信専用SIMを加える。2027年1月25日まで意見を募集する。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T16:36+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "47d91a0440912f3b",
+   "title": "【木村広一】粗大ごみの支払いがスマホで便利に！私が提案したキャッシュレス決済の導入へ",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNTV9MaDd5bGoyV1dqNzNSTXZyTkFncGZUbHRrVU9XWWQ1d2Q5RENxVTZyUVVOX0Z5RzBXeWZsOXlGTEZqcHdidGpxTnRUenBGY0praXR2Nk0wYzR0Wk91a3M0WndiVm9Za05rNUNiMmp0WTRaeDg1WWdkLWVJM0t5ckJxQmU0X1ozSV90ZjJlaDJEN1RPb2pubkhSYzBRTF9yX1dzaEN6STlZWUotcl9lUGllX2ZKUmlQNlNla2xIcGJ3blBjSlM1OG5iMDZBRzU2OEY2UFplNjBydTVhS1Ewa2dqSDJqbmNxLXRlX3ItTm53amM2UEtQWklNXzFRUTR5ZWx2WkI0c1kyb2RFLXVDSXhxaVdQc3pNT0JNLXRVSElMRHBpWEVCWlVMQndmSG9QcENBYVN0cmI2cXIzX213RzFVbDdkeFhaQW5MM0FEQkFqV2Y3aWV0NnBGUlNzRGtIVmxDQmpqQkd0Rm0yNzdhenl2aEM?oc=5",
+   "source": "公明党",
+   "summary": "【木村広一】粗大ごみの支払いがスマホで便利に！私が提案したキャッシュレス決済の導入へ 公明党",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T16:08+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "23022edc7cc52b14",
+   "title": "スターバックスでおすすめのクレジットカード7選｜スタバはクレカチャージでお得",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qai1faVk0d2JYaFc1NUd0VG83d3FwMHdOUXo3RGRNX1dPcVF5eWZXZ054YklBZU1VVTdnenpYenRHcHdoNFBoYTlPRXlvS2daZ2RZakRkY1h0Rm8?oc=5",
+   "source": "株探",
+   "summary": "スターバックスでおすすめのクレジットカード7選｜スタバはクレカチャージでお得 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T15:24+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "1ce2b2b445a39a25",
+   "title": "楽天カード、楽天ペイのタッチ決済を2027年2月15日に終了へ Google Payへの移行を促す",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkVuQnItVjBKeHF5anRYN1FRNFB0TG5ZQlFIcnVwdE1sWnFZcElLT29rZGtEZXY0N1dQNERzRkNzdmZWWlJENEN1MFhWNHVzdHhVQ1oyTnl2cEQtTEIwNTNuZ29kcFpWcktFbnVlZUZ4WWJSeVNESTJLN0pjcVhwMGlzSTk4cEZxUS1MVmVQSzVHYlNCM2pfM1kxcjM?oc=5",
+   "source": "Traders Union",
+   "summary": "楽天カード、楽天ペイのタッチ決済を2027年2月15日に終了へ Google Payへの移行を促す Traders Union",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T13:25+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "bea0fdecf4abb76d",
+   "title": "家主の同意がなくてもカードで家賃を支払える…ダバン、家賃カード決済サービスを開始",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95ZkZ3ZTBTcGJReTZXYUlYM2NpMUNwdmVLcTM4ZUFDdE4tMTNkS0ZXZWNHcnZ0Zmd0RFg4czdWWnNrcENOS1VyN25iM3JmTnZOcFVIN3BR?oc=5",
+   "source": "매일경제",
+   "summary": "家主の同意がなくてもカードで家賃を支払える…ダバン、家賃カード決済サービスを開始 매일경제",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T13:24+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "d36e20aea231158e",
+   "title": "ワイモバイル、「PayPay」決済1回で翌月最大5GBプレゼント 27年1月～",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167228.html",
+   "source": "ケータイWatch",
+   "summary": "ソフトバンクは、ワイモバイルの料金プラン「シンプル3」ユーザーが対象の「PayPay使ってギガ増量キャンペーン」の特典を、2027年1月1日～3月31日の期間限定で拡充する。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T13:06+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "66223830cc63e927",
+   "title": "全国銀行協会、スマホの不正利用に注意喚起 iPhoneは広告、Androidは偽アプリに警戒",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167246.html",
+   "source": "ケータイWatch",
+   "summary": "全国銀行協会（全銀協）は21日、スマートフォンの不正プログラムへの感染や、アカウント情報などを狙うフィッシング詐欺について注意喚起を発表した。これらによってインターネット・バンキングなどが不正に利用されるおそれがあるとして、不審な広告表示やメール、SMSなどに注意するよう呼びかけている。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T12:42+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "1fd1c07723e32b6c",
+   "title": "ファインズが「Bizクレカ」を導入、新規契約の5割以上がカード決済に（ゼウス）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10d0FOYnFuNkVBS0c3d0gyWm9XOXdOUlZOalozNHE5ZzZHaUVMVXYwRExHZWRRNHp3RXN3S2ppejVTOGJmNnZmNDBleUZSVUpoRlQzQlJBck5zMDg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "ファインズが「Bizクレカ」を導入、新規契約の5割以上がカード決済に（ゼウス） ペイメントナビ",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T12:41+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "09aa2f8008276eba",
+   "title": "楽天カードタッチ決済、27年2月15日終了 Google Payに移行を（Impress Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04LWlleENPNHRSOHNRVUQ4V3FuM2dQeWJJMzY3a3VVdmFiOU1BOFhoVEdocUQ2ZTRmRVJVTDVrQVF1MXQ1bG80bndNd1FpeW02SThLTEpZSHZlRElaYVduVUlFVnRVZGluRW1aMk5ZemE5LTluZlczaFNKUHFVd1k?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "楽天カードタッチ決済、27年2月15日終了 Google Payに移行を（Impress Watch） Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T12:18+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "f5344922142b5594",
+   "title": "PayPay、iPhone版の対象をiOS 18以上へ",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167221.html",
+   "source": "ケータイWatch",
+   "summary": "PayPayは22日、決済サービス「PayPay」のiPhone向けアプリについて、推奨するOSのバージョンを引き上げる方針を明らかにした。安全性の向上を目的としており、ユーザーにOSのアップデートを呼びかけている。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:56+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "4492bda6fd38ce84",
+   "title": "Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kaEdvNXpFandJYjFGMDZ2Q2hLZFVSUFU2dzV0eW5SWmgwa2h3NWFNSUU2dmNIbnZXMmFiM2pBWmVJSXhpSGtMV0FuTm1MY2RWQUxiRkZsRkQzYzdFb0MyR3JBTV8zY0FWWThGcUhiQWpXYmJDWDVV?oc=5",
+   "source": "HelenTech",
+   "summary": "Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も HelenTech",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:40+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "04aab010d01c4dcd",
+   "title": "グーグル・クラウド・ジャパンとAgentic Commerce時代の決済体験の創出に向けて協業検討（JCB）",
+   "link": "https://paymentnavi.com/paymentnews/188752.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月23日11:20（JST） 【日本】ジェーシービー（JCB、日本・東京）は、グーグル・クラウド・ジャパンとの間で、Agentic AI／Agentic Commerce 領域における協業検討に関する基本合 […] The post グーグル・クラウド・ジャパンとAgentic Commerce時代の決済体験の創出に向けて協業検討（JCB） first appeared on ペイメ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:21+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "360a71da5ec965b4",
+   "title": "クラウド集約型決済サービス『MPAC』対応 厚さ9.9mmの超薄型決済端末「S-Pitt Air」を正式提供開始 (2026年12月23日掲載)",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5naWlWQmozdjZNVzhQQnZWaGRLdS1SMVBHZk5wbGNBNndZemN2VTd5VWlYZjdab1BOWjFwVUkySDhJSHhhSzgtUmo1R3BoVUJNdXlwQmtpNlBUcE40UmhZNTJn?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "クラウド集約型決済サービス『MPAC』対応 厚さ9.9mmの超薄型決済端末「S-Pitt Air」を正式提供開始 (2026年12月23日掲載) ライブドアニュース",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "1466ccd1039eaf02",
+   "title": "超薄型決済端末「S-Pitt Air」、12月23日から提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkSWtCNVVrYThNUmRIOU5QdDZJeVhfTVQ0MDBfUXBoS3NOblg5RkIxc0xGVE8tazNrNjJZdndmUTh4R01GVFA0?oc=5",
+   "source": "Dellows News",
+   "summary": "超薄型決済端末「S-Pitt Air」、12月23日から提供開始 Dellows News",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "ade5f40db0a270b7",
+   "title": "タイ財務省とタイ中央銀行、BNPL規制基準を策定 免許制を導入し家計債務の膨張を警戒",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14MnBSMVNlN0laTi1yMGRpWHN1SHo0NnJtTHI4ZmNLTExhRzcxbVRUQ1hmZUdjbDE0TlU4RTBVRUhzX05xRHo5OWlrMVJQS2gzdjhyWU9uUVdzU1hKRXlnWU1HQTBZaWpPeUVFVllQSGZKcHhx?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "タイ財務省とタイ中央銀行、BNPL規制基準を策定 免許制を導入し家計債務の膨張を警戒 BigGo ファイナンス",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T08:55+09:00",
+   "via": "Googleニュース「後払い・BNPL」"
+  },
+  {
    "id": "bfa7487d15b3b3b2",
    "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wNDhRWVpjRE1yNHQyYlJGZDRqbTJkOGJvU1lnQmtHSGNFZFU5SFVSbUZBal9FSGRZWTZ4VU1tWFRqQ0NscEViVnR3TnRhYXNSSzEwZ1U3M2ZrOWRZc0pVWEFYdDFzY1VCRUE?oc=5",
@@ -41,6 +256,32 @@
    "type": "news",
    "published": "2026-12-23T08:42+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "382b346c58f6eb97",
+   "title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pOVNyOWNIV2o5eXFjMGNyQ01nSXdWRFJDMzVsS196UGlONDlrcVlqY1pvQko2UHluaFpDQ1lOSW9vU2pqTXFoNGNKWlpvRzVwbzRJZ3hmSmVzV0szV0trOTZsd2xVcHVU?oc=5",
+   "source": "ScanNetSecurity",
+   "summary": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入 ScanNetSecurity",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-23T08:05+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "6fd3f1be859266da",
+   "title": "ファインズ、「Bizクレカ」導入で新規契約の5割以上がカード決済に 商談中のカード登録も実現",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWWxkUWtERDhLOHVRenE0UlZCNHlkQjZsQ2FOa2JUQmtsZXQza0d0dm81SGJxQmEyUUZqTVBsMVUtYVhqOHljd1JjZjlTQkQxQmNrSzdkdTlkME5pak1DSks1bDlEZ29NdldTb004bzRHanppLUIwM2oxTzhUOVBobnBBV2zSAYQBQVVfeXFMT1lsZFFrREQ4Szh1UXpxNFJWQjR5ZEI2bENhTmtiVEJrbGV0M2tHdHZvNUhicUJhMlFGak1QbDFVLWFYajh5Y3dSY2Y5U0JEMUJja0s3ZHU5ZDBOaWpNQ0pLNWw5RGdvTXZXU29NOG80R2p6aS1CMDNqMU84VDlQaG5wQVds?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "ファインズ、「Bizクレカ」導入で新規契約の5割以上がカード決済に 商談中のカード登録も実現 ｄメニューニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T08:00+09:00",
+   "via": "Googleニュース「決済代行」"
   },
   {
    "id": "e599b8cff88cbb73",
@@ -830,6 +1071,19 @@
    "type": "news",
    "published": "2026-12-22T07:24+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "68df04a29a08a08e",
+   "title": "iPhoneユーザー必見！ Apple Payで50％キャッシュバックなど、お得すぎるキャンペーン4選（アスキー）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fNUJmQ1ZXVmlQbW9fd0lTWEJjUllCb3ViajlOWmFLWmxTZVBuVW9kYmFaS0Y5ajhCUHo2XzNxaTJCYjdoTnlLOFVwV09zdUJ1R1QydHI5X3NQam1YWV9ndGpTU0Y3UDVzMDl2c2NaUFZHdHJ4UzIxZlNwMlVLQ3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "iPhoneユーザー必見！ Apple Payで50％キャッシュバックなど、お得すぎるキャンペーン4選（アスキー） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-22T07:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "b8251bb8759ab6c5",
@@ -1750,6 +2004,32 @@
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1yNHIwRWlGUU40ZWFNTGw2ZldkX1JKNVgwNDlCMmVOR21md1I3WU1NT2RsQy1IRS13ZHEwdHJR?oc=5",
    "source": "マイベスト",
    "summary": "クレジットカード最強の2枚の組み合わせは？【ゴールドカードとの組み合わせも紹介！2026年】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "1be3d6e4e0129ac4",
+   "title": "【徹底比較】30代向けクレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBUV0NpVURrU3oxS1JaSndELWR6bzZ3QWhqWDRMRHU2d0ZGbXFTSVE1bGdzUU84S1JmUWdfZUZR?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】30代向けクレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "c7e60b8de624ff7c",
+   "title": "【徹底比較】年会費無料クレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBKM19salRobk82MHlsdUlVVFZZdE9uQ08yR1lqeFk5cWlkVjJtVDUxbmZGaS1nQWV5N1o0dQ?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】年会費無料クレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
    "categories": [
     "credit"
    ],
@@ -39587,289 +39867,6 @@
    ],
    "type": "news",
    "published": "2026-10-29T13:35+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "bb32e13e63fdb3d8",
-   "title": "グッドスマイルカンパニー、2800人分のクレカ番号全桁やCVCが漏洩した可能性 決済ページに不正プログラム仕掛けられていた",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QS2FEZjlTYmVfRWozbUR6d2hxX29tUjB1dWNDc0EzVGJqbXFtMGdfcm5kdTBGTnNzN20wclFMVTRmU0F4Q21JUGxPRQ?oc=5",
-   "source": "オタク総研",
-   "summary": "グッドスマイルカンパニー、2800人分のクレカ番号全桁やCVCが漏洩した可能性 決済ページに不正プログラム仕掛けられていた オタク総研",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:35+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "7292c0835dc136b5",
-   "title": "グッドスマイルカンパニー、クレジットカード情報が漏えいの可能性。特定期間中カード情報を入力した可能性がある2800名が対象",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BXzFtcjNYUUxnOEVwaC1mdk8weFNoOGZhWDIyb2FCaTQyZklFLU1oSEdRZ0t3TU1hWmlNT0R0cnA1TXRNQk1XM2VZdjRPdWpiSGIyMlR0bDdLUQ?oc=5",
-   "source": "電ファミニコゲーマー",
-   "summary": "グッドスマイルカンパニー、クレジットカード情報が漏えいの可能性。特定期間中カード情報を入力した可能性がある2800名が対象 電ファミニコゲーマー",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:29+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "3a964fb802f82ef9",
-   "title": "クレカ積立におすすめのクレジットカードランキング16選",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3U2pyaE5LQy1laUxZb2dlc2dSQ21ZVll4dnNTTjNVRTlsMVZKUl9aa0xLVmY5WUZHNEk1Qk9Vc0pYdG9lQzdDZU1lNzB3V2VsRTBOQWlzMUJVTU1fcVI5RUtQVjBNZ19Ubl9iS2FpWHFkdw?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "クレカ積立におすすめのクレジットカードランキング16選 ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:14+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "d17df382cc1cbd72",
-   "title": "クレカ積立のおすすめの組み合わせとポイントを効率良く貯めるコツ",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3U2pyaE5LQy1laUxZb2dlc2dSQ21ZVll4dnNTTjNVRTlsMVZKUl9aa0xLVmY5WUZHNEk1Qk9Vc0pYdG9lQzdDZU1lNzB3V2VsRTBOQWlzMUJVTU1fcVI5RUtQVjBNZ19Ubl9iS2FpWHFkdw?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "クレカ積立のおすすめの組み合わせとポイントを効率良く貯めるコツ ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:14+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "f0e976e3f9ed979f",
-   "title": "クレジットカードの更新を機に、母が古いカードを処分することに。「半分に切って捨てればいい」と言いますが、期限切れのカードとはいえ、それだけで安全に処分できるのでしょうか？ (ファイナンシャルフィールド)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVRfSmdOdi1VYzYzY0FxVWV4WEZpNGdaYUNmemNkTmphNTl1Nm4xcHpmdnJtWEFDd0V5d2VEX09CSVRYeWxnamxIV3NSSzd0MW5MY0tBZlhLdE0tRnhYWk1zS3J2b01EN2ZuR3ZmSHB5cWlsVWFwcXZHejhEVXZkVTlZVXRjTjJCR081RzZn?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "クレジットカードの更新を機に、母が古いカードを処分することに。「半分に切って捨てればいい」と言いますが、期限切れのカードとはいえ、それだけで安全に処分できるのでしょうか？ (ファイナンシャルフィールド) Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "f339c0c4ba55364d",
-   "title": "グッドスマイルカンパニー、特定時間に利用したユーザーのクレジットカード情報が漏洩した可能性があることを告知",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6cWI4LXJrT2QxT1JnSlg0b2l0RTNtdWpHdy1wS2NrTnU3LVZmWjJuRWlubGxjYUtvWmd0NGVjeVBJdGxLYk9tVFN0cWxDakZLZmhIWWljeURuTHRWUGc2ckswVDdfTHc?oc=5",
-   "source": "hobby Watch",
-   "summary": "グッドスマイルカンパニー、特定時間に利用したユーザーのクレジットカード情報が漏洩した可能性があることを告知 hobby Watch",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T13:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "891ba3d455fed65f",
-   "title": "法人向け決済サービス会社を対象に「企業収益・事業成長支援パッケージ」を展開。加盟店・取引先企業の経営課題解決と新たな収益機会を創出",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YSklINl8xdFdZWFh3RXlEWjNlVFU1ajBMVk9PbGN0Wm5zUXJzdV9ieVF4OVpmMWl0SHhLRmE0UkVLeTBJalBWYTdVd2xvN3p6QWoyY0pOaUZWbjF2UWxwRkJZMjVZQ1pkSVE?oc=5",
-   "source": "PR TIMES",
-   "summary": "法人向け決済サービス会社を対象に「企業収益・事業成長支援パッケージ」を展開。加盟店・取引先企業の経営課題解決と新たな収益機会を創出 PR TIMES",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-29T13:00+09:00",
-   "via": "Googleニュース「決済代行」",
-   "company": "株式会社ルミッション"
-  },
-  {
-   "id": "c3100cb4579819dc",
-   "title": "ベネフィット・ワンの委託先に不正アクセス セゾン会員向け優待サービスで約2.9万人分の個人情報漏えい",
-   "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002707/",
-   "source": "ITmedia NEWS",
-   "summary": "ベネフィット・ワンは10月28日、業務委託先のシステムへの不正アクセスで、クレディセゾン会員向け優待サービス「トク買」の会員2万9465人分の個人情報が漏えいしたと発表した。クレジットカード情報の漏えいはないという。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T12:40+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "1fb0ca62c7f7a855",
-   "title": "熊本ー福岡の高速バスは1250円!?タッチ決済でバスや市電の運賃が半額 キャンペーン始まる",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56LVEtLUowdFd6NDVzWmNheUFLa1VXZ3NqMWpiWXFVc21IUmNITXpyVVZ0TjZqWENqbk1WVHlnZklHdUdWOWo1Zi1Jd2M0clBVN2NzSGJnYkJraEd4UXR2Z0J5TDJLWGxkVGlOOTlPaWQ2U0ZoVW1LWHJNNGdPekU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "熊本ー福岡の高速バスは1250円!?タッチ決済でバスや市電の運賃が半額 キャンペーン始まる Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T12:13+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "dc58c4fde0c2e6ed",
-   "title": "運賃が半額に！ 「タッチ決済」で公共交通がお得 予算がなくなり次第終了 熊本",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44aVVtZ2JRNGFCTmx4MlE3SklCSkFid3F0enpfWGtmSmJ2VWNtQUJnaUl2d3BaOG9CWHE3Q201cHJ1eFB2QjRlOFB4NUVEM2xvZnYyTXlqbXl0QQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "運賃が半額に！ 「タッチ決済」で公共交通がお得 予算がなくなり次第終了 熊本 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T12:04+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "9384434cd48752c3",
-   "title": "バーチャルシンガー「CIEL」の公式クレジットカードを提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabXlJWWYwakZPUHBxdjJ1MTBtMHpwN1BxX1FuTmJTTTN4bEtsX0g4SDdxbTVOYkktWW1HcGtJZVY4NzcyZ09ZUzlrRzZIRG9wcldiS0Z0TVRQam5jR0NkTFlWQXJmTDBabXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "バーチャルシンガー「CIEL」の公式クレジットカードを提供開始 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-29T12:01+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ナッジ株式会社"
-  },
-  {
-   "id": "c8f6442480841c13",
-   "title": "楽天カードがGoogle Payのタッチ決済に対応、楽天ペイ版からの移行先に",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVFVbWZHWEJnclZVYzRkXzlXbmdKRHdEYXZ2MkM4MmJuVGduR2pxOS1JdWQwTDhrX05fLTNFUFJvZ2xtNnMzSzN3MzY1S2FuZDVNcm1md25Xb1c4RnhqdW5vSnlFVFhpeTJuU2Q4T2sxS2xBU056Q01aUngyUHlVUWJvcl9zT1JNNmc?oc=5",
-   "source": "オトクレ",
-   "summary": "楽天カードがGoogle Payのタッチ決済に対応、楽天ペイ版からの移行先に オトクレ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T12:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b99ce7019b005ec1",
-   "title": "エブリイnews｜アプリの電子マネー決済と通常ポイント付与を順次再開",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZVWJMNTNNYjRkQ28yZFdhdmJzRE12V1NkQ1UxQS02S00xMF9xa3p5UmpZUEFKNXF0RlJGem1udWV6eUo4TmI0ZDBhMGFfN3hFTzJWbA?oc=5",
-   "source": "流通スーパーニュース",
-   "summary": "エブリイnews｜アプリの電子マネー決済と通常ポイント付与を順次再開 流通スーパーニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T11:33+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a4a280e7027abca5",
-   "title": "【詐欺にあいました】ネット通販の罠「まさか自分が…」クレカ不可と怪しい振込メールで全額騙し取られた体験談",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xeWUtUDFXcnJoLW5mTnFKcGw1eU5mcFJQX1hMenp5WTRSMk82ZzRWT1NLTGJYbEJZWkc1LVoza3NfTmtMN1ZHQ0N6SFdFcHdvLTJPdnU0bUp0ZmVSV2Z2UmZYMThpbEwzNFpDekJ3NXNLMGlqYlRIWFk5MnluTHM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "【詐欺にあいました】ネット通販の罠「まさか自分が…」クレカ不可と怪しい振込メールで全額騙し取られた体験談 Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T11:15+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "af12e5319bd8674a",
-   "title": "【PayPayほけん】インフルエンザの早期流行で「備え」も早期化PayPayほけん「インフルエンザお見舞い金」、わずか20日間で加入件数5万件を突破",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XY3o4bGNFdWtURVhWTEdEOTZPTVdIUnpqUmpFYUdPMTZZUnl4UUZqY0NsUG1MUXh3dk9kVk41ZUxQRUhtS0NTdUhHVWtzSG1DSnBLQjlrMWMzTVR2R0RvQmZHTm1Odkg2RUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "【PayPayほけん】インフルエンザの早期流行で「備え」も早期化PayPayほけん「インフルエンザお見舞い金」、わずか20日間で加入件数5万件を突破 PR TIMES",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T11:11+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "LINEヤフー株式会社（金融）"
-  },
-  {
-   "id": "58245c211279594b",
-   "title": "【PayPayほけん】インフルエンザの早期流行で「備え」も早期化PayPayほけん「インフルエンザお見舞い金」、わずか20日間で加入件数5万件を突破 | LINEヤフー株式会社（金融）のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XY3o4bGNFdWtURVhWTEdEOTZPTVdIUnpqUmpFYUdPMTZZUnl4UUZqY0NsUG1MUXh3dk9kVk41ZUxQRUhtS0NTdUhHVWtzSG1DSnBLQjlrMWMzTVR2R0RvQmZHTm1Odkg2RUE?oc=5",
-   "source": "PR TIMES",
-   "summary": "【PayPayほけん】インフルエンザの早期流行で「備え」も早期化PayPayほけん「インフルエンザお見舞い金」、わずか20日間で加入件数5万件を突破 | LINEヤフー株式会社（金融）のプレスリリース PR TIMES",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-29T11:11+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "LINEヤフー株式会社（金融）"
-  },
-  {
-   "id": "ef877a6df4f86cfd",
-   "title": "ナッジとTISI、「クレカ as a Service （略称：CCaaS）」を活用したカード事業における協業を開始し、地域金融機関向けに専用メニューを提供",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02cFVSVVZwcDk0WTRMMWx2aVd1dXZvVnlCVENoR1NscmI2SF9heWpuY3NBTXRub045OE9Wc19NV0gwNW1KOGVia0U4aGdpYUlyamFiYmpHV2t0ZE45c3Zod2t6djdOZU5NYkE?oc=5",
-   "source": "PR TIMES",
-   "summary": "ナッジとTISI、「クレカ as a Service （略称：CCaaS）」を活用したカード事業における協業を開始し、地域金融機関向けに専用メニューを提供 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-29T11:10+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "ＴＩＳＩ株式会社"
-  },
-  {
-   "id": "a559128fe281e382",
-   "title": "クレジットカードが定期券に、国内初のサービス「ふらピッと」熊本で来春開始…現行の定期券は廃止",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LRHBMUGZvUGlqVGpkTGUyMEtZTHQ3SDhSQ0pyUDlSd2pjb3FDaUZNVHlXRzdFLTFYeUZmek5aUUxYVWRKbUxURnR5Q2Rqd05GZjFja3ZiZk5vdEdPQ3AtUm5MWG8?oc=5",
-   "source": "読売新聞",
-   "summary": "クレジットカードが定期券に、国内初のサービス「ふらピッと」熊本で来春開始…現行の定期券は廃止 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0f9f61f7d671a955",
-   "title": "【クレジットカード利用に関する調査】 初めてのクレジットカード、半数以上が「大学などの１・2年生まで」に作ったと回答 カード選びで重視するのは「年会費無料」「ポイントの使いやすさ」",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KNXh0R296MGk0UWFOcF9VbjlvdzlUUVRVU1hPWkU2dU9uMW5PSmpzbEhYemktWlBLUkhuX3NpYlJ5Y0FRc0hFYVdWRlotTFBOcE9wa2RZOVljQnRURE81dWFnQ25qLTBSLVE?oc=5",
-   "source": "PR TIMES",
-   "summary": "【クレジットカード利用に関する調査】 初めてのクレジットカード、半数以上が「大学などの１・2年生まで」に作ったと回答 カード選びで重視するのは「年会費無料」「ポイントの使いやすさ」 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-29T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "三井住友カード株式会社"
-  },
-  {
-   "id": "3772a388eb0406d5",
-   "title": "SBペイメントサービス、UCPを活用した「AIコマースシミュレータ」を開発",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wRkI1aVpsaUp1UE9VWWVXbTVhZXdBU0IwdmhZSTFTSENOSWlCV18yem56SDJlbGs3TFV0bm5EUjVEUmQya05fRGRwTkFIc0E?oc=5",
-   "source": "Newscast.jp",
-   "summary": "SBペイメントサービス、UCPを活用した「AIコマースシミュレータ」を開発 Newscast.jp",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-29T11:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "SBペイメントサービス株式会社"
-  },
-  {
-   "id": "42222d2901e80993",
-   "title": "プライオリティ・パス付帯クレジットカードおすすめ比較17選｜同伴者・家族が無料なのは？",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdlRidzV1T1NsZEtjN1R4bHBRWFVsY0drQzZsMklHeWFlSjhNNzVyRkxEZi16amIzN0N6bmNyMUFVc0lvR1dyZEhfSVEzQ2MwUElpVWVyblU5Nm5WdnY3cw?oc=5",
-   "source": "株探",
-   "summary": "プライオリティ・パス付帯クレジットカードおすすめ比較17選｜同伴者・家族が無料なのは？ 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T10:59+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
