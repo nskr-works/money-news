@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:48+09:00",
+ "updated_at": "2026-12-24T16:49+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,152 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "294315348786c65c",
+   "title": "サイネージ広告の視聴者の心理状態を推定する新技術で特許を取得",
+   "link": "https://prtimes.jp/main/html/rd/p/000000106.000064450.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社トランザクション・メディア・ネットワークス] 電子決済サービスの株式会社トランザクション・メディア・ネットワークス（本社：東京都中央区、代表：大高 敦、以下TMN）は、デジタルサイネージ広告の構成要素（商品、人物など）ごとに、視聴者の頭部の動きか...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-24T16:41+09:00",
+   "company": "株式会社トランザクション・メディア・ネットワークス",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "b01ee0b6ce052ca2",
+   "title": "キャッシュレス決済障害で「買えなかった」を推定する新技術で特許を取得",
+   "link": "https://prtimes.jp/main/html/rd/p/000000105.000064450.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社トランザクション・メディア・ネットワークス] 電子決済サービスの株式会社トランザクション・メディア・ネットワークス（本社：東京都中央区、代表：大高 敦、以下TMN）は、キャッシュレス決済のシステム障害発生時に、POS（販売時点情報管理）データを活用し...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-24T16:15+09:00",
+   "company": "株式会社トランザクション・メディア・ネットワークス",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "6035d624d753c8bf",
+   "title": "Android版楽天ペイの「楽天カードタッチ決済」が27年2月で終了「Google Pay」への移行を呼びかけ（オタク総研）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjSkk3T3lHNjlzLTAyaG9mcGZhNVhKc2Z6YnV4UzRNNzhXdjlpM2VNb0FzWjRQNXRMR3Q1c2FEbHJkSHNZdnREZUI4dUN3TUhSTzBpTHp5di10RHlDNHdHRmZGM2V4cTlrcmdxay1rVEVtNjQ1ZjRVV0JHWVAxQWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "Android版楽天ペイの「楽天カードタッチ決済」が27年2月で終了「Google Pay」への移行を呼びかけ（オタク総研） Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T16:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b2b297a74936d335",
+   "title": "PayPay、「こどもNISA」のつみたて購入で10％ポイント付与 27年1月～",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167617.html",
+   "source": "ケータイWatch",
+   "summary": "PayPayは、12歳～17歳のユーザーを対象に「こどもNISAつみたていつものPayPayではじめようキャンペーン」を2027年1月1日から実施する。終了日は未定。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T12:22+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "22206ec5b7658a99",
+   "title": "HoneyWorksサウンドプロデュースのアイドルグループ 「高嶺のなでしこ」の公式クレジットカードを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tUl96cklIbXByTWlObTB3bTlXYkFOZWdNSTNwVUN2b1BrOG5GdVlEMlprWWRpeml3M2RIcVloZWlUYnlKM3czLW16bVNtUEtjOHlpOGJrUUJFZVlNdEVjUjVJN3JlNVFMenFR?oc=5",
+   "source": "PR TIMES",
+   "summary": "HoneyWorksサウンドプロデュースのアイドルグループ 「高嶺のなでしこ」の公式クレジットカードを提供開始 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-24T12:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "6e7d03ef4ca72bb8",
+   "title": "普段PayPayをお使いの方におすすめ！便利でおトクな3つのサービス",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XUHVlRHlfbXlTNUpFWjZhM090bEhaMHgtd0g0dm1MOFY2aXFKbk1LczBETDN2N01CdjFSaXkwWFJfd2F2NEIzZURR?oc=5",
+   "source": "PayPay",
+   "summary": "普段PayPayをお使いの方におすすめ！便利でおトクな3つのサービス PayPay",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T11:49+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0867b74434e4b5db",
+   "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
+   "source": "ITmedia NEWS",
+   "summary": "氏名や住所、銀行口座情報、購入情報などが含まれる一方、クレジットカード情報は含まれていないという。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T11:21+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
+   "id": "da9d38ebbfaeb2e6",
+   "title": "乗車はカードかざすだけ！ 妙高高原観光バスで現金不要の「クレカ乗車」開始!!",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GcV82MDVQM0VwN3NDVWNaaDhFWk1CYTNiNHhXSDFlOWM0YWRELUFTcnpXdWs1ckZJbFU4LVNMNmFQSkhWd1U3SE4wWWNvTWlQSUxV?oc=5",
+   "source": "bestcarweb.jp",
+   "summary": "乗車はカードかざすだけ！ 妙高高原観光バスで現金不要の「クレカ乗車」開始!! bestcarweb.jp",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T11:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "2a7316ea24998e07",
+   "title": "北海道登別エリアで観光地域通貨「DO！コイン」を提供（ウェルネット）",
+   "link": "https://paymentnavi.com/paymentnews/188813.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月24日11:00（JST） 【日本】ウェルネット（日本・北海道）は、公益社団法人北海道観光機構が主管する「混雑緩和・周遊促進・観光地経営高度化に向けた地域通貨等活用実証事業」において、同社の電子マネー基盤 […] The post 北海道登別エリアで観光地域通貨「DO！コイン」を提供（ウェルネット） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T11:00+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "be05fb1d9706cd66",
+   "title": "NAVER Pay、海外での「タッチ決済」を来年第1四半期に正式導入",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9laGRyZWR0UjBmQnM3ZWF5dGVyR0plamlfWTU4b1RBNUZIbUZ1MW1HS1ctVXpUb0dIOGxFS2JyOUZWYXlVd1A0YVV0M3ItVU1Vb2RzWWgtNEhBNVRIWWlSTGVnaw?oc=5",
+   "source": "재경일보",
+   "summary": "NAVER Pay、海外での「タッチ決済」を来年第1四半期に正式導入 재경일보",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T10:55+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ea270df92782452b",
+   "title": "ファミリーテックとBaaS連携、クレカ引落日前即時精算等を共同検討（みんなの銀行）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMGpVVl84V0paT2hOR0N3Q0pYMVBCVXliTkNTR2VzYVpncVIxbHRLVzVHZXc4c3hNOWw3VFBYbUNReWt0eXE4Z1NfeFRrckgtWEY5REtDeXVnNG8?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "ファミリーテックとBaaS連携、クレカ引落日前即時精算等を共同検討（みんなの銀行） ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T10:53+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
   {
    "id": "cbc739bd2888412f",
    "title": "巧妙化する決済不正、業界各社がセキュリティ対策を高度化 パスキー、トークン化、AI活用が進展 業界横断の連携と次世代決済への対応も重要に",
@@ -120,6 +266,21 @@
    "type": "news",
    "published": "2026-12-24T07:02+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8c21d98f594470ed",
+   "title": "「大阪限定Visaのタッチ決済キャッシュバックキャンペーン」でお得にお買い物！Visaのタッチ決済の新CM「Visaちゃん」篇を7月15日より公開",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NG9wYjZhZ1JEM3lwZDZfeGpyRHZGR1BycUNqcHAtY2RGM18xQ2pnd3Fxb0xVTEl5MUtYLU8tQmZ4QWZ1UndoLThDekZtQ3kxendzVVFXQ0VCa2hxNzkzRXBFS2V2ZEFhcEZN?oc=5",
+   "source": "PR TIMES",
+   "summary": "「大阪限定Visaのタッチ決済キャッシュバックキャンペーン」でお得にお買い物！Visaのタッチ決済の新CM「Visaちゃん」篇を7月15日より公開 PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-24T00:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」",
+   "company": "ビザ・ワールドワイド・ジャパン株式会社"
   },
   {
    "id": "fc2a498f0df1c613",
@@ -939,7 +1100,7 @@
    "categories": [
     "psp"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-22T14:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
   },
@@ -1062,6 +1223,19 @@
    "published": "2026-12-22T13:00+09:00",
    "company": "ダスキン",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "0ebb59c6e825265a",
+   "title": "JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiaERyY1pvWUNQOVA4Y0xGVDVRc0FJMmkweDlEU1lWZ3Q3SGRwM0sxV0tsOEQ4OG10eVVNYmZXYzkwYm5ncXlSVm5aRzl1blVEbVg4VjJYRGtlalJCWXNnNEtDdVVIbnV3Zzc0alpVaTJnRzZ5dnc?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結 ニコニコニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T12:45+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "256a8d507bb578f9",
@@ -1775,6 +1949,20 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBWThnOGI3ZjNLeEpRN2I5VGlMTk9sRzZfbEZqVUZJZ2ljLXlBb0Z2MHVQUndEbDdMekg0MDZjWV82Mm8yVDRwV1BZTldTZHI4RnV1U3RhQnZ1TF9kdHc4SkJGQlpaSkdiNm9F?oc=5",
    "source": "PR TIMES",
    "summary": "6人組メンズアイドルグループ「19Si.」の公式クレジットカードを提供開始 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-21T13:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "ナッジ株式会社"
+  },
+  {
+   "id": "8843540884637935",
+   "title": "6人組メンズアイドルグループ「20SI.」の公式クレジットカードを提供開始",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15T2hwWEpJUU55eEVfc2kyLWU2NzdNXzZ4T0UtaFVRdTVOSVFnT2FxX05BR0R1TXBSQTNBd1NVT0dSZHFkUDRRajJ3Y2laWWhLbjJVOWp3a1ZteDZqcTgwZzY4MDlJWVFsak9B?oc=5",
+   "source": "PR TIMES",
+   "summary": "6人組メンズアイドルグループ「20SI.」の公式クレジットカードを提供開始 PR TIMES",
    "categories": [
     "credit"
    ],
@@ -2727,6 +2915,19 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jc1NKV0I2SXdjdWc3ZzFBR3VBR3hKZ1hQNUdwUjNSX0hQNk5qbDlDLU1RS0txT1NqMDc3RHd3VXRRZUxYOWxNcFRWWEZYeUpLN0k4bnVicmtBd3NCWnlfU0RVR044ZW1KQTdDVW4xUWZ5U3Q0NzIxMzdtazg?oc=5",
    "source": "ライブドアニュース",
    "summary": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 3/4 ライブドアニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-19T12:37+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "d92e001eeb76cff5",
+   "title": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 4/4",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UMk4tRFNsc3NrLXU0ck01Z3hoaW1Fam1HTVphdmdlY3JOZ2tOTmFValBtaUVfcDkxSlM2N3NycHIyQXVrQUFieExCS0trRHBMd1JiQWYyazJqa05ra0VBaElINlczV0RNcm9Ib25HMW5aeXRUSlE5R0pMUng?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】利用しているコード決済ランキング、「PayPay」が76.3%でトップ - サービス開始から約2カ月「teppay」の利用率は? 4/4 ライブドアニュース",
    "categories": [
     "code"
    ],
@@ -39666,204 +39867,6 @@
    "type": "news",
    "published": "2026-10-29T17:41+09:00",
    "via": "Impress Watch"
-  },
-  {
-   "id": "be37d1d4784132c6",
-   "title": "スマホ\"乗っ取り\"でPayPay不正利用、預金全額を引き出され…被害者ぼう然 偽アプリを使った手口とは",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOV2xlVWxrLTRkM19LZ2JrNVJFaUxiUE9HRXd1UXEzZGNmWWF1a0s0U2g3NU0tbF8tLUVBLWNwU2ZaTXBsRmxMSy1weERCVFBw?oc=5",
-   "source": "ENCOUNT",
-   "summary": "スマホ\"乗っ取り\"でPayPay不正利用、預金全額を引き出され…被害者ぼう然 偽アプリを使った手口とは ENCOUNT",
-   "categories": [
-    "code",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:27+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "b9e21e4541f63d7c",
-   "title": "カフェ・ベローチェでAEON Pay利用可能に コード決済ならWAON POINT1.5％還元",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfbWpMaC1GSFhZUmZmaHFyX29HR1NoV3Y3WVJnd0ltbF9WME5jSGJtY1pqcjVCUWxFd0JJbzRzMFVRRWRMaXFqNUNzTGhCMFlQeUF5dWp0QWQtSjhuVWI4?oc=5",
-   "source": "Infoseek",
-   "summary": "カフェ・ベローチェでAEON Pay利用可能に コード決済ならWAON POINT1.5％還元 Infoseek",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:12+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "b9f1ceb64f6b3d0a",
-   "title": "「グッドスマイルカンパニー公式ショップ」、決済ページの改ざんでクレジットカード情報を含む個人情報が漏えいの可能性",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PZDlaZGc0ZEFLZUFKVUk5RGU5R2JOZ21aQmdDU05RTDk3N3pWUWFoZmdMZ1ppT3pXZ29vcnlSTXdZd3FwSmtLYThzLWpWZ1p4dWRlMENPbFczbFZoSE9OWnl2TlNnOGtqR0Fv?oc=5",
-   "source": "INTERNET Watch",
-   "summary": "「グッドスマイルカンパニー公式ショップ」、決済ページの改ざんでクレジットカード情報を含む個人情報が漏えいの可能性 INTERNET Watch",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:08+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "cc05e2825c0c93a7",
-   "title": "ドコモ「d払い/dポイント」11月はトイザらス山分けや資生堂＋7％還元など",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2152339.html",
-   "source": "ケータイWatch",
-   "summary": "NTTドコモは29日、11月に開始する「dポイント」と「d払い」のキャンペーンを発表した。トイザらス・ベビーザらス、みずほ銀行、セシール、資生堂オンラインストアが対象となる。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:07+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "40ac2a7b3e59ea13",
-   "title": "JCB、ベトナムのハノイメトロと都市鉄道における「クレカ乗車」導入に向けた覚書を締結",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcm9wOUZ3RnFydTdqV1FySFJXNzB0UEtuQXliVnJCQkg5UHlUV1VRYjZDaERzWDllV1pqdk9XWVMzbElKS05OVnk1cnUtNXNvdWdncUw2cjBuZlZJWFVHcUREVmhBYnRNTEE?oc=5",
-   "source": "PR TIMES",
-   "summary": "JCB、ベトナムのハノイメトロと都市鉄道における「クレカ乗車」導入に向けた覚書を締結 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-29T17:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "JCB"
-  },
-  {
-   "id": "53839d7b100f22d1",
-   "title": "「キャッシュレス決済が普及し、現金を使わなくなったので…」52歳女性が買って後悔した“憧れ”のもの",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1STkp4SEZuWGhkTTBSTTkwQVo0a2tLQ0d0cTRsQ1BCQzFjTkpCbEVBYXNTR3NPNTZZRC15eEI3LWFEOWdBRS1kMDFob1c?oc=5",
-   "source": "All About（オールアバウト）",
-   "summary": "「キャッシュレス決済が普及し、現金を使わなくなったので…」52歳女性が買って後悔した“憧れ”のもの All About（オールアバウト）",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "5b4fff4da21c1734",
-   "title": "ドコモ「d払い」、11月は豊川市や町田市などで最大100％還元",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2152333.html",
-   "source": "ケータイWatch",
-   "summary": "NTTドコモ・フィナンシャルグループは、11月から、全国4つの地域・商店街で「d払い」キャンペーンを実施する。対象店舗で「d払い」を利用すると、抽選で最大100％のdポイントが還元される。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:47+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "70eaacf31359367b",
-   "title": "楽天カードが「Google Pay™」のタッチ決済に対応し、便利な決済体験を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qdm8xZkdKVmhYNS11N0ZHN0JkT2hZc3hVZGo1M21hdHBsMHI3SnBaZ2taX05WZHo2MVFMQ1U0clk5MnpDWmFObXk3SlFjMVR3Y3UxbTRvR2FRc0xqMzBYaV9pajdPUTktRXg2Mw?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "楽天カードが「Google Pay™」のタッチ決済に対応し、便利な決済体験を提供開始 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:45+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "773a2a48683f1f32",
-   "title": "サントリー「ジハンピ」対応自販機でMastercard決済の「チケットレストラン」利用可能に（エデンレッドジャパン）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zQl9neml2VVhDMVpFVEwwbFdhMmNpNEE2R2ZiV2hMb3c1TXhaSmFXODlWdU1RZ2Rjc2JpbVF5dUMyemJTOFl4OXVjanhjeVJzUVo1bW5fenN5NVE?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "サントリー「ジハンピ」対応自販機でMastercard決済の「チケットレストラン」利用可能に（エデンレッドジャパン） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:43+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "7025829a11fa9aa7",
-   "title": "エブリイ利用停止していた電子マネー ３０日から順次再開 プログラミング言語ＰＨＰの脆弱性に対応 広島",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZS0x0ZEFsWHR6U2VOeVN6aFFXNlhnQkFPMW5yWl9zeVp5c3RUZkVRSzJiT1VhcHlWcU5WV1VTb2ZTR3c3QjJVZF9MVmRweE5GU2hBZDVCTVl5UGY3dXNuZnYyZ2N3cFlaLV8zctIBckFVX3lxTE5vMXloWkcxamNGd3RzZlNMZk1ZUzF2WmZHZGZRcFB0d2UxSzBNLXFLN2tIWFFaMUwwelRzajBPa2NXclYxMVlPeUszMTBHazRWYU1zZnhySTViTy1DRDgtMFUxaks3czRrMVVLdjVWajRSdw?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "エブリイ利用停止していた電子マネー ３０日から順次再開 プログラミング言語ＰＨＰの脆弱性に対応 広島 ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:39+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "806cf80702d91855",
-   "title": "エブリイ利用停止していた電子マネー ３０日から復旧へ プログラミング言語ＰＨＰの脆弱性に対応 広島",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aVWNueHhkNzRsZWlpeU8xNmxybWlZVzhBbVlFU3ZYLTl3TzZEd3hQMk0tWE5fbkpPWTVKT0xDVGROdjY3UUx0a1ZTTWNKZWc4ZWRsSHZfNXpPQkF1dnQ0ZlpaMnRJaVhMSHh0R0FB?oc=5",
-   "source": "au Webポータル",
-   "summary": "エブリイ利用停止していた電子マネー ３０日から復旧へ プログラミング言語ＰＨＰの脆弱性に対応 広島 au Webポータル",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:39+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "ad59103ada397b5f",
-   "title": "コナミとデジタルガレージが連携、遊べる電子マネー「PASELI」の利便性向上に向けた新サービス展開",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YUUVGZ2Rhd1ZXRzkzRTY5aGJNTGx5OUc3Y2hFWmZPLWEzREZNbENzQ1RYWFVLSHpKanVfdlRITWlYUWZ3Y2g0ZUtfS3gzakJ3VkdqWDAtRUlhMXByZDU0cVBxNFA0dnNsUk1BT2tTTVpUbFE?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "コナミとデジタルガレージが連携、遊べる電子マネー「PASELI」の利便性向上に向けた新サービス展開 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:24+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "80cbe044a86966b4",
-   "title": "ルミッションが法人向け決済サービス会社へ「企業収益支援パッケージ」を開始、経営課題解決の新たな道を提供",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaaVA0a2ZJdEtYd1UzYmxqbGpLSUNyRzBGbi1wNC1ZcEpzQTF4S2I4QmJVM0QxcmhucXZzQWVZN1NKZVVneWtyNVd1NlRtTTJBd0hOYmVsMVk0SHZtWnUtU096dVU3YUF1d3IwcG4wbXVlMzQ?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "ルミッションが法人向け決済サービス会社へ「企業収益支援パッケージ」を開始、経営課題解決の新たな道を提供 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:23+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "813a79f168eacaef",
-   "title": "【更新中】ANA 予約システム委託先に不正アクセス…個人情報が参照された形跡 フィギュア販売会社では2800人分のクレカ情報漏洩の恐れ、全16桁の番号やセキュリティコードなども【情報まとめ】",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cHlEbV95NFRKc2ZKV1RGX1VleVJrTzV2V3dfMGdJZVNGSzFPX3lhWURTN25yNUF5VjB6V0d1RU1YRkl2Y3QySVlMM1ZfWEcxNzRVTjNGSmdwaWttNks1YzhBb0h4eEJiYjV5bmxVXzR2UQ?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "【更新中】ANA 予約システム委託先に不正アクセス…個人情報が参照された形跡 フィギュア販売会社では2800人分のクレカ情報漏洩の恐れ、全16桁の番号やセキュリティコードなども【情報まとめ】 テレ朝NEWS",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:20+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1de7462ac95c8b2d",
-   "title": "グッドスマイルカンパニー クレジットカード情報漏えいか（日テレNEWS NNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rUkVpeFRlY0x3RFpiUnF6anJyS1oyc1Boa2g0UDRjQlJYbGFwMlM1M1pvRjRsQTczeThlaVA5dkR0OWMtcG1uRV9TNU1LbzVpQzVMeFBHdmtzRkg0NVkwN1Z4ZHNPLU5pcW5qNU5ELWhyMEFhMmg0elYxVDZndDg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "グッドスマイルカンパニー クレジットカード情報漏えいか（日テレNEWS NNN） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:12+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
