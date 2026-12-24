@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:49+09:00",
+ "updated_at": "2026-12-24T20:55+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,74 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "5a56e322ca020bea",
+   "title": "ゲアン省チュンロク村におけるデジタル政府構築に向けた一歩として、キャッシュレス決済が導入された。",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0VieHhiWjAteHJXRFpWVmVnT0JIbDZkdU9wNUxZNlNOd0p3OXl6eEFsZElPSUo0ckd1NzBnWTBhaThJZVdVaFNLNU5SOE1LdjlSN1dRVTFIQTFldE4wbk1odExNZ1FLN3E4RU5fV1lmWlR0Yk5oVTVKemFtalYwUXBoTGNLVTc1N092aWs0SUZZVmhkSlNxaG5wd3BzX1I4bGtpM2pTOE1nWGdrcUJWektCUHg?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ゲアン省チュンロク村におけるデジタル政府構築に向けた一歩として、キャッシュレス決済が導入された。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T19:46+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "0aeb9639908d9ba1",
+   "title": "dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
+   "source": "ITmedia Mobile",
+   "summary": "2027年1月4日から通常のdカードの決済還元率が0.5％に半減して条件付きで年会費も発生する。ただし支払い方法をdカードに設定したd払いを活用すれば、引き続き合計1％の還元率を維持できる。2027年5月からは対象カードでのスマホのタッチ決済も1％還元の対象になるため使い方の見直しが重要だ。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T19:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "61e028ad8544071d",
+   "title": "宇都宮市上下水道局、利用者の氏名漏えいを確認 決済サービスに不正アクセス",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80dzVlTkxEMDZ5SzdneUZpYUhhQ2dLeDJtU1RZZXZFWXZ5Wll5cnVfR3NXMTB0M3gzZkY5cWJIRE8xeDZnZ2xxZEs4Q1NVbnVBeXp3VFhlLXRDR2M?oc=5",
+   "source": "下野新聞社",
+   "summary": "宇都宮市上下水道局、利用者の氏名漏えいを確認 決済サービスに不正アクセス 下野新聞社",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T18:48+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b3f01d14793f7185",
+   "title": "西友の一部店舗で一時レジシステム障害 クレジットカード利用やバーコード決済が不可能に 現在は全店舗復旧（tbc東北放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdUVoM2RZWUdoUzBhSEJRdzFsbXdCV0VnM2V0cXZJaXdXZmdlcjd5SXQxWldidnJlMlIzNmtBZzNWYVlSdDNteENnemJPOHpQQURSckl1cEcteFlNSmN6RWpibU5LQjdicWZ0RWpQMjQ4ZkNDV3ZOUk5FWDI1Q2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "西友の一部店舗で一時レジシステム障害 クレジットカード利用やバーコード決済が不可能に 現在は全店舗復旧（tbc東北放送） Yahoo!ニュース",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T17:32+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "ff42c1d90d319a28",
+   "title": "ハウスドゥ、加盟店オーナー向け「経営者合宿」を帝国ホテル大阪で開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000223.000059395.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社And Doホールディングス] 株式会社And Doホールディングスの連結子会社である株式会社ハウスドゥ住宅販売は、2026年12月2日（水）・3日（木）の2日間、帝国ホテル大阪にて、フランチャイズ加盟店のオーナーを対象としたクローズド・セッシ...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-24T17:15+09:00",
+   "company": "株式会社And Doホールディングス",
+   "via": "PR TIMES 新着（直接）"
+  },
   {
    "id": "294315348786c65c",
    "title": "サイネージ広告の視聴者の心理状態を推定する新技術で特許を取得",
@@ -95,7 +163,8 @@
    ],
    "type": "release",
    "published": "2026-12-24T12:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
+   "via": "Googleニュース「クレジットカード」",
+   "company": "ナッジ株式会社"
   },
   {
    "id": "6e7d03ef4ca72bb8",
@@ -1327,6 +1396,20 @@
    "type": "news",
    "published": "2026-12-22T12:02+09:00",
    "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "7b1c356750f1dc4c",
+   "title": "三井住友カード、【Visa Infinite・プラチナプリファード・ゴールド会員限定！】Vトリップでのホテル予約でVポイント最大20％還元！冬のポイント還元キャンペーンを開催",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41eVdURUg3S1pLSWxJb2JwbjdKblBSSXJZZmhxZ1ptNDNnbzROWG13Sk4tZjFmcnNuR0otQk5qaTNsVmY1cmxEeDZHVndxeDF6bVN0bmpYb0psRWhDYllENTBPekdRZDdXdTZj?oc=5",
+   "source": "PR TIMES",
+   "summary": "三井住友カード、【Visa Infinite・プラチナプリファード・ゴールド会員限定！】Vトリップでのホテル予約でVポイント最大20％還元！冬のポイント還元キャンペーンを開催 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-22T12:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "三井住友カード株式会社"
   },
   {
    "id": "f39584178d3267ce",
@@ -39789,84 +39872,6 @@
    "type": "news",
    "published": "2026-10-29T18:52+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "bb84f06a3a6ccc0c",
-   "title": "公共交通の利用促進へ「タッチ決済」運賃半額キャンペーン 新たな共通定期券「ふらピッと」とは",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kNFI0dklOeHBaM3c1QXE1enJ0TlZMQjluT2hZTW5PdVlRVlRzMFBqYVJ6U092R2dGR21lMmRwNTN2a1NBNG8zMXYzS1hyMHBmTUl0bHdn?oc=5",
-   "source": "KAB 熊本朝日放送",
-   "summary": "公共交通の利用促進へ「タッチ決済」運賃半額キャンペーン 新たな共通定期券「ふらピッと」とは KAB 熊本朝日放送",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:38+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "738637f65d0662de",
-   "title": "公共交通の利用促進へ「タッチ決済」運賃半額キャンペーン 来春からは新たな共通定期券も (熊本ニュース KAB ONLINE)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3ZLRGpzWXRVUGhIWkdaZlM0TG5uVjg1M0RtZV9ZT0tXS1ZfZ3pvZzdMU0d1UmkyZWtLcy1LbEdXOWprdm9DVnNzbU5Qa0R2eDYxNTJCR3VHQm1xWUs2MzlON25FTU1JSzdoOWNyV1RoNGNxOEhCcWxDZlhlRFNvaW9najVUbjlyRW1wYlpR?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "公共交通の利用促進へ「タッチ決済」運賃半額キャンペーン 来春からは新たな共通定期券も (熊本ニュース KAB ONLINE) Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:38+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "ad5984c06eb980eb",
-   "title": "「グッドスマイルカンパニー」クレジットカード情報2800人分流出の可能性 カード番号全16桁、セキュリティコードなど含む",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ENTE5NWhZMjAxWUZ4Q3A1SVZWWUp6V1UtNFg5c0JCdDlaZnNTc3pIbnZrbDZNV1pOekpMZGFwS3FhbVRQTGRYREF0WVMtbDNsNDczWnp5OA?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「グッドスマイルカンパニー」クレジットカード情報2800人分流出の可能性 カード番号全16桁、セキュリティコードなど含む TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:07+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "818b26b9c3a38052",
-   "title": "農業関連企業はキャッシュレス決済に移行しつつあり、これにより資金の流れの透明性が向上している。",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3FuR0VaZzFsSFU5OG43Tnc5ZFZOWVZWd2Y2OFRkWkNKZzBmUmx6aGg5TUZ3bUJYUWNBbHVXSDFtcEFXSEV3WkZ4ZDBaY0VfU2ZNUVVHMVZCaGRJajhqb3FOajhtRXdFZEtkRmRPR2ZQOWtHTnpYS1g2MFR3dnhMaVpuU2JZcXQxU0x1TmlzS205Vy00cl96STctYlBXRG51V2oxWkYyVW5TN0pLbDdV?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "農業関連企業はキャッシュレス決済に移行しつつあり、これにより資金の流れの透明性が向上している。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:07+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "5215f3d8e94dc6f2",
-   "title": "熊本に国内初のタッチ決済定期「ふらピッと」、乗った分だけ月額上限まで",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWhEWS1KT3FWSXZPRTN4djVzSmVlQnN4WjFpYUVJV3BLQXhpR2hnNDNZRU1wNWJGTmFMZG9wbDlwSG1nWmRnVnU5SGcxTFZRbUtmalUxRFZTa1gzcUI3QWgtdGRPSGVvOWo0RldPX1Vkay1PeFFtWnZhbVRMSlZwc1RZWUlfOGhvWHNsWjRpQ2pVdw?oc=5",
-   "source": "オトクレ",
-   "summary": "熊本に国内初のタッチ決済定期「ふらピッと」、乗った分だけ月額上限まで オトクレ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e0f795f0eee8cb15",
-   "title": "グッスマ、不正アクセスでカード情報漏えいの可能性 2800名",
-   "link": "https://www.watch.impress.co.jp/docs/news/2152347.html",
-   "source": "Impress Watch",
-   "summary": "グッドスマイルカンパニーは、公式ショップへの不正アクセスによる情報漏えいについて第3報を発表した。不正プログラムが設置され、クレジットカード決済時の情報が盗み取られた可能性などについて報告されている。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T17:41+09:00",
-   "via": "Impress Watch"
   }
  ]
 }
