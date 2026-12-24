@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:55+09:00",
+ "updated_at": "2026-12-25T00:03+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,61 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "50daf753af571b86",
+   "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2167828.html",
+   "source": "ケータイWatch",
+   "summary": "NTTドコモ・フィナンシャルグループは24日、スマホ決済サービス「d払い」の地域限定キャンペーン3件を発表した。",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T00:01+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "130d3a884324a655",
+   "title": "【鳥取県米子市】不動産売買仲介FC「SUMiTAS」、2027年1月6日に「スミタス 米子中央店」をオープン",
+   "link": "https://prtimes.jp/main/html/rd/p/000000048.000054287.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社SUMiTAS] 株式会社SUMiTAS（本社：北海道札幌市）は、全国で展開する不動産売買仲介フランチャイズ「SUMiTAS（スミタス）」の新たな加盟店として、2027年1月6日（水）、鳥取県米子市に「スミタス 米子中央店」をオープンい...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-24T23:40+09:00",
+   "company": "株式会社SUMiTAS",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "3f828f21a155dbe7",
+   "title": "【債務整理相談ナビ】クレジットカードの残高不足、1回目でもブラックリストに載る？滞納でカードを止められた人は18.7%｜1,050人調査と信用情報の基準をまとめた解説記事を公開 | 株式会社cielo azul",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5XzVMT0dBRy1TWnktY2JoQXdvcWZ5bklwbm03cHdqZUd1MWQ5THBPZ2JzSGs1bWk4aEZkS2JhMm14WVQtYjFPQlZhcnR4NzQ?oc=5",
+   "source": "アットプレス",
+   "summary": "【債務整理相談ナビ】クレジットカードの残高不足、1回目でもブラックリストに載る？滞納でカードを止められた人は18.7%｜1,050人調査と信用情報の基準をまとめた解説記事を公開 | 株式会社cielo azul アットプレス",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-24T22:35+09:00",
+   "via": "@Press（決済）",
+   "company": "株式会社cielo azul"
+  },
+  {
+   "id": "3cd3c825af886c50",
+   "title": "SNSで知り合った人物らから投資話 60代女性が現金と電子マネー合わせて1300万円の被害 山梨 （UTYテレビ山梨）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16ZXNvbjFRODR6bWFwOTgzSFpNQnhRelZ4elU3TkpadDVvS1d5OFRuQ3l5WGZmRXE3SWowam1XMVVZMjdvTG15SmdHbXh1eWhyZTFuVmF5V0ltVVBEb1dFLVVwcFdmMllGaDdiMTk5WWd0aTF1c3lQU2RrQTBUeHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "SNSで知り合った人物らから投資話 60代女性が現金と電子マネー合わせて1300万円の被害 山梨 （UTYテレビ山梨） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T20:45+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "5a56e322ca020bea",
    "title": "ゲアン省チュンロク村におけるデジタル政府構築に向けた一歩として、キャッシュレス決済が導入された。",
@@ -1280,6 +1335,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "236f6ee2c9fb804f",
+   "title": "【写真】ココス客情報１１５万件漏えいか クレジットカード番号の一部も",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNnFLcW9mbEQwTWk3OWtJcVZxZXFpN2JMLUhYYU5YQlgxTEV4UVo0czJtRXo2ZzhkazNkOVpCUmFDV3lLbk9KaVVnd0hSTGhqVXF4NmxZOHROTTczVTdYNi00WmowMnc?oc=5",
+   "source": "南日本新聞",
+   "summary": "【写真】ココス客情報１１５万件漏えいか クレジットカード番号の一部も 南日本新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T13:01+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "cee7c3f695e084c1",
    "title": "新コンテンツ『タネあかし』をコーポレートサイトに開設",
    "link": "https://prtimes.jp/main/html/rd/p/000001183.000005720.html",
@@ -2334,6 +2402,19 @@
    "type": "news",
    "published": "2026-12-21T10:44+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "3714af0ce8083cda",
+   "title": "「涼宮ハルヒ」クレカ登場 利用額の0.1％、聖地・西宮の図書館基金に寄付 「推し活」で社会貢献も（神戸新聞NEXT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95UUJEbWp0N29SQmdwUHdFWnA3VjVoQ3M5SVh5WUVjZW5WRFE4TUh5aXJ6MHNYN3VHdTZOTVNXRFl5eG0zZGd1bXREbktZanJXYXF3UW1UUDY2VFlQNjIybGVaYXFJQWs4V3JLeDBUT29lX1pfQnh2LVI1Sl9keVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「涼宮ハルヒ」クレカ登場 利用額の0.1％、聖地・西宮の図書館基金に寄付 「推し活」で社会貢献も（神戸新聞NEXT） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T10:42+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "64c9ea3dbb648884",
@@ -39793,84 +39874,6 @@
    ],
    "type": "news",
    "published": "2026-10-29T20:43+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "baa7e9bdd3e02e3c",
-   "title": "タッチ決済を使うと運賃半額! バスや市電など利用促進や活性化を目指す取り組み始まる (2026年10月29日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56SkRJemxjRFdadzM2SkN2MmRmOWs2SHd0ZU5kN1hkRXNLaVhzMXFLZ2JER0NjMFBBNm41MTVkVEV0Z094YWFKVTl4c0IzaWk0UmE3eTdNR2QteURuRnc?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "タッチ決済を使うと運賃半額! バスや市電など利用促進や活性化を目指す取り組み始まる (2026年10月29日掲載) ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T20:05+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "65c568214d1febf5",
-   "title": "クレカ情報2800人分 番号16桁全部も？（ABEMA TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQQ3c4eEpmVl9RZndnN0tHc3EzUFF5TXhEOGtRb3czcmJjaE1XdnZSU2NaQmFIbFowQy1FWGRndTZXUGV6c2wxOG5MZHl4QlAzanhtNm5NdW9vVG11Mi1Rb3VvRmlmcEhsa2pHYjYzTWdtMmx3UlZzRXFYVF9fTVU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "クレカ情報2800人分 番号16桁全部も？（ABEMA TIMES） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T19:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d12af0487316cb9b",
-   "title": "グッドスマイルカンパニー クレジットカード番号や名義人名、セキュリティーコードなど漏えいか",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XeXVmaUpmNmtrVklfdFJQaXlUVGdkR0VRWjI2cFd3S2FMeTRiZGNzWktWWC0xSHRGMU5LUFFtM0trdUYwSHRZM2dWc1ZuZ095WDdPNmkxN1UyUW1WTE44Mjd4MTVJT2ZSSmtWUWJTRlRqYVJfdVEtOURMbTA?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "グッドスマイルカンパニー クレジットカード番号や名義人名、セキュリティーコードなど漏えいか 日テレNEWS NNN",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T19:03+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "92317b0f2ba2a5fc",
-   "title": "バスや電車が半額に？タッチ決済のキャンペーン始まる【熊本】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZREZCMVN3VkM2VUM1TXVZTE11UlpPdV9CSFpTZk9RV0tRM3VXZ1JzNnZTSlg1NWlDc0dlV3E5TVRNRExCMFJSejdEdTBNdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "summary": "バスや電車が半額に？タッチ決済のキャンペーン始まる【熊本】 FNNプライムオンライン",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T19:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "d9056dbccbb33bcc",
-   "title": "タッチ決済を使うと運賃半額! バスや市電など利用促進や活性化を目指すキャンペーン始まる",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHRMam5VYVVRam1EVGVLSGtxWGhJTGhIRTJ5NHVIS1dfaExQY01UUzlNM2h6R0tTTWpJa3U0Z2NNdHR3SmNrX0JocGhHdG5WeTRmdW5uZm9jWVNGa1dDQmtsT045M09uUHVOZE05TmhCaU40ZWpBU2xLa0huX3pOWmd0cDI2dEU?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "タッチ決済を使うと運賃半額! バスや市電など利用促進や活性化を目指すキャンペーン始まる 日テレNEWS NNN",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:52+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a7b1a439586abd81",
-   "title": "タッチ決済で高速バスの熊本～福岡が1250円⁉熊本県内のバスや電車などの運賃半額キャンペーン始まる",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEdSZTVScEJ1SGM4QW5vS3ZFODVFZTR6YnoyV0RoczZhZC1vXzRSNEx0Rk1OQTdNa3F0NGsyQWs3d3lPeDB6dGFRUW1aVkVwSWI0NG5jNjRSZDRwN3hHeEVhMm5NaG5aR1I2N3duN3hZTER4U1B0LXlqLWdRWmVKYmxHcmVOMUhTd01iNnBn?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "タッチ決済で高速バスの熊本～福岡が1250円⁉熊本県内のバスや電車などの運賃半額キャンペーン始まる Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T18:52+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
