@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T00:07+09:00",
+ "updated_at": "2026-12-24T10:48+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,98 @@
  "topics": {},
  "items": [
   {
+   "id": "cbc739bd2888412f",
+   "title": "巧妙化する決済不正、業界各社がセキュリティ対策を高度化 パスキー、トークン化、AI活用が進展 業界横断の連携と次世代決済への対応も重要に",
+   "link": "https://paymentnavi.com/paymentnews/188798.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月24日10:10（JST） 【日本】国内ではキャッシュレス決済の普及やEC市場の拡大が進む一方、決済を狙った不正の手口が巧妙化・多様化している。フィッシングによるカード番号やID・パスワードの窃取、アカウ […] The post 巧妙化する決済不正、業界各社がセキュリティ対策を高度化 パスキー、トークン化、AI活用が進展 業界横断の連携と次世代決済への対応も重要に first a",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T10:10+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "7c3a9eb4f62a1043",
+   "title": "iPhone Duoでマクドナルド公式アプリにUI崩れや機能制限が多発 折りたたみ時代のアプリ最適化が突きつける課題",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
+   "source": "ITmedia Mobile",
+   "summary": "Apple初の折りたたみスマートフォンiPhone Duoの発売後、日本マクドナルド公式アプリでUI崩れや機能制限が相次いで報告されている。閉じた状態ではApple Payや店頭クーポンが使えず、開いた状態でもiOS 27の新UIとの干渉や表示の見切れが発生している。ハードウェアの革新にサードパーティー製アプリの最適化が追い付かない過渡期の課題が実感できた。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T10:00+09:00",
+   "via": "ITmedia Mobile"
+  },
+  {
+   "id": "d629615bbb6bdacb",
+   "title": "AEON Payアプリでローン残高も確認できるように！口座連携のはじめ方も解説",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CQ2FabXJvNDJ2QmRoZ1hhNkFuMERpWURFMTNPRDBjY1lfM1BPbVFBRFNzYjZwSlZ3b0RndktaZGx0cEFHYlNQa2dWeXVQcWFUbnBiOFdkUURMdmo4V3NnLURB?oc=5",
+   "source": "イオン銀行",
+   "summary": "AEON Payアプリでローン残高も確認できるように！口座連携のはじめ方も解説 イオン銀行",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T09:32+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "4c2f8d6b1cae7433",
+   "title": "FEITIAN、丸形決済端末「F360」の日本向けEMV L3認定取得 インドなど海外市場での展開も進む",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzczZKQWItVW5XYjcxR2UzbTMwS1NxaXRqYTM2QVlhWUFNRXVONldVQm54OGkzTXlBYmpCQUFkV1RrTkcxMVZEanQyNURMV0VKZTNWejJoRkEzSzQ?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "FEITIAN、丸形決済端末「F360」の日本向けEMV L3認定取得 インドなど海外市場での展開も進む ペイメントナビ",
+   "categories": [
+    "credit",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-24T09:30+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "afbae6751842e961",
+   "title": "確定申告の所得税は、スマホ決済アプリでも納められる。税額30万円まで、手数料は無料（マネーの達人）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtS3c1UFN2OW9mcnJkNTF2SDBuc3UyMWdCemxkQjVkekE5SXNpN1NFWU1UMUd5ZWF1Y0J2SnJKa1d6NjFhOTVkS2U3R0l3bXRsQWlOeTRfclhDTmVQR0w4VEFyNGNadW5qc0RMU2w1LW92WHppdEwwVndRTVVsQUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "確定申告の所得税は、スマホ決済アプリでも納められる。税額30万円まで、手数料は無料（マネーの達人） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T09:15+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "729fcbc7aa8fe919",
+   "title": "鈴鹿市役所、キャッシュレス対応 セミセルフレジ導入、1月4日から 三重（伊勢新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzQ1JucjZYa0JSWGJSbzRJbkU5bktpSjNJM3VtNjlZQkVUTXZIWjlwX2xPbXVId3haTDdXTTFaUFdNM3FCZ0ZBMlZ6bmNhcTRsR05oaDgxUFVXU0gycWxtcnNhaUkzeGh2OWdPaE9MVXpYenctbWtqcFNlbVJ2TGs?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "鈴鹿市役所、キャッシュレス対応 セミセルフレジ導入、1月4日から 三重（伊勢新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T08:05+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "e973ceecd0e37bbc",
+   "title": "「結局アナログが最強」複雑になるクレジットカードの管理…たどり着いた方法に反響「アプより信頼できる！」「唯一無二の台帳」",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nd2k1U3VFa1FlVG0wVDduWUxvMEZCZHAwZENPcTBTLU93UlVXQWtrbVZKWmloemdodXRfZ01NejFodnI1RWV0eEVkWm01djFickdfUFhPME50ODA3SXY5OTIzdnVXR25ObEVLWlRuWEpOZ1VFUENBQWFsTnhISE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「結局アナログが最強」複雑になるクレジットカードの管理…たどり着いた方法に反響「アプより信頼できる！」「唯一無二の台帳」 Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T07:02+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "fc2a498f0df1c613",
    "title": "財務省、後払い決済サービス事業者への規制強化",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9PWHhIU243d2xUVFA5SndqUWZsRkg1c0l0SjJfZEVKWVNOMzhFWkl5dXhIQjNib3B4WXRCYXZCUTlqTXdab3c?oc=5",
@@ -55,6 +147,20 @@
    "published": "2026-12-23T23:15+09:00",
    "company": "JCB",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "31b7f1bb4baa21c6",
+   "title": "クレカに挑む米アファーム、後払い決済で成長－インフレにも強気",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zcVcxQzE2VlI2MHp6OVhkNlZQMFJScjV6WFQxS3UxNFE0ZV9WVXBxMEFFNkVrQTI2SXdKR0tJWTlHLXJiWFlWQ1FLWmx2V0VEaTFhQmpLRG0tRDV0S2M1dVdfVmhac3R4bGJWWmZVMjg3VnU5WjVV?oc=5",
+   "source": "Bloomberg.com",
+   "summary": "クレカに挑む米アファーム、後払い決済で成長－インフレにも強気 Bloomberg.com",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T22:44+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "a81cc0c5ed7da0fd",
@@ -373,6 +479,19 @@
    "type": "news",
    "published": "2026-12-23T11:40+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ce064a8bc27f6778",
+   "title": "三田寛子「クレジットカード紛失から始まったのでした」 失敗談多いシンガポールで再び (日刊スポーツ)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOC1YMU0wYkNvT2plYVVOM0VOcXBTQ0l6MVlwbDgtRTVQdEJGYWh4ZVFZbGM3akgzY0Vfa0NNQU9mR1ZxZ0wxQU5fdlpkaU9uNm0wWnMzWjQwUncyQXBVa2lhYmdQM2c0V0gyTkNRdzd6UVJqRkdnbkwwRjNFN0FjZGxYeENULWlhR25NVnRn?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "三田寛子「クレジットカード紛失から始まったのでした」 失敗談多いシンガポールで再び (日刊スポーツ) Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-23T11:40+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "04aab010d01c4dcd",
@@ -963,6 +1082,19 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmZzJhWjIwaVVXejNNR3EtUko2cWtlbGZEdEp6ZmVaV3YzTTFFOGhXOVd0dGNiTUNaRnFLMFMyV19UeDZOak1ONXp4QUVJb0tZdUZabVRqSQ?oc=5",
    "source": "TBS NEWS DIG",
    "summary": "約1分の犯行か「部屋から現金、キャッシュカード、クレジットカードが盗まれた」無施錠の部屋に侵入しキャッシュカードを盗んだ疑い 建設作業員の男（20代）を逮捕 島根県松江市 TBS NEWS DIG",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T12:37+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "a61e1014548f39a9",
+   "title": "約1分の犯行か「部屋から現金、キャッシュカード、クレジットカードが盗まれた」無施錠の部屋に侵入しキャッシュカードを盗んだ疑い 建設作業員の男（20代）を逮捕 島根県松江市 | BSSニュース | BSS山陰放送",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWaFppVkFvc01USU9Vbk9lSXBmVnNVeEV6QS1LNEdqd0JfVlZNUllMd0p5bUhuSlFIaWtHYW03am1EZ3RiSy1HdHJIcGoyUTZvVHpMVERTaXQxUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "約1分の犯行か「部屋から現金、キャッシュカード、クレジットカードが盗まれた」無施錠の部屋に侵入しキャッシュカードを盗んだ疑い 建設作業員の男（20代）を逮捕 島根県松江市 | BSSニュース | BSS山陰放送 TBS NEWS DIG",
    "categories": [
     "credit"
    ],
@@ -2050,6 +2182,19 @@
    "via": "日本経済新聞（Googleニュース経由）"
   },
   {
+   "id": "a3f4998337eeaf53",
+   "title": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(2) | 【長崎】21市町いまコレ！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ueHM3c3BZUDB3eFZ5Q2ZQVVJQb2o3aThQOW85U05SRy1wb1U3dzl5Tk16bG85c295YUVjckJLVUFfZk9FclRkRUdzOW5zc1lBMExCbjJ2UzEyRW1SYk1aRm43MDAyUWp5?oc=5",
+   "source": "NCC長崎文化放送",
+   "summary": "イオン九州「ご当地WAON」ギネス認定報告 電子マネー売り上げ一部を世界遺産保全に寄付(2) | 【長崎】21市町いまコレ！ NCC長崎文化放送",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T04:16+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "c2a7ff188adb334b",
    "title": "「年末年始」休み「前」に見ておきたい！「お得」に旅したいなら「クレジットカード」選びから。旅行に利く「旅クレカ」5選【旅モノグランプリ2026】（GoodsPress Web）",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd1lPbzFxeGo3dWFaWldiTE1RS2lKS2FPZFpOSUhxdE5ZaGREa1NhV0dfRmc2UmxBRHlzOElwdG1TNHBqck1kUWNYdjF3V3NMNi1ianVaOWFRSm5ydGd5OEdZcFc4VU5jaHJqUDlSUDN6QVpkbEY1eGJsNzJodVRiQ195TW4wb0pm?oc=5",
@@ -2254,6 +2399,19 @@
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBKM19salRobk82MHlsdUlVVFZZdE9uQ08yR1lqeFk5cWlkVjJtVDUxbmZGaS1nQWV5N1o0dQ?oc=5",
    "source": "マイベスト",
    "summary": "【徹底比較】年会費無料クレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-20T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "d65a53b5a4a9f29a",
+   "title": "【徹底比較】VISAのクレジットカードのおすすめ人気ランキング【メリットは？2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9PQ2YxNEo3elZ3RW1ZUHQ4Z3NWY1dLVFJsMFJQVkdpZmJrajVnV3cxTC1INnVGUm00VWJuc2dR?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】VISAのクレジットカードのおすすめ人気ランキング【メリットは？2026年12月】 マイベスト",
    "categories": [
     "credit"
    ],
@@ -39706,165 +39864,6 @@
    "type": "news",
    "published": "2026-10-29T16:12+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "351a497e094da6c7",
-   "title": "車載決済サービス市場―2026年～2032年の世界市場予測",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kUzQ0dEp0WmIzOFdWcXhmZ1JtM2gxeDNCMjNJZDVJUEpXTGhPODhPdXM3Zmt2LXN0TXk4TjNHbXVySzBuS21EeTJZTllhNVk?oc=5",
-   "source": "アットプレス",
-   "summary": "車載決済サービス市場―2026年～2032年の世界市場予測 アットプレス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-29T16:12+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "株式会社グローバルインフォメーション"
-  },
-  {
-   "id": "5b2afd33e74cdf4b",
-   "title": "グッドスマイルカンパニー クレジットカード情報漏えいか（2026年10月29日掲載）｜日テレNEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51N0xWRlJWNjZwX2g4cV9iRGV4MmpPeV8tZHgwbDRqVmo3eFZGV2VjdjU5c2R4cXhPOFpKLWotQlVsZldnbjFPdTJGNm0ybk1xeXlWODdQSGhmMTJvczJjSkZrR0ZBS09OQUc0eXc2S0FSN2w3cHBmdzFCaV8?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "グッドスマイルカンパニー クレジットカード情報漏えいか（2026年10月29日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:12+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "cd12b8cad5a905af",
-   "title": "アジア最大級の観光産業展示会「ITB Asia 2026」の責任者に聞いた、旅行先選びは「国」から「体験」へ、AI活用や決済サービスにも新潮流",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeFhEYmtCcC14VDJaN3k5ZVhhTmFvNjVQUWRlMFp3NW9Nc0dYaHAzN0V1R0dMbllzUDc0Ui14QkYtR0xOcFhCQ2FrdXIzeHlPLXJCNg?oc=5",
-   "source": "トラベルボイス",
-   "summary": "アジア最大級の観光産業展示会「ITB Asia 2026」の責任者に聞いた、旅行先選びは「国」から「体験」へ、AI活用や決済サービスにも新潮流 トラベルボイス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:04+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "96a3de85c18ced16",
-   "title": "アジア最大の観光産業展示会「ITB Asia 2026」の責任者に聞いた、旅行先選びは「国」から「体験」へ、AI活用や決済サービスにも新潮流",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeFhEYmtCcC14VDJaN3k5ZVhhTmFvNjVQUWRlMFp3NW9Nc0dYaHAzN0V1R0dMbllzUDc0Ui14QkYtR0xOcFhCQ2FrdXIzeHlPLXJCNg?oc=5",
-   "source": "トラベルボイス",
-   "summary": "アジア最大の観光産業展示会「ITB Asia 2026」の責任者に聞いた、旅行先選びは「国」から「体験」へ、AI活用や決済サービスにも新潮流 トラベルボイス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:04+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "7e5ef867d75fb637",
-   "title": "MM総研、「ポイント / 決済サービスの携帯キャリア別利用状況調査（2026年8月時点）」の結果を発表",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRWhJUm55XzNwOGtiQkZjZ0xKYk9vbjNPSWVoN25Ua1p2cDdXMEZrTjRhOTd4V2gyVkl6S013TmVGU0ltaGIxamF3QTJDdV9Cc19CN2RQb2I4RTB5aXZhRUN4RmJiWFlVelRXSA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "MM総研、「ポイント / 決済サービスの携帯キャリア別利用状況調査（2026年8月時点）」の結果を発表 日本経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:01+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "9b1a1420f9dc0fe3",
-   "title": "楽天ペイは最大10％、PayPayは実質最大20％還元！知ってる人だけ得する「QRコード決済キャンペーン」3選",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0weG1hdzZTLW5zRkZCaFBoeTdhVWZ2YnAxcGRwTXg4Y1c5cGdKV1o0eERsaFNSTkZsVHNPNXp0UGV2dw?oc=5",
-   "source": "女子SPA!",
-   "summary": "楽天ペイは最大10％、PayPayは実質最大20％還元！知ってる人だけ得する「QRコード決済キャンペーン」3選 女子SPA!",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T16:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "be2fc63d68a418cb",
-   "title": "ホテルのコインランドリーも完全キャッシュレスの時代！ホテルランドリー「wash+ Comfort」がAlipay+決済に対応",
-   "link": "https://prtimes.jp/main/html/rd/p/000000247.000053641.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社wash-plus] [画像1: https://prcdn.freetls.fastly.net/release_image/53641/247/53641-247-e621bd40e7bf919c2f641270bd5a830e-1060x530.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:58+09:00",
-   "company": "株式会社wash-plus",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "abd592330ab6c696",
-   "title": "Akerunとジム専用AIカメラ「GYM DX」がAPI連携を開始、「共連れ」の防止や不正利用を可視化",
-   "link": "https://prtimes.jp/main/html/rd/p/000000129.000011385.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社Photosynth] 株式会社Photosynth（本社：東京都港区、代表取締役社長：河瀬航大、以下フォトシンス）が提供する、スマートロックを活用したクラウド型の「Akerun入退室管理システム」（以下、Akerun）と、株式会社Opt Fit（本...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-29T15:45+09:00",
-   "company": "株式会社Photosynth",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "cefdcca19c51d59d",
-   "title": "三井住友カードが18～24歳対象にクレジットカード利用調査、半数以上が「大学入学前～2年生」で初カード作成",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94REFlYVA2YmQ0bUJUa0NHc2VhN1VIc25kSGl3OXg3QkNiQXZTaEs5QXRhYi12NjBGaUlKUDl5bS1iOHVOZks1ZjF0QmxxTXh1Z0FydDRBSQ?oc=5",
-   "source": "コマースピック",
-   "summary": "三井住友カードが18～24歳対象にクレジットカード利用調査、半数以上が「大学入学前～2年生」で初カード作成 コマースピック",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:39+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "882f7d2c8c05406a",
-   "title": "熊本県で「タッチ決済で運賃半額」のキャンパーン始まる",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jQUszdjFoRFozUkl5ajk2dlVuYUNtc05aeUFQV1FoR1pTamZjYjRtcHNMa0M1VVUxUVRfck11VklpU3BHVW9TdTdrOVFFX3FhcmY2Nk1hbXRnOFpaNUdv?oc=5",
-   "source": "NHKニュース",
-   "summary": "熊本県で「タッチ決済で運賃半額」のキャンパーン始まる NHKニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:33+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "7342c3ca63974048",
-   "title": "熊本県で「タッチ決済で運賃半額」のキャンペーン始まる",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jQUszdjFoRFozUkl5ajk2dlVuYUNtc05aeUFQV1FoR1pTamZjYjRtcHNMa0M1VVUxUVRfck11VklpU3BHVW9TdTdrOVFFX3FhcmY2Nk1hbXRnOFpaNUdv?oc=5",
-   "source": "NHKニュース",
-   "summary": "熊本県で「タッチ決済で運賃半額」のキャンペーン始まる NHKニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:33+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a94f87923ed3948e",
-   "title": "「PayPay連携の銀行から、お金全部盗られた」被害報告……原因と対策は？ PayPayに聞いた",
-   "link": "https://www.itmedia.co.jp/news/article/2610/29/2000002708/",
-   "source": "ITmedia NEWS",
-   "summary": "ユーザーにできる対策としては、Google PlayやApp Store以外からアプリをダウンロードしないことや、スマートフォンを外部から操作できる権限を許可しないことが有効だ、と説明している。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-29T15:32+09:00",
-   "via": "ITmedia NEWS"
   }
  ]
 }
