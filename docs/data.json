@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:43+09:00",
+ "updated_at": "2026-12-25T15:02+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,36 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "d3cfa0e2bf1840de",
+   "title": "「楽天ポイント」オンライン、海外レンタカー予約プラットフォーム「QEEQ」で利用可能に",
+   "link": "https://prtimes.jp/main/html/rd/p/000000049.000166810.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[QOMPASS VOYAGE LIMITED] QOMPASS VOYAGE LIMITEDと楽天ペイメント株式会社（以下「楽天ペイメント」）は、QOMPASS VOYAGE LIMITEDが運営する海外レンタカー予約プラットフォーム「QEEQ」（注1）において、本日より共通ポイントサービス...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-25T14:40+09:00",
+   "company": "QOMPASS VOYAGE LIMITED",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
+  {
+   "id": "89531d33d68780f1",
+   "title": "【ホテルメトロポリタン】苺満載の人気イベント「Suicaのペンギン ストロベリースイーツビュッフェ」開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000002722.000030117.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[JR東日本ホテルズ] [画像1: https://prcdn.freetls.fastly.net/release_image/30117/2722/30117-2722-434d4c402729092b572297bf5af7b6d4-600x400.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-25T13:40+09:00",
+   "company": "JR東日本ホテルズ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "f7fc966e5da6c27e",
    "title": "POSデータ活用で販売機会損失の発生を推定する新技術で特許取得（TMN）",
@@ -1398,7 +1428,8 @@
    ],
    "type": "release",
    "published": "2026-12-22T14:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": ""
   },
   {
    "id": "b75c0c0c7f29613a",
@@ -39851,32 +39882,6 @@
    "type": "news",
    "published": "2026-10-30T09:27+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "2784a2e7d3ae1aff",
-   "title": "AIエージェントを想定した商品検索→購入・決済連携の購買フローを体験・検証できる「AIコマースシミュレータ」を開発、SBペイメントサービス",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFhrVDB6bXY4X2VHaVFhWkxfRGp5amVlZ2kzc0VMN1NGU1dXMjBMQWlET29WU3RWc2tOZTI2RGV0R2U5ZEQwRUtBS2dmM1FXNlctQzRyY2EtN09xLXZ5NS00T2ZvZ2ZYNHFiYmNycUhjRHVzWmNjTmlkMHdtUXh2QXlkaTVjQ2pGLTZDZVkyaHFlMDRUSkhSb0kteFdmWDlmRjhvMW1rdnE5MzVjQ1R30gG0AUFVX3lxTFA3bE9xWTVQSG80bHpScEZGdGdsNHFyUHRraklrbG1rellqNFNjWmhwa09zcnoyZmJFOUF3ejZNYmFoQTVaYlFMUHRiSGlBMjd4ZVRoZmd6M2NxVVFtcFJycVFYY0QxSUJwdDVrd1lSMXJlRjRPUUpzUFVIMnFjbFlwQmQ1eE1pQl9iM0JXMUJYZjBvMlhfZS1zSTlrUW5qdktkRC1aVG93NG9IZlJNSjlZXzd2Wg?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "AIエージェントを想定した商品検索→購入・決済連携の購買フローを体験・検証できる「AIコマースシミュレータ」を開発、SBペイメントサービス ｄメニューニュース",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T09:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "0e191b9ae4e2931a",
-   "title": "クレジットカードを持っている学生は77.8% - 決済額は月いくら?",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hb3JGaEw4UUlRc051QWdIMzhtUEJjVW44ZEp4ODVHZGdpeWMyZDA2Um5RRzl0aHVoMnlabEV2R2ItWlhmcEI4cVdkZnJseUFKS1BSWUp5NW5FMTJH?oc=5",
-   "source": "マイナビニュース",
-   "summary": "クレジットカードを持っている学生は77.8% - 決済額は月いくら? マイナビニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T08:42+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
