@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:46+09:00",
+ "updated_at": "2026-12-25T22:49+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "d50168e4ec5f1117",
+   "title": "加盟店から本部への「同じ質問」を減らす。AIエージェント「NetBot」、LINEから声で質問できる新機能を提供開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000016.000165497.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社イーコース] 株式会社イーコース（東京都練馬区、代表取締役：ペイバステ ベザット）は、2026年12月25日、問い合わせ対応AIエージェント「NetBot（ネットボット）」で、フランチャイズ加盟店向けにLINE連携機能の一般提供を開...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-25T22:40+09:00",
+   "company": "株式会社イーコース",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "645ca335454d55ed",
    "title": "セカスト通販漏えい クレカ全桁も",
@@ -39849,19 +39864,6 @@
    ],
    "type": "news",
    "published": "2026-10-30T17:20+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "4c387bce934661ab",
-   "title": "キャッシュレス順次導入 道南バス、来月１０日から運賃箱更新（苫小牧民報）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfdkpPTnVpWDFPMWhXTy1BTDA5YUl1YndFREpfYm5Renh1ZzAtRHlTS1otRFViOC10S2I0Z2N1YzUxVkFKVUx4V1VQSXpudFRpUl9JSU9GYU5NQUh4TkhkeHI4LU1lcWxyVGc2ajU1dzBhV0tiQUstNUJXQjBQOE0?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "キャッシュレス順次導入 道南バス、来月１０日から運賃箱更新（苫小牧民報） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T17:07+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
