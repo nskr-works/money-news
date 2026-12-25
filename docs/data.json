@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:49+09:00",
+ "updated_at": "2026-12-26T00:05+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,32 @@
  "topics": {},
  "items": [
   {
+   "id": "66e413f6f7c19e27",
+   "title": "キャッシュレス決済の無人ストア 真庭・美甘地域に３月５日まで実証設置",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtSWx5aEpkc3hUNmxBY21DRDE2d2JVRnNDYWMyZmRJRmd6eHo5RFMxS3Azd1FiRU5JdDBpNFNjTmZHWDFEakVLVlgza3pYYTAySmdTMnZXT2FTSE9KelpfTlNCdU1UazIycU1iRW1R?oc=5",
+   "source": "山陽新聞",
+   "summary": "キャッシュレス決済の無人ストア 真庭・美甘地域に３月５日まで実証設置 山陽新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T22:48+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "7c92f9d93639b272",
+   "title": "ソウル大学病院の決済代行会社がハッキング被害、患者情報の一部が流出",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUYmQwLU1ENlVRVTg3OWRHUlF6Y044VlpvSnVfWEI0azc5bTRwTmF4ZjdwNkE0akl6MENBemlmclgtRElDckMtTVJrSFBfSkpGdXFmRWRXUnl5eUdDTW9tNmEzWQ?oc=5",
+   "source": "재경일보",
+   "summary": "ソウル大学病院の決済代行会社がハッキング被害、患者情報の一部が流出 재경일보",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-25T22:42+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
    "id": "d50168e4ec5f1117",
    "title": "加盟店から本部への「同じ質問」を減らす。AIエージェント「NetBot」、LINEから声で質問できる新機能を提供開始",
    "link": "https://prtimes.jp/main/html/rd/p/000000016.000165497.html",
@@ -41,8 +67,59 @@
    "type": "release",
    "published": "2026-12-25T22:40+09:00",
    "company": "株式会社イーコース",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "c2697dbe438567a5",
+   "title": "セキュリティコードも…「セカスト」公式サイトに不正アクセス クレジットカード番号等5万4千件余りの個人情報漏洩",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93SlBXak94aXNwNVVfM1VhcWhDaldSQ0Eycm9YR1FwQ01LZVVSQlpfalhVOFZNTlBPZm5aRWxIVFYtRDBHZ0FqU1gyQ0lRQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "summary": "セキュリティコードも…「セカスト」公式サイトに不正アクセス クレジットカード番号等5万4千件余りの個人情報漏洩 FNNプライムオンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T22:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "9077889beb074bd9",
+   "title": "ハムキエムでは、キャッシュレス決済の習慣が徐々に広まりつつある。",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWhRRXRtSmRhNy1fU094OEl4MnRaMzVwdjdYU0x4b01OQTV6WkdtUUJDNHBWMldNZVpZamZtdEtickY2UTdubzZycXdZNUhNOVJYQ0RlMkpacWJPNVRqQWwwUmpvN0kzNmpEQklFQVF6S2hqbjJxOTJydTYxOGZ4RUV6WThESERIVlhCaTk2cXBIZWc?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ハムキエムでは、キャッシュレス決済の習慣が徐々に広まりつつある。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T22:19+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "30dbcb6fd2f0a9ec",
+   "title": "大分県内で70代女性が特殊詐欺被害 電子マネーと現金5790万円を詐取",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NGxZbnJaLWEyc1hSb0pHX1Z6ZE1EamVhU183V3BrNTZPeUptZFpfZmdNVEVZUktEZUFsalJhbGRpdTRTTThLM3JrTmpzejU5NUhJSFNB?oc=5",
+   "source": "西日本新聞me",
+   "summary": "大分県内で70代女性が特殊詐欺被害 電子マネーと現金5790万円を詐取 西日本新聞me",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T21:23+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "9bde56f037145a6f",
+   "title": "セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+   "source": "ITmedia Mobile",
+   "summary": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T21:13+09:00",
+   "via": "ITmedia Mobile"
   },
   {
    "id": "645ca335454d55ed",
@@ -55,6 +132,19 @@
    ],
    "type": "news",
    "published": "2026-12-25T20:22+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "68311b36e4fc9d1a",
+   "title": "セカンドストリート、クレカ番号の全桁にセキュリティーコードまで漏えい...なぜ6か月間も記録？ 運営会社に聞くと",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCWmpFRVlVaEFIb18tZ3dUYkx0M2JWWlVCODJxZ3N3ZkliUmJNcW90V2lkVVMtZ19sR1RHODZlQzRtUDhaallGd1loMjFOTkV2R1BKZzI3d1hSZWdCcXBN?oc=5",
+   "source": "J-CAST ニュース",
+   "summary": "セカンドストリート、クレカ番号の全桁にセキュリティーコードまで漏えい...なぜ6か月間も記録？ 運営会社に聞くと J-CAST ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T19:40+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -184,11 +274,13 @@
    "source": "ニコニコニュース",
    "summary": "「楽天ペイ」アプリ、「最大10,000ポイントが当たる！楽天ペイ新春おみくじ」キャンペーンを実施 ニコニコニュース",
    "categories": [
+    "cashless",
     "code"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-25T16:30+09:00",
-   "via": "Googleニュース「コード決済」"
+   "via": "Googleニュース「コード決済」",
+   "company": "楽天ペイメント株式会社"
   },
   {
    "id": "074d5d94bee66d34",
@@ -543,9 +635,10 @@
    "categories": [
     "cashless"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-25T12:15+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "株式会社セミナーインフォ"
   },
   {
    "id": "18d96179e5ea8304",
@@ -611,6 +704,19 @@
    "type": "news",
    "published": "2026-12-25T11:56+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "b9eace4f5cab6ce0",
+   "title": "「Visa × 2026 MAMA AWARDS ご招待キャンペーン」、10月31日まで開催中",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ub0JUVkdPYWxXd0FWeWo1dnEwQWdtaFg4NVhzM3dLZmpYSkZDeXJUUXB5Umk2b1k3NWFDTWYzS21yZkRmdXVEcDlNUDNIWVdrMXRRZXpHOWU2bWs?oc=5",
+   "source": "朝日新聞",
+   "summary": "「Visa × 2026 MAMA AWARDS ご招待キャンペーン」、10月31日まで開催中 朝日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:42+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "7484a517a54b30ae",
@@ -39758,113 +39864,6 @@
    "type": "news",
    "published": "2026-10-30T19:03+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "dcbc9200ae331a0b",
-   "title": "他人のクレカ悪用し42万円のハサミ詐取か 中国籍の男女2人を逮捕 被害総額約7.4億円規模の犯罪組織（テレビ愛知）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YnBTZXk2WkxTRkNMa3VpOUcwdC1heE40bFBUS2pJMzMydjZmTVg3VE5VX0FXRVRBZEdhOHloWkhXWi11eTlzaFZtakVXdzRUVldJLVI4RG9JaUw3dEhXMEhGOHU4Zmd3aHdqc09OT040aVI1YWYzQ2xGRWh1RFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "他人のクレカ悪用し42万円のハサミ詐取か 中国籍の男女2人を逮捕 被害総額約7.4億円規模の犯罪組織（テレビ愛知） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T18:57+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4f507b8c98d636d1",
-   "title": "JCB、ハノイメトロとの提携でベトナムの都市鉄道にタッチ決済を導入予定",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbkNvUFFOaEFpQWJFVTZNSUp0NzdsWGNUWDBiR2syUjFJdldjRHNyb0JUSk1wazFJVlhMZ3FoZEI1eS1kS1NOOWVzUXRKYWRHdE12emdGbUVYWGRwV2lXcE9qYWI1Ukwt?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "JCB、ハノイメトロとの提携でベトナムの都市鉄道にタッチ決済を導入予定 ニュースメディアVOIX",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T18:54+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "0555288515011995",
-   "title": "ネットプロテクションズが「NP後払い」にクレジットカード決済機能を追加し購買体験を向上",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WS21jTUxpWVMyaWtYbm9ESlRveW9VM0ZGOWIySDVEZWNhTTNadzg4YmpyQjFuVzYxVDdTT3Y5bTRCNTViLWljRE5XbEIwd3U2WDFRamZhc255cndJSklhbUlHVmx3SUxvbE9VOVF4dGg?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "ネットプロテクションズが「NP後払い」にクレジットカード決済機能を追加し購買体験を向上 ニュースメディアVOIX",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T18:43+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "64aea4b8ad401785",
-   "title": "道南バス、磁気式カード廃止 11月9日で タッチ決済機導入へ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NN3R6Z2Y4VFhUNXFWQUgtSVRLa0xhdF9mUk9MZUNyUk9oODUwWDE3c0tUbEZSNVlzeWd4WEFYLUFLTTh2RWFWZmlYSm5GR1lseV95YjFKdVhHdw?oc=5",
-   "source": "北海道新聞デジタル",
-   "summary": "道南バス、磁気式カード廃止 11月9日で タッチ決済機導入へ 北海道新聞デジタル",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T18:36+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f8f8fe3a7ae459b6",
-   "title": "wash+ ComfortがAlipay+に対応！完全キャッシュレスなホテルランドリーの進化",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zTXl0NG9lSHl3X283NFJRajZ1TFU4d3JBY3VHamlLeTNmRjV6RFhMYWMyemQ1aEhkeW5lMDV0MGNvamhGNUl2Q2FzWGRYcFVnRmozeXl1UVM5amRXX0FGWjZQWWZuMjNXWW83WWxjWQ?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "wash+ ComfortがAlipay+に対応！完全キャッシュレスなホテルランドリーの進化 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T18:34+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "579e24cef1adc241",
-   "title": "「au PAY プリペイドカード」を Google Pay(TM) のタッチ決済で利用すると最大1,200円相当のau",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1Y213MDEwQmdKNkJtQkM0ZkVfRW1SeVFQdXFnSTVZYnRPVEZ2Tlh5ekM5QkwtVHVaVDhCaWVKT2pwSzlYUlo3ck9MQTAtT3ExcDVEUg?oc=5",
-   "source": "ニコニコニュース",
-   "summary": "「au PAY プリペイドカード」を Google Pay(TM) のタッチ決済で利用すると最大1,200円相当のau ニコニコニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-30T17:30+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "9bf3bc9ef95ac3aa",
-   "title": "トランザクション・メディア・ネットワークス[5258]：操作レス連続決済端末「TMN Fast Gate Ticket」2026年10月提供開始 2026年10月30日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzRWo3T25lTHlCbEtCMWpUOGVuNGRyTVBHMjNHc21pSlplbmVLVTVNMmt6a0lLV3JRTlZ1T2JYOWdJUzQ0MnNobGFHTTc2MmRRbTdjX1FlZ054Tk9iZUlJRV9CdzNnU21Kb2c?oc=5",
-   "source": "日本経済新聞",
-   "summary": "トランザクション・メディア・ネットワークス[5258]：操作レス連続決済端末「TMN Fast Gate Ticket」2026年10月提供開始 2026年10月30日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T17:30+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "481898fa9d31b32b",
-   "title": "【画像】「キャッシュレス決済が普及し、現金を使わなくなったので…」52歳女性が買って後悔した“憧れ”のもの",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PV0UtZWFqRkJNSzZCNUdrQ1FQOWpiMHpIMFdYSUc2UTByN2NwQ00zMEFrYzVVS1pKSnBwLXdpRnVyRGJGVkNreXV6OE80LXg5ZWRMd0FoaWZBeVpMTGxzT3I5OHVrNEwtSWVUZDVnYUpWaHJtbVMxZlZ5cHY?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】「キャッシュレス決済が普及し、現金を使わなくなったので…」52歳女性が買って後悔した“憧れ”のもの ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T17:20+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
