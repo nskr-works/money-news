@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T15:02+09:00",
+ "updated_at": "2026-12-25T17:02+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,111 @@
  "topics": {},
  "items": [
   {
+   "id": "9f2cdd869b9ee807",
+   "title": "「楽天ペイ」アプリ、「最大10,000ポイントが当たる！楽天ペイ新春おみくじ」キャンペーンを実施",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRWFHbHNxOTdjNmxyMzZocVRaWGNRTnlhN1VOYnB4MENBN3MzRkdNNHdtVHBuSkhDRzJaTF9HYlFhTnB6cDlvYlkwa3lOVFZXNGgwQV83TzJHanpaZURtdmo4MmFSTmg3ZU1yWlpRWDZPWnhjTTl2bnhHZw?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "「楽天ペイ」アプリ、「最大10,000ポイントが当たる！楽天ペイ新春おみくじ」キャンペーンを実施 ニコニコニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T16:30+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "074d5d94bee66d34",
+   "title": "セカンドストリート、クレジットカード番号全桁を含む5万件超の情報漏えいを発表（GAME Watch）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WcUZKMk05alcyUDBIVEhtTjh6aFRVcWVwUE9uSHA1Y0ZrMDJmb2lldXA1TWc5NVpCWmFmN0w1QlhFdlJkRlNDelNmck40MW1GYWhjZDkwbmkwOFVBa2hkRURFa1Z5QTBBaXJJQkIyNzJsbUdxR1g3U3h4YkVnUHc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリート、クレジットカード番号全桁を含む5万件超の情報漏えいを発表（GAME Watch） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T16:27+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8b816244a3e0db6d",
+   "title": "JCB、マネーフォワードエックスと資本業務提携",
+   "link": "https://prtimes.jp/main/html/rd/p/000001529.000011361.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[JCB] 株式会社ジェーシービー (本社：東京都港区、代表取締役会長 兼 執行役員社長：二重 孝好、以下：JCB)は、マネーフォワードエックス株式会社（本社：東京都港区、代表取締役社長CEO：本川 大輔、以下：マネーフォ...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-25T16:00+09:00",
+   "company": "JCB",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "ffdcb399ba6aa1f1",
+   "title": "セカンドリテイリング、クレカ情報など約5万件漏えい ECサイトに不正アクセス（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12U0ZIZmxCcWdURzZ6WElzb2RpcVp4S0w5TnFwUC1NN1h5VHdPTVJjTFhvdFpVM29YNGo3elYyQ2xDZGxMbHpBWS1YV1k4TGhtdGtPNnN2TVMybUtBeVZyb2tUZmhHUmoyOXFEU3hpRXg1RHBoU1N3cGZUYkE0STg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドリテイリング、クレカ情報など約5万件漏えい ECサイトに不正アクセス（時事通信） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:36+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "483cfde3543c6133",
+   "title": "セカンドストリートの通販でクレジットカード情報5万4059件が漏えい、番号全桁とセキュリティコードも 注文時の入力をログに6カ月間記録（テクノエッジ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVfNUc4cXhTSENQXzVFOHRIMlA0V3ZaTTU2WVJqaEYxVjJlZ2hMUy1wWGQyY0lHdjdpWVY0QUdUWkc3aEFCbjdvdnpjRml1NXZQQzhIMDFnOWp2Y0EwNHVmTnpxdXFvQzRzMEk0X01XY1l5dHBWQi1NbDBPRUE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリートの通販でクレジットカード情報5万4059件が漏えい、番号全桁とセキュリティコードも 注文時の入力をログに6カ月間記録（テクノエッジ） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:31+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "1185998e2a26644e",
+   "title": "セカンドストリートの通販でクレジットカード情報5万4059件が漏えい、番号全桁とセキュリティコードも 注文時の入力をログに6カ月間記録 1枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RYU5kZjk1bWJjX1l1QTZhR0t6WFdWUkdfNE1Ydkk0TWpwdGNXZjBDWEpoMkxrVDVmRWdId01rOTlhOHh3LTdSaFo5MVlRN3I2a2V0UHNrd3lJa3cwTWd1TnhkWXNfaUlmTzBYV3FzX3ZGUU55?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "summary": "セカンドストリートの通販でクレジットカード情報5万4059件が漏えい、番号全桁とセキュリティコードも 注文時の入力をログに6カ月間記録 1枚目の写真・画像 テクノエッジ TechnoEdge",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:31+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "d77f1481642a27c5",
+   "title": "キャッシュレス決済の無人ストア 真庭・美甘地域に来年３月まで実証設置",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04SFBQanJOQ0JQdjNkbzYyUDFIV1cxYXFvaVhidFdkRFVvMnhjVkVnV013OEtUVkFCMTZWMEgzMU52cUNVcHdhUDJNdEZkRzhMOG1vcUxHRkJuWmpLM3FkZy1TNENHQlR1?oc=5",
+   "source": "山陽新聞",
+   "summary": "キャッシュレス決済の無人ストア 真庭・美甘地域に来年３月まで実証設置 山陽新聞",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T15:30+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "4985c16f9f14a81d",
+   "title": "セカスト クレカ全桁とセキュリティーコード5万件超漏洩、ログに6カ月保存",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWHRxSnpxRGpQUGxHVV93MUxsWDZqSWVHazhqcmJQbzRoZDgySGRVRHdRM1ltNnViUHdhV2ZYWXloMGo5ZGpLQjNBNEZrMDdTWlFiMEpaLUpNYjEz?oc=5",
+   "source": "日経クロステック",
+   "summary": "セカスト クレカ全桁とセキュリティーコード5万件超漏洩、ログに6カ月保存 日経クロステック",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T14:45+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "d3cfa0e2bf1840de",
    "title": "「楽天ポイント」オンライン、海外レンタカー予約プラットフォーム「QEEQ」で利用可能に",
    "link": "https://prtimes.jp/main/html/rd/p/000000049.000166810.html",
@@ -41,8 +146,20 @@
    "type": "release",
    "published": "2026-12-25T14:40+09:00",
    "company": "QOMPASS VOYAGE LIMITED",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "3d1b7553f6c78ca1",
+   "title": "セカンドストリートで5.4万件の情報漏洩 カード番号・セキュリティコードも",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168078.html",
+   "source": "Impress Watch",
+   "summary": "セカンドリテイリングは25日、「セカンドストリート」公式サイトへの不正アクセスにより、ECサイト利用者のクレジットカード情報や個人情報54,059件が漏えいしたと発表した。対象者にはクレジットカードの再発行を求めており、再発行費用は同社が負担する。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T14:12+09:00",
+   "via": "Impress Watch"
   },
   {
    "id": "89531d33d68780f1",
@@ -56,8 +173,177 @@
    "type": "release",
    "published": "2026-12-25T13:40+09:00",
    "company": "JR東日本ホテルズ",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "1986e86c8c2c906e",
+   "title": "最も使われるのは楽天ポイント、人に薦めたいのはPayPay経済圏 MMD調査",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168041.html",
+   "source": "Impress Watch",
+   "summary": "MMD研究所は、「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を公表した。調査によると、最も活用されている共通ポイントは「楽天ポイント」で、推奨度が最も高いポイント経済圏はPayPay経済圏だった。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T13:39+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "6b16f26b596d6e09",
+   "title": "セカンドストリートに不正アクセス クレカ番号全桁など5万4059件が漏えい",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWEzS1lkU2lpdm1RUnVuQmZSM3hFOHFrZlJweHd0N1pJN2w2SWhaT2hkMzhyRlBMT3lrck1wVXVFdEhxbU82cmR6Z3BIMy1LYVRqaThuRmExY2xyYlVMYUtpYzVlNXIyUnA0czh6RmRkRGhjdEZlaUpQYUZqdVBkRWRUNmxZQQ?oc=5",
+   "source": "Fashionsnap.com",
+   "summary": "セカンドストリートに不正アクセス クレカ番号全桁など5万4059件が漏えい Fashionsnap.com",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T13:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "35027108f2f5a477",
+   "title": "セカンドリテイリング／不正アクセスでクレカ番号・個人情報5万4059件漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14SjNvWGd2NHp3dkQ2bGV0ZWVBakxiSW43TVg1Y3RzX3hTMlUyTVJwcVRTcE5Ud3c3ZVNEOTBHQndXdkF4Q3ZDOVg5ZUcwN19YQlZXMzhIR3g?oc=5",
+   "source": "流通ニュース",
+   "summary": "セカンドリテイリング／不正アクセスでクレカ番号・個人情報5万4059件漏えい 流通ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T13:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "a0ab4f2d1c9ce60d",
+   "title": "セカンドストリートでクレカ情報流出（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZnRoV2RfSFhmS1RGTG1ydG4yV0N5emtNZGw1b3FVVFVmY0tvdC1UaExfaUprUVg5NVNXRzUyMVpDaU4wa3RwUFFTR203b2p1SWlOVTRPZlhfZ3BOODM0VVNzSDF0NUtvM2VCOHhfb2RaRGxnbFJZX0FFa25IVm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリートでクレカ情報流出（共同通信） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T13:27+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "94e772ac4e17b0b9",
+   "title": "セカンドストリート 約5万4000件のクレカ情報が流出 再発行費用と見舞金を支払う方針（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83TUZ0dzZaLUZCamowQVljakJwUnh6Mlh5ZXE5ZmwtRjV5bE5DZXYycUIzSTNpUGlfWkdXbE1CeVE5WVNpZDVtMVZ5bmpfdFR5dW0wTlBOUUpGc0VZRC1Ncjlpclp0TnZ1cUgxTkxjc3UxemxYOU1qRGlGSVU0X1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリート 約5万4000件のクレカ情報が流出 再発行費用と見舞金を支払う方針（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:50+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "f1650d2353e940cf",
+   "title": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81TEhtVi1Pa3dMMDRQVjdaUXRpQXpvWnlMazBVc1owSUI1TlVRRkVCMXZFcXU3by1fcGN0MXhxeGtaUUxKQ3NJTExwRzZRblFEQUwzd1RXWFdldkJWWXZsME9FUldQMlF1cGc?oc=5",
+   "source": "ITmedia",
+   "summary": "セカスト通販、クレカ情報5.4万件漏えい 全ケタ＋セキュリティコードも ログに6カ月間記録「適切でなかった」 ITmedia",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:49+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "fe0c4095fc8f952b",
+   "title": "Android版楽天ペイの「楽天カードタッチ決済」が2/15終了！ Googleウォレットへ移行",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FcDZhQXNiSVpTeURwd0gzZmF5UG9YUndvQ0J3aWtGQmJjYnRXOWdzcnJqT0Q0VS10ZXRTcGpDQklCRUhyMzJmS19B?oc=5",
+   "source": "DXマガジン",
+   "summary": "Android版楽天ペイの「楽天カードタッチ決済」が2/15終了！ Googleウォレットへ移行 DXマガジン",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:43+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ef3119f501d3c1d0",
+   "title": "セカンドストリートでクレカ情報漏えい、対象者に再発行を要請（ロイター）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbUdOQ2I0aG5mUndnak1helA0ekg1d185cW5oQ0xBNWx0QXFwQkxyU2NaNC1OcWMwblFoWkM0bGJjbzF5bjkxYUJnVmVaZy1FSkpmR1o0aWY3SlkyZV9tcnk3MFl5cGE0a0hfT05KaDVxUHozTTRJQk9XWEdzRnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリートでクレカ情報漏えい、対象者に再発行を要請（ロイター） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:30+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "bdb59b930cafb9fc",
+   "title": "【新着セミナーのご案内】金融機関向け「システム・セキュリティのリスク管理」「保険会社のAML/CFT」「国内キャッシュレス決済」など全6講座が受付開始！❘ セミナーインフォ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybFk2RXRCbzNGSmdpQmdCODg0czd6bGRPSEUtWFhoa2JYeTdQQ3dBYUxJYU8tdWNYWGJFM184Nlg3ZlBmYlczQk9ISy0tcVZmcjdwQVYtUGxvU2pmVTJld3dYdnRSSXBPSG03bTdSUnJDdw?oc=5",
+   "source": "Infoseek",
+   "summary": "【新着セミナーのご案内】金融機関向け「システム・セキュリティのリスク管理」「保険会社のAML/CFT」「国内キャッシュレス決済」など全6講座が受付開始！❘ セミナーインフォ Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:15+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "ff46e505d5697836",
+   "title": "JR東日本ホテルズ、コード決済「teppay」2000ポイント先着付与。対象56施設の宿泊や食事で",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43WTgxMmtBaVN0ZDhweXA5b28yTXJ6NzhkcS1uZTg4T2xxQ2ZnUkIyZ3NVZkxSa1ZIdVVKTTJQZ2FjVDVqbDNQLTZQWVBfOXJqYW43OEluWngyc2p1b29hekR3bFZDbHVf?oc=5",
+   "source": "トラベル Watch",
+   "summary": "JR東日本ホテルズ、コード決済「teppay」2000ポイント先着付与。対象56施設の宿泊や食事で トラベル Watch",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T12:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "1dfc5c2ab9991ba9",
+   "title": "【速報】セカンドストリートでクレカ情報流出",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jaUFSUUp1QWlIZXV4LWtvanNnRWF0NW5wMktIRjRBRW5TdjM4WEFlZ3k0N2U0NGdlRTlVZU5namtTZmtwRVJzYjI5NA?oc=5",
+   "source": "47NEWS",
+   "summary": "【速報】セカンドストリートでクレカ情報流出 47NEWS",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:56+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "973e31b55b40cf96",
+   "title": "「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
+   "source": "ITmedia NEWS",
+   "summary": "iOS 26未満、iOS 18未満ではさらに制限が加わるため、アップデートを呼び掛けている。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:56+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
+   "id": "7484a517a54b30ae",
+   "title": "クレジットカード市場に関する調査を実施（2026年）～2031年度のクレジットカード市場規模は約196兆円へ拡大すると予測、カード会社は取扱高に依存しない収益構造へ転換を進める～",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GckhXOHRaMklOZXk3ZXJaUFJrMERQVWFwM0RyMmZfN3B4UXVPQUNaQmF6RWNRbG5MOUZGR3oxS1lzR2pJMGRybVdoRQ?oc=5",
+   "source": "47NEWS",
+   "summary": "クレジットカード市場に関する調査を実施（2026年）～2031年度のクレジットカード市場規模は約196兆円へ拡大すると予測、カード会社は取扱高に依存しない収益構造へ転換を進める～ 47NEWS",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "f7fc966e5da6c27e",
@@ -98,6 +384,19 @@
    "type": "news",
    "published": "2026-12-25T10:16+09:00",
    "via": "ペイメントナビ"
+  },
+  {
+   "id": "0433dff86329902e",
+   "title": "キャッシュレス時代にお年玉は現金回帰？ 20歳以下のスマホ受け取り希望が減少 高校生への相場は１万円前後",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93QU81Zm94TGJWZmZlYWlJMnUzQUdxTFd4UmtVWHVfdTVVWjA1S242bzlacmlLLXVHZUtMMHh5YmZVUVY3S3c0RkFHcVA0eEJUTHNYREdhQjVhTUNKa0V6dU1wanJUdWVp?oc=5",
+   "source": "株式会社ワカモノリサーチ",
+   "summary": "キャッシュレス時代にお年玉は現金回帰？ 20歳以下のスマホ受け取り希望が減少 高校生への相場は１万円前後 株式会社ワカモノリサーチ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "8f654955f221ff18",
@@ -2127,6 +2426,19 @@
    "type": "news",
    "published": "2026-12-21T17:19+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "468f5dfb2d10462b",
+   "title": "「全東信」破産で売掛金回収できず 決済代行業者が倒産したら？ 弁護士が契約の注意点を解説",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4telFWWWtuYTZ0bTlMZ1hBRlYtY1h1ZWRuYjEzdmhJbnBESzhuUkVzWGJ6UUgwNWJIWmtNMDFPbkVPQTZUbVRLVG5aMXRGWWpuU0YwNnMtTUlRdmJHYVE?oc=5",
+   "source": "全国商工団体連合会",
+   "summary": "「全東信」破産で売掛金回収できず 決済代行業者が倒産したら？ 弁護士が契約の注意点を解説 全国商工団体連合会",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3e590acea89ee3de",
@@ -39554,334 +39866,6 @@
    "published": "2026-10-30T13:16+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」",
    "company": ""
-  },
-  {
-   "id": "e763c265fd2a8aa3",
-   "title": "お得で便利なクレジットカードの上手な使い方と注意したいこと",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeFNvTTlreXQ4V3dDYjZmdDkyUUVqVW9ORC1PdnR1SExramxzdjZiLWxHV09ENk1LZXRqNTRZZGJzRjdCbDNTZXk2cjNKa2c2d1UxS0h6TkIzUHNGaG90VzhUQ0VmSm54RzRkcnZOaW9LeEJEc2VraFZtSXlSV0J5R2dqZTRxQ0hzcjdnZkJR0gGOAUFVX3lxTE54U29NOWt5dDhXd0NiNmZ0OTJRRWpVb05ELU92dHVITGtqbHN2NmItbEdXT0Q2TUtldGo1NFlkYnNGN0JsM1NleTZyM0prZzZ3VTFLSHpOQjNQc0Zob3RXOFRDRWZKbnhHNGRydk5pb0t4QkRzZWtoVm1JeVJXQnlHZ2plNHFDSHNyN2dmQlE?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "お得で便利なクレジットカードの上手な使い方と注意したいこと ｄメニューニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T13:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b72d692bfc7f4c1e",
-   "title": "インタセクト、免税「リファンド方式」導入に向け意識調査を実施訪日中国人旅行者の約半数が、11月からの免税制度変更を認知 中国語対応のWebサービスやキャッシュレス返金に高い期待",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVZVh2TlAyT2xqZDlCT2pUcjA2blNpZ2hJTFFHYlVxd0hYMzVqNGZOTE9rU2tCdTgtNU5hbC1nODhlQ2otUzlFQ2VvT01iSFZIQ205RnZVNGR0U19wa0dwcnFrS21TRWUyV1E?oc=5",
-   "source": "PR TIMES",
-   "summary": "インタセクト、免税「リファンド方式」導入に向け意識調査を実施訪日中国人旅行者の約半数が、11月からの免税制度変更を認知 中国語対応のWebサービスやキャッシュレス返金に高い期待 PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-10-30T13:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "インタセクト・コミュニケーションズ株式会社"
-  },
-  {
-   "id": "4066922fa36a1d7b",
-   "title": "お得で便利なクレジットカードの上手な使い方と注意したいこと：写真",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtNE83TTBIUkxiZFFZYy1TMGRJYzg3SDRIVkY5SDhFX01qUTBCaEVWcnU0WHh5OG1Qd1lrSWFnRWd4cUZGRWVpSHpHVGJRZExnWTg2Vkp5WjVYcGdYTndTMWt5dHVDUi1BSWc?oc=5",
-   "source": "読売新聞",
-   "summary": "お得で便利なクレジットカードの上手な使い方と注意したいこと：写真 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T13:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "2009e54a99af980e",
-   "title": "【初期・月額費用0円】オンライン決済『Paysys』が新料金体系「フリープラン」を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJaG5jR1BzNEJJRWc4Q1VZUzI5RkpJRkZ6S2xJeU1XTkJHUkdIdmtHMEVUMjlfei1tUkRXZDhDa0QxQUJJeVhvWTY4R3BrT2ZQODZfZ3luVUtQS0l0Vm5hV08wbnR6enhuWXc?oc=5",
-   "source": "PR TIMES",
-   "summary": "【初期・月額費用0円】オンライン決済『Paysys』が新料金体系「フリープラン」を提供開始 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:18+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ペイメントフォー"
-  },
-  {
-   "id": "d24120a5803cd2a0",
-   "title": "プラットフォーム型決済ゲートウェイ市場は、2025年に327億6,000万米ドルと推定され、2036年までに688億1,000万米ドルに達すると予測されており、予測期間（...",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tLTJWUWpqbkhsU1ZFV00wVEx0SEJ1YnVJRUVmeWlxSFhBSzBvdDNaRkI3ekxwaTh2RFZPdFVpXzFvT3hNLVMxRFFwUmpTZw?oc=5",
-   "source": "アットプレス",
-   "summary": "プラットフォーム型決済ゲートウェイ市場は、2025年に327億6,000万米ドルと推定され、2036年までに688億1,000万米ドルに達すると予測されており、予測期間（... アットプレス",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:16+09:00",
-   "via": "@Press（決済）",
-   "company": "Panorama Data Insights Ltd."
-  },
-  {
-   "id": "9a657742439ee34c",
-   "title": "プラットフォーム型決済ゲートウェイ市場は、2025年に327億6,000万米ドルと推定され、2036年までに688億1,000万米ドルに達すると予測されており、予測期間（2026年～2036年） | Panorama Data Insights Ltd.",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tLTJWUWpqbkhsU1ZFV00wVEx0SEJ1YnVJRUVmeWlxSFhBSzBvdDNaRkI3ekxwaTh2RFZPdFVpXzFvT3hNLVMxRFFwUmpTZw?oc=5",
-   "source": "アットプレス",
-   "summary": "プラットフォーム型決済ゲートウェイ市場は、2025年に327億6,000万米ドルと推定され、2036年までに688億1,000万米ドルに達すると予測されており、予測期間（2026年～2036年） | Panorama Data Insights Ltd. アットプレス",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:16+09:00",
-   "via": "@Press（決済）",
-   "company": "Panorama Data Insights Ltd."
-  },
-  {
-   "id": "45f0aa99e7b6683a",
-   "title": "ELESTYLEに不正アクセス、加盟店登録情報7,162件が外部取得された可能性 「OneQR」「elepay」の決済情報は対象外",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3ktRC02a3lUQ1NQY3RJZTBETGxsZ0JpN1UtWVVrUHktUjRXSUxBYXhiQWc5T1pKN2llTU5DUDlRcW5aMnc4UGcycE5PNFZrM0NoTzdocFNESXpPbk1iUkMtcFQ1MTFzdWhpLXVFZ3I1TGg5TWJoVmRWNVl2R0pfdzVQNFZ5ZFpEeXZOQmY3aC1jRVFvU3ByUzBjcXpjZUF4YlVZa1YzS3U?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "summary": "ELESTYLEに不正アクセス、加盟店登録情報7,162件が外部取得された可能性 「OneQR」「elepay」の決済情報は対象外 合同会社ロケットボーイズ",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:01+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "651885b992d0eb85",
-   "title": "「CHARGESPOT」アプリダウンロード不要！PayPayミニアプリからのレンタルで「最大全額戻ってくる！PayPayスクラッチくじ」キャンペーンを開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000537.000033521.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社INFORICH] [画像1: https://prcdn.freetls.fastly.net/release_image/33521/537/33521-537-3c7ec54f4cd57f59386a4d57b32cd3da-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-30T12:00+09:00",
-   "company": "株式会社INFORICH",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "88895423ce48c9d9",
-   "title": "クレカ番号全16桁流出か セキュリティーコードも フィギュア販売会社に不正アクセス（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PdF9zU0xMN04wcXNfT0dmV3JLM0RLakdrVk4zbTc2UUlFLWYxNTR3blIwVjBhVWwzYTI4RnNVS0gxMXo5c3I4bC1hQWhXVVJNV2FqTmw2elhJN0lmNDhJTDByRzVLb01TdnY0ZFV2TmNTWkF2cFdGZEx3dTU5dFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "クレカ番号全16桁流出か セキュリティーコードも フィギュア販売会社に不正アクセス（テレビ朝日系（ANN）） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T12:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1917ceb6a5d086a5",
-   "title": "クレカ番号全16桁流出か セキュリティーコードも フィギュア販売会社に不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90TGNsX1dhY0VHNkIwU1A1RXBjdmIxZzZPRmVTcGR1YUtOeFNwTWlUUFBjYXpRTjNtVTVRTUxHZGZmVlFaTk93dmpDRkRoWExsZmZrMHpMdmtfUUdXekxFXzZkY0RHU3dDWFhfM21kSmR6Zw?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "クレカ番号全16桁流出か セキュリティーコードも フィギュア販売会社に不正アクセス テレ朝NEWS",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T11:59+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "800dbd00a4a7c908",
-   "title": "スマホ決済サービス アーカイブ",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3I1NXJnN016bHBKcjhXN0xSMWROYzEyRkZKWWxqZjB1QkpUSDZNZE9Ud2ZyVV9POU8wcFI0cW1QZnE1LWxPUWlHeDJEcnVsa3p4MUhFdXdVTUpYR2pjd3hrakdrRDN1aWpha2JyTEx3ekw5cmxUdnVTb3IxQm5CS25yUkxFNnkzVFlUWjZieW0wYzQ1NC1yZm40andkdnZobVBvWUNSR1U1cDd0SXdJaDdtRQ?oc=5",
-   "source": "マイライフニュース",
-   "summary": "スマホ決済サービス アーカイブ マイライフニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T11:17+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "e2356dca3b567866",
-   "title": "TISIとCARDNET、ステーブルコインによる店頭決済を実証、加盟店精算・経理業務を含む一連の運用性を確認",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HbFRTc2EtazU2dFFRdzROcXJISDlPbUNlQW1pc25Fblo3OG8wVE84V000Z0RsRE5rV3ZCenpsSDdTcHhTTkN2MWh0akxwYmVkMi1hS01Eb05QRzdIOS10YXdMVE9oLW1Rd2c?oc=5",
-   "source": "PR TIMES",
-   "summary": "TISIとCARDNET、ステーブルコインによる店頭決済を実証、加盟店精算・経理業務を含む一連の運用性を確認 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:10+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」",
-   "company": "ＴＩＳＩ株式会社"
-  },
-  {
-   "id": "b8c7d12aea5c3d82",
-   "title": "ネットプロテクションズ、NP後払いで購入者が注文後にクレジットカード決済へ変更できるオプション機能を加盟店向けに提供開始",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KbHJnT1V3Y2U4cHBwLTB3LVRpSFdCVEdfZ3BtQ0twMVc2Y1hiU29veTNzd2NOdUttX211VXotQUtDQjRwQTVpU0JFLTVVdW44cjVHc2d2dDctajF5YmVPbnh6Z3FHVUlKdnA1cw?oc=5",
-   "source": "日本経済新聞",
-   "summary": "ネットプロテクションズ、NP後払いで購入者が注文後にクレジットカード決済へ変更できるオプション機能を加盟店向けに提供開始 日本経済新聞",
-   "categories": [
-    "cashless",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T11:02+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c20d017f791b6ad2",
-   "title": "「au PAY プリペイドカード」を Google Pay(TM) のタッチ決済で利用すると最大1,200円相当のau PAY 残高を還元するキャンペーンを実施",
-   "link": "https://prtimes.jp/main/html/rd/p/000000170.000020989.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[auフィナンシャルサービス株式会社] auフィナンシャルサービス株式会社（本社：東京都港区、代表取締役社長：長野 敦史）は、2026年10月30日から11月29日まで、キャンペーンページからエントリーの上、「au PAY プリペイドカード」を Google ウォ...",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:00+09:00",
-   "company": "auフィナンシャルサービス株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "6580372f91c9b1dc",
-   "title": "TISI とCARDNET、ステーブルコインによる店頭決済を実証、加盟店精算・経理業務を含む一連の運用性を確認 ～2027 年度中の事業化を目指す～",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CVTFWWDhac2hPOEdqX3NJX1p2azVBWmxCZEpjZncwaVRKNWNxbWtIMkJobFRzN0VIcHRPV0JsNXBXcGJPYXh1SkdMeGxvc3IycHBkVlpiYThoWHc?oc=5",
-   "source": "valuepress",
-   "summary": "TISI とCARDNET、ステーブルコインによる店頭決済を実証、加盟店精算・経理業務を含む一連の運用性を確認 ～2027 年度中の事業化を目指す～ valuepress",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T11:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "e97173a725ba0e98",
-   "title": "「au PAY プリペイドカード」を Google Pay™ のタッチ決済で利用すると最大1,200円相当のau PAY 残高を還元するキャンペーンを実施 | auフィナンシャルサービス株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xMGpQeW1SM1NqZVF5V2hCR3RHc2dsUUZ3YnEwc1BqdlJlWFA5TGJINWlXNEFWakdWNlk0R0FzM0g3YmVWXzdpXzMyZERxaERQTnBaYmRhbFdoLUNYU0xNQkJWUGM2MVc1clE?oc=5",
-   "source": "PR TIMES",
-   "summary": "「au PAY プリペイドカード」を Google Pay™ のタッチ決済で利用すると最大1,200円相当のau PAY 残高を還元するキャンペーンを実施 | auフィナンシャルサービス株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-10-30T11:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」",
-   "company": "auフィナンシャルサービス株式会社"
-  },
-  {
-   "id": "26d2267a877c44cb",
-   "title": "ネットプロテクションズの「NP後払い」にクレジットカード決済を追加",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMVG5LREo0akJDcDB5YUQ5VkxsSkU0VExTT3l4NWJYdEFUSm5pbFctbkdxTGM3Qk96TFlISkQxMDROT1pUUFNZZmIzVjlaUGhTSVJtbWRSV0k2RTFqMnpRMzRFYzg5cG04WWNr?oc=5",
-   "source": "時事ドットコム",
-   "summary": "ネットプロテクションズの「NP後払い」にクレジットカード決済を追加 時事ドットコム",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-30T10:46+09:00",
-   "via": "Googleニュース「後払い・BNPL」",
-   "company": "株式会社ネットプロテクションズ"
-  },
-  {
-   "id": "c8aa4aab22a69adf",
-   "title": "「 SaaS の終焉」は本当か？ Stripe データに見る AI 時代に急成長する SaaS の特徴",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkxtbjhQdC1va1ZEd0x2dGplcWFsTmdqbTZyTmJvbk5TZ0NLZDhVSjRvb2g1UUM5U1E1RDlEcmNzYUxqb1l2SDJXTjU5RXB5cVFEVW1BOHF4ZDFXRTU3dmxJZWJRRGdYeERETmRFQzcwR2JGS24yZWV6RjRtbnRiZkc4aWpscExTRmJOUnhB?oc=5",
-   "source": "PR TIMES",
-   "summary": "「 SaaS の終焉」は本当か？ Stripe データに見る AI 時代に急成長する SaaS の特徴 PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-30T10:15+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "ストライプジャパン株式会社"
-  },
-  {
-   "id": "853113bba16bea5d",
-   "title": "【アメックス】もしも「とんかつ」が「懐石」になったら——プラチナ・カード会員の新イベントを体験してきた",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yMERLM2QzYWhfSEhQTjZIcDFZN295V1pETGlOWW1MWktxbjVZVnZXZWRleUg1S1dFbnU1em9zSDE3a0dBLUt3NHJIbjdkaFRqSnFKT0lUTnJoMEdy?oc=5",
-   "source": "マイナビニュース",
-   "summary": "【アメックス】もしも「とんかつ」が「懐石」になったら——プラチナ・カード会員の新イベントを体験してきた マイナビニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T10:11+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "aa0d02553014c85a",
-   "title": "UCPを活用した「AIコマースシミュレータ」開発（SBPS）",
-   "link": "https://paymentnavi.com/paymentnews/184462.html",
-   "source": "ペイメントナビ",
-   "summary": "2026年10月30日10:03（JST） 【日本】SBペイメントサービス（SBPS、日本・東京）は、AIエージェントを介した新たな購買体験「エージェンティックコマース」への対応に向け、Universal Commerc […] The post UCPを活用した「AIコマースシミュレータ」開発（SBPS） first appeared on ペイメントナビ .",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T10:04+09:00",
-   "via": "ペイメントナビ"
-  },
-  {
-   "id": "6f3e5c95fff56225",
-   "title": "大学生の４割が“年収の壁”を知っても働き方は変えず！お金の支払いは「現金」よりも「QRコード決済」が主流に！",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CZ0J5aXc4c3hqYzJ0bTBqR2UwTWJFYkg1RHk0U29YcXNSNDRnNTJReDF2VVg2TkZwczllRHBUZGUzUFJacHdlaHFLWUFjZk9XZktzTFhWMDN4V0tkUzdiaDgzMFN5Sl8xYTNSQmJ4MjRCR3ZqRWpHU1diV09Mdw?oc=5",
-   "source": "株式会社ワカモノリサーチ",
-   "summary": "大学生の４割が“年収の壁”を知っても働き方は変えず！お金の支払いは「現金」よりも「QRコード決済」が主流に！ 株式会社ワカモノリサーチ",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-30T10:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "b350806d1073f2db",
-   "title": "株式会社セカンドライフパートナーズ、新サービス「身元保証・保証人紹介サービス」を開始 – クレジットカード決済と口座振替も導入し利便性を強化",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MOHhZM3hNdWwxeVp3d1VUSXBNeE9qbjliWEpiQndtaktGbmxrWExxVWs5SkhJTGRlYV8xeE1qa2ZqeWxIMzhBbGd6WGQ5S3NFQjltYWtteUNBU24xTDl6VVRNekc5M2xMcFE?oc=5",
-   "source": "PR TIMES",
-   "summary": "株式会社セカンドライフパートナーズ、新サービス「身元保証・保証人紹介サービス」を開始 – クレジットカード決済と口座振替も導入し利便性を強化 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-10-30T09:54+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社セカンドライフパートナーズ"
-  },
-  {
-   "id": "97f868f8e66f277f",
-   "title": "アイリスオーヤマの通販サイトに不正アクセス 情報漏えいは「調査中」",
-   "link": "https://www.itmedia.co.jp/news/article/2610/30/2000002737/",
-   "source": "ITmedia NEWS",
-   "summary": "現時点の調査では、クレジットカード情報の漏えいは確認していない。その他の情報については引き続き調べる。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T09:43+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "b62c42e8e8e70ce9",
-   "title": "フライトソリューションズ－大幅続伸 上期営業益を上方修正 決済端末の販売好調〔DZH 個別株情報〕(時事通信)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1RJRDRkSjF4c1NOWGVzeEVDelZONnowWUVtbHBDRi1QQmI2NTZhbDR0a3ZmZ0ZFM1VQYWszMmpsb3NTQUc2NXRZTWpGejNJNHdicm1UeHd2aWtrVERRV3ZPYnZKM3R0OExpRWFORTZPZjVUejk5LTRLNXZvZGhkakNYMFRkNlk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "summary": "フライトソリューションズ－大幅続伸 上期営業益を上方修正 決済端末の販売好調〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T09:27+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
