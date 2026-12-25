@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:03+09:00",
+ "updated_at": "2026-12-25T10:43+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,165 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "f7fc966e5da6c27e",
+   "title": "POSデータ活用で販売機会損失の発生を推定する新技術で特許取得（TMN）",
+   "link": "https://paymentnavi.com/paymentnews/188985.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月25日10:42（JST） 【日本】電子決済サービスのトランザクション・メディア・ネットワークス（TMN、日本・東京）は、キャッシュレス決済のシステム障害発生時に、POS（販売時点情報管理）データを活用し […] The post POSデータ活用で販売機会損失の発生を推定する新技術で特許取得（TMN） first appeared on ペイメントナビ .",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:43+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "988cad28d03e19f4",
+   "title": "矢野経済研究所、クレジットカード市場に関する調査結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KT3JDc3Vxa1J3OHdNNXM2dkt2cDk2eHdjWEpEemgya0lXU3JnTkNmQjRvZTh5T0NGX09RZS1XcjUtRE0zeWo5bDVsOTJYaHRveXRENXJvMDMtbnp3NTdtOXo5MVFuczRFZzBucw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "矢野経済研究所、クレジットカード市場に関する調査結果を発表 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "c62c89c5cfc516e2",
+   "title": "56施設で「teppay」キャンペーン、先着3,000名限定で2,000ポイント（JR東日本ホテルズ）",
+   "link": "https://paymentnavi.com/paymentnews/188975.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月25日10:15（JST） 【日本】JR東日本グループのホテルチェーン「JR東日本ホテルズ」（幹事会社：日本ホテル、日本・東京）は、2027年1月8日から1月31日までの期間、コード決済サービス「tepp […] The post 56施設で「teppay」キャンペーン、先着3,000名限定で2,000ポイント（JR東日本ホテルズ） first appeared on ペイメントナ",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:16+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "8f654955f221ff18",
+   "title": "U25獲得で「モバイル契約者優遇」 決済と経済圏を一体で訴求（楽天）",
+   "link": "https://paymentnavi.com/paymentnews/188972.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月25日9:38（JST） 【日本】楽天グループは、15～25歳向けの還元施策で、楽天モバイル契約者への上乗せを鮮明にしている。楽天ペイの初回利用と楽天市場などの買い物を入り口に、ID・ポイントで結ぶ経済圏 […] The post U25獲得で「モバイル契約者優遇」 決済と経済圏を一体で訴求（楽天） first appeared on ペイメントナビ .",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T09:41+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "f6e0425850076879",
+   "title": "【2027年お年玉】予算総額は3年ぶり増加、平均26,671円 - キャッシュレスでの受け取りを希望する人の割合は?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdTcxTW5fSmRlYTMyNnVvV3JoYnk4d0JCZGRtVlFhcF93S1pRVTdJQVpOLU9pN25POWxZR1VzZU5NM2Nkb3dtSEUxQ3ZaSHVwSTRQbDdUZHVqV3FWQnQwVzF4NEkyeHQzTG1HWTB3?oc=5",
+   "source": "au Webポータル",
+   "summary": "【2027年お年玉】予算総額は3年ぶり増加、平均26,671円 - キャッシュレスでの受け取りを希望する人の割合は? au Webポータル",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T09:21+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "3266ecd453ddc6f0",
+   "title": "【鈴木淳也のPay Attention】Suica「ウォークスルー改札」のカギを握る空間認証 ソニー「AirAuth」の戦略",
+   "link": "https://www.watch.impress.co.jp/docs/series/suzukij/2167736.html",
+   "source": "Impress Watch",
+   "summary": "東日本旅客鉄道(JR東日本)は、11月に同社が現在準備を進めているUWB(Ultra Wide Band)技術を活用した「ウォークスルー改札」について、来年2027年春の体験導入と2028年春の本格導入に関するスケジュールを発表した。",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T08:20+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "53756339cafd3a92",
+   "title": "電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5V1hmRmdvWHQzMF9lRjJTNVJJZHhYQWxjQmRLSWw2Um83aFZ1YUxCa21RLXdwVnEtamJyZEtVZUI0Z05JSmkzMzdPSE05LVdCdHQ3V2dqaVJVSkFUdF9HSFJFWG9PUmVaMzJ5TA?oc=5",
+   "source": "ScanNetSecurity",
+   "summary": "電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備 ScanNetSecurity",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-25T08:05+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "fe293108b91c4757",
+   "title": "富士ソフト、エージェンティックコマース事業を本格化 Stripeとの協業強化、2027年にユニファイドコマースBU新設",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05X2kzajBhM3ZaTkdiZHRGcUdSZGk2b2xDbkwwRFJYbDNCem9TWXlLNXdNc3ZQdTQyMGN3T0RkYnR1Slh3YXA1NzBOQ09ZN1hzTDBXRVh4dG5qZzg?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "富士ソフト、エージェンティックコマース事業を本格化 Stripeとの協業強化、2027年にユニファイドコマースBU新設 ペイメントナビ",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-25T08:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "6bd953c1fe35a69d",
+   "title": "トルコ銀行規制監督庁、未使用クレジットカード枠に関する規制を撤廃",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wbFVORm1mOU9scHBfdFh6TThBMXVMWkRjeW5Tdk1TN1NCWUNGUGpaNVcwRlR3bWV1Y3l2eVV3OV9DeEhZVVN4c0NPSjdGRVJSU2RyaW1xOGxMaVlKZ2dBNEhRUnk4U1Q3Vk1tTE5pck1wUXBE?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "トルコ銀行規制監督庁、未使用クレジットカード枠に関する規制を撤廃 BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T06:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0c347414c155b824",
+   "title": "GMO-FG、決済基盤と店舗DXに強み キャッシュレス市場で存在感",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EWTlKMVJNVTRvZ1VGblFHT0gxYk1ZMXEzN3ZyM1dBdlBLN1A0dWVseG9YY3hWWXZKZkdNdWNIMmlpTUl6Q19ud3V0U0d6dk5hMUhHcC1UR2dYbWhZdkpBdU1qZ2dfNWhtNGEzNlZxM0RsdTJuY1RmLVBSdlREZw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "GMO-FG、決済基盤と店舗DXに強み キャッシュレス市場で存在感 日本経済新聞",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-25T05:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "a495a927f2f5b43a",
+   "title": "発売2か月で2,000万食を突破！1秒に約6個売れた（※1）「ファミマの無限クリーム」スイーツが12月26日（土）からおトクに楽しめる80円引きのファミペイクーポンを毎日先着45,000枚配信",
+   "link": "https://prtimes.jp/main/html/rd/p/000002720.000046210.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社ファミリーマート] 株式会社ファミリーマート（本社：東京都港区、代表取締役社長：小谷建夫）は、2026年9月に創立45周年を迎えました。継続して取り組んできた5つのキーワードを土台とし、「いちばんチャレンジ」を合言葉に活動...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-25T04:00+09:00",
+   "company": "株式会社ファミリーマート",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "cb776f409e86d7c6",
+   "title": "JCB、マネフォ子会社に20億円出資 中小向けに決済・融資を一元化",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12NFRpaGRaMXlfajEtaGxwWEtRTUtXZzVNNXVUdVNrUl9ha3ZQXzBzQWxZN3JITVZYbVJ5QjI1MzZtWjJXWXM4ZExJTHBGSHJGY3BtQ2ZVZ0hxSjJsU3FpZDhDQlZVOTFjV2dNZQ?oc=5",
+   "source": "日本経済新聞",
+   "summary": "JCB、マネフォ子会社に20億円出資 中小向けに決済・融資を一元化 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T02:00+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
   {
    "id": "50daf753af571b86",
    "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
@@ -351,6 +510,19 @@
    "type": "news",
    "published": "2026-12-24T09:30+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "36c9ce2c0c734bd7",
+   "title": "Round Payment Terminal “F360” Obtains EMV L3 Certification for Japan",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVUZqeUYwRDZ3NkhHMF9neDZOcG5ON1JqVGdEa1FfS1pYOWlPdEZmeEZxYTgyb3lyZl8zMG0tUnJ5WVBQemM4WHRBYk5mVTMydExfYVFQWVZsc3ZWMFE?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "Round Payment Terminal “F360” Obtains EMV L3 Certification for Japan ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T09:30+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
   },
   {
    "id": "afbae6751842e961",
@@ -1582,7 +1754,8 @@
    ],
    "type": "release",
    "published": "2026-12-22T10:30+09:00",
-   "via": "Googleニュース「決済代行」"
+   "via": "Googleニュース「決済代行」",
+   "company": ""
   },
   {
    "id": "6a9f8dfe887e478d",
@@ -1741,6 +1914,19 @@
    "via": "Impress Watch"
   },
   {
+   "id": "1be101616c2fd55d",
+   "title": "Taiwan’s universal QR payment system, “TWQR,” expands from local stores in Taiwan to overseas markets; partners with Japan’s PayPay and Singapore’s NETS; and showcases its use in South Korea and for regional development at FinTech Taipei 2026",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4Z3RiNU1pUzZBX1ZheWpueDZob2piZWxWakczMktSWEt2MkY2R3JYUXFjUjRxOHZtNGJ5M2wxWUZTUEJPd2VmbXpGQzYya21mWU91bkdRcUJmZE5XMkE?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "Taiwan’s universal QR payment system, “TWQR,” expands from local stores in Taiwan to overseas markets; partners with Japan’s PayPay and Singapore’s NETS; and showcases its use in South Korea and for r",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-22T08:00+09:00",
+   "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
    "id": "7c32a5f2633d64fc",
    "title": "【池田市】市役所の証明書発行窓口、キャッシュレス決済に対応し利便性向上へ。",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CU1dSOWJObmFQaG55VFV5S1lIcFkySm9sM3lZd1lza0R3OGlTeG9BMU1SQ0IxSkZSZXdiOFN0QUdnTUVLOHZHNVBKM284Y0VoUjVXRGtaQ0tGQQ?oc=5",
@@ -1772,6 +1958,19 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NV2pMdE81dkdTb0Jjc2V5ejJ5MXlPREoyZHJvLUhXX1lCQWVlUWFLYU5TcTdIY3FfbXB3c1JnUWdaeVdMQnlZdktiT3FyMjBGMjVzamU3SFpnU291?oc=5",
    "source": "U-NEXTヘルプセンター",
    "summary": "クレジットカード決済でのご利用について U-NEXTヘルプセンター",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T05:02+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "3014d33c4b0875f2",
+   "title": "【復旧】クレジットカード決済でのご利用について",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NV2pMdE81dkdTb0Jjc2V5ejJ5MXlPREoyZHJvLUhXX1lCQWVlUWFLYU5TcTdIY3FfbXB3c1JnUWdaeVdMQnlZdktiT3FyMjBGMjVzamU3SFpnU291?oc=5",
+   "source": "U-NEXTヘルプセンター",
+   "summary": "【復旧】クレジットカード決済でのご利用について U-NEXTヘルプセンター",
    "categories": [
     "credit"
    ],
@@ -39678,203 +39877,6 @@
    "type": "news",
    "published": "2026-10-30T08:42+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "28006a25c31e8a4d",
-   "title": "「現金でバスに乗れなくなります」いよいよ時期明示、あと1年！ 京王バスが「完全キャッシュレス」実証拡大、そして“現金終了”へ",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94by1tUWVvUWxKcGpSbUdraElsQ2wtb0cyMTlBZTJPSi1nUlJpb3RwYUh5dDQ1SldGN0J3ZzRPbk5DQTh1RUo3X0FhNUdaQ055RjJpaUc3bUM2WTgxaDZncFBrcUo2RDVIY2V30gFrQVVfeXFMT3hvLW1RZW9RbEpwalJtR2toSWxDbC1vRzIxOUFlMk9KLWdSUmlvdHBhSHl0NDVKV0Y3QndnNE9uTkNBOHVFSjdfQWE1R1pDTnlGMmlpRzdtQzZZODFoNmdwUGtxSjZENUhjZXc?oc=5",
-   "source": "Infoseek",
-   "summary": "「現金でバスに乗れなくなります」いよいよ時期明示、あと1年！ 京王バスが「完全キャッシュレス」実証拡大、そして“現金終了”へ Infoseek",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T08:42+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "a2c899af936372fd",
-   "title": "「初めてのクレジットカード」をつくった時期はいつ? - 新社会人は6割が見直し意向",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03djdrdnBnaG9IZWx1SGdIOFVwV1hiVUYzNEJuTUFEdmhPYTFPMDlYNGRaNlhzeFEwZE1aNmtvaVRQTTV2cUtVSnl2eTN0SFZBRHZtV09FcmNBMy1Q?oc=5",
-   "source": "マイナビニュース",
-   "summary": "「初めてのクレジットカード」をつくった時期はいつ? - 新社会人は6割が見直し意向 マイナビニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T08:40+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "5c55ade107294821",
-   "title": "【エブリイ】停止していた電子マネーきょうから順次再開 プログラミング言語ＰＨＰの脆弱性に対応 広島",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MSk9EdzFfSVB5VUwyYU11NFVJLUNFT0NOekpuVzZMWDVhWFkwTU52MXpLVlRucU44a2JjY2hnb2c5T3o5ZUxJcjgwY04wZG1tWlBZUVhfT0tBdWZKN1c0RWVtZXlaVFJJTmE5LVJSRWhEd9IBckFVX3lxTE5MSk9EdzFfSVB5VUwyYU11NFVJLUNFT0NOekpuVzZMWDVhWFkwTU52MXpLVlRucU44a2JjY2hnb2c5T3o5ZUxJcjgwY04wZG1tWlBZUVhfT0tBdWZKN1c0RWVtZXlaVFJJTmE5LVJSRWhEdw?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "【エブリイ】停止していた電子マネーきょうから順次再開 プログラミング言語ＰＨＰの脆弱性に対応 広島 ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T08:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "a149c414f4268238",
-   "title": "SBPS、加盟店のエージェンティックコマース対応を構想 AI購買の検証環境を開発、標準規格「UCP」活用",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45ZzlHQzRrWExYMlBIUlQ4Rk53bDB2YXhueEVZZkFxaGNQUTFrNlZUbm9JSHZCZlVSMUVDb2wxUm9xODlsM0RkcUY4WDhUZTd6Vl9yaEZB?oc=5",
-   "source": "日本ネット経済新聞",
-   "summary": "SBPS、加盟店のエージェンティックコマース対応を構想 AI購買の検証環境を開発、標準規格「UCP」活用 日本ネット経済新聞",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-30T07:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "b805fb5ea76fe6e5",
-   "title": "鉄道・バス・水牛車…広がるクレカ決済 交通系ICカードはどうなる",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jZjM2cmJ4MlhSZU9Jc05yTGpZV1hncXo0bDNJamE4ZTFyaF9Cek1FcVE1NWhNVHYxS045S2pPNXVDVXFnYWRPUXZUS0VOVmdpbTRuUElzM29ZU251eDFuOGFVRmZSZw?oc=5",
-   "source": "朝日新聞",
-   "summary": "鉄道・バス・水牛車…広がるクレカ決済 交通系ICカードはどうなる 朝日新聞",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T06:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "4fe19f09945ffc33",
-   "title": "鉄道・バスに広がるクレカ決済、最大手のJR東が導入しないわけ",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ycm9valBRQ08tMTlKWDFGR2FqcVRCMk1McUU3RTVScTdqVFNfcGE2a0E2dWFobm9VSm9HTzhfbVpVZVFQc3o1SndSOUs4dDN4NUVBdkNtZno2Y3lpWmd4VFRwSks4dkE?oc=5",
-   "source": "朝日新聞",
-   "summary": "鉄道・バスに広がるクレカ決済、最大手のJR東が導入しないわけ 朝日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T06:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "a4e79925e2214c76",
-   "title": "JR東日本の新コード決済「teppay」の上限額はなぜ30万円なのか",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QNERXdW5LRE5BR2N0VVJWS1NqTzFHU3NQVDRRajMxUEtZam9yUnVtakhnY255dEduZVI2Qk9mMjlUVWtmM0swc2tyaHl0YXc1RHZOSkw0YnNRay02QmhfTXB6dnpfNl9OeVE?oc=5",
-   "source": "日経クロステック",
-   "summary": "JR東日本の新コード決済「teppay」の上限額はなぜ30万円なのか 日経クロステック",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-30T05:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "c036b235ec469337",
-   "title": "「グッドスマイルカンパニー」 顧客2800人分のクレジットカード番号・セキュリティコードなど流出の可能性 公式ショップサイトに不正アクセス",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJMUpsRERqQzVGejN1a0Q4Vmo4aWlERm5RNGdjOVdRYVJrOS02M3REenRyNnlheFQtOXRzY0J0enVRaFlucHJsRnpydnZEak5HUlh0ZW1MYw?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "「グッドスマイルカンパニー」 顧客2800人分のクレジットカード番号・セキュリティコードなど流出の可能性 公式ショップサイトに不正アクセス TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T04:05+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d07b6615027b79d2",
-   "title": "JCBとハノイ・メトロ、都市鉄道へのタッチ決済導入で覚書［日系］",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TdE1uZkNFT2puUUVGV0ptVHF1TmVDMTBtLU1kbmlscEs1VEdjY05scUdGcnlCd1paN011Q0hmTHR0dzlTbHZsaTBqUUNQYkZ6WXBfZGdUY29IOTFqZWJYWWF1WQ?oc=5",
-   "source": "VIETJOベトナムニュース",
-   "summary": "JCBとハノイ・メトロ、都市鉄道へのタッチ決済導入で覚書［日系］ VIETJOベトナムニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-30T00:27+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e08929fff3bd0543",
-   "title": "ＪＣＢ、首都鉄道にタッチ決済",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA5cVBNQVFaS0hDRmhPdnNFWjdwdW9PT3QydDdVRmtEbll2UHdaRUxZX0ljSFdrNF9Vb2J2eGhxelEzUFVyeUE?oc=5",
-   "source": "NNAアジア",
-   "summary": "ＪＣＢ、首都鉄道にタッチ決済 NNAアジア",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-30T00:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "92a9d360ef80e443",
-   "title": "【画像】運賃半額！ 公共交通は「タッチ決済」がお得 初日の利用客からは歓迎と戸惑いの声も 熊本",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3SG8zOFpHRVlGVlRrbkhXTnE0NUNJWUpqcmVRd2VCdFYwRWxWX0h4X3R0R3ZtbXgtakxzWXNjdHBsRXZFV1RNYzh3NHlYSC1kWlpUNW5JSVBxd3pnaDZGVEpXZ1MwWl82WGtGTVJ5WEZ5NlU1MHJhQXRmb0I?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【画像】運賃半額！ 公共交通は「タッチ決済」がお得 初日の利用客からは歓迎と戸惑いの声も 熊本 ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T23:35+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "9abdf1ce542d5f96",
-   "title": "2千人のクレカ情報が流出か グッドスマイルカンパニー（共同通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05RExxdlFWV2RaOXJuV2V5bjFCNGF3OHZuZTBKRlktUVd4Rm1JMTB6dTBpVXVoWEcyNjRVcVJEeXdWaVFLWXJzdzR5QmllS3J5WDEtLXFZZ3p2Q1JQampwbDhyUUJONER1THZGYUVIeWt5czRYOTl5MTd2cE50SEU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "2千人のクレカ情報が流出か グッドスマイルカンパニー（共同通信） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T22:55+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "001eca6e003243dd",
-   "title": "グッスマ、２８００人のクレカ情報流出か",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOS3ZzMWhjRTZaSXY2NjRVVnJ2ZzNLZmV0YUxNajMyMTdTNl9ET2lxbDVnUzFfanN3Smg3MnNsaUtVM3NyRWxPOTJ0U25YcXFZbE9yM0g4T21PSWM?oc=5",
-   "source": "下野新聞社",
-   "summary": "グッスマ、２８００人のクレカ情報流出か 下野新聞社",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-29T22:29+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "30e56110ae75d781",
-   "title": "ハノイの都市鉄道におけるキャッシュレス決済の推進。",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdlVIWEQyaUZNX2hRMkFveGVoOTVNZkc1VDdlZFFGVlhEbDB4MzVxc2JmeU1keTRlUDlFa1NzUF95dE1ZU1liLWNSNnpHcjVzX1B1QV9PbGNOOUhmSWs0Rmc0eVRXQk83bFJZaWJyNzFnSHJiNl9neTdFbHVPcUk2eTBEWElWdmNHdjVJaU9UMVRkMXpJY2lnWkJ3?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "ハノイの都市鉄道におけるキャッシュレス決済の推進。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T20:47+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "4d35dbf8af27889d",
-   "title": "運賃半額！ 公共交通は「タッチ決済」がお得 初日の利用客からは歓迎と戸惑いの声も 熊本",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XQm1oTENHMW5lUGdZM05sTVpCdnR2dXZaYTR3aHNkM1hPWkVpdjc0dzZqNWN1R29xaDBPRG5hMGhFR1pWUzFPVkpnaXJlYlRpeUpjeld1NnNGYVJBQWdr?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "運賃半額！ 公共交通は「タッチ決済」がお得 初日の利用客からは歓迎と戸惑いの声も 熊本 TBS NEWS DIG",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-29T20:43+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
