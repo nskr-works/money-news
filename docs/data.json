@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:15+09:00",
+ "updated_at": "2026-12-26T23:24+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -952,6 +952,19 @@
    "type": "news",
    "published": "2026-12-25T11:00+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "3f8413e3312f778e",
+   "title": "楽天ペイ、新春おみくじキャンペーンを実施 最大10,000ポイント",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sZUVzekRzQ05yRnkyaEYyaDJyTldlZG0tVm4wcGVSZ2lDcVpIY0V5VnJ1UElMQXA5cnNDM2NjNThCWjRIZzMw?oc=5",
+   "source": "Dellows News",
+   "summary": "楽天ペイ、新春おみくじキャンペーンを実施 最大10,000ポイント Dellows News",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:00+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "f7fc966e5da6c27e",
@@ -39845,19 +39858,6 @@
    "categories": [
     "code",
     "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-31T18:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "d4dd66d95fa2ea05",
-   "title": "「teppay」×「ビックカメラSuicaカード」でお得！ 11月4日からキャンペーン開始",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2dHhMRVRxWF93VFNaaFppQ2RHT25iR3UtRl9WcThTbjA1VlBUem9ubWYwQWxBZjQ4cDl5S252U3Vlc0VxbnM4SGU5TG8yNHE4WkR0NEp6Q2RZaUJWTmFjaURBMmY?oc=5",
-   "source": "Excite エキサイト",
-   "summary": "「teppay」×「ビックカメラSuicaカード」でお得！ 11月4日からキャンペーン開始 Excite エキサイト",
-   "categories": [
-    "cashless"
    ],
    "type": "news",
    "published": "2026-10-31T18:00+09:00",
