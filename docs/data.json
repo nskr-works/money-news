@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:46+09:00",
+ "updated_at": "2026-12-26T20:15+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,19 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "08af5937da2ae39e",
+   "title": "三井住友カード×KFCでVポイント抽選！ 500円以上のタッチ決済で1,000ポイントのチャンス",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0UG9MSUc2OXFkeHQxTFBOYUR0c1Vfc09ONllac1FWczlub243WVVoUThPLUFvcXdCY2VMekd6dlVxZklKVUc1WmFqdGhKSFNk?oc=5",
+   "source": "DXマガジン",
+   "summary": "三井住友カード×KFCでVポイント抽選！ 500円以上のタッチ決済で1,000ポイントのチャンス DXマガジン",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-26T19:23+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "bfdf5a4e7a257204",
    "title": "KFCで最大1,000ポイント、三井住友カードのタッチ決済で外れても10ポイント",
@@ -1222,6 +1235,19 @@
    "via": "ITmedia Mobile"
   },
   {
+   "id": "7ed9d7b33bf93d1e",
+   "title": "dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？：スマホ決済のお得な活用術 - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hT3dPaGo5eHpGNTVrbXdLVnJKd2xSQi1tMUcwWS1vdzVKZ3RtZHJxOEVKMzJ0Wk9jVnlUWEljXzk2QUpTT3hfSWNOV1hJNXhCMkpBaHVrNkFaWjVoVTdfQVlqSi1XRDgzZ29sVG0xQdIBaEFVX3lxTE5mYmhUaDJKc2tXVDNQMmNvaGRNejBqMDRYU0ZzcnViLWhPWHQxcTI3ampLYnBJNDItSlk4NDBwZ3NVV1VIVDVDTzlReDZaeEVrVzlTUEJLejV0bDV4SWh3b1lOZ3duRU5N?oc=5",
+   "source": "ITmedia",
+   "summary": "dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？：スマホ決済のお得な活用術 - ITmedia Mobile ITmedia",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-24T19:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "61e028ad8544071d",
    "title": "宇都宮市上下水道局、利用者の氏名漏えいを確認 決済サービスに不正アクセス",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80dzVlTkxEMDZ5SzdneUZpYUhhQ2dLeDJtU1RZZXZFWXZ5Wll5cnVfR3NXMTB0M3gzZkY5cWJIRE8xeDZnZ2xxZEs4Q1NVbnVBeXp3VFhlLXRDR2M?oc=5",
@@ -1903,6 +1929,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "d56e9367fbf453c2",
+   "title": "ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TdHd6T1pKdlZQeUZoLWwzeVhPNDQxd0NnLTNIbmtITWdsR3B2eTVVeUw3YW5QM2hGV2J5Y0wzbDRVQ2ZjVWp0MUZSXzcybGdnYzRXbHNiZTUyVG44WXd4VVdmckJMSXFZTVpoWXRPWlk3VjkycHc?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得 ニコニコニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T12:12+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "f5344922142b5594",
    "title": "PayPay、iPhone版の対象をiOS 18以上へ",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2167221.html",
@@ -2022,6 +2061,19 @@
    "type": "news",
    "published": "2026-12-23T08:42+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8a57b9dcd54f349d",
+   "title": "秋田県秋田市の対象店でau PAY決済、au PAY 残高を最大30％還元",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55RUo4OGJldURiWFFnaDJNNkFmYW5vQmFMM21tVnhxeVhTbDV4ZUFFRjlYSGNuajQ1NE0yTEFXdnd0VUpqQVFlTjk0Q1pNSFhZMC01bktyNFlrTEVISEE?oc=5",
+   "source": "au PAY magazine",
+   "summary": "秋田県秋田市の対象店でau PAY決済、au PAY 残高を最大30％還元 au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T08:35+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "382b346c58f6eb97",
@@ -3123,6 +3175,19 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUURkdDVSYVNIbDhHamJJbHp0ckcxV0J1Zi1SWjJSZWxFUDJjSThYYm5yVVRiQmRmQTJ3T1JzUF9zQ0ItR2hBQkFkTUViVlZpM2pFOHU3angtZ3lPN3c?oc=5",
    "source": "日田市",
    "summary": "税務証明の支払いにキャッシュレス決済が利用できます 日田市",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "716710a8c33a3d55",
+   "title": "各種税証明書の交付等にキャッシュレス決済が利用できます",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwdlU0U3l1M0xmTW9lRVB6Zkt1Z2F4QkNKSUttWFQwaFA2VkJfQWE3aEM2d3hRbkxKRU54YVZzY0RSYUU2TXRpV3UyV3djVm1NQ2thS0Q5QnJVVThEQndQSGNRbDUxWkNVUWVUVmdiTHU2WWtpbmc?oc=5",
+   "source": "西宮市",
+   "summary": "各種税証明書の交付等にキャッシュレス決済が利用できます 西宮市",
    "categories": [
     "cashless"
    ],
@@ -39797,73 +39862,6 @@
    "type": "news",
    "published": "2026-10-31T18:00+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "0f1d16f5f5b72c56",
-   "title": "海外での支払いは現金・クレカでない「キャッシュレス」最新事情 【香港・中国編】（シカマアキ） - エキスパート",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjRVeDJ6SmlyeG9UMkZyV3NEQzYwMkoyYjZWUGtLOTl5ei1SRG1memxvSW1xMjFxOWxqN1VGQ0hVRjVYN2lQX2s1MzNaRXJiUVpFSW5GVmk2bXRSdTU4cHRXVERyblFqVkpKLURqdjY2TjZwRGRjX001bVVYZkZxSTVnUHl0LWhL?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "海外での支払いは現金・クレカでない「キャッシュレス」最新事情 【香港・中国編】（シカマアキ） - エキスパート Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T16:49+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "fd4da08a8c04f1c3",
-   "title": "2027年11月の現金取り扱い終了に向け加速！ 京王電鉄バスが完全キャッシュレスバスの実証運行を全路線エリアへ拡大",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFekQ4cDQwdU1NRlRFV09pS2VFd3JnY2c0UXdTeE9pd0JrcXdqeDExdnhsQmhhSzExZlpoa0hsM1NEcE1hMkdwckdUZkh5Zw?oc=5",
-   "source": "DXマガジン",
-   "summary": "2027年11月の現金取り扱い終了に向け加速！ 京王電鉄バスが完全キャッシュレスバスの実証運行を全路線エリアへ拡大 DXマガジン",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-31T16:32+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "58bc49e5e84d7c6e",
-   "title": "１人２万円分の電子マネー給付 吉備中央町 物価高騰対策",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTy1VSHpMSDlRYjZtMEx3azZ2dDdra1d2c2N2Ui1yRk1VdFVlejg5Z1VLaE9nX3ptZ2VhOW5XSXNIMmVqXzhXblRWRk00dUNWbUE?oc=5",
-   "source": "山陽新聞",
-   "summary": "１人２万円分の電子マネー給付 吉備中央町 物価高騰対策 山陽新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-10-31T16:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "933ecfae31157bb8",
-   "title": "新社会人におすすめのクレジットカード12選【2026年最新】失敗しない選び方と作るタイミングを解説",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42V0dLSWExXzQ0WjNQM09sSG9uOU84ZEhzbTM2MWxMZk9aZDQ0YnhPMTZTd3lCYmRiWkFRR2xwUkM3T2ZMVVh2czVXdGxTVTl6WmF5aEd6eWlLSjdWSE85dkFn?oc=5",
-   "source": "投資情報のフィスコ",
-   "summary": "新社会人におすすめのクレジットカード12選【2026年最新】失敗しない選び方と作るタイミングを解説 投資情報のフィスコ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T16:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d71ad7beff9f2794",
-   "title": "「au PAY プリペイドカード」×Google Pay タッチ決済で最大1,200円相当還元！ 10月30日から11月29日まで",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bDF1b1B4U09Jc1g1dHVKWGFmdTdhNWZobkhocnNIbnhKT0Y5RGpQR1p0WXU4Y3o2TDRWQUJBLVViX2dfdFYwU0h2T0t3dlJmUzZwQzF6dWlvdU1zRnNpS2pQRFJjSldPVGc?oc=5",
-   "source": "AppBank",
-   "summary": "「au PAY プリペイドカード」×Google Pay タッチ決済で最大1,200円相当還元！ 10月30日から11月29日まで AppBank",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-10-31T13:21+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
