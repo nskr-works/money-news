@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T20:25+09:00",
+ "updated_at": "2026-12-27T23:45+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -69,6 +69,19 @@
    "type": "news",
    "published": "2026-12-27T12:10+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "4279a031e6931856",
+   "title": "【Pontaパス公式】au PAY（コード支払い/ネット支払い）で12月はポイント最大14倍！エントリー必須",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PM1JJTVp0UG5JZnV5dzFGUmlfYktUM3drREQwMVViSnI3a0FDc2I0bGNPTVVtN2JqSUQzMXdBVElodDJhVU5ZYlRiS2NoV1JQMFhKZzEtVmFVUm1lMm9pcmF4NkhPTmVwLWhjTEhn?oc=5",
+   "source": "au Webポータル",
+   "summary": "【Pontaパス公式】au PAY（コード支払い/ネット支払い）で12月はポイント最大14倍！エントリー必須 au Webポータル",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-27T12:10+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "1d857ab721b84379",
@@ -3474,6 +3487,19 @@
    ],
    "type": "news",
    "published": "2026-12-21T15:52+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "634fea468ca82d30",
+   "title": "服のタカハシ全店でau PAYを使うと100円割引クーポンがもらえる",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EMkZnSFRvZXV3Vm9KS1JWRFRWdVpIYm5TMlRSR2N2NkJ5RDQwbnVaQmJDQ3pJbzNBVlB0anUwUFVYR1BIalhILU1haGhDMnJXYVRzR1liX3hTMklPM0E?oc=5",
+   "source": "au PAY magazine",
+   "summary": "服のタカハシ全店でau PAYを使うと100円割引クーポンがもらえる au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-21T15:27+09:00",
    "via": "Googleニュース「コード決済」"
   },
   {
@@ -39836,34 +39862,6 @@
    ],
    "type": "news",
    "published": "2026-11-01T14:33+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "949af2802df4baf3",
-   "title": "「北欧はクレカやスマホ決済ができない人を社会から排除する勢いが凄いらしい」店の多くが現金不可、現金を預けたり下ろす場所もほとんどなく凄い手数料を取られると聞いた",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yQmtISEpvU0RIdUJmcS15cE9sQnZnQlVKdVJHU2RLWjZZWjVpeTdoZjZBS1VQYjdFUjFUOFprcFRmdEJEWlE?oc=5",
-   "source": "Togetter",
-   "summary": "「北欧はクレカやスマホ決済ができない人を社会から排除する勢いが凄いらしい」店の多くが現金不可、現金を預けたり下ろす場所もほとんどなく凄い手数料を取られると聞いた Togetter",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-01T14:31+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "c575bc7e260185d6",
-   "title": "全東信が破産 カード決済代行、未払いで混乱 赤字でも銀行は融資継続【やわらかゼミ】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wdkozenFZRkZpNnlKZGhqZFlFenMzcDJyWGxIcmJfNzJzMnJKaHZGdXp6dGFyQko0ME1TcDJ5SnB4b3FNOFBiNWZvOGVCZw?oc=5",
-   "source": "静岡新聞DIGITAL",
-   "summary": "全東信が破産 カード決済代行、未払いで混乱 赤字でも銀行は融資継続【やわらかゼミ】 静岡新聞DIGITAL",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-01T11:05+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
