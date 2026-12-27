@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:43+09:00",
+ "updated_at": "2026-12-27T20:25+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,20 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "2e80d5404b0e8445",
+   "title": "楽天ペイの「楽天カードタッチ決済」、終了日時が決定 2027年2月15日13時まで、Google Payへの移行を",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54M0FWdDhlRUhrSEl2NHpCREJqdzV6N0tOMXd3RzZ5QWVjUnY4NS1LZkNkY3pid0RabGVQbm9XLWEtUnlMVjJiUjRBZUE0TEZCeElzTE1wVDlNRGlQT3pJ?oc=5",
+   "source": "Infoseek",
+   "summary": "楽天ペイの「楽天カードタッチ決済」、終了日時が決定 2027年2月15日13時まで、Google Payへの移行を Infoseek",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-27T17:20+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "af2325295fdf0cd0",
    "title": "【愛媛・松山】SUMiTAS松山南店、全68店舗中で仲介契約件数「第1位」を獲得",
@@ -320,6 +334,19 @@
    "type": "news",
    "published": "2026-12-25T22:36+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "83b6f906c5f4fe40",
+   "title": "U-NEXT HOLDINGS 、SBI新生銀行 傘下でクレジットカード・リース事業のUSEN FINANCIALを子会社化",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41clJpd0xqVGpVMmx1d1pLQUxEQVVnR05rWE5lckxmRjdEcXZBUkZIRGs4SnJGa0xtVlZ1N2ZveXprZjRZUW83XzFn?oc=5",
+   "source": "M&A Online",
+   "summary": "U-NEXT HOLDINGS 、SBI新生銀行 傘下でクレジットカード・リース事業のUSEN FINANCIALを子会社化 M&A Online",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T22:36+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "c2697dbe438567a5",
@@ -1060,6 +1087,20 @@
    "type": "news",
    "published": "2026-12-25T11:00+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "6b74e283302dc9ac",
+   "title": "PayPayポイントアップ店に5ネット加盟店が順次追加！ ＋0.5％上乗せでも曜日・年齢条件確認",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hWkJxM1RLUFU1WU95Q0YtVGRPOUJHYXVUNVlMRnpBWGNzTXltajN2TWVRalMtSFFjRFNxWk1YcHlhcUN3SVdwWUZB?oc=5",
+   "source": "DXマガジン",
+   "summary": "PayPayポイントアップ店に5ネット加盟店が順次追加！ ＋0.5％上乗せでも曜日・年齢条件確認 DXマガジン",
+   "categories": [
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-25T10:51+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "f7fc966e5da6c27e",
@@ -2601,9 +2642,10 @@
    "categories": [
     "code"
    ],
-   "type": "news",
+   "type": "release",
    "published": "2026-12-22T14:30+09:00",
-   "via": "Googleニュース「コード決済」"
+   "via": "Googleニュース「コード決済」",
+   "company": "株式会社ラクーンホールディングス"
   },
   {
    "id": "8790576e0333d77a",
@@ -39823,47 +39865,6 @@
    "type": "news",
    "published": "2026-11-01T11:05+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "beffe2771b7f8506",
-   "title": "au PAYプリペイドカード、Google Payのタッチ決済で最大1200円還元 3回利用で実質最大20％",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xN1F1VDd5N01UU1h4aWVraFBTSEVZekhISmI1UUY2R3dWaUFzLWF6MUYweGxVakNiZ1JBazJxejNxMFBWNklUOEQxRmtzNHJjR2I4TUE4M25qdFRZcTdj?oc=5",
-   "source": "Infoseek",
-   "summary": "au PAYプリペイドカード、Google Payのタッチ決済で最大1200円還元 3回利用で実質最大20％ Infoseek",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-01T10:28+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f104ac3b50aed1c5",
-   "title": "固定資産税はクレジットカードで払うと得か損か？令和8年度の第3期は12月28日が納期限、1回3万円なら手数料205円で還元率約0.68%以上が目安（東京23区内） 固定資産税12万円をカード払いすると？還元率0.5%と1.0%で計算した「手数料との差」 | 概要 | LIMO | くらしと",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GWmJ3eTBCZG02dFFtcGZBT2lNM0R5Ny0zaGJqM01UNUV1ZjFlY0F6T3A2cnRGcXZwWTI4c1hHUU5oelNMXzFiX242Mm8?oc=5",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "summary": "固定資産税はクレジットカードで払うと得か損か？令和8年度の第3期は12月28日が納期限、1回3万円なら手数料205円で還元率約0.68%以上が目安（東京23区内） 固定資産税12万円をカード払いすると？還元率0.5%と1.0%で計算した「手数料との差」 | 概要 | LIMO | くらしと LIMO | くらしとお金の経済メディア",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-01T10:09+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "fb245136be218c04",
-   "title": "Global Blue、銀座にリファンドネットワークの拠点を追加",
-   "link": "https://prtimes.jp/main/html/rd/p/000000028.000022577.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[グローバルブルー・ティエフエス・ジャパン株式会社] 銀座エリア周辺の加盟店でのお買物分も現金払戻が可能に 免税ショッピングのグローバルリーディングカンパニーであるグローバルブルーの日本法人、グローバルブルー・ティエフエス・ジャパン株式会社（本社：東...",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-11-01T09:51+09:00",
-   "company": "グローバルブルー・ティエフエス・ジャパン株式会社",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
