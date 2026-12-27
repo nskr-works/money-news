@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:00+09:00",
+ "updated_at": "2026-12-27T14:48+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "1d857ab721b84379",
+   "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
+   "link": "https://prtimes.jp/main/html/rd/p/000000054.000098762.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[パパゲーノ] 「生きててよかった」と誰もが実感できる社会を目指し、就労継続支援B型事業所「パパゲーノ Work & Recovery」の運営や障害福祉現場向けDXアプリ「AI支援さん」の開発を行うパパゲーノ（本社：東京都杉並区、...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-27T11:15+09:00",
+   "company": "パパゲーノ",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "35210b930779d5f0",
    "title": "ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ大阪やヤマウチセルフに対応",
@@ -39848,19 +39863,6 @@
    "type": "news",
    "published": "2026-11-01T05:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "2c6505b7b45686ec",
-   "title": "日本企業の弱さ露呈で「狙われやすくなった」…闇サイトで日本に高まる関心、「クレカ１件３８００円」で売買か",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XM3ZRVVRUY0dxblpicWE3bF9laDZsM2xENEVHazBjSWFfTW50a2l2WVhqTnd5eWw0cVdtLVh4UEFpRTEtdTNVOWhwb3Y0VEpVcGl5T0hoR01CYkdhQTllOTJYcHRnZw?oc=5",
-   "source": "読売新聞",
-   "summary": "日本企業の弱さ露呈で「狙われやすくなった」…闇サイトで日本に高まる関心、「クレカ１件３８００円」で売買か 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-01T05:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
