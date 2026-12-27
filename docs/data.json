@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:48+09:00",
+ "updated_at": "2026-12-27T16:43+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,33 @@
  "topics": {},
  "items": [
   {
+   "id": "af2325295fdf0cd0",
+   "title": "【愛媛・松山】SUMiTAS松山南店、全68店舗中で仲介契約件数「第1位」を獲得",
+   "link": "https://prtimes.jp/main/html/rd/p/000000088.000055149.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社アート不動産] 株式会社アート不動産（本社：愛媛県松山市、代表取締役：吉田 宏）は、当社が運営する「SUMiTAS松山南店」が、2026年7月からの期（同年11月までの累計実績）において、SUMiTAS全加盟店68店舗中で仲介契約件数...",
+   "categories": [
+    "psp"
+   ],
+   "type": "release",
+   "published": "2026-12-27T15:00+09:00",
+   "company": "株式会社アート不動産",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "bd08554fc9ec1ea9",
+   "title": "2027年のお年玉、平均は2,929円 - 7割が前年と同額、電子マネーは3%",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41eFRxd0Utb2dYcnZKdkF5NFFINVdpZVNOa1RpNXhLeVE5QkFHT1N2MzBHLVFCT2tDdk5RbmwydzRSSkxtS0FSUE5WWUpTZWpubjkxbG9hTEk1MnRE?oc=5",
+   "source": "マイナビニュース",
+   "summary": "2027年のお年玉、平均は2,929円 - 7割が前年と同額、電子マネーは3% マイナビニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-27T12:10+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
    "id": "1d857ab721b84379",
    "title": "障害福祉現場向けDXアプリ「AI支援さん」、クレジットカード決済に対応！月ごとの利用内訳や請求書もアプリ画面内で完結・確認可能に",
    "link": "https://prtimes.jp/main/html/rd/p/000000054.000098762.html",
@@ -41,8 +68,7 @@
    "type": "release",
    "published": "2026-12-27T11:15+09:00",
    "company": "パパゲーノ",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
   },
   {
    "id": "35210b930779d5f0",
@@ -1426,6 +1452,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "46f625c0f242d7b3",
+   "title": "広島・和歌山・兵庫でd払いキャンペーン",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5KelJKYlJEVGttcGROUTEyU0dpbWZJNzc3N3d5ZXh2SnY2R3NJNzZGTlFDLXQ0RjJsSFdtNmtXWHY4c25ram5R?oc=5",
+   "source": "Dellows News",
+   "summary": "広島・和歌山・兵庫でd払いキャンペーン Dellows News",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T15:10+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "b2b297a74936d335",
    "title": "PayPay、「こどもNISA」のつみたて購入で10％ポイント付与 27年1月～",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2167617.html",
@@ -1676,6 +1715,19 @@
    "via": "Googleニュース「クレジットカード」"
   },
   {
+   "id": "df09d9f388b48ceb",
+   "title": "クレジットカードまたは銀行振込でUSDT（テザー）を購入する",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xQnNIZ0FsNHVJRFptQ0lQMm5RdVNkbHg2RHRLdl9LV3paeS1MejQtdHhmWEMwWDlfODdkVW4zTVFHTHJyX2xSNEh0alQ?oc=5",
+   "source": "Bitcoin.com",
+   "summary": "クレジットカードまたは銀行振込でUSDT（テザー）を購入する Bitcoin.com",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T02:15+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "8c21d98f594470ed",
    "title": "「大阪限定Visaのタッチ決済キャッシュバックキャンペーン」でお得にお買い物！Visaのタッチ決済の新CM「Visaちゃん」篇を7月15日より公開",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96NG9wYjZhZ1JEM3lwZDZfeGpyRHZGR1BycUNqcHAtY2RGM18xQ2pnd3Fxb0xVTEl5MUtYLU8tQmZ4QWZ1UndoLThDekZtQ3kxendzVVFXQ0VCa2hxNzkzRXBFS2V2ZEFhcEZN?oc=5",
@@ -1873,6 +1925,20 @@
    "type": "news",
    "published": "2026-12-23T17:00+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "92ea262ff824a62e",
+   "title": "Pay・QRコード決済の種類一覧、主要スマホ決済を比較表でまとめて解説",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVE1kQVZLako2M3pDNWlBVkFHNkxZMU1XVmQ0YzdEdkxyaGtuNUhoRFBXSERHTWhZTlI4QnhueVdHeW44ekVJd1NHSUplaHhMOWpXMWJpdW1DeHp1ZWF5M1p3c1NvbzdkNkxOYkNxcEJaRDJENFlFR0lSc2w5bjVCMEpaTmVkQmJaRWRQc2Uya0RBbFI3NlBuVEZRRlhXdDFi?oc=5",
+   "source": "オトクレ",
+   "summary": "Pay・QRコード決済の種類一覧、主要スマホ決済を比較表でまとめて解説 オトクレ",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "30406c2bf931e014",
@@ -3315,6 +3381,19 @@
    "type": "news",
    "published": "2026-12-21T17:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "dfb33e86bb9fa695",
+   "title": "クレジットカード不正利用対応強化に関するお知らせ",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VR09hSlM5TktTRFN6bVVzTzA3QUxac2tKb0VOUG4wSWRrM190VEkxSC1TVnpMT2pkX1I1Y3VrT3N0cjB0X0JqSi0wRmxnRE9oZ3pHbw?oc=5",
+   "source": "株式会社エアトリ",
+   "summary": "クレジットカード不正利用対応強化に関するお知らせ 株式会社エアトリ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-21T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3e590acea89ee3de",
@@ -39785,84 +39864,6 @@
    "published": "2026-11-01T09:51+09:00",
    "company": "グローバルブルー・ティエフエス・ジャパン株式会社",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "72f9d7eaeea5037a",
-   "title": "コード決済「テッペイで」と言うのは恥ずかしい？ コード決済はサービス名を言わなくても使える（菊地崇仁）",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YMks1Y2dubGVsV0pMY0FLbl9ORWVRcFFkeEZDSUw5VkJ3Yk9mY1dyZ2NaVjhMQ2xkTmxWNU9VWDNxY25sQXg3RnVMZGNGckQtNUZ1M1pXUmhlaHotdG1z?oc=5",
-   "source": "Infoseek",
-   "summary": "コード決済「テッペイで」と言うのは恥ずかしい？ コード決済はサービス名を言わなくても使える（菊地崇仁） Infoseek",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-01T09:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d5ab9403e8032d40",
-   "title": "楽天ポイント、NEXCO中日本のサービスエリア約400店舗で利用可能に 12月1日から",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2152062.html",
-   "source": "ケータイWatch",
-   "summary": "楽天ペイメントは、NEXCO中日本のサービスエリアやパーキングエリア内の約400店舗で、12月1日から「楽天ポイントカード」が順次利用可能になると発表した。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-01T09:00+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "b992ca2b246eeacd",
-   "title": "三井住友カード保有者、Olive入会で最大1万ポイント スマホのタッチ決済20％還元",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jMDdsWmlMdUtSdVVWMWFUVTlKQmplYlFVTDNMU1B3TTlmamkwVU94LXJzTUE4aWMwWXBZOWhLcWZxX1R0V25mWWFXQ05RZw?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "三井住友カード保有者、Olive入会で最大1万ポイント スマホのタッチ決済20％還元 ポイ探ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-01T07:26+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "527321e71315d15d",
-   "title": "熊本で開始「クレカ乗車で運賃半額」割引制度の今後を考える",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93Q25BSllMVUJ0NWczTF9icnBjY2p2RDFCUEREVkFXQk5nQ2dab0tvUk52OG1sUU53dWFVakE2TlFOWk9lRmc2MGRfMFVYeXpJaTYtTFZuc3pDV1EtR2x5Yi1ReXhKSlFEdVRvVThBcEVyWTladXJQcVpRUmNsNUE?oc=5",
-   "source": "毎日新聞",
-   "summary": "熊本で開始「クレカ乗車で運賃半額」割引制度の今後を考える 毎日新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-01T06:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1c227cf335767a85",
-   "title": "「アナログナース」を見てデジタルを考えた…那須田灯の「AIを嫌い、タッチ決済を嫌い」が小気味いい",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Z2dKVjdpekJHSjEwNmhCejc5UUlxZFpkUmRQLWVJRzRlRm9NbVozck82V2VkbjJ2RjRiNTEyeXBkb0M5eldUZHJYOXNrdkdUa3JqVnBScDlxMmRZbDdNM1pZenJVR3c?oc=5",
-   "source": "日刊ゲンダイDIGITAL",
-   "summary": "「アナログナース」を見てデジタルを考えた…那須田灯の「AIを嫌い、タッチ決済を嫌い」が小気味いい 日刊ゲンダイDIGITAL",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-01T06:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "89aa69620d58e887",
-   "title": "青切符反則金、キャッシュレス化 来年７月以降、ＱＲコード読み取り選択",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QTFJhWEdpVjZqS0NBZWQ0TmlKTmpLUlFjUTVHNWZ5QWwxNHZ5R0FoOWF2RGZrX0J4OTlyaXByTkdjSEZMXzRvbVZmUEQ2MDBNeE5iVlppOHA2dDVv?oc=5",
-   "source": "朝日新聞",
-   "summary": "青切符反則金、キャッシュレス化 来年７月以降、ＱＲコード読み取り選択 朝日新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-01T05:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
