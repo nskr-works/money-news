@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:24+09:00",
+ "updated_at": "2026-12-27T10:00+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,34 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "35210b930779d5f0",
+   "title": "ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ大阪やヤマウチセルフに対応",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xSThTdmlBNU50UVBEM01HdWNRZjVTR2RiMUc3RVNfTFFZdkw4UUtPb2d5dVBkWjYybjVtWGc2SlBQTngwcDllaGRQcUdWbGhaOF9UbXVoX3JHMWhuNDhTMHZSdnBNSm8?oc=5",
+   "source": "ケータイ Watch",
+   "summary": "ドコモ「dポイント」「d払い」の加盟店拡大、セレッソ大阪やヤマウチセルフに対応 ケータイ Watch",
+   "categories": [
+    "cashless",
+    "code",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-27T06:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "f256248488b7bd5d",
+   "title": "スマホ決済再入門、もう支払いで戸惑わない！",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZk9RQ0dBZXVSYXpzRG5fUW1FR1Nsbm0zQ0lxUzRhbF9IUTU5LUxneVFWNjhqdmo0bTNrbDlpQXl3TlpDZVdpRXZOUjh6T1luQmxsd19MZTlkeDBEdWRLSF9kQUVEbGZrR3BoRVlkUXpmWnhobmMtQkw2VXpiWHZOWXYyV04tN2UybzBkaFRBRG1kMGFSVzdZQkhmT3poSVI3RHNpZUhESWkyVDkwOGNwWXlwZE1ndVlwNlRLdy13MG42dmpJWjh4NExLX0JYY0FNX2RySjF4bzVvclNrOV90dzVMcjJSNk84Wjdv?oc=5",
+   "source": "日経クロステック",
+   "summary": "スマホ決済再入門、もう支払いで戸惑わない！ 日経クロステック",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-26T20:30+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
   {
    "id": "08af5937da2ae39e",
    "title": "三井住友カード×KFCでVポイント抽選！ 500円以上のタッチ決済で1,000ポイントのチャンス",
@@ -488,6 +516,19 @@
    "type": "news",
    "published": "2026-12-25T17:00+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "42222d2901e80993",
+   "title": "プライオリティ・パス付帯クレジットカードおすすめ比較17選｜同伴者・家族が無料なのは？",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RdlRidzV1T1NsZEtjN1R4bHBRWFVsY0drQzZsMklHeWFlSjhNNzVyRkxEZi16amIzN0N6bmNyMUFVc0lvR1dyZEhfSVEzQ2MwUElpVWVyblU5Nm5WdnY3cw?oc=5",
+   "source": "株探",
+   "summary": "プライオリティ・パス付帯クレジットカードおすすめ比較17選｜同伴者・家族が無料なのは？ 株探",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "9f2cdd869b9ee807",
@@ -967,6 +1008,19 @@
    "via": "Googleニュース「コード決済」"
   },
   {
+   "id": "4d4caca3238eb1fb",
+   "title": "Walmart、NFC非接触決済の拒絶を10年以上経て終結へ――2027年初頭までにApple PayとGoogle Payを完全導入！",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZndUSUp3a2kyWFd4c0pPc2d3UG9IejZ3STlQeGNkd2lpTTRZSmhlSXhtS0YzbTcxc0JTV0ZFQjJhXzhYOXFaTVptNWJnT0pNRXNBcjdYOG1obXBYQWVGMlBLQVhhSnJUeVpDRllIQQ?oc=5",
+   "source": "mashdigi.com",
+   "summary": "Walmart、NFC非接触決済の拒絶を10年以上経て終結へ――2027年初頭までにApple PayとGoogle Payを完全導入！ mashdigi.com",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-25T11:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "f7fc966e5da6c27e",
    "title": "POSデータ活用で販売機会損失の発生を推定する新技術で特許取得（TMN）",
    "link": "https://paymentnavi.com/paymentnews/188985.html",
@@ -1302,6 +1356,19 @@
    "via": "PR TIMES 新着（直接）"
   },
   {
+   "id": "b44cb4e2c3055a2b",
+   "title": "即日発行クレジットカード21選【2026年最新】すぐ使えるカードを紹介",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yTEJBNFBPd2dIY09PMXVKNHh2UmlSNDQ5WkRJb2tQWloyOS1qS0hqbi1VMWRfeDAxVjc4N2Q4MmhxTUJMVnJuREhVejNNN0xjOVl5aTF0ZXZ3bG5XVGRGY2diOFU5ektjOXc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "即日発行クレジットカード21選【2026年最新】すぐ使えるカードを紹介 ペイメントナビ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "294315348786c65c",
    "title": "サイネージ広告の視聴者の心理状態を推定する新技術で特許を取得",
    "link": "https://prtimes.jp/main/html/rd/p/000000106.000064450.html",
@@ -1381,6 +1448,19 @@
    ],
    "type": "news",
    "published": "2026-12-24T11:49+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5f790d3387eba467",
+   "title": "【2025年版】おしゃれなクレジットカード9選｜高級＆キャラクターデザインおすすめ",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHFNd0RMbWU3eThudlVadVZ1UzgxMTJYcFBjOHhtam5OY2dSN3dQM1VvaGpHMUNXZ1JDSWV1SW5nV1V4ZVJ1cURNcjlJeGNCLUl2T1lIT050bDRyQmNIektUbmhKQlk4SzBSR0ZfdEVYSzk4aVVqc0FrLXU1ZkVZZEY3czlaSHdfb0lNdG0yeC1iemo0dXdNdjlwNVU5b0J2?oc=5",
+   "source": "ライフハッカー",
+   "summary": "【2025年版】おしゃれなクレジットカード9選｜高級＆キャラクターデザインおすすめ ライフハッカー",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T11:43+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -1765,6 +1845,19 @@
    "type": "news",
    "published": "2026-12-23T17:06+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "8728444e25a283ff",
+   "title": "おすすめのPayサービスは？種類と利用方法、還元率を比較！PayPay、楽天ペイ、d払い、au PAY、メルペイ",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WOTVabnF0RURrVEJVbTdPZExENkhXeXBSNnRXejRXNkE5ZTRXZ0Y1dnhQazE3d3hhQ2FNSXhCXzktLUplX3F2aG1MTE04c1E1cHhPTW5ya3RfTXhYUHNsRFR2a1ZpZURabm9ydklXRDRWdHZ0RWc?oc=5",
+   "source": "オトクレ",
+   "summary": "おすすめのPayサービスは？種類と利用方法、還元率を比較！PayPay、楽天ペイ、d払い、au PAY、メルペイ オトクレ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "30406c2bf931e014",
@@ -39768,100 +39861,6 @@
    "type": "news",
    "published": "2026-11-01T05:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "437055e81dbc3135",
-   "title": "窓口でキャッシュレス決済ができるようになりました",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96cU12OE02VmFMS0hLaFR2WGdmaEdjdTJVa2ZxejFZd19nVXBxbGg3S3V4azVKeWJUV0tYcnN6RV9EWkpSY3g1dHlsZGdUdU1GTWVBT2hPNnVIQU4ya3dTZU01N3BuVGFSZmRrSktKT1NTWHc?oc=5",
-   "source": "大熊町ホームページ",
-   "summary": "窓口でキャッシュレス決済ができるようになりました 大熊町ホームページ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-01T00:21+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "a7c43a27c7d510aa",
-   "title": "クラブツーリズムでも約432万件の情報漏えい可能性 パスポートやクレジットカードは含まれず 詳細を調査中",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zbVB3bGRlUk1hWmlBSm93Q1BXdk0yZFFVTmRsc00tNXh1Z0o0d2hUR2l6VjdtTFVtdHFNRjNtMVV1UllqRzZoMnJZMHViVUVCaTNGYi1Qdw?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "クラブツーリズムでも約432万件の情報漏えい可能性 パスポートやクレジットカードは含まれず 詳細を調査中 TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T21:27+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "5b735659cc061680",
-   "title": "道南バス全128路線で「クレカ乗車」が利用可能に！ 胆振MaaS実証実験が11月10日から開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wYmVKU0dsbzhYSGliVzlJS3dKaXVxSHRERS1UT0xveFNLZWJNcm1xWmc5TExtRzRQZHNjVkZvcV9uRDZ2ZXFsRG80SW14NjB4WDdDdjd5eUx1V0pLbDUwZVRzVHFQUk1rMWc?oc=5",
-   "source": "AppBank",
-   "summary": "道南バス全128路線で「クレカ乗車」が利用可能に！ 胆振MaaS実証実験が11月10日から開始 AppBank",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T21:16+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0d238ed0900fc25f",
-   "title": "【相次ぐ個人情報流出】超人気配信者がクレカ不正利用で1069万円被害…取り返すこともできない“本当の地獄”",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVlJlWmM2WUxGNHU1ZHRVRl85N1dNYkUweVQ5Y3phcnJhTlhWQ0d3Y05neTRNclc3V2VGOFhSeG5iOHZZREkwTlk2Y0tTSW9uS3pZdTFaOUxPRnJlV3dRSDVLYl9rTHcyb295a2k2OVlPY05KaXpIeHRWQnNRN2lFVNIBhgFBVV95cUxNei1fWTh3WkRMRVJ1Y0dmQlU3X20wZGJVdDJ5RkNvNEZTRFhxMlZtT21RV1R5dEp3N09wVnpKenl1VGtibGNpUUlFNnVIVG1KMm5jZUItb25rRjRNaFpwZWNhWk5KYkdJNmd2RGZweU8tM1ZUTERrckR4RUtFeUkyZEVlVFNWQQ?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "【相次ぐ個人情報流出】超人気配信者がクレカ不正利用で1069万円被害…取り返すこともできない“本当の地獄” ｄメニューニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T20:10+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "d31d00ea5bc58f09",
-   "title": "【愛媛・松山】三福社宅サービス、日本社宅サービスの加盟店評価制度で最高評価「Sランク」を獲得",
-   "link": "https://prtimes.jp/main/html/rd/p/000000642.000004256.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[三福グループ] [画像1: https://prcdn.freetls.fastly.net/release_image/4256/642/4256-642-1094d8cd6f4b21e7a1759acc47346c47-756x568.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-10-31T19:48+09:00",
-   "company": "三福グループ",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "f2a29c45840489bf",
-   "title": "楽天カードが「Google Pay」のタッチ決済に対応開始！ Visa、Mastercard、JCBブランドのAndroid端末での利用が可能に",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OT05MdHI4UHBVV2tib3M4cjFuWGVlS3VQdHlVRUJ3a1RoQThrX0ZieXE2Q0pzWTlTRmtyNmJQTzcxbzd5X2FDT200WUtNQQ?oc=5",
-   "source": "DXマガジン",
-   "summary": "楽天カードが「Google Pay」のタッチ決済に対応開始！ Visa、Mastercard、JCBブランドのAndroid端末での利用が可能に DXマガジン",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-10-31T19:02+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "8bd29c1cdc5f497b",
-   "title": "au PAYが加盟店別の決済ランキングを開始、11月は1位25,000ポイント",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXNTc3RYbHpoamxfZHB1WGU2WEtyQ3FWRTFNUnNnNmIzRUZZZ28ydVJfek9rRTNMVUdmcmdfeUgtaW83V2FoeFhJaHlTaW1pUjAxTEhqMnd6Y2p3Qm94NzVLanFtdGZ6TDdaeEpIS1d3MU5YUDFMWFRjUlY3NHZ3RTEycXZtbExpckdLdTRQay1KRDBoTE92VkZB?oc=5",
-   "source": "オトクレ",
-   "summary": "au PAYが加盟店別の決済ランキングを開始、11月は1位25,000ポイント オトクレ",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-10-31T18:00+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
