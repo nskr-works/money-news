@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T15:38+09:00",
+ "updated_at": "2026-12-28T17:48+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,175 @@
  "topics": {},
  "items": [
   {
+   "id": "2e7481a63ef07122",
+   "title": "【2027年お年玉年賀はがき】2等は「10万本に1本」に激減…理由は？1等から電子マネーと切手集消える",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90RDdlWW5kS0gwS2dPYl9GQXdEZDFkMzdCX3pwdWtVU1g4dml0cVp1WnA3RXJkTmhqRkZNbE94bzVRWXN1S1RLTlhjSHhGSHlaZFBEc0xMYzAyekg1OFUxbmNPVDJrclFhekE5X1dfZ9IBdEFVX3lxTE0tUXpJb0hZZ3NjZEdDSWZDbDIzTldQYjRicnQ1UDhBd2pEWjNmUWtyN0JxaEdMS241d2JibjdzUk5PZkNIYWhQOTVGenRZV1JoYVNlVWw4eV90ZE9wVF9UY0xxUEg4eTNwSEhnVXRhRHUyZFhv?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "【2027年お年玉年賀はがき】2等は「10万本に1本」に激減…理由は？1等から電子マネーと切手集消える ｄメニューニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T17:17+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "ea41740834142a20",
+   "title": "約9500万円だまし取られる 60代男性に「保険金詐欺の共犯」とニセ警察官から電話 電子マネー80万円分も 愛知・尾張旭市",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VRWpHX1d2S20tdmR6bGRoZjJKZnhFeFplS194ZFNlRUxKdVhfbE9oVkJQbTRpd3VZTjlhS1dVTzdwamoxeExrQlVGbUdobkV0WXJJbmlFbmxPZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "約9500万円だまし取られる 60代男性に「保険金詐欺の共犯」とニセ警察官から電話 電子マネー80万円分も 愛知・尾張旭市 TBS NEWS DIG",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T17:09+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "8dfb803bab7fd22a",
+   "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+   "source": "ITmedia NEWS",
+   "summary": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T16:53+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
+   "id": "2c13772cabde3ec6",
+   "title": "イオンネットスーパーに不正アクセス、サイト停止続く クレジットカード情報は対象外｜セキュリティニュース",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFhyeUY0ODRJbTM5cjFqdHlBSmRmQi10dDR2Z19LbDVVTGcxT1RjV1h1cVJtcFZwdWFLNnZXUnVqMG56Z3JhX3JRbWZiWHczRU45YmtyMHRDQ0YzU280X2o3QXh3SFVpbDA2Z0xaVk5zU29vcjVNY255YTZpQzVwU01lc2IwVG1LVlhvSkYyUzFqaDNWbUlvT0Q0Nmx5WTVKNmlhMkQ3T2VqQ0lEQVlLMw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "summary": "イオンネットスーパーに不正アクセス、サイト停止続く クレジットカード情報は対象外｜セキュリティニュース 合同会社ロケットボーイズ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T16:42+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "73e8b9f05db70559",
+   "title": "「楽天ペイ残高」の利用にiOS 18.7.13以上とアプリ更新が必要に 機能制限は順次解除",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2168570.html",
+   "source": "ケータイWatch",
+   "summary": "楽天は28日、iOS版「楽天ペイ」アプリで「楽天ペイ残高（楽天キャッシュ）」を引き続き利用するには、iOS 18.7.13以上とアプリのバージョン9.20.1が必要になると案内した。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-28T16:19+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "3ea4615429b0e937",
+   "title": "市役所窓口でキャッシュレス決済対応レジを導入しています",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONGJnMkFTbTZEY3NydHhGQ2p4UEF0aUZNNFBqeWotb2VtdjVuR3VhdHFMZlE4ZVIwMGRPQUNnbFZPbVlqWVJ1bFB0V3BsdG1QNXRZSVRoTnUwSTdZSHBMNE5oWmlJZ0wxZXFZcVZLRHQ4VmtUWnZoUDZSMlJiMUpYVkJwbTh5eGNT?oc=5",
+   "source": "真岡市ホームページ",
+   "summary": "市役所窓口でキャッシュレス決済対応レジを導入しています 真岡市ホームページ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T16:09+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "080eeac36a4d00c6",
+   "title": "楽天ペイ、おみくじで最大1万ポイント進呈 お買いものパンダのスピーカーも",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2168557.html",
+   "source": "ケータイWatch",
+   "summary": "楽天ペイメントは、楽天ペイで最大1万ポイントが当たるおみくじ抽選を実施する。期間は12月25日～2027年2月1日まで。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:43+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "8b09ab06c995906b",
+   "title": "【ほっともっと】12月31日までチャージポイント2倍！電子マネー1万円の抽選も｜ほんみや宮崎",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtRUxZc1VoUjBwVS1PdDZkUEZRSXljaVkteUptZlJ0STVldU55VTRha3NKM0JXOG13TGNFcGZtcEZLUXB0Wnk5SEEycm9ZdmJ1WTJxTlpQXzlaMzBqVm45d2o2TWFmVXVlSnR2Tk1GVGhiR2U0?oc=5",
+   "source": "ほんみや宮崎",
+   "summary": "【ほっともっと】12月31日までチャージポイント2倍！電子マネー1万円の抽選も｜ほんみや宮崎 ほんみや宮崎",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e6d7af0d4553fe13",
+   "title": "国境を越えたQRコード決済：ベトナム企業にとっての機会拡大。",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczlneUJUdjFJVnpCT0JGMDUtdFhMN0pFM3U5WWNmQTZLOGJXdjg5RHhCamNZYkttc0tDc1lLeWtBU0ZBakRCTV9WaEUwVE05QUwycTVwQVBkdExrX1BGWVdJZnJPdWgxdGwtZHc5aVdBdS1EMnJkRG42a0M2eVJKZGZ0QXBMa0lXU1l3enIzYUUxemJiVmpRWg?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "国境を越えたQRコード決済：ベトナム企業にとっての機会拡大。 Vietnam.vn",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:08+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "81a4ed7c500aa565",
+   "title": "日本クレジット協会、10月のクレジットカード動態調査集計結果を発表",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aNGx3by1SMmJMdDVnTHRPNUl0Ym5QTzBQRzF1VGJuaWZiQXR4aE5haXc1RENGZFFqa3FWcHc3Y0FZcWlwam02dUxuY0tqa0owVjBEZjBsOHU5N1BfZUxrTW5xSXZlNlR4bDZURw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "日本クレジット協会、10月のクレジットカード動態調査集計結果を発表 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T14:21+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "e600a27781cab79f",
+   "title": "【お年玉】2人に1人が「キャッシュレスで渡すのはナシ」みんないくらあげてるの？ 相場は？",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52V2UxNXRydUJBOEM2bWZWeFgxRTQ0d1NwRGt3MlUtVU1ibGlIMVBrNE9sYlJHWjUwdV9Sal95ZWE0WnFFTVhQck5BRDNlNy1B?oc=5",
+   "source": "まいどなニュース",
+   "summary": "【お年玉】2人に1人が「キャッシュレスで渡すのはナシ」みんないくらあげてるの？ 相場は？ まいどなニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T14:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "eb00c50b6264d47c",
+   "title": "ASEANは30の国境を越えたQRコード決済ネットワークを構築した。",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMFJjWnNLakUtX2xpMVVTRUlNWjNMYTVwWFBTZ1pQeGlvNXMySGRMZmRKeHRSbGJES3ZnOW5lUlZtOGJUUDVhYzVBMWxJSjJNSWFmZzNtZkdhU2RhdWgyT210ZEVRT0ZfVHhaZWZZRFMwYms2TmFXaVYtOVZsLVV1NmctN28wQk1RbEE?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ASEANは30の国境を越えたQRコード決済ネットワークを構築した。 Vietnam.vn",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-28T13:49+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "549a883d09001253",
+   "title": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QN3l4djRwT1VReE9wM0RrbUNpVWY5MUVMMkUwQXg2MmJkSVJnMm9CczZZNTM5TlF3VFFxNHU0Y0Y1T0oxMGNJZXAzVUVzRm9nYWR3M2JQSkZkM0FCbUVOZlg2SzRDWGxMVUJ4UG5uVWl4OW5XNG02TVNIZw?oc=5",
+   "source": "ニコニコニュース",
+   "summary": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽 ニコニコニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T12:21+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "22cca7406b3ff5de",
    "title": "ナカムラくん＆ベリエちゃんたちと過ごす平成レトロなお正月！最大1万円分のお年玉PayPayポイントが当たる新年企画を1月1日からスタート",
    "link": "https://prtimes.jp/main/html/rd/p/000001789.000007821.html",
@@ -41,8 +210,33 @@
    "type": "release",
    "published": "2026-12-28T12:15+09:00",
    "company": "株式会社アイモバイル",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "8bd8b87d2f28da08",
+   "title": "ラランド ニシダ が出演する 三井住友カード のCM 「25歳以下限定！対象の地下鉄でスマホのタッチ決済乗車が実質¥0！」篇",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IMXN3RS1lZ0w2RDd5aGVwU1BZcXllVkNiT2VUcFpKRHliRkFHUzk1V1B4eEhrQndkcFBN?oc=5",
+   "source": "Howl.link",
+   "summary": "ラランド ニシダ が出演する 三井住友カード のCM 「25歳以下限定！対象の地下鉄でスマホのタッチ決済乗車が実質¥0！」篇 Howl.link",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T11:38+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "f80f6eb146c52879",
+   "title": "3月16日有料セミナー「5時間で理解する！キャッシュレスの本質を押さえて法人カードの理解を深める講座」開催 決済サービスコンサルティングの宮居氏が講演",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zMEZSVXZiMzdNc3BIOEcyUDFmdlhFV2JoRHM2bXZzamJKVzlBQ0ZXV1hva2FzdzhXUjU2RWVzMUxfT0xndGJFZHgtZlRaVGd4VC1VZ0pxN0hCc2c?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "3月16日有料セミナー「5時間で理解する！キャッシュレスの本質を押さえて法人カードの理解を深める講座」開催 決済サービスコンサルティングの宮居氏が講演 ペイメントナビ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T10:51+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "1585374d0541148b",
@@ -99,6 +293,19 @@
    "company": "ペイクラウドホールディングス株式会社"
   },
   {
+   "id": "df390ace82b01c60",
+   "title": "誓願寺、お賽銭・寄進にキャッシュレス決済「おまいりPay®」を導入",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QQzhUd2drMkJWb29XX1ltQmlDSi1MaXlSSU1LZU5NS19NYnFpREFKVnp4bTExVVhsN0EySjUyc0R5UnF2bko4?oc=5",
+   "source": "Dellows News",
+   "summary": "誓願寺、お賽銭・寄進にキャッシュレス決済「おまいりPay®」を導入 Dellows News",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T10:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "8690a80ce21937ef",
    "title": "キャッシュレス進むなか… お年玉「現金手渡し」過去最多（ABEMA TIMES）",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0F5RjE2eVAwaVBLTGYyY1d6Wjd6YVVxYWEtZTgzUTB5OExRaFh6ZHpPVGdvNFV0ZHBLZTRzUHh1eUk0dV90emJkWHVKNmVyMUh5eWdIUWdJalUybHNEU0E0QU8zRlcwbFh6Rm9vXzFlRVNkWGhMa3liY0xfNGV2QVlLTEdoel9iT1FMRk9n?oc=5",
@@ -126,6 +333,33 @@
    "via": "PR TIMES 新着（直接）"
   },
   {
+   "id": "16c1d8e0b12dd350",
+   "title": "フィンテック企業Revolut、英クレカ市場に初参入 決済から融資へ収益源を広げる",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RUTcyeFJWS1p1dUUtYXFiNTlXRUx1a29TLXJmOFdGWDI1djRQaEhSRUtsZE1NUzBZOWtZWGlDc052eUtMTno3dkpRb1RWaG13dnRUWkdDcUxuZw?oc=5",
+   "source": "Forbes JAPAN",
+   "summary": "フィンテック企業Revolut、英クレカ市場に初参入 決済から融資へ収益源を広げる Forbes JAPAN",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T09:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "d318c4b305608810",
+   "title": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay®」、群馬・宝林寺でお賽銭に初導入",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92dXdkb2V3Z0h2ZkJzVjFXdHFoVkZiMnNxNUdtVjVqVDBYblFJM21uS2NYNVlWUWw5NFRrNGpjN0IzTzJRN2swcWQ3T1JFS3EycHExUDBWUzc4TE8waGw5a3ZNZThzSk1Jamhr?oc=5",
+   "source": "PR TIMES",
+   "summary": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay®」、群馬・宝林寺でお賽銭に初導入 PR TIMES",
+   "categories": [
+    "cashless"
+   ],
+   "type": "release",
+   "published": "2026-12-28T09:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」",
+   "company": "ペイクラウドホールディングス株式会社"
+  },
+  {
    "id": "c9a9fd97ec4ab5e1",
    "title": "提携カードはなぜ失敗するのか、Marriottが語った採算とパートナーの条件SSF26の加盟店向けパネルから",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iYXlRbkpvUTVVZkVzdENOM0NQVGM5Z3pDa0VQbVJvazhHSXUyOTZQa2hSak1fYl96YVBPajQybGg0ZXc0c3g1cDhRZWhKZ0FNM1dSQUFhZW5ObVk?oc=5",
@@ -137,6 +371,19 @@
    "type": "news",
    "published": "2026-12-28T08:00+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "b818fc959b26f045",
+   "title": "提携カードはなぜ失敗するのか、Marriottが語った採算とパートナーの条件SFF26の加盟店向けパネルから",
+   "link": "https://paymentnavi.com/paymentnews/189016.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月28日8:00（JST） 【日本】2026年11月18日から20日までシンガポールの Singapore EXPO で開催された「Singapore FinTech Festival 2026（SFF26 […] The post 提携カードはなぜ失敗するのか、Marriottが語った採算とパートナーの条件SFF26の加盟店向けパネルから first appeared on ペイメ",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-28T08:00+09:00",
+   "via": "ペイメントナビ"
   },
   {
    "id": "b0f6b16794fb1ac9",
@@ -746,6 +993,32 @@
    "type": "news",
    "published": "2026-12-25T19:12+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0ca8c7a666bacb49",
+   "title": "「楽天ポイント」が最多活用32.8％、推奨度首位はPayPay経済圏 MMD調査",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBISm9xSm1ac1RBekcydm4zYkx6SU4yMHV2RGVacXVGdGhFaFZ4NjZVQVhRaEZSbldfMkZJSWttTld6MVpIc0lGV25DTVJESTE4Vk5jbkt4Ri16RnJBdWREVkh6bnU4OVJKRTZ2d3NZSW5UVGRV?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "「楽天ポイント」が最多活用32.8％、推奨度首位はPayPay経済圏 MMD調査 BigGo ファイナンス",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T19:05+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "e3439f626e9f88b2",
+   "title": "楽天ペイ新春おみくじが12/25開始！ 500円以上で最大1万ポイント、3回提示でグッズ抽選も",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MRmxwV1ZVQkpwNUNYLUZ6bDlwVVdNUmotY1BXRnZFeXVLTGVyc29oRGpQNk5wSmE4M2RWNlZaUFJiRjZUOTVxR3AwSEZjTkE?oc=5",
+   "source": "DXマガジン",
+   "summary": "楽天ペイ新春おみくじが12/25開始！ 500円以上で最大1万ポイント、3回提示でグッズ抽選も DXマガジン",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T18:13+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "5125f53ef33e91c5",
@@ -1625,6 +1898,19 @@
    "company": "株式会社cielo azul"
   },
   {
+   "id": "9aff73f2ba923426",
+   "title": "【債務整理相談ナビ】クレジットカードの残高不足、1回目でもブラックリストに載る？滞納でカードを止められた人は18.7%｜1,050人調査と信用情報の基準をまとめた解説記事を公開",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBldGtIUXk3bC1OMVQ5b2xyeEEzTTlZbUZaaFNIeUtFSmlpXzI3VHJfU2t0djRCLXBKS2JyMmxaMXZ1ejdrTDB4VEYzUFlXOUk?oc=5",
+   "source": "Newscast.jp",
+   "summary": "【債務整理相談ナビ】クレジットカードの残高不足、1回目でもブラックリストに載る？滞納でカードを止められた人は18.7%｜1,050人調査と信用情報の基準をまとめた解説記事を公開 Newscast.jp",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T22:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "3cd3c825af886c50",
    "title": "SNSで知り合った人物らから投資話 60代女性が現金と電子マネー合わせて1300万円の被害 山梨 （UTYテレビ山梨）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16ZXNvbjFRODR6bWFwOTgzSFpNQnhRelZ4elU3TkpadDVvS1d5OFRuQ3l5WGZmRXE3SWowam1XMVVZMjdvTG15SmdHbXh1eWhyZTFuVmF5V0ltVVBEb1dFLVVwcFdmMllGaDdiMTk5WWd0aTF1c3lQU2RrQTBUeHM?oc=5",
@@ -1689,6 +1975,19 @@
    "type": "news",
    "published": "2026-12-24T18:48+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "c483c18574d8176f",
+   "title": "枚方市 × au PAYキャンペーン【2027年1月31日まで】",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sdzJzaWd3YWpaYkxsc0xsdnhjbWtKRjZMSGx4WGhBRU94eWxOcVhQMmdESEFhdmZqclVHNzZiWFBqYWdGQUUtdDFWYi1CZ0xuVlp1TEZObS1ETnYycTRyd01KZ1ZyRzhrbE54bjhsTmNNUQ?oc=5",
+   "source": "au PAY magazine",
+   "summary": "枚方市 × au PAYキャンペーン【2027年1月31日まで】 au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T17:41+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "b3f01d14793f7185",
@@ -3586,6 +3885,21 @@
    "published": "2026-12-21T23:40+09:00",
    "company": "株式会社セブン‐イレブン・ジャパン",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "5cc45ae91c351a16",
+   "title": "「大阪エリア振興プロジェクト」の一環として『大阪限定 Visaのタッチ決済キャッシュバックキャンペーン 第7弾』明日7月2日より開始",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9seld0YWtYeGFTeXZUUElHNENjT3RSdkRoRDFlUXlndjJoUGVzcEE2TzkzNFhWRG9OM0pnVVRBRFd3aDRkejBEQjNhVkFFeGg4VjEwdWVZY0d5dHZGbVo3SXNsOWZ4ZzgzR053?oc=5",
+   "source": "PR TIMES",
+   "summary": "「大阪エリア振興プロジェクト」の一環として『大阪限定 Visaのタッチ決済キャッシュバックキャンペーン 第7弾』明日7月2日より開始 PR TIMES",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-21T19:58+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」",
+   "company": "ビザ・ワールドワイド・ジャパン株式会社"
   },
   {
    "id": "56ec3a31559deac4",
@@ -39539,334 +39853,6 @@
    "type": "news",
    "published": "2026-11-02T12:40+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "df1ca2396b25916d",
-   "title": "「楽天Edy」25周年記念キャンペーン開催 クイズ正解で合計250万ポイント山分け＆抽選でグッズ進呈",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/02/news054.html",
-   "source": "ITmedia Mobile",
-   "summary": "楽天ペイメントと楽天Edyは、11月30日まで「楽天Edy25周年感謝祭！250万ポイント山分け！」キャンペーンを開催。特設サイトでクイズに正解すると合計250万ポイントを山分けし、抽選で25周年記念グッズを進呈する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T12:34+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "5110d91dbcc176c1",
-   "title": "スマホをかざすだけで支払い完了！楽天カードがAndroidの「Google Pay」タッチ決済に対応",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jTFdaRV9tOUJYOWhsYXZZRkxBV3ZpY25zRHNzY0JTVnpmbXVzWF8wQzFFbTZ0WVlJLXN6LS04dHYwQjRuM3lEM3RHVHk?oc=5",
-   "source": "DXマガジン",
-   "summary": "スマホをかざすだけで支払い完了！楽天カードがAndroidの「Google Pay」タッチ決済に対応 DXマガジン",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T12:21+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "24b4b7337cbb05f4",
-   "title": "リボ払いと分割3回払い、どっちがお得？～便利なクレジットカードは実質「借金」タッチ決済、ポイント還元、空港のラウンジなど特典は多いけれど「信用情報に傷がつく可能性も」 (大手小町（読売新聞）)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWFVc3BHcXJUekJwN293aDhBdkhZYzh4NkxqbS1LcnhsMENhSTZmYVBXV1RhMUxWVTRLLV9HT0lkWUhGUkxBTWlfTXM5WmpBSHk1M0xyTE40NzdlTUlwdWJ1Y2prdk9wbVRUbHZpRHlZTUR1NURsTXpxUXI2VWp2QkJQSm81RFJ3NUNNSTNB?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "リボ払いと分割3回払い、どっちがお得？～便利なクレジットカードは実質「借金」タッチ決済、ポイント還元、空港のラウンジなど特典は多いけれど「信用情報に傷がつく可能性も」 (大手小町（読売新聞）) Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T12:20+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "7c423ea5d4810a3f",
-   "title": "セブン‐イレブンで最大11％還元や“現金還元”も 新登場「nanacoクレジットカード」のお得度を検証する（ITmedia Mobile）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMnFhLWpGY2JoOHU0aHg5d0dpWDVCdnlTaDgyRk55ckRKOHJ6aW1uWU5qV3BCbkZjQ0dfOW04WTRKa056ZTlnTHlUeklNTjN4VjZ1MmxOQmhleWVVbFEzcktnaHUzS1o2UGl6TnluSlVLaDFENlNjMnJHTW5xRFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "セブン‐イレブンで最大11％還元や“現金還元”も 新登場「nanacoクレジットカード」のお得度を検証する（ITmedia Mobile） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T12:06+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "ab6f941e878076eb",
-   "title": "楽天カード、「【条件達成でもれなく最大2,000ポイント！】 Google Pay™ のタッチ決済をご利用でポイント進呈」キャンペーンを開催 | 楽天カード株式会社のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9paUw4WGMyOWJEbFNvUFc5YUZZMGcwUmZCcE5KN05Hc1VmdV90RmtFZDEzODhYSXpILUpoM0R4NkRZSXJoNVJ5TnRfd1FMS1Z2bHBfS2NMWFJFc1dIV3NPbGJRSU9naXM4U0E?oc=5",
-   "source": "PR TIMES",
-   "summary": "楽天カード、「【条件達成でもれなく最大2,000ポイント！】 Google Pay™ のタッチ決済をご利用でポイント進呈」キャンペーンを開催 | 楽天カード株式会社のプレスリリース PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-11-02T12:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」",
-   "company": "楽天カード株式会社"
-  },
-  {
-   "id": "be94ce55d4c1d9dd",
-   "title": "JCBゴールドおよびJCBプラチナに限定デザインが登場！ | 株式会社ジェーシービーのプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wdG1XSG5FZXFDaHA2N0xsT0EwUzdZQ3NsQmFoU1RrU1FOMnR2X082NmRaQzZyeWk2N25XR0tvT2ZTcTJHbE40TG4tUl9CeU9fU3VESmRLb3EwSndja085MUlkS1JTazRBWnc?oc=5",
-   "source": "PR TIMES",
-   "summary": "JCBゴールドおよびJCBプラチナに限定デザインが登場！ | 株式会社ジェーシービーのプレスリリース PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-02T12:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ジェーシービー"
-  },
-  {
-   "id": "02767a3c3347b152",
-   "title": "セブン‐イレブンで最大11％還元や“現金還元”も 新登場「nanacoクレジットカード」のお得度を検証する - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43VDJkb2dMU1FCaGJtUlJidlpqdlZxOXVqWTA1YVV5ZWV5MTZPRGtQam1SeWk0a1d0SThWMmxOaWhxV3R3RnFsMDl3OTBaUmtRb2hBOFNRRlZGQXA0MHNyWnNIamloczk2cWtIWGNfZ9IBaEFVX3lxTFBJT29zU2h1WFV0WjlIVEVISFBWVzV4UHN0S1ZyUFVSNC1xa19DOTJ4NU1MQlAtakJxTTN4M25qNnRNcktnbDkxZlRGU3RvY05FNTdCR044NXcyaW9vaU9xeG9wMnltYVR5?oc=5",
-   "source": "ITmedia",
-   "summary": "セブン‐イレブンで最大11％還元や“現金還元”も 新登場「nanacoクレジットカード」のお得度を検証する - ITmedia Mobile ITmedia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T11:55+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0d342b238f0e28f4",
-   "title": "JCB、オリジナルシリーズ新規入会でクレカ乗車45％還元 11月30日まで",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2153008.html",
-   "source": "ケータイWatch",
-   "summary": "JCBは、鉄道のタッチ決済利用で最大45％を還元するキャンペーンを開始した。11月30日までの期間中、JCBオリジナルシリーズへ新規入会すると、対象の鉄道で最大3000円がキャッシュバックされる。",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T11:44+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "bfb29d42ecc7f45c",
-   "title": "【情報漏洩事件】クレジットカード会社の人が教えてくれた「カード利用者にはわからない不正利用」の実態",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16VXlvSnU3aG1vc21mSWJjTU1xWnhQU3JzNmdVTlVZclNidXZLRWtBYUdlSFFESnQtMmR4NlJyd2tSbGVjRDJ3X2c5aw?oc=5",
-   "source": "ガジェット通信",
-   "summary": "【情報漏洩事件】クレジットカード会社の人が教えてくれた「カード利用者にはわからない不正利用」の実態 ガジェット通信",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "bd2fad616128dc6d",
-   "title": "JCBオリジナルシリーズの新規入会者限定、「クレカ乗車（鉄道限定）利用で45％キャッシュバックキャンペーン」を実施",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55LXNiRGRTUExtRWNwTWdaS3ZNQTJOSjRDZVluRWdkdTB1ODlMNHdPQTRfQTA0MThUd0lzYlZfUVgzWmRreFR6YXNzSy1zbDlRN241cHNMcXlRQXkwdE00aFNZeTh4QVJXVnc?oc=5",
-   "source": "PR TIMES",
-   "summary": "JCBオリジナルシリーズの新規入会者限定、「クレカ乗車（鉄道限定）利用で45％キャッシュバックキャンペーン」を実施 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-02T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "株式会社ジェーシービー"
-  },
-  {
-   "id": "0576e59aca907b8f",
-   "title": "キャッシュレス決済対応窓口拡大 県、新たに２６機関",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWT1pPa2xaSUpWYUg4U2VCamFZQUE2YlpQeGtlTXFQOG51NmtNbHk2LWpsTjZzQXZGYVFtcmJ0Y3ZRUHBJZXg2MFJaUQ?oc=5",
-   "source": "47NEWS",
-   "summary": "キャッシュレス決済対応窓口拡大 県、新たに２６機関 47NEWS",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T11:00+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "1d05f19d556f164c",
-   "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年11月版】〜PayPay、d払い、au PAY、楽天ペイ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFNiRWh5VzMwdDNKdHpUWHdWWm5KODdSbEF1N2R3ekVVellTRy11WUphV1Nrem5RSU1GQ2JELVZmaDJVLVlwWFZoMF9PWkdYRklGRS1XZGZYWVBmR05TNGd1Rms0WUs5Qm94dGtlb0pkLXFKak8zb2I5eEJUV1NlTnR4VzFDbkNsdW1vT1l5Z2d0QdIBlwFBVV95cUxQMzNGcDdXNkRSeW8xNGEtYVFDZ3lBSHhwU1JORWdTeWM5dEtFVlFJb0xpUVdnT2RjaWxQNTFlTkZFS0xtZlpIbmZ2NG1NZl9tLXhvdmdRWTFCY2NySWd0WmlxZmx6OUZkRzhGcnByYTNxczdWMnYtdU82VVpadnlxOVRjaWpQeWs2NDM0dEdETXc0eDlYTWQw?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年11月版】〜PayPay、d払い、au PAY、楽天ペイ ｄメニューニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:54+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d6e928635158f4de",
-   "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年11月版】～PayPay、d払い、au PAY、楽天ペイ - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBQllOZXRWTWI2SUhLZk0xeFdXZlg4UnJrZ041M0NPSWhYd1hodFBic3E2WHJ3aUExQ2VHZWJ3bHQ2RExkOGY3ZDJyN241dy1NSmFpSU56TGpvTEFFdlFFWlZFeGdPRlhjeFdxY1B6SdIBaEFVX3lxTE13VHVNME80cVQxZG5hcXo4aG9Xcnp3X2tPcUtMa3JrVjd5WEItZzZiY25BZzFnMTY3ZThBbnJFRzV6R1htUmkxQXo1LU5mb0xtRVpNSlg0Uk10OGZFVUdVQUV1Nk8tQ25j?oc=5",
-   "source": "ITmedia",
-   "summary": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年11月版】～PayPay、d払い、au PAY、楽天ペイ - ITmedia Mobile ITmedia",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:30+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "4ec4740cd2e53ebd",
-   "title": "「楽天ペイ」、「鈴鹿サーキット」「モビリティリゾートもてぎ」で利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54WnlYTjhGRUhCdmd0ejdvWldYYTBNUURhc2FFMFk2bVVxNkIxRjVSdjlWVmxMT3ktZkpiYmxwTGZaa2JNOXdFZ1ZNdUZMOTVvdnF0V1FmXzBlX0pDQjlwRDkxTzc5a1cxQmc?oc=5",
-   "source": "PR TIMES",
-   "summary": "「楽天ペイ」、「鈴鹿サーキット」「モビリティリゾートもてぎ」で利用可能に PR TIMES",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:30+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "楽天ペイメント株式会社"
-  },
-  {
-   "id": "71cce97b041fa2da",
-   "title": "あなたの街の「スマホ決済」キャンペーンまとめ【2026年11月版】～PayPay、d払い、au PAY、楽天ペイ",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/02/news030.html",
-   "source": "ITmedia Mobile",
-   "summary": "スマホ決済アプリには\"ご当地限定\"のキャンペーンがある。この記事では、「PayPay」「d払い」「au PAY」「楽天ペイ」が2026年11月に実施する地域限定のキャンペーンをまとめた。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:30+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "371e12b30f1b0189",
-   "title": "対象の方へもれなく500円分の「Visa eギフト」をプレゼント！冬のお買い物を応援するおトクな「バニラVisa／Visa eギフトキャンペーン」",
-   "link": "https://prtimes.jp/main/html/rd/p/000001307.000155396.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社セブン‐イレブン・ジャパン] [画像1: https://prcdn.freetls.fastly.net/release_image/155396/1307/155396-1307-78d607e119967f12826d36ba78a21e00-3201x1201.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bou.",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:30+09:00",
-   "company": "株式会社セブン‐イレブン・ジャパン",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "0c1df7298a8b9221",
-   "title": "【条件達成でもれなく最大2,000ポイント！】Google Pay™ のタッチ決済をご利用でポイント進呈",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WRGQxRDZaSE80R1g0SzAtelZ4dmUxTmJ3QnlHekdjb3VLeEpwYjNpdzZBRDBWbTdwVHhCVmpNRVBQOWhPSVpNQWE1dXUxckFGdG41UXQ3blNGNklxWFpqSE5lczRialdidTNYbg?oc=5",
-   "source": "楽天カード",
-   "summary": "【条件達成でもれなく最大2,000ポイント！】Google Pay™ のタッチ決済をご利用でポイント進呈 楽天カード",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:11+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "ef3db451ecb06bcb",
-   "title": "au PAY、決済額ランキング1位に2万5000 Pontaポイント 11月2日から新施策",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0a215XzNHUk9RczI3YXFOM1dpZnhuVW5qZVJVR2RyNzVDMjJCbUdaLUFZaldWal9GTmlPcGJHY3hodG9uS25XdHBrRnlpQQ?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "au PAY、決済額ランキング1位に2万5000 Pontaポイント 11月2日から新施策 ポイ探ニュース",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:01+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "045b1e8794b047d7",
-   "title": "【焼肉きんぐ】最大10%ポイント付与！PayPayクーポンキャンペーン開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000001587.000044964.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[物語コーポレーション] [画像1: https://prcdn.freetls.fastly.net/release_image/44964/1587/44964-1587-5fab831834723f26b459b154cfe1eb28-1910x1000.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:00+09:00",
-   "company": "物語コーポレーション",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "7252a4c4d2d6ea03",
-   "title": "d払い、dポイントのキャンペーンまとめ【11月2日最新版】 1万～10万ポイント還元のチャンス、ポイント交換で8％増量",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/02/news039.html",
-   "source": "ITmedia Mobile",
-   "summary": "NTTドコモが実施する11月のd払い、dポイントのキャンペーンをまとめた。セシールでは抽選で1万ポイントを付与し、資生堂オンラインストアでは対象の買い物で7％分のポイントを追加で付与する。dポイント11周年の山分けや、対象ポイントをdポイントに交換すると8％分を追加で付与するキャンペーンも実施する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:00+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "ac2f854b7448e8c7",
-   "title": "11月3日～7日は「いいさかなの日」！サステナブルな漁業を推進するアラスカ産天然シーフードの限定新商品「銀だらの煮付け」が登場 ～30円引きファミペイクーポンで、おトクにさかなを食べよう～",
-   "link": "https://prtimes.jp/main/html/rd/p/000002620.000046210.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社ファミリーマート] 株式会社ファミリーマート（本社：東京都港区、代表取締役社長：小谷建夫）は、2026年9月に創立45周年を迎えました。継続して取り組んできた5つのキーワードを土台とし、「いちばんチャレンジ」を合言葉に活動...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:00+09:00",
-   "company": "株式会社ファミリーマート",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "43232a9bfc9c101a",
-   "title": "＼フランチャイズ加盟店募集／はるやま発のセルフケア空間『ほっとひと息ステーション』を１１月２日よりフランチャイズ展開始動！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000775.000030981.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社はるやまホールディングス] [画像1: https://prcdn.freetls.fastly.net/release_image/30981/775/30981-775-4b65d6682d2de3b36044e19ccb55ca12-496x608.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am..",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:00+09:00",
-   "company": "株式会社はるやまホールディングス",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "dc5da3057d43e710",
-   "title": "外食もサブスクもランクアップ！ 20代でも持てる“ハイクラス”なクレジットカード「ダイナースクラブ ゴールド」を使ってみた！",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYYjQ5RWtVVVc2OEducHhYYllrSkN1UjhmcE5FOG9qcjdVdU1wckU3LXFKc042a3NiVm5Yd1FGV19hTG5RWTRDUDVIa2tDUF81bUNsaA?oc=5",
-   "source": "MEN'S NON-NO WEB",
-   "summary": "外食もサブスクもランクアップ！ 20代でも持てる“ハイクラス”なクレジットカード「ダイナースクラブ ゴールド」を使ってみた！ MEN'S NON-NO WEB",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T10:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "6e746b03b5e5ee43",
-   "title": "【焼肉きんぐ】最大10%ポイント付与！PayPayクーポンキャンペーン開催 | 株式会社物語コーポレーションのプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kY2xLd3hWLW5yWWdBM0ZDcDJXelU4MVNKNGVfUlZiWXY2cHgySm9weEVITk8tbms3UzNwMnBHM2xVVk0xZ2wzRTNYQnZRdnZHTnppcXNRdk9Cdm93UDdKdU1ZbExiVlB0Snc?oc=5",
-   "source": "PR TIMES",
-   "summary": "【焼肉きんぐ】最大10%ポイント付与！PayPayクーポンキャンペーン開催 | 株式会社物語コーポレーションのプレスリリース PR TIMES",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-11-02T10:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社物語コーポレーション"
   }
  ]
 }
