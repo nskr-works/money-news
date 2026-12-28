@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T17:48+09:00",
+ "updated_at": "2026-12-28T22:39+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,33 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "16b8ee68f6517158",
+   "title": "長野電鉄、改札でSuicaやクレカが使えるように 2027年3月20日から全線全駅で",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMENjeUg3b3NuTldPOENfY0JHZXZYTGM1R1ItMFBqQ1BhMWx5RXRMQjRHU29qSXhTTEpaemxDTWdVdU5PQkxabGpMdm1fdG9xVWt5UUpidjJ5T25CVUd4Tkt1ZWU3U2tXeXA0aEpnbXY?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "summary": "長野電鉄、改札でSuicaやクレカが使えるように 2027年3月20日から全線全駅で 信濃毎日新聞デジタル",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T20:06+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "752f82d12c076ddb",
+   "title": "長野電鉄，3月20日に「KURURU」・Suica・タッチ決済・QRコード乗車サービスを開始へ",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUZ1JXQTZGWDJ0Y0RMbU1rUnFGX3YwUjl2OFd0WW5OOF95UXZ5b1YzSEthRlM2NGpleWcwbTh6NUdscjZJODUwa3cxcVUzOEJfTXhfZXZJVQ?oc=5",
+   "source": "鉄道ファン・railf.jp",
+   "summary": "長野電鉄，3月20日に「KURURU」・Suica・タッチ決済・QRコード乗車サービスを開始へ 鉄道ファン・railf.jp",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T19:23+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
   {
    "id": "2e7481a63ef07122",
    "title": "【2027年お年玉年賀はがき】2等は「10万本に1本」に激減…理由は？1等から電子マネーと切手集消える",
@@ -134,6 +161,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "3bfd529f7403eb97",
+   "title": "イオンネットスーパーが不正アクセスで12月26日から停止、影響範囲は調査中 クレジットカード情報は保持せず対象外",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NY2l2c25YTVF1Zk9paHlHejFOalBFR3kwLVZOQTlMVXNSeHZnM3Bpd2J4dExocjFwQ3VQVGVKclRBMUl5Y2dObVk5ZnRNOUtVYkdQMkhQT3hPUW5VNDY0RHRoVmFwSkk?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "summary": "イオンネットスーパーが不正アクセスで12月26日から停止、影響範囲は調査中 クレジットカード情報は保持せず対象外 テクノエッジ TechnoEdge",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "e6d7af0d4553fe13",
    "title": "国境を越えたQRコード決済：ベトナム企業にとっての機会拡大。",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczlneUJUdjFJVnpCT0JGMDUtdFhMN0pFM3U5WWNmQTZLOGJXdjg5RHhCamNZYkttc0tDc1lLeWtBU0ZBakRCTV9WaEUwVE05QUwycTVwQVBkdExrX1BGWVdJZnJPdWgxdGwtZHc5aVdBdS1EMnJkRG42a0M2eVJKZGZ0QXBMa0lXU1l3enIzYUUxemJiVmpRWg?oc=5",
@@ -224,6 +264,19 @@
    "type": "news",
    "published": "2026-12-28T11:38+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b47f6b7c85594206",
+   "title": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽銭に導入",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2SFpDYkViNk1jdnpHTFhMZTFLRlNROEtPVmYzTlF4dnVSRC1SMnFOdzBBZTdTODJPeFJ6YTJOSFoyVW45MWZvR1NVbVhZbW5vaVBldXU0UmRGTjhsSFVUOUJkbXUzdGVyUzk2OVpOVEZNZw?oc=5",
+   "source": "Infoseek",
+   "summary": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽銭に導入 Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T11:15+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "f80f6eb146c52879",
@@ -39799,60 +39852,6 @@
    "type": "news",
    "published": "2026-11-02T14:08+09:00",
    "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "8de5f832bd965dd6",
-   "title": "「楽天ペイ」が鈴鹿サーキットとモビリティリゾートもてぎで利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrb2dmMkM5SnJScTRxR0trQmxwc2FYRjRSSHk0U3g2OVBYTk8tM2xURXZ2V2tIdVdwclZNTURGalZONEpfTG5kcTRZS2EwQ25VcC1OUjRXZVNHZlhsNVh1eHFRaWRIVE9fdnc?oc=5",
-   "source": "AppBank",
-   "summary": "「楽天ペイ」が鈴鹿サーキットとモビリティリゾートもてぎで利用可能に AppBank",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T13:42+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "e108636c74a9921f",
-   "title": "ヘルスケアスタートアップ『おいしい健康』 医療現場での「ツナ」活用実態調査（第13回JADEC）",
-   "link": "https://prtimes.jp/main/html/rd/p/000000186.000043855.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[おいしい健康] 製薬企業における患者サポートプログラム（PSP）を支援する株式会社おいしい健康（代表取締役CEO：野尻哲也）は、はごろもフーズ株式会社（本社：静岡県静岡市、代表取締役社長：後藤佐恵子）と共同で、第13回JAD...",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-11-02T13:40+09:00",
-   "company": "おいしい健康",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "86cc50aac94b992a",
-   "title": "JCBと三井ダイレクト損保、「J-POINTがたまる自動車保険」「J-POINTがたまるバイク保険」を提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXSEEtWURlX25Ud3VZa1pRQTg4TGREZlFxR3g4OElETEFLS2lfX3FILVJTV2xBQnF6Y2ZVVTVDcUVNTnpVcHZqbGp0YTVKRmdvQy1PVmZkTHFidDhTSU9zclU5NjVHdFYwclE?oc=5",
-   "source": "PR TIMES",
-   "summary": "JCBと三井ダイレクト損保、「J-POINTがたまる自動車保険」「J-POINTがたまるバイク保険」を提供開始 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-02T13:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社ジェーシービー"
-  },
-  {
-   "id": "5a89033a291fe9ad",
-   "title": "マッチングアプリの相手から 「会うなら電子マネー購入を」20代男性詐欺被害 /秋田（秋田朝日放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhRVZqUjFsVjJUMWlWaVdOVFA2STBrdkF1NTNqWW55S3ppY3dxbGlvT3doUXgtOFYtbklLTl8yRS1kRzZTWU42WEhvLUwxaERua0c3RjNFUUVDanhReXM5WmFxbEJtbHdBMnJFTVJSNUQyR1hlc1dtbWZQb0lrZGM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "マッチングアプリの相手から 「会うなら電子マネー購入を」20代男性詐欺被害 /秋田（秋田朝日放送） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T12:40+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
