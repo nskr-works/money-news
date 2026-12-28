@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:39+09:00",
+ "updated_at": "2026-12-29T03:06+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -62,6 +62,19 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90RDdlWW5kS0gwS2dPYl9GQXdEZDFkMzdCX3pwdWtVU1g4dml0cVp1WnA3RXJkTmhqRkZNbE94bzVRWXN1S1RLTlhjSHhGSHlaZFBEc0xMYzAyekg1OFUxbmNPVDJrclFhekE5X1dfZ9IBdEFVX3lxTE0tUXpJb0hZZ3NjZEdDSWZDbDIzTldQYjRicnQ1UDhBd2pEWjNmUWtyN0JxaEdMS241d2JibjdzUk5PZkNIYWhQOTVGenRZV1JoYVNlVWw4eV90ZE9wVF9UY0xxUEg4eTNwSEhnVXRhRHUyZFhv?oc=5",
    "source": "ｄメニューニュース",
    "summary": "【2027年お年玉年賀はがき】2等は「10万本に1本」に激減…理由は？1等から電子マネーと切手集消える ｄメニューニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T17:17+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "bb90e2791fcb6ceb",
+   "title": "2等の当選確率が10分の1に【2027年お年玉年賀はがき】1等から電子マネーと切手集消える",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JcTNoTGMyblA4c0pkSGo3ZDYwdjJKM1FRbHBYNXJ4QVZHdldxV1hHbzJodWVvTkxRS2F4VF9XdFhXcVE1SGZBNXBkZ3BXaVlPYkVOZmszeUF2QQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "summary": "2等の当選確率が10分の1に【2027年お年玉年賀はがき】1等から電子マネーと切手集消える TBS NEWS DIG",
    "categories": [
     "cashless"
    ],
@@ -1961,6 +1974,19 @@
    ],
    "type": "news",
    "published": "2026-12-24T22:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8623d0fb973b139d",
+   "title": "AIだけでお金は稼げるのか？ クレカを渡し、ビジネスを任せてみたら（ギズモード・ジャパン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BRU40cXlSS3VKRFBnYk9GTFl6OTFsVUpmWF9qQXA4V3pDOEZPdGVPbENCX2xxdkxQM3IzaEtfSFZqRnRlUVVKS3paMDNRR2V1VXh0ZkNGQ3BQa0xQaGRaYS0xaWhFYkdnTDk4UGJrZGFsZ2RMMnVGVURJcHNvZHc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "AIだけでお金は稼げるのか？ クレカを渡し、ビジネスを任せてみたら（ギズモード・ジャパン） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T21:30+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39826,32 +39852,6 @@
    "type": "news",
    "published": "2026-11-02T14:39+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "5d580bf00f7738ea",
-   "title": "クレジットカード高金利、米中間選挙の争点に－超党派で上限求める",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmM4c0pXakRxUm9VTDZxc3d1cUlzcnhGakVyNzFQN01yUWdsdmcyRWZYdVY5ZEJlVTZ3MjdHSEFtOFBjd2w3WU9wZFBVUDYyWVZBWnZuZE9oRlYzWEstZ3BWMjgzVXRWT1FGN0pTQWFRUzdLbmJnNEhuaE9Fb2pzZ1o4ck5KTm12cF91OUJB?oc=5",
-   "source": "Bloomberg",
-   "summary": "クレジットカード高金利、米中間選挙の争点に－超党派で上限求める Bloomberg",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c9ec64d90d7a0d6b",
-   "title": "Casap、カード不正利用対策にAIを活用するため5,600万ドルのシリーズBを調達",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTRkb2xKSWYydnQ4cGtTUldjU2gycElCY0pTZnVLbWZZMERCTXlvbGtGS0hfSkxGaUpaMDdDWFhGWkdoTHJQZDJyaVI1QVRFZXZ0SmpnQUZEMUZDMFdKdHphY3k2SWI2ck9oLTBJRjJyTGNaLVo2dTlNbWE3cUdIa3NSTUxuUFV6anQ4TVNOWUNTeDNJSnVIbldOQ2NaSXdROW8xMjI3c2l6QVN4eG9jbHRfcEFKS0dhbm03dmtFVHctSHhL?oc=5",
-   "source": "news.lavx.hu",
-   "summary": "Casap、カード不正利用対策にAIを活用するため5,600万ドルのシリーズBを調達 news.lavx.hu",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:08+09:00",
-   "via": "Googleニュース「決済代行」"
   }
  ]
 }
