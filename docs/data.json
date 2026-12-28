@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:37+09:00",
+ "updated_at": "2026-12-28T15:38+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "22cca7406b3ff5de",
+   "title": "ナカムラくん＆ベリエちゃんたちと過ごす平成レトロなお正月！最大1万円分のお年玉PayPayポイントが当たる新年企画を1月1日からスタート",
+   "link": "https://prtimes.jp/main/html/rd/p/000001789.000007821.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社アイモバイル] [画像1: https://prcdn.freetls.fastly.net/release_image/7821/1789/7821-1789-dcc7b96c46ddcdaec9c50be1adf3fb10-2200x1500.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-28T12:15+09:00",
+   "company": "株式会社アイモバイル",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "1585374d0541148b",
    "title": "JCB・オリコ・中国銀行と資本業務提携契約を締結（マネーフォワードエックス）",
@@ -39852,19 +39867,6 @@
    "published": "2026-11-02T10:00+09:00",
    "via": "PR TIMES（決済）",
    "company": "株式会社物語コーポレーション"
-  },
-  {
-   "id": "1b2de828233b5244",
-   "title": "au PAY、決済ランキング上位でPontaポイントやクーポンを提供！ 11月2日から対象店舗で開始",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KeE9aMXM5YVA3MVVQa3pYTzRNNmh1dFlDX255c0tYVGFPejRJaENSakgzYnVrOXNibThqbi1SS1U0N0lDWE5jZEdOeUtZOHJQS3phRGxpTzVuREhwalh3UktTMXljbjNfMlE?oc=5",
-   "source": "AppBank",
-   "summary": "au PAY、決済ランキング上位でPontaポイントやクーポンを提供！ 11月2日から対象店舗で開始 AppBank",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T09:41+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
   }
  ]
 }
