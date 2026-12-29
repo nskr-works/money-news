@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:57+09:00",
+ "updated_at": "2026-12-29T16:10+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,21 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "d23ec8499c3b9a9a",
+   "title": "情報漏洩が不安でも決済手段の1位はクレジットカード？ネット通販の支払い方法に関する調査報告",
+   "link": "https://prtimes.jp/main/html/rd/p/000000300.000144334.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[創作品モール「あるる」] 株式会社システムリサーチ（本社：愛知県名古屋市）が運営する創作品モール「あるる」（以下、あるるモール）は、全国の24～59歳の男女200名を対象に、「情報漏洩とネット通販の支払い方法について」のアンケート...",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-29T14:15+09:00",
+   "company": "創作品モール「あるる」",
+   "via": "PR TIMES 新着（直接）",
+   "pending_notify": true
+  },
   {
    "id": "921b58c393a071d2",
    "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
@@ -39837,20 +39852,6 @@
    "type": "news",
    "published": "2026-11-02T17:32+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "b52d28202b603880",
-   "title": "「キャッシュレス決済2026年総括と2027年展望」と題して、山本国際コンサルタンツ代表／明治学院大学法学部講師 山本 正行氏によるセミナーを2026年12月2日(水)に開催!!",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1dGVYRVdDcjRWbzdsWFA1MFBFclFWclJOX2N3TzR1ZVZNcEp5VVVoUDRERTE2djhmaEQ1NTdMd29fVlFBWUJxZC1VUEpXS3I5MU5PV1hqMVB2VXBZeVR1NXJiQXlzS3VQYU5n?oc=5",
-   "source": "時事ドットコム",
-   "summary": "「キャッシュレス決済2026年総括と2027年展望」と題して、山本国際コンサルタンツ代表／明治学院大学法学部講師 山本 正行氏によるセミナーを2026年12月2日(水)に開催!! 時事ドットコム",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-11-02T17:16+09:00",
-   "via": "Googleニュース「キャッシュレス決済」",
-   "company": "株式会社　新社会システム総合研究所"
   }
  ]
 }
