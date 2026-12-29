@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:06+09:00",
+ "updated_at": "2026-12-29T12:57+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,11 +30,117 @@
  "topics": {},
  "items": [
   {
+   "id": "921b58c393a071d2",
+   "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "source": "ITmedia NEWS",
+   "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T11:54+09:00",
+   "via": "ITmedia NEWS"
+  },
+  {
+   "id": "0a90697cfb78b268",
+   "title": "【独自】クーパンのロケットペイ、オフラインに進出…スマホ決済の勢力図揺るがす",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nQ2xyZ1hIbGdsTGNuOTZJcUZwdk5oMFB1VHZGOEx6Q05DUG84Z2kyU1VlbDBydUxoQ1AxaWxYUUdiMmxzQ2hDaHl2VXNmMi0wYzAw?oc=5",
+   "source": "매일경제",
+   "summary": "【独自】クーパンのロケットペイ、オフラインに進出…スマホ決済の勢力図揺るがす 매일경제",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T10:42+09:00",
+   "via": "Googleニュース「決済代行」"
+  },
+  {
+   "id": "527d6e1d5694b417",
+   "title": "情報漏洩が止まらない今。クレジットカードの明細に「何だコレ？」と思った時、私が頼るのはAIエージェントだ【迷惑メール評論家の提言】",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qMEVHOGU5QkpNZjdKZFptQ0dPbi11MC02Z3A5a1hKbmRrZEFlVkF1MkRHYUY3bk40SjhHZ0dzOXNNdEZaVnlzWXZNM2ZKQzNMSkZEUFVmWdIBXEFVX3lxTE5kWndHN2YtZGl4Z3lTczM2azhtenlyS043eFRUOURzRi15X0l2NkhDY2VOYTloNDdHTnJtMFFNWUJLaEpkVXlpTjBqazVFbk1YU0EtRGVYTUJFZXJ3?oc=5",
+   "source": "ロケットニュース24",
+   "summary": "情報漏洩が止まらない今。クレジットカードの明細に「何だコレ？」と思った時、私が頼るのはAIエージェントだ【迷惑メール評論家の提言】 ロケットニュース24",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T09:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "0183dd23e8789a46",
+   "title": "お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZOTBMY21nMnVLcDU0VExLcGZnTDJoSERyVnI5WWpRNkQ3UlhKUlNpMnpBcFBOaEotbEUxU21LUUw3c01rRFdOSzFGTnEzNnVpbWNxNWhncDc4S3NKc1Z2ZDdzNlBpWlNnM0dZX1h6bU1zVVhHRHNpcFZqc3kteVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "お年玉の相場はいくら？ 最新の調査結果からみる「現代のお年玉事情」 拡大する「キャッシュレスお年玉」の傾向は Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T08:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "e317e69e26868b6e",
+   "title": "「クレジットカード会社が発行するギフトカードで年2万円の節約に」 プロが教える究極の節約術 「健康な人なら民間の保険は不要」（デイリー新潮）",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzlXXzVnd1FkUTRQa0RHTzFHT0VWWElUd3l2SVczWFZGZVJPd3dKYjJlY01PRl81dUZVOTJxNGMxR3k1elFJM3FRV3k5ejNWb29qRVcxb2xXSGRDMXIxN0lOcXl2LWxvVFNWTzU0b2VDVVZFamVvQ05xemxBTzRGODdrQ0RmanhK?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "「クレジットカード会社が発行するギフトカードで年2万円の節約に」 プロが教える究極の節約術 「健康な人なら民間の保険は不要」（デイリー新潮） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T05:58+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "c24ca2f4ef1f7157",
+   "title": "星野リゾート代表が一刀両断！ホテル各社で相次ぐクレジットカード会社との連携強化は「健全な経済圏には見えない」",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CWWNUSFBvVkRxODZPZ0lqbzVYVEJubV9kTWg3MjhzMFJZakZMVERPOVJlQ0VKejRmR29yMFlfMHhzS3EtMFFpMnJidkU?oc=5",
+   "source": "ダイヤモンド・オンライン",
+   "summary": "星野リゾート代表が一刀両断！ホテル各社で相次ぐクレジットカード会社との連携強化は「健全な経済圏には見えない」 ダイヤモンド・オンライン",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T04:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5a08040d34d445d6",
+   "title": "中小企業向け決済サービスの推進は、アメリカン・エキスプレス（AXP）への投資判断に影響を与えているのか？",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnpuWkVHMjI5V2pEX2RvdjNqVmJYbkhENFZwaHBXVTBFWXB4UVlFRXpsV0VIbHFqLXM0aklnYV9CUU1ydXdHYlMzSXN1c1E2NHZkSHVobXFSY0duazUydDl4OWZnLXNmOW9TYnVDaFQ5THlxOVdjd2FjTFdsWTg2UjBHU3JhQmNWSnhvb2lMOEYxZjI0dXU5TzFEYU1KLTFCTWxCUHFMS2zSAa4BQVVfeXFMTk5KTWFjekgta0QwOVgzVmowclRVWEcySDFxeFhXMW9vQ0dqRzFYTU9HeDItOE9HOVp3LVZWclNydF9RaW1Pc1kzeUhNRVFzTTI3dHoxNnpQOG5sTkFzSjdLQXgzUzVxSXRiNlgwVFlRVDB3OXRPSGdsOEFtSzFtVUt2WExpZmdfOHVPdTRpTlE1RzZ5SjFBSldOaS00ZUI1SXJKRkxUNXJqZW82a29n?oc=5",
+   "source": "Simply Wall St",
+   "summary": "中小企業向け決済サービスの推進は、アメリカン・エキスプレス（AXP）への投資判断に影響を与えているのか？ Simply Wall St",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T03:10+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "16b8ee68f6517158",
    "title": "長野電鉄、改札でSuicaやクレカが使えるように 2027年3月20日から全線全駅で",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMENjeUg3b3NuTldPOENfY0JHZXZYTGM1R1ItMFBqQ1BhMWx5RXRMQjRHU29qSXhTTEpaemxDTWdVdU5PQkxabGpMdm1fdG9xVWt5UUpidjJ5T25CVUd4Tkt1ZWU3U2tXeXA0aEpnbXY?oc=5",
    "source": "信濃毎日新聞デジタル",
    "summary": "長野電鉄、改札でSuicaやクレカが使えるように 2027年3月20日から全線全駅で 信濃毎日新聞デジタル",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T20:06+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "21878284a0b74ed7",
+   "title": "長野電鉄の全線で｢Suica｣やクレカが使えるように 2027年3月20日から",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMENjeUg3b3NuTldPOENfY0JHZXZYTGM1R1ItMFBqQ1BhMWx5RXRMQjRHU29qSXhTTEpaemxDTWdVdU5PQkxabGpMdm1fdG9xVWt5UUpidjJ5T25CVUd4Tkt1ZWU3U2tXeXA0aEpnbXY?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "summary": "長野電鉄の全線で｢Suica｣やクレカが使えるように 2027年3月20日から 信濃毎日新聞デジタル",
    "categories": [
     "cashless",
     "credit"
@@ -372,6 +478,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "07c021057fdbf8a3",
+   "title": "【画像】バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽銭に導入 1/2 - ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BTHJYcTNqTjJaMEQwdEdqVFZtWm5Da0t1SElDYk1PR3FmbHJ4SUdJUWZ1UjRRYkZlTHQ4M20wSlJfdFg4bEdkTlN3b1NPYWlZQS1nMzAwVUV6dHh4Q0JCOFM3cmlCVWxhQmtnUUJCb1RYaDVsOXRN?oc=5",
+   "source": "ライブドアニュース",
+   "summary": "【画像】バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、京都・誓願寺でお賽銭に導入 1/2 - ライブドアニュース ライブドアニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-28T10:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "8690a80ce21937ef",
    "title": "キャッシュレス進むなか… お年玉「現金手渡し」過去最多（ABEMA TIMES）",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0F5RjE2eVAwaVBLTGYyY1d6Wjd6YVVxYWEtZTgzUTB5OExRaFh6ZHpPVGdvNFV0ZHBLZTRzUHh1eUk0dV90emJkWHVKNmVyMUh5eWdIUWdJalUybHNEU0E0QU8zRlcwbFh6Rm9vXzFlRVNkWGhMa3liY0xfNGV2QVlLTEdoel9iT1FMRk9n?oc=5",
@@ -557,6 +676,19 @@
    "type": "news",
    "published": "2026-12-27T17:20+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "3191f1b5cdc1405b",
+   "title": "【終了しました】地域でがんばるお店を応援！対象のキャッシュレスで最大20%還元",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5OGwwWEJrNEJWZzZXWnQyd00yeG1XR08yNERIMEV4ZDl2ZlZVUUQ1QmNyR3RwNmJiOEpQQndDUWtocVU4TTA4RGVKanpsU2h3WUt0WUQzTlpLdDJ1eFB2aVFB?oc=5",
+   "source": "稲敷市",
+   "summary": "【終了しました】地域でがんばるお店を応援！対象のキャッシュレスで最大20%還元 稲敷市",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-27T17:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "af2325295fdf0cd0",
@@ -1324,6 +1456,20 @@
    "type": "news",
    "published": "2026-12-25T15:30+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "86c9f4fa9aeea8a6",
+   "title": "旅行予約サービス『NEWT（ニュート）』とタイアップ！セゾンゴールド・アメリカン・エキスプレス®・カード新規ご入会キャンペーンを実施",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KMEpyUkprZjRPbXh5ZlhsT3gyOHg1YV9ZUzFnd2pOblVfWW40Yi1BWl9sX3dDSWRPanAxMXJkTkJUNklyblp2anVvTDZYeTlpWWlicUZLQWtKeFd0eGlLbUVxa3VtMGE5by1z?oc=5",
+   "source": "PR TIMES",
+   "summary": "旅行予約サービス『NEWT（ニュート）』とタイアップ！セゾンゴールド・アメリカン・エキスプレス®・カード新規ご入会キャンペーンを実施 PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-25T15:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "株式会社クレディセゾン"
   },
   {
    "id": "4985c16f9f14a81d",
@@ -2588,6 +2734,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "e0efc34f685fab17",
+   "title": "「ビックカメラ・ドットコム」も対象！ ビックカメラでd払い＋5％還元キャンペーン",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZTjdObFg0dTZocjR6TlRoZTFBMGdGT3lOX1RtbHpEZ3cteXNpYzU5ZkhQNWpILW5ZWElrSXlyTDNMSVgyRHRpajBQTDNpSER4aUxOeG83azBCOTQzX1I0NU92RVo?oc=5",
+   "source": "Excite エキサイト",
+   "summary": "「ビックカメラ・ドットコム」も対象！ ビックカメラでd払い＋5％還元キャンペーン Excite エキサイト",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-23T17:30+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "cd45b816b2fd70d9",
    "title": "「4万円が16万円になる」ネット広告から投資話に誘導 電子マネーとクレジット決済で約70万円分の詐欺被害（NBC長崎放送）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFREhhbzlwVjRiLUU1YkR3UnNXcTdKLWptbThERW1uSmI5YVZDNVFVbEtIandRRHhfd3czRVBzWmxySUw3cTJNZWwyVW1iUGJSeTBLRmlsYTQ4MzB4TkQtaXd1UVZ5a3lBclJPZ0NuYXl6Vk9zWVJ5R0pRZVp4eWM?oc=5",
@@ -3144,6 +3303,32 @@
    "type": "news",
    "published": "2026-12-22T19:02+09:00",
    "via": "ITmedia NEWS"
+  },
+  {
+   "id": "34b956c3c0071fda",
+   "title": "くら寿司で最大10％割引のau PAYクーポン、決済額ランキングでは最大10万Pontaポイント",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03WTg1VHhuNGloRkgxeXhMci05Xy1lOUxabmhKWlgxakNBX1RINmZhRThLMzN4ano4ajR3Q2o1QnNQb0ZQS2FDazc2QzgxS084VldkRE5yT0dQaGR6Qnc?oc=5",
+   "source": "au PAY magazine",
+   "summary": "くら寿司で最大10％割引のau PAYクーポン、決済額ランキングでは最大10万Pontaポイント au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-22T17:48+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "da95ce7933acfb74",
+   "title": "クレジットカード最強の2枚はコレ！目的・年代別で究極の組み合わせ11選を一挙紹介",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QY194RDkyczJXWHdTMG5JN1FvTldRY1lieklXeDdqNlNEbUVPOVFsMW84bmpYdElOX3RmR1hJaElQMlpqRXlralpRbnZxcGRETVJwOXRqZFMxMkZBT1dZ?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "クレジットカード最強の2枚はコレ！目的・年代別で究極の組み合わせ11選を一挙紹介 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-22T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "087ef3fe16b059c3",
@@ -39666,192 +39851,6 @@
    "published": "2026-11-02T17:16+09:00",
    "via": "Googleニュース「キャッシュレス決済」",
    "company": "株式会社　新社会システム総合研究所"
-  },
-  {
-   "id": "1f3670fc0edb1732",
-   "title": "ジャパネット、システム開発の新会社 キャッシュレス決済など外販",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWDBOZkM3LXctRmVpQkVWXzU0dDFBZmpMX1FmNHRJdl9ZY3EwTUtWeWZyWWF0bDNpNFJHZ1BCaDRNRENSNHJlZkNyN2xBdE0zSHNJemlERmNLRFQ0MUlqejJVQTE2U0V0MGhRZg?oc=5",
-   "source": "日本経済新聞",
-   "summary": "ジャパネット、システム開発の新会社 キャッシュレス決済など外販 日本経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T17:15+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "052cb77489ffcd0f",
-   "title": "JCBゴールド・JCBプラチナ新規入会＆クレカ積立で最大20,000円を進呈！プレミアムカードデビューキャンペーンを実施",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CU0FjQmZSaElEQlhXdWJNZXpkX1Z1bDd5TlVQYnA0eDZxblRDSVE5UTNlT2RoRXhuWWxkT1E3R21QSDlidVU4cHAwZUNKSDV2X2RtTUM0TFQyVXJWNGxGMzhGaTMzbHFSZEE?oc=5",
-   "source": "PR TIMES",
-   "summary": "JCBゴールド・JCBプラチナ新規入会＆クレカ積立で最大20,000円を進呈！プレミアムカードデビューキャンペーンを実施 PR TIMES",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-02T17:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "松井証券株式会社"
-  },
-  {
-   "id": "c00eb66a581b59fc",
-   "title": "【クレジットカードおすすめ比較】専門家が人気クレカの還元率や年会費＆選び方を解説！[2026年]",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95MEE2RjR6NkFzaUZHelBWLTliMkFKcFVLZHN3NExHTno3SGEtMm9JRXBQeUp1SzBkaWtUdElIdXhSVUx5WFIwaUllb0xmdENaVVY1cA?oc=5",
-   "source": "ダイヤモンド・オンライン",
-   "summary": "【クレジットカードおすすめ比較】専門家が人気クレカの還元率や年会費＆選び方を解説！[2026年] ダイヤモンド・オンライン",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T17:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "9f94ca924ddbfb85",
-   "title": "申し込んだクレジットカードはいつから使える？届く前から使えるカードも？",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yd3pjN3kxUzFEZ3p6STlXcWpHTlFnSG1mNjlxbjZlblM1ME1lUXlqT1ZVQVpFTDRtSHo0ZEg2M0ZYQ1dWbFNxRVdDNDUyaVJzMkRTTFVB?oc=5",
-   "source": "みんかぶ",
-   "summary": "申し込んだクレジットカードはいつから使える？届く前から使えるカードも？ みんかぶ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T17:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1fab0f64bed8436a",
-   "title": "楽天カードが最大2,000ポイント進呈！Google Pay™のタッチ決済キャンペーン実施中",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mdnNYdmFfZzNRRnU2eUxDZk1iR2VpRk50dmJhR1dTeWxmdEc5cUZ4ZC14YXRpekpWVktyVW53TkV2RndYOWMxVU55YTFSUFR6Q3R4SW5fUHpwS2trOXgxX1lNMFhKWGZ5RVpIZ0Ribw?oc=5",
-   "source": "ニュースメディアVOIX",
-   "summary": "楽天カードが最大2,000ポイント進呈！Google Pay™のタッチ決済キャンペーン実施中 ニュースメディアVOIX",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T16:44+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "3fff15273230ce6c",
-   "title": "au PAY（コード支払い）を導入したキャッシュレス学園祭を、11月に8府県の学校で実施予定です！",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBibUM4SHZqYjVlMDhBa3VGa05ITVFfT0ZEZVhiX2pJYmN3SjNXM2Y3WlZxZnowZGQzTmxFRHJweU1qQzEzRzZaWW0zVFI1RVVUYjhySE1OZzJvaWFMMkE?oc=5",
-   "source": "au PAY magazine",
-   "summary": "au PAY（コード支払い）を導入したキャッシュレス学園祭を、11月に8府県の学校で実施予定です！ au PAY magazine",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T16:41+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "4c2d73a05212018d",
-   "title": "12月分「みずほPayPayドーム福岡」コンサートのアクセスはJRを！臨時特急列車を運転します！",
-   "link": "https://prtimes.jp/main/html/rd/p/000001451.000037933.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[九州旅客鉄道株式会社] JR九州では、12月に「みずほPayPayドーム福岡」で開催されるコンサートに合わせて、臨時特急列車を運転します。コンサート終了の時間帯に合わせた小倉・大分方面の臨時特急列車で安心してお帰りいただけます。...",
-   "categories": [
-    "code"
-   ],
-   "type": "release",
-   "published": "2026-11-02T16:15+09:00",
-   "company": "九州旅客鉄道株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "f7b2fb7f4f78908c",
-   "title": "アララ流出、約7,700万件に拡大…最大380社に影響、カード会社装う不審メール713万通（ビジネス＋IT）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrTWtKVGpTaEZ6UUFnUk13alZtWmZfQ2tLQzhlMGYwSlY3YTR1c0JPaGxmTGxrTGZvMElzMXpnN1ZTbEpQblhiaTU0ZWJha0l6N1BHc1hLQWFxN3NFc241N0ZIbWlEZ2tHSVdlNjBtbFplWV84YWV5SHJXeFZ1QUU?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "アララ流出、約7,700万件に拡大…最大380社に影響、カード会社装う不審メール713万通（ビジネス＋IT） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T16:05+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "44ff956391fc455c",
-   "title": "英国のBNPL規制、クリスマス前にチェックアウトの「自動承認」が終了",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkVnWXNhYUZUVkxDbDVQeUhDcnQwOVNtRmF3SEJJTW9obWpxSl93UWQ1WkpzWGtXc3ZMbThXcGpLVDU1Y1RHUklBaDMxV2pQT19HZjBSbVNUNnVEdWV0QzRoNVIyVVlUS2I5Q19hMXQyWnZEbmpFWDJiSUxBUEhONVRFc3hLUTRRUmpPRUhB?oc=5",
-   "source": "Martin Cid Magazine",
-   "summary": "英国のBNPL規制、クリスマス前にチェックアウトの「自動承認」が終了 Martin Cid Magazine",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T16:00+09:00",
-   "via": "Googleニュース「後払い・BNPL」"
-  },
-  {
-   "id": "f86265df2874ba8d",
-   "title": "「キャッシュレス決済2026年総括と2027年展望」と題して、山本国際コンサルタンツ代表／明治学院大学法学部講師 山本 正行氏によるセミナーを2026年12月2日(水)に開催!! | 株式会社 新社会システム総合研究所のプレスリリース",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5peUZMMzl6Sll0VHVxXzl2WDVRZ2VoV0xORjh5U1QxV1RsYjZ6aWpGdDljQjZLdERVc1ViaWZLS0RUbDd0SEdmYy1QaVhKcXQxN3NnTXJCcHJFOFpIWmVIWXUyN2RSSW9RdGc?oc=5",
-   "source": "PR TIMES",
-   "summary": "「キャッシュレス決済2026年総括と2027年展望」と題して、山本国際コンサルタンツ代表／明治学院大学法学部講師 山本 正行氏によるセミナーを2026年12月2日(水)に開催!! | 株式会社 新社会システム総合研究所のプレスリリース PR TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-11-02T16:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社 新社会システム総合研究所"
-  },
-  {
-   "id": "2caa1160f6548eb3",
-   "title": "企業向けメール配信「アララ」、メルアド７７００万件流出…クレカ会社装う不審メール７１３万通送信も（読売新聞オンライン）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxc0VPdDFrZEtCTGtvUXJjZzl0YkRxU1V6Tmx4d0FpR0Q2TWpZcURGdERYeC1jZmxmX0xIZkI2ZHFEQ2FreEkteFpiT2RVZUx5QmJQR1puWF9WQ1BBLXJxYU5BRkdNc0s3UklIVzJfd3hrNHNzMmVQdTd0TncwQms?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "企業向けメール配信「アララ」、メルアド７７００万件流出…クレカ会社装う不審メール７１３万通送信も（読売新聞オンライン） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T15:38+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "574b0703500cfd70",
-   "title": "Wear OS、楽天カード「Google Pay（NFC）」タッチ決済対応",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdUtCMlU0bV9jSm8zUlVDWTlNWFJVQm5oTnhWeVFzc0h4VjBXYjk0VnZ2NG5sOHJQLUw2dG5TdXJrWXowa29MSWRtemdtYWtxMkF2bklIbkQtZHkxT3UyYlhocXNGS1lWMmQ3RlliRE1zREZPSDFVVTI0bjZkcWV3b0hzQlM?oc=5",
-   "source": "Jetstream",
-   "summary": "Wear OS、楽天カード「Google Pay（NFC）」タッチ決済対応 Jetstream",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T15:28+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f347ad958f070c4c",
-   "title": "リンク・プロセシング、北海道特化型スマホ決済サービス「EZO Pay」において、「Anywhere キャッシュレスチャージ機」を提供",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJM19rUU8tQW1ESXBZUFo2YVJsbHpvXzV3MUNQZU1ua1JYaVc3RXBvUExocS03MWo3TjZMTG92N2tIZ3ZwcGFLdm1oN0pqZXZpcXdWT1A4bVM5cmRJazN2Sw?oc=5",
-   "source": "Digital PR Platform",
-   "summary": "リンク・プロセシング、北海道特化型スマホ決済サービス「EZO Pay」において、「Anywhere キャッシュレスチャージ機」を提供 Digital PR Platform",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T15:05+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "99b4afd1dee83c9a",
-   "title": "「電子マネーを購入したら会う」と言われ…マッチングアプリで詐欺被害 (2026年11月2日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HUThfLWNHb1QySEVIQUg1S19yMnlhb0tlb0pGZ21EWXoyb3NaSUdGRFBOWW9HWjYwOHRQTDFVSndLUE1fbTZDQlg1QnpDRnM2a0hHUkNKN0VBenlKRVE?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "「電子マネーを購入したら会う」と言われ…マッチングアプリで詐欺被害 (2026年11月2日掲載) ライブドアニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T14:39+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
