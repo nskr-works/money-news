@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T17:47+09:00",
+ "updated_at": "2026-12-29T22:01+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,45 @@
  "topics": {},
  "items": [
   {
+   "id": "a0e57dea3754e668",
+   "title": "セカンドストリートからクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlZ1UXZTZUhPWUtGQ1ZYTk43a0RremozTHVpdkxETFNGblpNTHpCS2xSUy1MLTAxeFhTRmdrV1Z3RS05SnFtRHQxS2NjOVFDazBKd2U5MXNYblZDYzBmV1BNTlZ0Nnk0WElKT3d1MmUwTjg0X2lPNXRnbXJRcUtBYlo4M0ZzQVJ2?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリートからクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T19:50+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "6f6f99a9a1d524c0",
+   "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+   "source": "Impress Watch",
+   "summary": "Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T18:47+09:00",
+   "via": "Impress Watch"
+  },
+  {
+   "id": "de54de75a453cb61",
+   "title": "My Longは「マーケット4.0」モデルを採用し、キャッシュレス決済を推進している。",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGVTTTEtRFJzbWhhM1Zia2tjMktTTjFYZ21XX1hRVklIMzZfYldkaVN2Nk5DOVdSZ2NiR3dqZUZMSVlJWFJ2WFZveDhZLWtPY0NnWGJkMlpZSnFDa0NLQlRDSmhPU2M1OTNWdFRKNVdVQ2xzd3ZfME45Uk95d0NfdllfTnRqMGk1bzNhQ1cxNUp5SUd2NEwweXc4d2RzYnI2RUE?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "My Longは「マーケット4.0」モデルを採用し、キャッシュレス決済を推進している。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T17:34+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "5ec53ba30fc839e8",
    "title": "メタプラネット[3350]：ビットコインが貯まるクレジットカード「METAPLANETカード」が登場 2026年12月29日(適時開示) ：日経会社情報DIGITAL",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIeG81ZEs4SExoSzNyRm5CaURFbkFEdWFsaTlWcy0xaGUxbWtIVFhvUTY0R2FVMS1LYlFXTGdJZ015Yk90cUR0ZG5sekZ6RFlqYTN3ZG0wVzVUS0pnSHlSTzhYZFZVeG00T3c?oc=5",
@@ -41,6 +80,19 @@
    "type": "news",
    "published": "2026-12-29T17:30+09:00",
    "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "a575dcdf6542288b",
+   "title": "三井住友カード、KFCで500円以上のスマホのタッチ決済で最大1000 Vポイント モバイルVカード提示でハズレなし",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ocmxlaHlPUGxmUlE5RzFFWFhUMy1hZThrMVpjWlVRVEx3N09XNHA2UjA4RlBNQ2g0dC1yOEZDYkg1dUo4SUpRdzZ5b3NfLWg0RDZqMUNUUERQX1JtRDV3?oc=5",
+   "source": "Infoseek",
+   "summary": "三井住友カード、KFCで500円以上のスマホのタッチ決済で最大1000 Vポイント モバイルVカード提示でハズレなし Infoseek",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T17:29+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "8489c6b18dfbc927",
@@ -39798,60 +39850,6 @@
    ],
    "type": "news",
    "published": "2026-11-02T21:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "43d52229cb5c1e88",
-   "title": "GMOの決済代行会社、顧客情報69件流出 プリペイドカード情報も [情報漏洩・個人情報流出の最新ニュース]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1teGE3c2RvNWE5TVFmNTVoUFZ6dGctalFZUHpZNklrelc5OE5lZkdtM3dmenVxT3lJa0hyZzFuVjhMZU1FN3FTeEl0dlF5aHBSM0p4dkVHVTAzaFlHMVc3VnZiZzJZYUU?oc=5",
-   "source": "朝日新聞",
-   "summary": "GMOの決済代行会社、顧客情報69件流出 プリペイドカード情報も [情報漏洩・個人情報流出の最新ニュース] 朝日新聞",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-02T21:19+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "edb409b238a23051",
-   "title": "GMOペイメントゲートウェイで顧客情報69件が窃取された可能性-GMOグループで相次ぐ不正アクセス・情報漏えい公表",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0d3Q1dVZW4zS3RjR1l0TnVMUk9GeUQ4V0VHd0xsRGE4aGxIRlhZd3FNMGJROFlMcHZtUHJMTUJRMklEX20zTU1nZGVxYmV0LVJkU2FmZXk4Q0tKaTJfNUhUQmdQeTRLWk5jX3ZqV0lQa2Ftd3NHSGNYZ0NfV080SEw2ckV5QXE4bzdVMmszZHg?oc=5",
-   "source": "合同会社ロケットボーイズ",
-   "summary": "GMOペイメントゲートウェイで顧客情報69件が窃取された可能性-GMOグループで相次ぐ不正アクセス・情報漏えい公表 合同会社ロケットボーイズ",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-02T21:16+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "70260f0a3618d026",
-   "title": "Startale、Visa提携のバーチャルカードを発行開始 USDSCで1億5000万加盟店での決済が可能に",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBENnpfc2UzTG5RZ2tPNlpQanh2YzJBSDJIeEw3UmF3NFZkbnZDQlhQUG9CN2xHVlQyLXJYYUc0b20zLTRBLXlPRjN6LU5yVld1UWZXQW5LV2dCbXZVQm1ySnFHbHNJYjZ6VGpUMl92bTVZbXNr?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "Startale、Visa提携のバーチャルカードを発行開始 USDSCで1億5000万加盟店での決済が可能に BigGo ファイナンス",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-02T20:55+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "9f97e71e82322bda",
-   "title": "ノジマで個人情報700万件流出 クレジットカード情報は含まれず",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jM2wwdWw1VzlwazducFpVaWJfb0dZWGpuRnpNVmFqSmtSR1B6SEZQMlJxSEgya1JtNktHalV4a2cybTRaaVduX3gyeFl0Q2dMZHlMNEhhVQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "ノジマで個人情報700万件流出 クレジットカード情報は含まれず TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T20:16+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
