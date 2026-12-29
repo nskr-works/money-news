@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:10+09:00",
+ "updated_at": "2026-12-29T17:47+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,6 +30,73 @@
  "topics": {},
  "items": [
   {
+   "id": "5ec53ba30fc839e8",
+   "title": "メタプラネット[3350]：ビットコインが貯まるクレジットカード「METAPLANETカード」が登場 2026年12月29日(適時開示) ：日経会社情報DIGITAL",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIeG81ZEs4SExoSzNyRm5CaURFbkFEdWFsaTlWcy0xaGUxbWtIVFhvUTY0R2FVMS1LYlFXTGdJZ015Yk90cUR0ZG5sekZ6RFlqYTN3ZG0wVzVUS0pnSHlSTzhYZFZVeG00T3c?oc=5",
+   "source": "日本経済新聞",
+   "summary": "メタプラネット[3350]：ビットコインが貯まるクレジットカード「METAPLANETカード」が登場 2026年12月29日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T17:30+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "8489c6b18dfbc927",
+   "title": "Suicaのやってはいけない使い方とは？改札で通れなくなる理由＆JR東日本の注意点まとめ",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9GZlpjbXE1NFB6eG1zQmI0WGhZZVlLeTZCYk9QdnIyYjhyYU9NX1RHeTMyQ1hPc1ItdUtVbVVaM25wRzNt?oc=5",
+   "source": "ヨムーノ",
+   "summary": "Suicaのやってはいけない使い方とは？改札で通れなくなる理由＆JR東日本の注意点まとめ ヨムーノ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T17:01+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "8683297c385587ce",
+   "title": "【中身が見える福袋】D-RAY（ディーレイ）が2027年の「きれい初め」福袋を発売｜楽天・Yahoo!・au PAYで3種類から選択可能",
+   "link": "https://prtimes.jp/main/html/rd/p/000000058.000095936.html",
+   "source": "PR TIMES 新着（直接）",
+   "summary": "[株式会社オーガランド] [画像1: https://prcdn.freetls.fastly.net/release_image/95936/58/95936-58-f5078325676200eae7ca89f67393f680-1920x1280.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+   "categories": [
+    "code"
+   ],
+   "type": "release",
+   "published": "2026-12-29T16:40+09:00",
+   "company": "株式会社オーガランド",
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "a4c5d33ef378420a",
+   "title": "【2026年総括】揺らいだ決済の安心と、加速した次世代化――業界を動かした10大トピックス【6～10位】",
+   "link": "https://paymentnavi.com/paymentnews/189104.html",
+   "source": "ペイメントナビ",
+   "summary": "2026年12月29日14:35（JST） 【日本】2026年の決済業界では、キャッシュレス決済の利用環境が広がる一方、大規模な情報漏洩事故や決済不正への対応が重要な課題となった。 クレジットカード市場では、タッチ決済の […] The post 【2026年総括】揺らいだ決済の安心と、加速した次世代化――業界を動かした10大トピックス【6～10位】 first appeared on ペイメント",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T14:36+09:00",
+   "via": "ペイメントナビ"
+  },
+  {
+   "id": "925618453aef8694",
+   "title": "プレスリリース：情報漏洩が不安でも決済手段の1位はクレジットカード？ネット通販の支払い方法に関する調査報告（PR TIMES）",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2Z1ZGNFNqa0lDNHRsMVpONFhzTHlqdWJQUF9FWWtlblN1SWkxMHgxazctMklnVzdmRUZOaGJreUViQ1BrOFhmQlMxTUMtWHRHLTlVbVh1bHFzYnIycmRDYmhXcWp3VWha?oc=5",
+   "source": "毎日新聞",
+   "summary": "プレスリリース：情報漏洩が不安でも決済手段の1位はクレジットカード？ネット通販の支払い方法に関する調査報告（PR TIMES） 毎日新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T14:22+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "d23ec8499c3b9a9a",
    "title": "情報漏洩が不安でも決済手段の1位はクレジットカード？ネット通販の支払い方法に関する調査報告",
    "link": "https://prtimes.jp/main/html/rd/p/000000300.000144334.html",
@@ -41,8 +108,33 @@
    "type": "release",
    "published": "2026-12-29T14:15+09:00",
    "company": "創作品モール「あるる」",
-   "via": "PR TIMES 新着（直接）",
-   "pending_notify": true
+   "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "3a846b15e8e03abc",
+   "title": "【東京海上HD株】10月「1株→15株」に分割！ 100株購入が「81万円→5万5000円」になり、さらに「優待で電子マネー7500円分」が開始…筆者が実際に購入してみてどうだった？【2026年買って良かった株】",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11LXVQZ3dzWXJRTndUTUlhQnZKeXVfQklmVkJtWmp4aW1Qb25hRnBBMW9pTWVNLXJzeTRkX2xlQW51OXJTcFF5RGk4dTFUQzF2MW5yX2xiak1RbEU?oc=5",
+   "source": "ファイナンシャルフィールド",
+   "summary": "【東京海上HD株】10月「1株→15株」に分割！ 100株購入が「81万円→5万5000円」になり、さらに「優待で電子マネー7500円分」が開始…筆者が実際に購入してみてどうだった？【2026年買って良かった株】 ファイナンシャルフィールド",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T13:30+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "2695dd9dabe4797f",
+   "title": "「キャッシュレス・モニター2025」を公表しました | 一般社団法人キャッシュレス推進協議会",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40Vk1kWWRlYVlGMmhxaXVHSVAtV2lBVi02MnBHREVicWI2Vmp5NXplMmdiYzk0N29qaUpB?oc=5",
+   "source": "Howl.Link",
+   "summary": "「キャッシュレス・モニター2025」を公表しました | 一般社団法人キャッシュレス推進協議会 Howl.Link",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T12:40+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "921b58c393a071d2",
@@ -56,6 +148,19 @@
    "type": "news",
    "published": "2026-12-29T11:54+09:00",
    "via": "ITmedia NEWS"
+  },
+  {
+   "id": "c81c468f4b42a9f4",
+   "title": "長野電鉄のSuica対応、2027年3月20日に全線全駅で開始予定 タッチ決済とQR乗車も",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90ZmV0N3MwVFE1ZnFQazhYUmstTk9oUlZFQ0xoNm9VT2NaOWg0YW9LVlktalpZVFp1X1k1azRUWXhBQXpTWXRpeXo4dHI2RzFXQURJREZRdnFEa084UjZTV0pMckptblJqR1g0?oc=5",
+   "source": "https://mediadogs.jp/",
+   "summary": "長野電鉄のSuica対応、2027年3月20日に全線全駅で開始予定 タッチ決済とQR乗車も https://mediadogs.jp/",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T11:17+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "0a90697cfb78b268",
@@ -280,6 +385,20 @@
    "type": "news",
    "published": "2026-12-28T15:43+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "c9e94664b7ae81bc",
+   "title": "「クレカ支払いは+500円いただきます」と言われたため、支払い後にクレジットカード会社に通報→500円が無事返金に「加盟店違反撲滅運動を開始する」",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YQUNQbTVFSzJ1Z3U2WnJuOTVwdFYtQXFHdmdIM3Z1SjRGZWVLbElydkVjUGtub3JIZzIyR09aWmVsbmw1WVE?oc=5",
+   "source": "Togetter",
+   "summary": "「クレカ支払いは+500円いただきます」と言われたため、支払い後にクレジットカード会社に通報→500円が無事返金に「加盟店違反撲滅運動を開始する」 Togetter",
+   "categories": [
+    "credit",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:43+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "8b09ab06c995906b",
@@ -39734,124 +39853,6 @@
    "type": "news",
    "published": "2026-11-02T20:16+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "313bf2df40065fa1",
-   "title": "楽天カードのGoogle Pay、200円のタッチ決済10回で2,000ポイント",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGRzYjdJSWRiSzVWd2lQQTRLb0tDeEgwcm1OMlRVZlV4Um9URl8wVExBV05MQk1Nc2FFcGJlRF9aTllfdXV5SVhKR3JmZTVWRU5ablpHSm9LcEx2dGxxLU44WWNMbU1QUjA4SVpTb1pJS09tQjNDN2FvcGRYbDl0YnY4Z3hNZVo3amxLUFRoR3FBMkRCLUREMlB5SjVSa2s?oc=5",
-   "source": "オトクレ",
-   "summary": "楽天カードのGoogle Pay、200円のタッチ決済10回で2,000ポイント オトクレ",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T20:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "cb4690a873744e2a",
-   "title": "肌質や髪質も…「＠cosme」で約300万人分の個人情報流出 クレジットカード情報は含まれず",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Ykp2YjFNTVNXX1l3Z0NxX3FOX3h3NGFkdVlVbFlPekg3T3Z0X1F1aV8xZV9tWDZlbldleFVmdl9Ydk8tc2VNLUlDYWtZbEdaODNxN2FHamdMZk51QUo3T3dyTXh0STROMDQxRUg5S0t4RUtwU1BrZGNaWndPX2s?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "肌質や髪質も…「＠cosme」で約300万人分の個人情報流出 クレジットカード情報は含まれず Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T19:53+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "db7d32dd0151f978",
-   "title": "電車のタッチ決済で最大55％戻ってくる！JCBが新規入会者向けに驚異のキャッシュバックを開始",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02WTRWOTd1VU1Vczc2Zmo0eUtqMFBoVXNTczUzZk5MVzBlSl92bXU5dlVSY2ctek1EOVdzTlhzZ1lyTUItSUo4YmFTNHI?oc=5",
-   "source": "DXマガジン",
-   "summary": "電車のタッチ決済で最大55％戻ってくる！JCBが新規入会者向けに驚異のキャッシュバックを開始 DXマガジン",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T19:42+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "8ac1224ffc8c6c34",
-   "title": "〈小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？｜STORY (magacol)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnBsVm1fNXA2TjdPM21EMXNIV1NrZWRUOFBiRkxUMVNjOHpBUUE4aHhTTTd2QjJFekpFMGhQVUF1TGdpLWpod1RCdHpobTliUXhsTk9hX1ltZjhZb0ZQdUVSSmpiZlJEcTUxQ3JlWFEtOXNZUFFsZmFPMnpMUkpoQXZvcVZhTDlZS2lIN0JR?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "〈小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？｜STORY (magacol) Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T19:37+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "bda19ced3d07cd31",
-   "title": "PayPayの地方自治体キャンペーン、12月以降は関東圏などで最大25％還元／最大1万5000円おトク",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/02/news068.html",
-   "source": "ITmedia Mobile",
-   "summary": "PayPayは、2026年12月以降に実施する地方自治体と連携したキャンペーンについて発表。対象店舗の支払いに「PayPay」を利用するとポイント還元や、プレミアムが付いた「プレミアム商品券」（PayPay商品券）を提供する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-02T18:46+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "e2d14e83ae65e658",
-   "title": "小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？｜STORY（magacol",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oUHlUU3FPdzRtQTg0M2RhV3JCdnBiZWZ3VXpNZkNEdnhONmt3WEF6QTdrTVl1UjRPNVI3d3h6aU1TdnJNWVEtLWZrRURET2cxeDliMWh1a0ViczluWGsyVjZGLXhVSkxHOGlwTVphR01QbmxxRkFOLV82dEtuRms?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "小4〜高2〉100人に調査！電子マネー利用率は57％。親はどんなタイミングで送金してる？｜STORY（magacol Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T18:30+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "58349d25190bb9c2",
-   "title": "「6000万円を援助する」青森県内の80代女性が電子マネー利用権21万円分をだまし取られる",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLTWR3M3FvOEVDdHNzSmZRVktiSXdjRDRSMnJHS3o4LTNnRGtyb21jYnVqR2x2dENjS0xHcDJmSVpPbW53QnBqUzRuczJ5UzdmaG8tUk5JSU1nSGdyd0ZsZ0h2SXUwZ19mWTlVMzE1ZGJaN3pmMWZZY0lwb9IBgAFBVV95cUxPeEgyRGlSUXpGdlpBRlRxUUs3REZJM0l5Vnc0RWFwV3p5NnlTTHBuaVVxOGhiWERRVWVUdnZqY2hYRlB1dHpaMmVoYnJGczA0bmZVdEVRcy0xVWhsaW9iREJockFkalJYMlJfNGRKVEppNlJ6ZnZqQTNva3JTRjhXSA?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "「6000万円を援助する」青森県内の80代女性が電子マネー利用権21万円分をだまし取られる ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T18:16+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "c3b7e001edf571ed",
-   "title": "「6000万円を援助する」青森県内の80代女性が電子マネー21万円分をだまし取られる",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLTWR3M3FvOEVDdHNzSmZRVktiSXdjRDRSMnJHS3o4LTNnRGtyb21jYnVqR2x2dENjS0xHcDJmSVpPbW53QnBqUzRuczJ5UzdmaG8tUk5JSU1nSGdyd0ZsZ0h2SXUwZ19mWTlVMzE1ZGJaN3pmMWZZY0lwb9IBgAFBVV95cUxPeEgyRGlSUXpGdlpBRlRxUUs3REZJM0l5Vnc0RWFwV3p5NnlTTHBuaVVxOGhiWERRVWVUdnZqY2hYRlB1dHpaMmVoYnJGczA0bmZVdEVRcy0xVWhsaW9iREJockFkalJYMlJfNGRKVEppNlJ6ZnZqQTNva3JTRjhXSA?oc=5",
-   "source": "ｄメニューニュース",
-   "summary": "「6000万円を援助する」青森県内の80代女性が電子マネー21万円分をだまし取られる ｄメニューニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T18:16+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "0881516dfb95f297",
-   "title": "楽天カード、Google Payのタッチ決済で最大2,000ポイント進呈！ 11月2日から12月31日まで",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNWFjdGd2ajIxdGQwcnBfSzlEbG8tWl9OVjdQQVU5NGRFbnhQZzNSSVE5Z094U1pFZ3ItbS1jRmhEV243X0o5ODFQb0VWVmo2bXg5ZzhiUVVMQy1tYmdCa1g1bndPRnZRU1E?oc=5",
-   "source": "AppBank",
-   "summary": "楽天カード、Google Payのタッチ決済で最大2,000ポイント進呈！ 11月2日から12月31日まで AppBank",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T17:32+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
