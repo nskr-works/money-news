@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:01+09:00",
+ "updated_at": "2026-12-30T00:55+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -30,11 +30,50 @@
  "topics": {},
  "items": [
   {
+   "id": "8a03f622909c8fa8",
+   "title": "トレファク、クレカ含む顧客情報漏洩か 不正アクセスで決済画面改ざん",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMm4zSkFuRWxodlpXdjQ2cjNsWW5nTHdaVVpISUR3dzl5TTEyX1cwN1k2OEd6NVhUY0ZSajlzNXJ3cEpVTDNWZVU3Vk1wRUhJZ3hJU0VuZEthcE5pWmtBQjBjcUszOWVzOHhUZw?oc=5",
+   "source": "日本経済新聞",
+   "summary": "トレファク、クレカ含む顧客情報漏洩か 不正アクセスで決済画面改ざん 日本経済新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T00:40+09:00",
+   "via": "日本経済新聞（Googleニュース経由）"
+  },
+  {
+   "id": "4062a5d6fd9ad096",
+   "title": "ZalopayはMake in Vietnamで「二重の勝利」を達成し、決済サービスを60カ国に拡大した。",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmJZMmNPTEMzVzBoNUlQWVJsVTh5WkwwWFRQVDk0Ukt4QlB1SnJGcjlETnlxaFRNZERLMks4dm93RlRQdFZLR0ZhV0ZDX3V3Yzd3bWlXMzFjcUhtRG9NYlQ4czgwSjhFaUtiM2h4R3ZHV0xBMWJTd1B4V3NYaFpJQUsza1RlNGEzWE9Sa1QxZkFJN0VCOEZ3dnJRWXI?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ZalopayはMake in Vietnamで「二重の勝利」を達成し、決済サービスを60カ国に拡大した。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-30T00:15+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "a0e57dea3754e668",
    "title": "セカンドストリートからクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlZ1UXZTZUhPWUtGQ1ZYTk43a0RremozTHVpdkxETFNGblpNTHpCS2xSUy1MLTAxeFhTRmdrV1Z3RS05SnFtRHQxS2NjOVFDazBKd2U5MXNYblZDYzBmV1BNTlZ0Nnk0WElKT3d1MmUwTjg0X2lPNXRnbXJRcUtBYlo4M0ZzQVJ2?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "セカンドストリートからクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T19:50+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "90c814bfc512dda4",
+   "title": "セカンドストリートから5万件超のクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlZ1UXZTZUhPWUtGQ1ZYTk43a0RremozTHVpdkxETFNGblpNTHpCS2xSUy1MLTAxeFhTRmdrV1Z3RS05SnFtRHQxS2NjOVFDazBKd2U5MXNYblZDYzBmV1BNTlZ0Nnk0WElKT3d1MmUwTjg0X2lPNXRnbXJRcUtBYlo4M0ZzQVJ2?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドストリートから5万件超のクレカ情報が全桁漏洩 「ログ」への関心高まる（山口健太） - エキスパート Yahoo!ニュース",
    "categories": [
     "credit"
    ],
@@ -54,6 +93,19 @@
    "type": "news",
    "published": "2026-12-29T18:47+09:00",
    "via": "Impress Watch"
+  },
+  {
+   "id": "7d8d7583a3b19517",
+   "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sNHdMYzdmY2JFRmxXY0loVGdvTG43UWxpQTdpZHlyVFJWQ21wODZkZVNDMnhuZ3VzS2lwZ1lKakZnUlk?oc=5",
+   "source": "CoinPost",
+   "summary": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ CoinPost",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T18:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "de54de75a453cb61",
@@ -1522,6 +1574,19 @@
    "type": "news",
    "published": "2026-12-25T17:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "e5c8fad0941b1536",
+   "title": "【2026年12月】au PAYのおトクなキャンペーンまとめ",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvc1diU2EyUjlTYkRka3BFMWhnZ25zT3lvRmFDR1FqWVVwZ0h5a0QwMG4wWVY2bXpjb2dKSmgtWUN2TzdZRUoyMlVDTm9wTXZFNFJiTlp4cWNfWG9sbGc?oc=5",
+   "source": "au PAY magazine",
+   "summary": "【2026年12月】au PAYのおトクなキャンペーンまとめ au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "9f2cdd869b9ee807",
@@ -39784,73 +39849,6 @@
    "type": "news",
    "published": "2026-11-02T22:35+09:00",
    "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "9377ac51d70797cb",
-   "title": "楽天カード「Google Pay（NFC）」最大2,000pt還元キャンペーン【2026年12月31日（木）まで】",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0dRMWFtYlhWQmxKUkNOQjhzRXdNQTZTR2NqZzBVZ3VLdkhRNWpFNXFwMVFYRGhZTEkzNDhDZGRRVVA3M1N1dmJiUVdubFVxUkkyR19OWE9oS2o0RG5kMkdId3hlZ3RiWFdVdEg2OXJxcUI0aWVET20xM3RKLVF6dDFzdVlkSHgycXpEOEE5MA?oc=5",
-   "source": "Jetstream",
-   "summary": "楽天カード「Google Pay（NFC）」最大2,000pt還元キャンペーン【2026年12月31日（木）まで】 Jetstream",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T22:17+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "fe04a55d96c89179",
-   "title": "GMO系決済、プリペイドカード番号など69件漏洩 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54QnI4SXoyT0RXVGNFZ3l3R0tBYkN5bHJPb0ttTzZPVzZ4UEdxTVk3S1o1V2tNNGFXdGhMbkc5NG1RV2FyanJWSGIzSHJJUG5FS0V1dnA2N0pHT3FWSjg2S2VMOEh3VlNvTEFMSw?oc=5",
-   "source": "日本経済新聞",
-   "summary": "GMO系決済、プリペイドカード番号など69件漏洩 不正アクセスで 日本経済新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-02T22:06+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "321f04d914047361",
-   "title": "GMOペイメントゲートウェイ、プリペイドカード番号など69件漏洩 不正アクセスで",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54QnI4SXoyT0RXVGNFZ3l3R0tBYkN5bHJPb0ttTzZPVzZ4UEdxTVk3S1o1V2tNNGFXdGhMbkc5NG1RV2FyanJWSGIzSHJJUG5FS0V1dnA2N0pHT3FWSjg2S2VMOEh3VlNvTEFMSw?oc=5",
-   "source": "日本経済新聞",
-   "summary": "GMOペイメントゲートウェイ、プリペイドカード番号など69件漏洩 不正アクセスで 日本経済新聞",
-   "categories": [
-    "cashless",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-02T22:06+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "039db5c4225c1331",
-   "title": "香港、「転数快」年内に銀聯国際と接続 香港居民の海外QR決済、1億超の加盟店をカバーへ",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lNmkyRmZfU0wtNkdDVXV5NzJhNWtpVmVvb1g0bFIwRDVqcFVuX29CajdUSmtEb2dtcXlNM1QtTGFkTVBfdXRzWVBmdWtuck5Yc3VmaTFuMFRmNkRCTl9EQUVFR0lXWWMxYTJkSjFNQlFJV0Yw?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "香港、「転数快」年内に銀聯国際と接続 香港居民の海外QR決済、1億超の加盟店をカバーへ BigGo ファイナンス",
-   "categories": [
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-02T22:05+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "7fa067cd0bd9ae99",
-   "title": "クレジットカード高金利、米中間選挙の争点に－超党派で上限求める フォトギャラリー | TBS CROSS DIG with Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbURaVk8yMjRCMU40MFFvTlZqMFFLMGZYa2duaUhwQUFtbkhYcDJZMHVVZmJTdGxkSld2TjRyNzFPdXAxdUNpUEpVbFJWRG1XNnlCcVZMa0JFX2M2NTFYZ3VkUEI1TFdYTzhsUk1iUk9nblluaHlpU3hNcl9JaTFfLWJWajhqc3RwU3NfX1VRRFA0OVpvQllPanY2TDZORU5RNTV4ejVaMHd3T3BOVUhuZ21wY0pyZWQ0aTlYQnNCRXFXdmdxTHFDaUd2Q2F4WUpubFFSZUZrUWM2TTFsZXEzMDV4REE2TjRQZmJMTHVXOFhFQVY3d3BOVGQ1aXE3aFBXMGFPMkdlYm4?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "クレジットカード高金利、米中間選挙の争点に－超党派で上限求める フォトギャラリー | TBS CROSS DIG with Bloomberg TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-02T21:25+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
