@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:14+09:00",
+ "updated_at": "2026-12-31T00:29+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -41,6 +41,19 @@
    "type": "news",
    "published": "2026-12-30T19:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "48588f3c06fa0874",
+   "title": "デジタル決済プラットフォームから思いやりのインフラまで",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMV8tUmd6dnFfdGV1YU5LVFlGd2VkcFpYVVpUM3NUZFJ0N0h4Z1hFWjFrcjdrN1o3b2N3SWh6TFFFQXhkQVBkNjRYblRMdnVMTEpfR25nanFwWVpvSHJWZnhKLUhUYVhtWHlMdWhwOGhfSnplcjBJWEs5aGw3UHl1clFDaWxTY3M?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "デジタル決済プラットフォームから思いやりのインフラまで Vietnam.vn",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-30T18:45+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "4c1996098c4f4e1f",
@@ -1480,6 +1493,19 @@
    "type": "news",
    "published": "2026-12-26T03:51+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "e6730e2ca28af87d",
+   "title": "止まらないクレジットカード情報漏洩",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ1pZbjg5NXNuTTd0ekVvVjc4RDA1U0RwbkJTc0djMUtMQXRXSlNUdDhqQ1V5d2JQQmQ1YUU0NC1UQlJCLUVhUHh3OVhqRnVENU9iUHRBamh4RGJZb0dDWG5jZGRXbllsMVZfem11UDJrUVY5eEd0VS14WG5pMlgxTHdXTXhrYmRVdUNSLW01dzVfTUxNQmNHdkREaGVXWXhfX3o5TlRDQUVqTUlMd0E0U2tSTnJlM0plaG1aeHlhR2J0Qi1yc3hXTk1iSQ?oc=5",
+   "source": "日経クロステック",
+   "summary": "止まらないクレジットカード情報漏洩 日経クロステック",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-26T02:55+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "1786d450f5428fc6",
@@ -39815,32 +39841,6 @@
    "type": "news",
    "published": "2026-11-03T20:30+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "d11f01082adcf42f",
-   "title": "決済プラットフォームをJINSが採用、将来的なグローバル展開見据える（Adyen Japan）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93Q1VwRVVIRXp4MnB0Szk4dWFhZlZXWWxvdTZHR3dYX3VlS2VrYUwxVjJiU0FSSXEyUlBKeEt6czhOeFZQVHhvVFR1ZllfbFRkQklTRHUzdUJXb3c?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "決済プラットフォームをJINSが採用、将来的なグローバル展開見据える（Adyen Japan） ペイメントナビ",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-03T19:36+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "b8a14e696386a534",
-   "title": "ホアフー地区：多くの通りや地元の市場ではキャッシュレス決済が利用できません。",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDUwUnRuaDY1YVBWUFBHd0FiN3VYR2VpUW9fbTI4OHpZUWloUm1FVXU5cXdOa19FbTFFbDRqNVRwSTVvTGFuclZ0a3pOc3NSNUhqaGV2WDA4UVV2SkNjZmx4a3NoUHNwZ3dFVEV6UTBKVDI3dHVlbVQtZmxlQm9CMTFKT1ItY1JtYTZTTHln?oc=5",
-   "source": "Vietnam.vn",
-   "summary": "ホアフー地区：多くの通りや地元の市場ではキャッシュレス決済が利用できません。 Vietnam.vn",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-03T19:09+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
   }
  ]
 }
