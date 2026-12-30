@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:32+09:00",
+ "updated_at": "2026-12-30T21:14+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,45 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "6f8767fa0a527844",
+   "title": "ほっともっと、電子マネー1万円分やBRUNOのホットプレートが当たるお年玉キャンペーンを実施",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTlVETnBybG9tSFJWb0ltR1JBX3lpdms5YXhDMmNYckJ6TkVRSTJnekRRamhzcjV6bG5aMUd3aG4wWkFNaElqdDg3U1h3S2NXT2JUaF9HVThNemRsdFhYNmo4ZEU5eWluc0E?oc=5",
+   "source": "グルメ Watch",
+   "summary": "ほっともっと、電子マネー1万円分やBRUNOのホットプレートが当たるお年玉キャンペーンを実施 グルメ Watch",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-30T19:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "4c1996098c4f4e1f",
+   "title": "「郵便物にクレジットカードが…」 警察官ら名乗る人物から電話 静岡・焼津市の男性が約2600万円被害",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejlHSzFHTWFqUnF1dHZ4MjVLUENid2tjckN2bk9RZ2VxQXoyalNMUnlqd3RHLURwSGFGM0RhRGtOS1JSV0Q2ZU9DQUJsdDJmTC1RUmpOWVJiLTNLS1lvRnlWU25KZzZnYm8wOXF4NGg0cWtJb2RlRlNpWVh3SkNKTHJySzVQUE0?oc=5",
+   "source": "日テレNEWS NNN",
+   "summary": "「郵便物にクレジットカードが…」 警察官ら名乗る人物から電話 静岡・焼津市の男性が約2600万円被害 日テレNEWS NNN",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T18:14+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "5134f5d432c63418",
+   "title": "ロンホア学校は「マーケット4.0」モデルを導入し、キャッシュレス決済を推進している。",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNME84M2dRQzl0YlcxcWZqbTRrS2ZqY21TLUxrRzd2UVdGRGxfVV80WFRydjlzaEQwYUpsLVk2alNwSFR4V0tKTWwyRkpNT05qWWMwSHhwVVBHZFhjMmxEbTdPNERCd0JiZFVSQ19wSk9fblQ5V1NobHhoMGQ1WGdjQ0c0ZG9DN01kdzY5UVcyUW5KTGN3dmw0MzFwYmZfazU2c0Vnei14R0hTc3R5?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "ロンホア学校は「マーケット4.0」モデルを導入し、キャッシュレス決済を推進している。 Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-30T17:37+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "e3fe2432c2a6be25",
    "title": "メタプラネット－4日ぶり反落 ビットコインが貯まるクレジットカードを提供予定(トレーダーズ・ウェブ)",
@@ -686,6 +725,19 @@
    "type": "news",
    "published": "2026-12-28T16:09+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "8e940d9ab1430dd8",
+   "title": "【メルカリ】チャージバック1/10。不正被害500億円と3Dセキュアの摩擦が、Forterを生んだ｜春の光｜ネットビジネスと50歳の話",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWSHpCWGFLZTVPcVNhT2c0YXcxcVFJd21LVVRNMWFMSGhxVDl4Z2NLLTV5ZEE3d2dOODhz?oc=5",
+   "source": "Howl.link",
+   "summary": "【メルカリ】チャージバック1/10。不正被害500億円と3Dセキュアの摩擦が、Forterを生んだ｜春の光｜ネットビジネスと50歳の話 Howl.link",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T16:03+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "080eeac36a4d00c6",
@@ -2823,6 +2875,19 @@
    "published": "2026-12-24T15:10+09:00",
    "via": "Googleニュース「コード決済」",
    "company": "株式会社NTTドコモ・フィナンシャルグループ"
+  },
+  {
+   "id": "983d819eeb8363b8",
+   "title": "KDDIのau PAY還元キャンペーン開催、秋田市最大30％・枚方市最大15％還元！",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQdGpFdmZuV2pTOVJfeU5mR3lOQWNMZTEtWlNDSVZ2N3BFc0F1bGtZY2ZEcnpDZmhxaGw1VkhRbW9Dc1lUQ2pMbXlrbTlDUQ?oc=5",
+   "source": "DXマガジン",
+   "summary": "KDDIのau PAY還元キャンペーン開催、秋田市最大30％・枚方市最大15％還元！ DXマガジン",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-24T13:42+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "b2b297a74936d335",
@@ -39776,72 +39841,6 @@
    "type": "news",
    "published": "2026-11-03T19:09+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "79f8326dfcbb4c59",
-   "title": "【ポイ活速報】「100%還元が異常なんすよ」Google Payタッチ決済を活用した楽天カード＆au PAYのお得なキャンペーンまとめ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NRGJROHRjNEdFY2paOHBSX19SNzZZSjJJR2w3T1VudGhqdW9SWF9PZ3ZJbk9NN3RxWmg5dzRLbkNIVm9ZS0RtdG9XbnVMRWR6aHFFRHVKWDl5WTFSM0ZZ?oc=5",
-   "source": "ライブドアニュース",
-   "summary": "【ポイ活速報】「100%還元が異常なんすよ」Google Payタッチ決済を活用した楽天カード＆au PAYのお得なキャンペーンまとめ ライブドアニュース",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-03T18:15+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e6730e2ca28af87d",
-   "title": "止まらないクレジットカード情報漏洩",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYmZ1b1dmMDJRZWh5RjVqSURrVE5yeFZJOUM0YmdSaVh1bHVlS3RZZktwQmpldloxckxCSWMtdG9IcjBNM2RBbVoyTDNBRzUxR0JKMEV6TmtZYW1MQVRJNVF2cGx3d3lMbDBZQUVHeVF2V1BmMEtmdDlfOHdkM3dYbnVpOUNocWl1NTBGR25zNDFZZTlGeWd2eVBwanRQLXg0ek1mVThxQUIydGY2UHZDcGp5R0pBY1dXZG4wcVNOZw?oc=5",
-   "source": "日経クロステック",
-   "summary": "止まらないクレジットカード情報漏洩 日経クロステック",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-03T17:41+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "57d2d15d07c857e0",
-   "title": "韓国決済代行会社PayHubもハッキング被害、加盟店精算資金2億ウォンが不正送金",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SUldZU0lKT01PVmJzdThIUW4td2t5bXpoYXdTX1FKU3ZJMXdWLUs0UmpjbDhZM0dFeG4zN0g3a0hOZWp3aEpOalo5elZtSnNtYUYzWk9RczEwN1hsZ2NoTzduVzZZdFlpM2hQSFRNRndlWkJ6?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "韓国決済代行会社PayHubもハッキング被害、加盟店精算資金2億ウォンが不正送金 BigGo ファイナンス",
-   "categories": [
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-03T17:12+09:00",
-   "via": "Googleニュース「決済代行」"
-  },
-  {
-   "id": "0f2167d4b8f6dd2f",
-   "title": "ビックカメラGの顧客アドレス約1490万件漏洩か クレジットカード情報などは被害なし（テレビ朝日系（ANN））",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NY21LSkdfaUF1TnV3cDNfb3RCXzdQamh3TWhacGI3bW42VzBtMmZISkpsbVE0elVKVG81M3FncHFuSU4yT3d6OWp2NHROWURTWl83WDdpdUh1Vmp0azhibkZ3WGpOb0tQeUh1S3V0dC0zdDZGZHJTeUdGT3VxT3c?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ビックカメラGの顧客アドレス約1490万件漏洩か クレジットカード情報などは被害なし（テレビ朝日系（ANN）） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-03T16:49+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "1c984d4f6e0bb662",
-   "title": "ビックカメラGの顧客アドレス約1490万件漏洩か クレジットカード情報などは被害なし",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nX0VybUNMTWdHUjdHOS04UUI2clEtenlwZDRaNFY5cDB5ZHVjYVlCS0E2T3BBM1ZXYlNlZTJxamN3OGxmQ3VFdHl5RnV5M2lLVjBESW1MVjFlVndSN19IWE9xX082NWMxT0g5MGxjbkNSZw?oc=5",
-   "source": "テレ朝NEWS",
-   "summary": "ビックカメラGの顧客アドレス約1490万件漏洩か クレジットカード情報などは被害なし テレ朝NEWS",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-03T16:46+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
