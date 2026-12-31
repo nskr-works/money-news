@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T10:54+09:00",
+ "updated_at": "2026-12-31T17:33+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,60 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "07ac34ffd41c3ded",
+   "title": "お賽銭で「1円」はNG？ 「キャッシュレス」だと意味が変わる？ 神社に聞いた、収め方の移り変わりと課題（Hint-Pot）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pQlBGZDB2SGdwLW9YSE9reF95OFlUMzNhdEZDU1laSGk3R3hnZlVCZS1HdjNSS1R0VC0xanpGTnhGRkRVWnRCV1d4VlhDRDRlZm1KaVNHZV9KejJqUktGQ2RrX0tQM3RWOXMzTVE1Y3hrLWgtYnNYSC1JVlFpRUE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "お賽銭で「1円」はNG？ 「キャッシュレス」だと意味が変わる？ 神社に聞いた、収め方の移り変わりと課題（Hint-Pot） Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-31T14:21+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "9965bcff75b42ade",
+   "title": "Visaのタッチ決済乗車で30%還元、東京メトロ・都営・東急で1月11日まで",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1pYcmhkcEo4UWJFN084UG5feTBDWHRVMVk4VVUteTBRbXlsV3hIR25ZTy14dzA1WlhzLTBmVWhkcVA3c1FvQ1RHVncxcTJBSmY5OWd3cVRkWE5vUHFqQWJFLXZfWkFyREFBNkxRYVlDN3N0YUJxSE1nRmY5eUtYdkJiZ3p5azdCTGlORjFoQzQ5TGktMVh3UFE4alFZXzJQamoyVDZITU0zQ1VEV0dGVWlCMTRrZw?oc=5",
+   "source": "オトクレ",
+   "summary": "Visaのタッチ決済乗車で30%還元、東京メトロ・都営・東急で1月11日まで オトクレ",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-31T14:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "a15789303645b35c",
+   "title": "VneID上の集中型交通プラットフォームと統合された、駐車料金のキャッシュレス決済システムを導入する。",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaDVLUnB6UGdNZm5LQXFMdXZoVGxRM0xpR21hcS1ZQjFFd0RJbjFSMGwzZEhJTnJYTjZBY3Q0OWg4SkJwcFQ0UUptQmtSZEYyZDNYSDcxWVQ5RG0xTk5kZ0luNkZENG80eHJ4Qkt0dm55WTY5MHNwcEhfSUhuSnRucjZZU0JNMFdxUHVzc3praFY3ZHA0ekc3TXJuNWVKYXpYXzZhU2NJVHdZVkZFcWVxTGlkZEdITzlYbnFvMFZ3UWM1aDZIbkQtbVNaVDR2RFFSM3hwMmRfQQ?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "VneID上の集中型交通プラットフォームと統合された、駐車料金のキャッシュレス決済システムを導入する。 Vietnam.vn",
+   "categories": [
+    "cashless",
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-31T11:12+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "b3a78182574d8521",
+   "title": "Suicaと何が違う？どっちが便利？よくわかっていない人のための「teppay」最速スタートガイド (＠ＤＩＭＥ)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLURtelk5WG52Z3poMlpPODZvS0ZMdk5QVC1yTzJmRXU5RG5OLUtJZldva3hWcTFGd0FqMTN6X25DcUtRNVBsTkdnRVdWb2xLOVdOUWVKdnJiTWxKS3VXNm10N25jdkctazZTZGtteEhwQ3lPTHdtdDNLMFRZbm9HM0tGTkVEby1HTHdSRmlB?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "Suicaと何が違う？どっちが便利？よくわかっていない人のための「teppay」最速スタートガイド (＠ＤＩＭＥ) Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-31T07:10+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "30057f09dd978872",
    "title": "「キャッシュレス・モニター2025」を公表（キャッシュレス推進協議会）",
@@ -212,6 +266,19 @@
    "via": "ケータイWatch"
   },
   {
+   "id": "6cb3c7d176fa5861",
+   "title": "VisaとMastercard（マスターカード）はどっちがいい？違いと選び方・おすすめ14選",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yRDJ0LTBYYTBZS09XSlV5ZnhRaFM4elFCMUtBdEVtTWZickQtV0FvTEpjRzhWV2ZCMlBLYWd6VGFqWkpad0NQWUkzRGlSVWV4R0lfQzA1WFI3dU9BQ0QyMjZpVWJTR3BmS09wMg?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "VisaとMastercard（マスターカード）はどっちがいい？違いと選び方・おすすめ14選 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T08:27+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "be03b38b7cdc5384",
    "title": "楽天ペイの「楽天カードタッチ決済」が2月15日13時で終了！Google Payへの移行とQUICPayの注意点",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BYnQ5VWVmZTNOX3oyQ1dtZklXREJHY1V6dVgydFRnZ0ZFM0VjNE13VW5LdTloOVlYVno5TkFCSC14NHo5RW1zY0Mzd2JxVFpsYkUwMUJJZm1xMnlHQU5kN0ZQWGlabFRBSUVyRXZRemIwQ3NFa29kbQ?oc=5",
@@ -277,6 +344,19 @@
    "type": "news",
    "published": "2026-12-30T06:11+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "b98b35939ebea2ab",
+   "title": "拡大する「メタルカード」。三井住友カードのVisa Infiniteにも登場、3万3000円で追加発行",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NOUhFRFI1SmIyMXBDQWZpQ2hYdmg4eENtQnA2dnhXNUgxci1Ccm5mQmxuRldfRm4tVFBkZVJZUEx0LVprUy1JbWRVdmZyeW0zdkRVQ29nRWZ4dG5za3R6Y3BhRDJJQQ?oc=5",
+   "source": "健美家",
+   "summary": "拡大する「メタルカード」。三井住友カードのVisa Infiniteにも登場、3万3000円で追加発行 健美家",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T06:05+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3dfd01fc317f5d8a",
@@ -632,6 +712,20 @@
    "type": "news",
    "published": "2026-12-29T08:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "0cc4aa387d330704",
+   "title": "長野電鉄、全駅でSuica対応へ。クレカタッチ、QR乗車券も導入",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5adVVKb25DUTJLZTlDVzZsNHZ4dVM4bVRhci1nd18yZy1INm9UYkxkTVBZQ1kxVGNvWTF6eUZYT2lhaklpN2x6NnFUejA0YTNuNkE1UFFn?oc=5",
+   "source": "タビリス",
+   "summary": "長野電鉄、全駅でSuica対応へ。クレカタッチ、QR乗車券も導入 タビリス",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T06:55+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "e317e69e26868b6e",
@@ -1175,6 +1269,19 @@
    "type": "news",
    "published": "2026-12-28T07:39+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "9874cee2f2206fa9",
+   "title": "「PayPay」で最大20％還元、福岡県みやま市で2027年2月に",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53R0owWGFGbGZVb09NNEZ4NU9wdW1CaEUyYTZjQkxGRzFwMzZwNXA5cE5pOFNDX0JGZ1F0bG5hQktqY1NRaExMYnAyODZsVlJ5Mk5nV1gwR1BVRzg0XzlIU3EzQ2NyNVE?oc=5",
+   "source": "ケータイ Watch",
+   "summary": "「PayPay」で最大20％還元、福岡県みやま市で2027年2月に ケータイ Watch",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-28T07:00+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "c65d93913093f533",
@@ -2195,6 +2302,20 @@
    "via": "Impress Watch"
   },
   {
+   "id": "f8df6d5cb89bc923",
+   "title": "『Mastercard限定 海外利用ポイント2.2倍キャンペーン』を実施します！",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lOFlkR0d1eVZjam9kODdfMXZfU3QtMGN1eDBtOXM0bDMwRFVmV2NIYTJhZXBEcWtjYUJQTXprWW5BWE5RY09Cc3dnSkdRMWZIaW9KMVNDNTdwVEI2NGJIRnRZdHZUU29mMnNz?oc=5",
+   "source": "PR TIMES",
+   "summary": "『Mastercard限定 海外利用ポイント2.2倍キャンペーン』を実施します！ PR TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "release",
+   "published": "2026-12-25T14:00+09:00",
+   "via": "Googleニュース「クレジットカード」",
+   "company": "株式会社ビューカード"
+  },
+  {
    "id": "5cc4d87a3acdbe3d",
    "title": "セカンドストリート、5万件超の顧客情報が漏えい…クレカ全桁＆セキュリティコードなど 対象者にはカード再発行を要請 費用負担にも言及（オリコン）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BV1FWLWxKVXF2N3VSMWp2SDRzM0Z5YWNaNEJtellTSnNsQVNvMkdTdHBINHhzcnUyZlVrTVd3bDV6UVZwUVIyOVRNdkxxZ1hZWHQ5VklfN0tBdUpJZVhlMmNJRm5qUXBxaThsTlc1UXBCdEpUcXMwdElsYVJOYkE?oc=5",
@@ -2592,6 +2713,19 @@
    "via": "ペイメントナビ"
   },
   {
+   "id": "2396d1bb2bda5ab2",
+   "title": "【ポイ活】現在活用している共通ポイントランキング、1位「楽天ポイント」、 2位「PayPay」、3位「Vポイント」「dポイント」- 最も活用しているのはどれ?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xTmhYd3lrLTVackRGOUd2OUhma3NnUHk3YWp2RGsyaU9OWm9xLUowbnlJTmtBWUV3N2g5Wld5QUJSSDN5aFp3TkxtYmctR3QzSnR0Z3RfazE4VzlJSUhicDhUTWdCYXhicnFER1pR?oc=5",
+   "source": "au Webポータル",
+   "summary": "【ポイ活】現在活用している共通ポイントランキング、1位「楽天ポイント」、 2位「PayPay」、3位「Vポイント」「dポイント」- 最も活用しているのはどれ? au Webポータル",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T09:28+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "f6e0425850076879",
    "title": "【2027年お年玉】予算総額は3年ぶり増加、平均26,671円 - キャッシュレスでの受け取りを希望する人の割合は?",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdTcxTW5fSmRlYTMyNnVvV3JoYnk4d0JCZGRtVlFhcF93S1pRVTdJQVpOLU9pN25POWxZR1VzZU5NM2Nkb3dtSEUxQ3ZaSHVwSTRQbDdUZHVqV3FWQnQwVzF4NEkyeHQzTG1HWTB3?oc=5",
@@ -2778,6 +2912,19 @@
    "published": "2026-12-24T23:40+09:00",
    "company": "株式会社SUMiTAS",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "65c5fc687a623b95",
+   "title": "送金は速くなったが企業間決済はなぜ複雑なままなのか ― Mastercard・日立らが語る「残された課題」【Singapore FinTech Festival 2026 海外現地レポート⑪】",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LTl9xczJnTzUtY2Yzcmo2cVV2S2Y2dWthNkpqYmNQSGJ5YVVYNFFjZHVOSE5WY2hGTkZheTd4cEJGOWVtdGJXcWhR?oc=5",
+   "source": "グッドウェイ",
+   "summary": "送金は速くなったが企業間決済はなぜ複雑なままなのか ― Mastercard・日立らが語る「残された課題」【Singapore FinTech Festival 2026 海外現地レポート⑪】 グッドウェイ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-24T23:36+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "3f828f21a155dbe7",
@@ -39690,153 +39837,6 @@
    "published": "2026-11-04T10:00+09:00",
    "company": "楽天ペイメント株式会社",
    "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "fa6788f7982460c1",
-   "title": "楽天ペイと楽天ポイントのキャンペーンまとめ【11月4日最新版】 抽選で最大1万～5万ポイント還元や10％還元あり",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/04/news040.html",
-   "source": "ITmedia Mobile",
-   "summary": "11月もさまざまなキャンペーンが更新されている。楽天ペイや楽天ポイントで実施しているキャンペーンをまとめた。公共料金の請求書払いで抽選最大5万楽天ポイント、モバイルSuicaへのチャージで抽選最大2万楽天ポイントを獲得できるキャンペーンもある。",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T10:00+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "955c2abd77154386",
-   "title": "「楽天ポイント」オンラインが「家族亭」などで利用可能に（SRSホールディングス/楽天ペイメント）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXYldpRzAwMldqTWpZWmhRU0xQQzBOVWFvZEpid0VzN3NDSW1yMEg2bDVPenFwdXMwaFphTExRWm9PMmk5MXlqZGJGbGpwaGFVQXpMSFlkWlhSUVU?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「楽天ポイント」オンラインが「家族亭」などで利用可能に（SRSホールディングス/楽天ペイメント） ペイメントナビ",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T09:46+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "738822e03005b884",
-   "title": "What Are the Strengths of JCB’s B2B Payment Solutions? Continued Double-Digit Growth and Comprehensive Management and Support Features",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ScXVNSmZXeG9MaUcxMnFFNkcyaTdheFN3Yy0zRVhoOU0wSUFLM1FhNWtTLXhaSGhMTmFLZFNXOC1lWnQ1Nlh6d3VzUTBLeFJncE00UlVRbWlCTGFqMVE?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "What Are the Strengths of JCB’s B2B Payment Solutions? Continued Double-Digit Growth and Comprehensive Management and Support Features ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T09:42+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "f775a896909c0e10",
-   "title": "「楽天ポイント」オンライン、SRSグループの「家族亭」「天丼・天ぷら本舗 さん天」など113店舗のお持ち帰り注文のオンライン決済で利用可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUFQ0SE13R0haUi1zd2xqR0wyVkNGXzJMNDV0c1RIYmdhSUJyRmxESEJlQ1ByemJBaWdCQzh4Q1g1R2tfVE5UbDBUckxkWmlLNTBXZV96WjlXQUlRQ1Ezcmg5SzNEeFA0cnc?oc=5",
-   "source": "PR TIMES",
-   "summary": "「楽天ポイント」オンライン、SRSグループの「家族亭」「天丼・天ぷら本舗 さん天」など113店舗のお持ち帰り注文のオンライン決済で利用可能に PR TIMES",
-   "categories": [
-    "psp"
-   ],
-   "type": "release",
-   "published": "2026-11-04T09:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "楽天ペイメント株式会社"
-  },
-  {
-   "id": "76d2c2dcb1a62910",
-   "title": "福島県の手数料納付、キャッシュレス決済拡大 パスポート窓口など:地域ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOHR3WlB6R1czSmhNaHVoTmxrZF9WNlBoNTItcjhLS1BETGZ0WnNJaHZVTGt6dC0zNWJVbk5PUTFsay0zOU5kTWE5QUxRcHI3dUR5Wlg2SE5CQTVSTjBSMEFTbHhmTWJr?oc=5",
-   "source": "福島民友新聞社",
-   "summary": "福島県の手数料納付、キャッシュレス決済拡大 パスポート窓口など:地域ニュース 福島民友新聞社",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:30+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "b7ca0c5fab181485",
-   "title": "福島県の手数料納付、キャッシュレス決済拡大 パスポート窓口など",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wZUFORzdHSlIzR2NnZ2ZTRlZhSWpDemZJaTdYR0hGUjJLcmpvUjZhMkw4NWZibWhIN2VFOWlia244S3pqb3JnQnMyVQ?oc=5",
-   "source": "47NEWS",
-   "summary": "福島県の手数料納付、キャッシュレス決済拡大 パスポート窓口など 47NEWS",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:30+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "148eaff5ec98ebb6",
-   "title": "ゴールドとプラチナで「枯山水」デザインを限定復刻（JCB）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LVVVGWHhpbUVoSWdOZGp6V01wRVh4UTdUcFpBQm90RXdibG1kMUhwNlRPLWRCaVllWUoyY3JoMXM2OXFvUGtTcmtheVRnbHJTc2plYTJxVVhVY2s?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "ゴールドとプラチナで「枯山水」デザインを限定復刻（JCB） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:29+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "209b1231a6395aae",
-   "title": "Google Payのタッチ決済開始、ポイント進呈キャンペーン実施（楽天カード）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TNF94eVBVOUQ0Vmc1Yzk2Yy1zNmhUTGptSkY2Z0FCWWxLYnRmeHAwZ2gyV3l4SktSV0k1a1ozYTVzdWRyMklGaU9FWHlVNUJiQklLWnlyYm5zUEU?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "Google Payのタッチ決済開始、ポイント進呈キャンペーン実施（楽天カード） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:25+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "ad967139b9b1854a",
-   "title": "ハウス電子マネー発行サービス「Value Card」に不正アクセス、ID番号等が流出",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5aUdRYlN2WkJydlY0V2RrRUNYdHZqWHVDSmNpTW9xa1h4aXRRWDlRX3lGdzZFVlhYZU9LVE1qei1fRE1zNjc5UmZyWVZEdWp0blhRUXhUTUxiT3M5VU8yaDJ0ZzhuYmJfT3o4Tw?oc=5",
-   "source": "ScanNetSecurity",
-   "summary": "ハウス電子マネー発行サービス「Value Card」に不正アクセス、ID番号等が流出 ScanNetSecurity",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:05+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e7215cb387d2e332",
-   "title": "ハウス電子マネー発行サービス「Value Card」に不正アクセス、ID番号等が流出 1枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xalhGNV92TzNBa1o3ZFdTMGlwOFJ3N2xseEV3SEhLaEx2ODlGbG90R0RjZXd6RFdQd1JweFRqbFBGNkFpa2J3U3hKYjFucW1aUzhNVUNXdmxhcFh1b2MzbHJPVHlFNUlkZTZmRHYxMjlqck9nVmc5cDR3?oc=5",
-   "source": "ScanNetSecurity",
-   "summary": "ハウス電子マネー発行サービス「Value Card」に不正アクセス、ID番号等が流出 1枚目の写真・画像 ScanNetSecurity",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:05+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "f1cbf8bdedee5621",
-   "title": "リンク、EMV 3-Dセキュア導入後の決済認証を考える ―パスキー認証基盤「UniPasskey」によるイシュアの不正対策と加盟店の決済承認率改善（前編）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oLURBcWs4U0JPdmpBb2Y4SjFmb1dxTHZob2ktVDZhdmU0bENDcDNYNUNTb1NYZnJZX1dPVUphRWdkdHVCdnlYOGdwMFlXNE9YS0hIc1kzNmFfcEE?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "リンク、EMV 3-Dセキュア導入後の決済認証を考える ―パスキー認証基盤「UniPasskey」によるイシュアの不正対策と加盟店の決済承認率改善（前編） ペイメントナビ",
-   "categories": [
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-04T08:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
