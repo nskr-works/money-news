@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T21:41+09:00",
+ "updated_at": "2027-01-01T00:39+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -42,6 +42,19 @@
    "type": "news",
    "published": "2026-12-31T17:03+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "57868ea16c28afee",
+   "title": "【ほっともっと】お年玉企画！電子マネー1万円やBRUNOが当たる、元日から｜ほんみや宮崎",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tMC1YdFhRWWMyNG5SQmxLOFBCTld4ZVp2ajRMR1M0OGV6eUVVeFhCdGRCY1p2QWZGOWJCV0ZjNmx6dE5JRk1mcEJldU1NQVBsM1BQRS05N1NtZ2JYcUZIbzl2Vk5fcnJyeUl3QmpTejNWa2M?oc=5",
+   "source": "ほんみや宮崎",
+   "summary": "【ほっともっと】お年玉企画！電子マネー1万円やBRUNOが当たる、元日から｜ほんみや宮崎 ほんみや宮崎",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-31T16:16+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "07ac34ffd41c3ded",
@@ -1495,6 +1508,19 @@
    "published": "2026-12-27T11:15+09:00",
    "company": "パパゲーノ",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "9f9133cd053ed87d",
+   "title": "カップルでクレジットカードを共有できる？同棲中の生活費の払い方とおすすめクレカ7選",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xQXFlRGdDV2hORDRUMTlYY3lNM2hOcTRLb2NkYnpXUFRDS2liWXIwOVZQYzFkalBKdkFOSmw3azRUOU9tTlp2eGw2NGt5OHpBQzhLZ2lwWGdyR2JpdmxFVkFoOGg0Zw?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "カップルでクレジットカードを共有できる？同棲中の生活費の払い方とおすすめクレカ7選 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-27T10:39+09:00",
+   "via": "Googleニュース「コード決済」"
   },
   {
    "id": "183eff7843a8c1ab",
@@ -39806,35 +39832,6 @@
    "type": "news",
    "published": "2026-11-04T11:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "3eafbc4befffd01b",
-   "title": "推し活AXプラットフォーム「win2win」、後払い決済サービス「atone（アトネ）」を導入クレジットカードがなくても全商品が翌月払いで購入可能に",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RTzdrdUJ2YTQ1YjBRWnp3UEc3OHNHNmw3aUt2NlBwdWhzVXhydEc3RVRNbW1EZnRUZU9YczJ4cnIzVGU1U1RVZ1hKZmRBd1plT2Q1dlRPanl2YnNxSTR3M0JaVFpack15V1E?oc=5",
-   "source": "PR TIMES",
-   "summary": "推し活AXプラットフォーム「win2win」、後払い決済サービス「atone（アトネ）」を導入クレジットカードがなくても全商品が翌月払いで購入可能に PR TIMES",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:00+09:00",
-   "via": "PR TIMES（決済）",
-   "company": "株式会社アソビダス"
-  },
-  {
-   "id": "0ea5187063c1f67c",
-   "title": "StoreProとJMS、読者限定キャンペーンを開始。Tap on Mobile新規加盟でJCBギフトカード3,000円分を進呈",
-   "link": "https://prtimes.jp/main/html/rd/p/000000049.000080608.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社Textrade] [画像1: https://prcdn.freetls.fastly.net/release_image/80608/49/80608-49-47d34f6199278fcb643279ccc2d66e1d-1500x1000.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-04T10:45+09:00",
-   "company": "株式会社Textrade",
-   "via": "PR TIMES 新着（直接）"
   }
  ]
 }
