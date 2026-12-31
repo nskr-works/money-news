@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:29+09:00",
+ "updated_at": "2026-12-31T10:54+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,19 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "30057f09dd978872",
+   "title": "「キャッシュレス・モニター2025」を公表（キャッシュレス推進協議会）",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBODhGSkQ5cHlZeE4wZGtpcGh6WkxiWkZkMW9NdDBCLUp6bm1VYzJoMDlmR3JNZFRBbXZoYUYzYVZaX1R6N1JJZzc2czJOUVV2Q0l6T1FHU01tbmc?oc=5",
+   "source": "ペイメントナビ",
+   "summary": "「キャッシュレス・モニター2025」を公表（キャッシュレス推進協議会） ペイメントナビ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-31T07:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
   {
    "id": "6f8767fa0a527844",
    "title": "ほっともっと、電子マネー1万円分やBRUNOのホットプレートが当たるお年玉キャンペーンを実施",
@@ -147,6 +160,19 @@
    "via": "日本経済新聞（Googleニュース経由）"
   },
   {
+   "id": "1f4fe3bfeefe4a89",
+   "title": "【2027年1月】au PAYのおトクなキャンペーンまとめ",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtdjZfa3U2SloxMG1VVUk5OHhTbzJIN3NlYWxnMEZiZlE3N2w2THhsTERCeG8zc0x2S2dJek9lMDdwcUwwMVlHV3c2ejhLLVBKbHE3RUs2cE01Ukp6Z3c?oc=5",
+   "source": "au PAY magazine",
+   "summary": "【2027年1月】au PAYのおトクなキャンペーンまとめ au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-30T11:21+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "a398fc4afed7a01b",
    "title": "「au PAY」毎月最大5000ポイントが当たる、auユーザーは最大1万ポイント 山口県の対象店舗で",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2168098.html",
@@ -184,6 +210,20 @@
    "type": "news",
    "published": "2026-12-30T09:00+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "be03b38b7cdc5384",
+   "title": "楽天ペイの「楽天カードタッチ決済」が2月15日13時で終了！Google Payへの移行とQUICPayの注意点",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BYnQ5VWVmZTNOX3oyQ1dtZklXREJHY1V6dVgydFRnZ0ZFM0VjNE13VW5LdTloOVlYVno5TkFCSC14NHo5RW1zY0Mzd2JxVFpsYkUwMUJJZm1xMnlHQU5kN0ZQWGlabFRBSUVyRXZRemIwQ3NFa29kbQ?oc=5",
+   "source": "セレクトラ",
+   "summary": "楽天ペイの「楽天カードタッチ決済」が2月15日13時で終了！Google Payへの移行とQUICPayの注意点 セレクトラ",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-30T08:15+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "79f3119f5d4904d8",
@@ -450,6 +490,19 @@
    "via": "PR TIMES 新着（直接）"
   },
   {
+   "id": "faaedfb57f4dffed",
+   "title": "国境を越えた消費が当たり前になった今、ベトナムの消費者は決済サービスに何を求めているのだろうか？",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmM1MXBQaFg2em1KaXJ6Q3NuUU5BNmJVYnBNb1VGRXJ4VGFjME1CNFFkclBiQURsaEJkRDZXU2ZvR2dObGtYVkwwdnJCZnRpQWVESFZnbUF6U1I2T3VMbkZRSzZpa1lPb00wbjdhanZ5d1NGeGdGWktmX0hCSk1fM0JkSWVqanhkZVZ1OFVjVXA0SE0?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "国境を越えた消費が当たり前になった今、ベトナムの消費者は決済サービスに何を求めているのだろうか？ Vietnam.vn",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T14:11+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "3a846b15e8e03abc",
    "title": "【東京海上HD株】10月「1株→15株」に分割！ 100株購入が「81万円→5万5000円」になり、さらに「優待で電子マネー7500円分」が開始…筆者が実際に購入してみてどうだった？【2026年買って良かった株】",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11LXVQZ3dzWXJRTndUTUlhQnZKeXVfQklmVkJtWmp4aW1Qb25hRnBBMW9pTWVNLXJzeTRkX2xlQW51OXJTcFF5RGk4dTFUQzF2MW5yX2xiak1RbEU?oc=5",
@@ -514,6 +567,19 @@
    "type": "news",
    "published": "2026-12-29T11:17+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "546f4a838e99ea6c",
+   "title": "『ドルフロ2』がコミケ109に出展。西3ホールでうちわ配布、物販はキャッシュレスのみ",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qNEJPekExdFZ4WFhReGdDcmxoUldJTFV4WllGZWpOTWhBZmVUZXliNlE2NThwNktGWGllNHhWeXRuQXhzb2dlZDd2bmTSAUtBVV95cUxONEMyRzJWeFQ0WURNOFJtcEluQ2psVmVkMlVYb3MtaWZQVHJocXhUTGUyMmRqcldldTN2cmI1VWFuWXRYZmlHQ3hnTjQ?oc=5",
+   "source": "ゲームドライブ",
+   "summary": "『ドルフロ2』がコミケ109に出展。西3ホールでうちわ配布、物販はキャッシュレスのみ ゲームドライブ",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-29T11:00+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
   },
   {
    "id": "0a90697cfb78b268",
@@ -1017,6 +1083,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "86ef9986bf36e8f0",
+   "title": "AIハッカーが中国企業の決済システムに侵入し資金を引き出す",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IVnEySmNnMGtHb25tcExiNUlrc00wdF9DVi1jdHYtRWtHU05MWHBaX3Z5S2ZTWXRtcUpWS1VtcWd5NGl3Y2NjVXVGUmwzeWlYNnZDV3B1WDZmTmM?oc=5",
+   "source": "亜州日報",
+   "summary": "AIハッカーが中国企業の決済システムに侵入し資金を引き出す 亜州日報",
+   "categories": [
+    "psp"
+   ],
+   "type": "news",
+   "published": "2026-12-28T09:24+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "b8211e44b2ce80ce",
    "title": "バリューデザインと京都仏教会が共同開発した寺院・神社専用キャッシュレス決済「おまいりPay(R)」、群馬・宝林寺でお賽銭に初導入",
    "link": "https://prtimes.jp/main/html/rd/p/000000544.000004318.html",
@@ -1175,6 +1254,19 @@
    "type": "news",
    "published": "2026-12-28T00:00+09:00",
    "via": "ケータイWatch"
+  },
+  {
+   "id": "7f5c242330fb1b4a",
+   "title": "【徹底比較】交通系クレジットカードのおすすめ人気ランキング【2026年12月】",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5odnV3b2xjU004NDI0RGFyNXRMNUJOdWN6dno2NlVyLVlDOVNwcDNlZnptN3JGNHhKRGNkMlVB?oc=5",
+   "source": "マイベスト",
+   "summary": "【徹底比較】交通系クレジットカードのおすすめ人気ランキング【2026年12月】 マイベスト",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T00:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "2e80d5404b0e8445",
@@ -1903,6 +1995,19 @@
    "via": "Googleニュース「コード決済」"
   },
   {
+   "id": "65391c7897a550f6",
+   "title": "鹿沼市 × au PAYキャンペーン【2026年12月25日まで】",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tTldnRjRnZlNLR2dFVFMwTklUX1ZjOWdjZVBaQThoTDBFMzgyalN1bHgzOTNhOEVUN0dWQm9JSXZXM0RTR0E5Y0NKVXBTYWxMTFhxSGpOMHRRZ0ZCVDlqckRfVFUtd1ZqVl9Sa0NYYw?oc=5",
+   "source": "au PAY magazine",
+   "summary": "鹿沼市 × au PAYキャンペーン【2026年12月25日まで】 au PAY magazine",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T17:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
    "id": "9f2cdd869b9ee807",
    "title": "「楽天ペイ」アプリ、「最大10,000ポイントが当たる！楽天ペイ新春おみくじ」キャンペーンを実施",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRWFHbHNxOTdjNmxyMzZocVRaWGNRTnlhN1VOYnB4MENBN3MzRkdNNHdtVHBuSkhDRzJaTF9HYlFhTnB6cDlvYlkwa3lOVFZXNGgwQV83TzJHanpaZURtdmo4MmFSTmg3ZU1yWlpRWDZPWnhjTTl2bnhHZw?oc=5",
@@ -2564,6 +2669,20 @@
    "type": "news",
    "published": "2026-12-25T08:00+09:00",
    "via": "ペイメントナビ（Googleニュース経由）"
+  },
+  {
+   "id": "3399020b20092ca6",
+   "title": "NTTドコモFG、「dカード プリペイド」を27年9月末で終了 d払いなどに集約",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04RGNXeEZ2TzBkQ1ZPU3RfRzV3d0lmQWRJdXhNOHdTaGROamVxQTVQa3dOWmUtOXJ1d2t3bG4xUlJLakQyLTF2SWx6aUJ2RVRjR0s1cDQtMWFaOGtTQ3FkUnZKRzFVaEx6YU1TS1NfY2tjeXVK?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "NTTドコモFG、「dカード プリペイド」を27年9月末で終了 d払いなどに集約 BigGo ファイナンス",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2026-12-25T07:12+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
    "id": "6bd953c1fe35a69d",
@@ -39718,129 +39837,6 @@
    "type": "news",
    "published": "2026-11-04T08:00+09:00",
    "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "c8ce70c8a2684c0d",
-   "title": "「鈴鹿サーキット」「モビリティリゾートもてぎ」で「楽天ペイ」利用可能に（楽天ペイメント）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZU05jbHR1UjFTMnpMbmxFQ2RNcS1TdlYxR2RSRHlyS2R1ODFfQzdrMzVVRW5wOXpSMkVsREpGMU5SZ1RHb2tYakFZVlFvaUpCR3pXSmxyLXRySWs?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「鈴鹿サーキット」「モビリティリゾートもてぎ」で「楽天ペイ」利用可能に（楽天ペイメント） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:55+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "40e9427beaecaad2",
-   "title": "「NP後払い」にクレジットカード決済を追加（ネットプロテクションズ）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UaUZNNzVsT3gtVTh4Nmw1NFA1ajBDWlU2bUZNMVhOUFRGbHRCb0YzZXQzTF9uWXpLdlR3Uk1hTmFyYmFOZk9tYUt1QU1ESFVhbzI2X0FzOVZ3cjA?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「NP後払い」にクレジットカード決済を追加（ネットプロテクションズ） ペイメントナビ",
-   "categories": [
-    "cashless",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:40+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "6d0c47ba09240a12",
-   "title": "ライフカード「Vプリカ」で個人情報漏えいの可能性、委託先のGMOペイメントゲートウェイで「不正ユーザーによる行為」",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XZUhIX3REeExfZk9QcHdpaktvaTBMbkg3aHhpbktxbllGZ1AxWnZJX3JwZDdSZWZhQjc5YWo4T2FuX3RpRW5qd2Via3NZRDI2NHlsUU1GR28wUy1tT0dpeVpFWmlkdHAyQmJV?oc=5",
-   "source": "INTERNET Watch",
-   "summary": "ライフカード「Vプリカ」で個人情報漏えいの可能性、委託先のGMOペイメントゲートウェイで「不正ユーザーによる行為」 INTERNET Watch",
-   "categories": [
-    "cashless",
-    "credit",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:15+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "74b73ce9baf2c8f3",
-   "title": "「J-POINT」が貯まる自動車保険とバイク保険を提供（JCB/三井ダイレクト損保）",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNlUyYXdKTkY2WkU4Tl9vM2xTa21mbUVJdnhVZ0FXRkFacS1xeWdvNU5zWlMxd1d1M0hJZUV1a3RLazhQTk5hMEl4SlZUWjB6WFRSWUtFdm1mQWc?oc=5",
-   "source": "ペイメントナビ",
-   "summary": "「J-POINT」が貯まる自動車保険とバイク保険を提供（JCB/三井ダイレクト損保） ペイメントナビ",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T07:00+09:00",
-   "via": "ペイメントナビ（Googleニュース経由）"
-  },
-  {
-   "id": "b0b642a322d0b12b",
-   "title": "本当にあった「キャッシュレス決済」体験(167) 【漫画】キャッシュレス生活に慣れて財布を捨てた結果……",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzYmczMWU5Wk40ZUdRcFoxc3lXcDU4cjZLTXhucEZqU3FDaW5zVjZBSkgzaWlxRko4R01JaWFtZzNHZndtY2tSLVM3Rk91dlBGeHBnaExpakdSWWZtT1A4Qw?oc=5",
-   "source": "マイナビニュース",
-   "summary": "本当にあった「キャッシュレス決済」体験(167) 【漫画】キャッシュレス生活に慣れて財布を捨てた結果…… マイナビニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T06:11+09:00",
-   "via": "Googleニュース「キャッシュレス決済」"
-  },
-  {
-   "id": "56a20859d0a30c54",
-   "title": "PayPayポイント最大23％、Yahoo!ショッピングのブラックフライデーが22日開始",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2153253.html",
-   "source": "ケータイWatch",
-   "summary": "LINEヤフーは、「Yahoo!ショッピング」で、年に一度の大型セール「ブラックフライデー」を11月22日～29日に開催すると発表した。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T06:00+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "6cafe78343f9ff83",
-   "title": "高速バス予約サイト、クレジットカード情報６９４９件漏えいか…サイトプログラム改ざんされる",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XVlJIQ1EyTUh3QXJTSlBOY0UwYVcxMVVSeml4X0RGUkVsSFpaanhoT3JNRVpyc01EUk9Ha0dYTERRWXdrUnh1dGpfNmNWbFFvZXNUekZWUk5ZUldKR2o1U3dBUlBjQQ?oc=5",
-   "source": "読売新聞",
-   "summary": "高速バス予約サイト、クレジットカード情報６９４９件漏えいか…サイトプログラム改ざんされる 読売新聞",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T05:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "b052103385d2bbcf",
-   "title": "JR東日本のコード決済「teppay」が20%還元キャンペーン モバイルSuicaあれば新アプリ不要",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1ek11VlVVYW9mVkd0cmsydzhMeVhXSEdnZVVGUVhHSTZxTEd4bERLa2REa3Uyam03cElwa3lnVHFUNTZILUlrU2VvejVIZDk3cFVySW00U1QzNUh5SEUxVks4VDZNLXdWbEhaUA?oc=5",
-   "source": "日本経済新聞",
-   "summary": "JR東日本のコード決済「teppay」が20%還元キャンペーン モバイルSuicaあれば新アプリ不要 日本経済新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T04:00+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "b3de4aebefd5abec",
-   "title": "【子どもの電子マネー】必要な時に都度チャージするから総額が曖昧……「使いすぎ」防ぐ管理方法は？｜STORY (magacol)",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1VkQk5zYk5QWnh1cVdBWkk1Slh2a3ZJcnJWaDE2ZEtaQUxCZHNTWFdXZndQWmRpSTRZMXZrYWhaMl9qalhYLUdQNnkyMlZpNU92N2ZGUFowcmVUSW1ZVFdFWDhxUmNVR2VBZTQ2aGdHSjZmTmZ0NWVVRTZHWUlhMEVDTkphMXhaUkc5MTh3?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "【子どもの電子マネー】必要な時に都度チャージするから総額が曖昧……「使いすぎ」防ぐ管理方法は？｜STORY (magacol) Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-03T20:30+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
   }
  ]
 }
