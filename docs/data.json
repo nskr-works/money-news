@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:09+09:00",
+ "updated_at": "2027-01-02T00:59+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,19 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "7829f9f37ed199c6",
+   "title": "ドコモ、「第103回箱根駅伝」で通信対策強化 5G設備を増強、d払いでの応援施策も",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html",
+   "source": "ケータイWatch",
+   "summary": "NTTドコモは、2027年1月2日・3日に開催される「第103回箱根駅伝」において、沿道で観戦する利用者や大会関係者の快適な通信環境を確保するため、通信ネットワークの対策を強化する。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2027-01-02T00:00+09:00",
+   "via": "ケータイWatch"
+  },
   {
    "id": "381ed6ee2ebb3c3f",
    "title": "【PayPayポイント】PayPay以外の支払いでも貯まる！JCBが2027年夏から新サービス対応へ",
@@ -162,6 +175,19 @@
    "via": "ケータイWatch"
   },
   {
+   "id": "9fbab9af50b06883",
+   "title": "無印良品の情報流出、クレカ情報もアクセスされた可能性 109万件 ネットストアの利用者も該当「深くお詫び申し上げます」",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTDFoRHY2M3Jxd1JFNEtKVHhNem9hSml6RC1iMWVmX3hBRnVJOE01Z2NQaUpPVWlwS3p6NjE3Ujg2TUt6RUZqd284TS1SNm1nMmpRbjZINVg5MkNnYXhBTUxTazc2cFg2TmV5Wjl5QUVmSW1URklaMnVIM2R0SVVBeDQ4T2Q?oc=5",
+   "source": "山陽新聞",
+   "summary": "無印良品の情報流出、クレカ情報もアクセスされた可能性 109万件 ネットストアの利用者も該当「深くお詫び申し上げます」 山陽新聞",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T05:36+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "76f3b1c6dede5843",
    "title": "京都市の社寺で導入相次ぐ「さい銭のキャッシュレス決済」 さい銭全体に占める割合、意外にも…",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4MnJrZVBlNTRQMkhwazhtN2xoTFJRdU9QbUg5alctd2RCSDI5ektqdmx3dWJuMjh0QmZjbldjbHp5Wk1LNUZXdTFXbkpGWTJ3WFoydVZUQWU?oc=5",
@@ -215,6 +241,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "41679cb259dbe99b",
+   "title": "初詣のお賽銭、「キャッシュレス」だと意味が変わる？ 神社が回答「納め方にとらわれず」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSDBBY0ZKTS1zUU5tT25Ga0EyWmRKYloxMlVoRFdHSFFWQVk5SEpWR2NWa1JxdE1TWFVJUDlwUmw2V3RSSmxLZW9PMUVBM0U1YVNobWVYOGw5MEVPamxV?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "summary": "初詣のお賽銭、「キャッシュレス」だと意味が変わる？ 神社が回答「納め方にとらわれず」 千葉テレビ放送株式会社",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-31T14:22+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
    "id": "07ac34ffd41c3ded",
    "title": "お賽銭で「1円」はNG？ 「キャッシュレス」だと意味が変わる？ 神社に聞いた、収め方の移り変わりと課題（Hint-Pot）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pQlBGZDB2SGdwLW9YSE9reF95OFlUMzNhdEZDU1laSGk3R3hnZlVCZS1HdjNSS1R0VC0xanpGTnhGRkRVWnRCV1d4VlhDRDRlZm1KaVNHZV9KejJqUktGQ2RrX0tQM3RWOXMzTVE1Y3hrLWgtYnNYSC1JVlFpRUE?oc=5",
@@ -240,6 +279,19 @@
    "type": "news",
    "published": "2026-12-31T14:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "8141f501277439a8",
+   "title": "アメックス、プラチナ・カード会員向けに「ALL Accor」ゴールドステータスの特典を開始",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wSklRcXVoQm9sZHVCVV9mLVFyWXp0Q1BQMVhTaDJYd3ZVbkpTRkk5RjZWSmhBVEdRejVaaUVoUW92R2RfYU50dWFzVHU2Qm01Q1kwYmN5MA?oc=5",
+   "source": "TRAICY（トライシー）",
+   "summary": "アメックス、プラチナ・カード会員向けに「ALL Accor」ゴールドステータスの特典を開始 TRAICY（トライシー）",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-31T12:18+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "a15789303645b35c",
@@ -39769,58 +39821,6 @@
    "type": "news",
    "published": "2026-11-04T19:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "e6a7c3c830f28676",
-   "title": "【写真・画像】TVアニメ『チェンソーマン』のデンジたちが電子マネー対応キーホルダー「きゃらぺいっ！」に登場 1枚目",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSnBZaTYwc3FFT0s3dExPcDFaR0tQRENueXF0NU5nbENyUFpOR3dOcFlqdmpIMWxCRFIzTE1ma0RtbU8xZjNYV0hxUWZjVXdkT3k2eDhvU1g4dw?oc=5",
-   "source": "ABEMA TIMES",
-   "summary": "【写真・画像】TVアニメ『チェンソーマン』のデンジたちが電子マネー対応キーホルダー「きゃらぺいっ！」に登場 1枚目 ABEMA TIMES",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T19:00+09:00",
-   "via": "Googleニュース「タッチ決済・電子マネー」"
-  },
-  {
-   "id": "c24b2eee2bb0e374",
-   "title": "無印良品、クレカ「MUJI Card」カード番号全ケタ、約109万件漏えいか 不正アクセスで続報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ka2NOZUw0dU5nSmZTekdRajU4R1FaSFFodUo1OHZPRi0wZG1RTWR1X1NzQVRIaTdibUVlcjFGMm5pVjcwaU1TbFliek5sdE9KWVg0US1PRDJJNDNVQ0NFM0VVY3ZwZTRjSUE?oc=5",
-   "source": "ITmedia",
-   "summary": "無印良品、クレカ「MUJI Card」カード番号全ケタ、約109万件漏えいか 不正アクセスで続報 ITmedia",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T18:33+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "956a736cb781befa",
-   "title": "無印良品で新たに109万件の情報流出か クレジットカード番号の“全ての桁”も",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00SnJqRE55VHFsa3JhXzdYMmhBc2VlekFINEpwRjlobjdOX0F2MTFRT3FVWC1fSkdjeG5GMGJacjJ1N0RJNmJQR3FzZ1pvTkxleUwzMjd6MA?oc=5",
-   "source": "TBS NEWS DIG",
-   "summary": "無印良品で新たに109万件の情報流出か クレジットカード番号の“全ての桁”も TBS NEWS DIG",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T18:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "ce2677b17062dbe3",
-   "title": "「MUJI Card」、クレカ番号全桁など流出の恐れ 良品計画が追加発表",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fRHRmbWVoWG9tVzZQRmNrdVFCeUpQUGNhZVc1czAtZVgxQWpjOFRNaWdGTEl0NVRKRWhfSEFXY2xBSzRiOTdRb0luaWpSVENhTEE?oc=5",
-   "source": "CNET Japan",
-   "summary": "「MUJI Card」、クレカ番号全桁など流出の恐れ 良品計画が追加発表 CNET Japan",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T18:26+09:00",
-   "via": "Googleニュース「クレジットカード」"
   }
  ]
 }
