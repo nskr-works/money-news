@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:39+09:00",
+ "updated_at": "2027-01-01T11:05+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,98 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "48e7618152fc620e",
+   "title": "お年玉もキャッシュレス時代 PayPay送金2.5倍に（朝日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5laDJSdnY1ZnF4ZExyaGFaVmltanRRV09VakY3UldlTGUxVTdfMk5fWjJlQlY5MGgzc2xWTHloYXRZOFMweXhyaE1nUEt5YmRKSFR2UTRWaEV1bFQ2RzBuVVRYcXFJdTByTnBkSHhsRXQ1TVhrV1NKd0hlenVMTTg?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "お年玉もキャッシュレス時代 PayPay送金2.5倍に（朝日新聞） Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "code"
+   ],
+   "type": "news",
+   "published": "2027-01-01T09:00+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "2c72865dbaeb01eb",
+   "title": "インド、UPI決済アプリのシェア30％上限への対応を1年延期 PhonePeとGoogle Payに猶予",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnJoTGpKcjk4bExRM1hfZjRLLTN4RmRZaUY2MTdHR09icmdJb0hYMHd6MmFNR0pIZ2NDSWdXQ3ZLbkk4V1hpU3M5U2JMcGtCYXNSOEY2bnZlVDJSSHRjcUd3QjRKTGN2SU5Gai1sWk1ERGVRdE9BemR0MmxfeEk0akYwcE02aldKYzRLUFNQamhhNVR6X0FtTE5R?oc=5",
+   "source": "www.razonysaber.com",
+   "summary": "インド、UPI決済アプリのシェア30％上限への対応を1年延期 PhonePeとGoogle Payに猶予 www.razonysaber.com",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2027-01-01T08:13+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b81217cbc4c073b3",
+   "title": "キャッシュレス決済比率58.0％と46.3％の違い、日銀統計の読み方",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JS1Z0aGtzOXlvMURRbFdrZTNDNW12czVHSlBta2dUM2dLa1B3VlB3OHNqVmZoeUhYTnU3MmxLYXZQYTl5S0o4d3J1bGE0NE1o?oc=5",
+   "source": "Reinforz",
+   "summary": "キャッシュレス決済比率58.0％と46.3％の違い、日銀統計の読み方 Reinforz",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2027-01-01T08:13+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "6c1454226f6ecef0",
+   "title": "決済の先駆者から新たな可能性まで：2026年に最も読まれた記事",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNi1UcHd5cEVOLUFhOWlCd09VY01oQWlEWEdaaTB3ZVJCVHFjWjVwdGZUSW94aGtzN28wVXhySzVpQ2RYd1p0STdfM1ZseTJwbFZ3QVdtUjZyb0JFYjdaOTJWNWZYUmVKY1M1UGsyeFh6b21CRWpYNUFpYnFaekIzTElkbWliU3ltcUVKUGJ6M0JzMDFZVGg2bEFaRHU4ZE00YVE?oc=5",
+   "source": "Mastercard",
+   "summary": "決済の先駆者から新たな可能性まで：2026年に最も読まれた記事 Mastercard",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T06:48+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "b2fc0a5c94110d15",
+   "title": "新年に欠かせないお金のやり取りは「PayPay」で お賽銭やお年玉での活用広まる",
+   "link": "https://k-tai.watch.impress.co.jp/docs/news/2163818.html",
+   "source": "ケータイWatch",
+   "summary": "年末年始に欠かせないお賽銭やお年玉のやり取りで「PayPay」の活用が広まっている。全国100カ所の神社・寺院で「PayPay」によるお賽銭の支払いができるようになり、お年玉とみられる送金件数は2023年と2026年では約2.5倍となった。「PayPay」の「送る・受け取る」で利用できるお年玉向けのポチ袋デザインも登場している。",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2027-01-01T06:00+09:00",
+   "via": "ケータイWatch"
+  },
+  {
+   "id": "76f3b1c6dede5843",
+   "title": "京都市の社寺で導入相次ぐ「さい銭のキャッシュレス決済」 さい銭全体に占める割合、意外にも…",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4MnJrZVBlNTRQMkhwazhtN2xoTFJRdU9QbUg5alctd2RCSDI5ektqdmx3dWJuMjh0QmZjbldjbHp5Wk1LNUZXdTFXbkpGWTJ3WFoydVZUQWU?oc=5",
+   "source": "京都新聞デジタル",
+   "summary": "京都市の社寺で導入相次ぐ「さい銭のキャッシュレス決済」 さい銭全体に占める割合、意外にも… 京都新聞デジタル",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2027-01-01T04:30+09:00",
+   "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "9984c305c8df2605",
+   "title": "今回のテト（旧正月）期間中、不正利用の疑いのある銀行口座は、オンライン取引が停止される。",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3Jtdl9sb0dKdVlEbENzU2FDOGxxODVUYllMRkFwNlE2MDdPZFNUZXBfdTJpNUZCU2ItVGQ0Q25sTzdNMWdpbEdQeUluUURkbkM4bXk2SzRxMTJoVE9DZWROUThpRHpQR0ZLQmVVYlBQRzhRbG9EcnNqRmJNS0MwdWFOODQ4Zk5RYVFIeU9iUDJ0U3pUQjl3N3NLbE5KQXU1?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "今回のテト（旧正月）期間中、不正利用の疑いのある銀行口座は、オンライン取引が停止される。 Vietnam.vn",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T01:14+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "ebefec5f574bb0d4",
    "title": "VNPAYは、オンライン決済ゲートウェイ上で国境を越えたQRコード決済を実装しました。",
@@ -122,6 +214,19 @@
    "type": "news",
    "published": "2026-12-31T07:00+09:00",
    "via": "Googleニュース「キャッシュレス決済」"
+  },
+  {
+   "id": "f29955e89c420f65",
+   "title": "お年玉を電子マネーで渡すのはアリ？キャッシュレスで渡すときに気をつけておきたいこと (モダンリビング)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmdNQWI5R0c4dzVwTGkzOWgxQUFuQk5VYlhVek9EanNRU21EVXpFVzl2Ui0wbkxrdnJkMXhUdXgtNV93clhYcHE4OTlleTRxQUdsWUY3SGU2VHVNcmJZbUxSSm5SZWNteWJyS1BZaXk2Y3FtMW5BbzFFdzBXU296Sm9vVnRBZ2hIdWlKQmFR?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "お年玉を電子マネーで渡すのはアリ？キャッシュレスで渡すときに気をつけておきたいこと (モダンリビング) Yahoo!ニュース",
+   "categories": [
+    "cashless"
+   ],
+   "type": "news",
+   "published": "2026-12-30T21:00+09:00",
+   "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
    "id": "6f8767fa0a527844",
@@ -2340,6 +2445,19 @@
    "published": "2026-12-25T14:40+09:00",
    "company": "QOMPASS VOYAGE LIMITED",
    "via": "PR TIMES 新着（直接）"
+  },
+  {
+   "id": "046fb29b5a26e99e",
+   "title": "クレカ情報など5万件超が流出 セカスト通販 セキュリティーコードも（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2aWQ5RS16ZHJubXZnNWZmd21qR19wTkdJZkJ1bHdNWXZMdGVOb1V3TDVfOTdpYmU3U1BSSXRzU01WTUczVllnVkNTdFlDdjRnY29UZzFzS1N6bnd4dGhzZS1qaXlYdHhXbEoya0dnbnZKVHpjRDczOC1LcVFHMzQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "クレカ情報など5万件超が流出 セカスト通販 セキュリティーコードも（テレビ朝日系（ANN）） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T14:16+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "3d1b7553f6c78ca1",
@@ -39709,128 +39827,6 @@
    ],
    "type": "news",
    "published": "2026-11-04T13:48+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "027f054c937ee888",
-   "title": "プレスリリース：推し活AXプラットフォーム「win2win」、後払い決済サービス「atone（アトネ）」を導入クレジットカードがなくても全商品が翌月払いで購入可能に（PR TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93aXRJemx6bWxoUVU4VmQ2VWVDV09rNHNEck1ud2xuYU5HNnNka2FRMlNtSDJ4ajBUektGdF9DeDZmei1ZUlh0VjdlMnhMRXVwUkp2dlFSQnBDZW05ZVNha3huZ1Q5TVd1?oc=5",
-   "source": "毎日新聞",
-   "summary": "プレスリリース：推し活AXプラットフォーム「win2win」、後払い決済サービス「atone（アトネ）」を導入クレジットカードがなくても全商品が翌月払いで購入可能に（PR TIMES） 毎日新聞",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:23+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "14c1577d5a22bfca",
-   "title": "楽天ペイで「超トク還元祭」第2弾を開始 「全国どこでもクーポン」を先着50万人に限定配布",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/04/news067.html",
-   "source": "ITmedia Mobile",
-   "summary": "楽天ペイが「楽天ペイ超トク還元祭 第2弾」を12月25日まで実施。全国の店舗で、あらゆる商品に使用できる「全国どこでもクーポン」を先着50万人に限定配布する。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:22+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "5a5f29d3d4dfbb81",
-   "title": "楽天ペイ、全店舗で使えるクーポンを初配信 「超トク還元祭 第2弾」を開始",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2153464.html",
-   "source": "ケータイWatch",
-   "summary": "楽天ペイメントは4日、キャッシュレス決済「楽天ペイ」で「楽天ペイ 超トク還元祭 第2弾」を開始した。期間は12月25日まで。全国の対象加盟店で利用できる「全国どこでもクーポン」を初めて配信するほか、さまざまな企画で楽天ポイントを進呈する。",
-   "categories": [
-    "cashless",
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:03+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "4527ee8113ce00e9",
-   "title": "急な引っ越し経験者の約7割が資金確保に苦労！立地や間取りの妥協も？予期せぬ転居のリアルを調査",
-   "link": "https://prtimes.jp/main/html/rd/p/000000007.000164792.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社クレカリ] 株式会社クレカリ(https://crecari.com/)（所在地：東京都中央区、代表取締役：増田 貴彦）は、過去5年以内に予期せぬ理由で急な引っ越しをした経験がある男女を対象に、「突発的な退去・急な引っ越しにおける資...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-04T12:00+09:00",
-   "company": "株式会社クレカリ",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "2db2912836b25d2e",
-   "title": "PayPayが2026年第2四半期決算を発表、営業収益28％増の1181億円で通期予想を上方修正",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2153395.html",
-   "source": "ケータイWatch",
-   "summary": "PayPayは4日、2026年第2四半期の決算を発表した。コード決済の定着とグループ金融サービスの併用拡大に伴い、連結営業収益は前年同期比28％増の1181億1500万円に達した。好調な業績を受け、通期予想の2度目となる上方修正を実施した。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:37+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "9f3141185171bf60",
-   "title": "PayPay、セキュリティ対策は「万全を期すべく総点検している最中」と中山社長",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/04/news061.html",
-   "source": "ITmedia Mobile",
-   "summary": "相次ぐ不正アクセス被害を受け、決済国内最大手PayPayのセキュリティ対策方針に注目が集まる。同社はAI診断や規約改定など全社を挙げた総点検と継続的な監視体制を推進する。万が一被害に遭った場合は、60日以内の申請や警察への届け出などを条件に全額補償制度も整備している。",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:20+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "10e020c6eca9e79b",
-   "title": "クレカ乗車 西鉄の全路線バスで順次可能に 福岡都市圏",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pZzdNbVpEa25zSUFyNXBVN0k2Ykk3WXlmdmh4MEVJaHNNUVBibmhJNEhSdENHWVQxbTJ6RlFPU2lYY1YzNGo5QjdQTWZkRUxNQlZhTFRNOFg1MFI2djNR?oc=5",
-   "source": "NHKニュース",
-   "summary": "クレカ乗車 西鉄の全路線バスで順次可能に 福岡都市圏 NHKニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:16+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "522a4ff42b5b490a",
-   "title": "インタセクト、決済サービス「IntaPay」・免税還付サービス「InTaxFree」で国際的なセキュリティ基準「PCI DSS」に準拠",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZExmeDdUTDFzMmNBcUI4ZkJTMUNLSjhjbXEtbWtERnNEZ2lUbDFZdHVyRWVuVk0tcmxPRHZNYS1WdW9wUjAtZVhIQlM3YmQwMGVtQUlYa0t4TS1vVEwxV0ZrZDEtVlgtb0NSWGxjeEhGdVk?oc=5",
-   "source": "宮崎日日新聞",
-   "summary": "インタセクト、決済サービス「IntaPay」・免税還付サービス「InTaxFree」で国際的なセキュリティ基準「PCI DSS」に準拠 宮崎日日新聞",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-11-04T11:00+09:00",
-   "via": "Googleニュース「クレジットカード」",
-   "company": "インタセクト・コミュニケーションズ株式会社"
-  },
-  {
-   "id": "2137e541ee537c13",
-   "title": "サイバー攻撃もクレカで補償？ 法人カードには最高200万円の保険も（菊地崇仁）",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KUUF3bHBqYUJ1YXdRNjVseVJsVjZRc2czZzd2UGIya083VVNWY2hEYUFQZmVyQ25zSnpkcFI1S2E0V3BTRjc5a1pEdm1NZw?oc=5",
-   "source": "ポイ探ニュース",
-   "summary": "サイバー攻撃もクレカで補償？ 法人カードには最高200万円の保険も（菊地崇仁） ポイ探ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T11:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
