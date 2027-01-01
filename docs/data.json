@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:05+09:00",
+ "updated_at": "2027-01-01T17:52+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,46 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "381ed6ee2ebb3c3f",
+   "title": "【PayPayポイント】PayPay以外の支払いでも貯まる！JCBが2027年夏から新サービス対応へ",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94SFR2Nk1DaU9aMEhVWVRaN0NlMDI0UVNyaTFRTlNOVWF2QnVlakc2dWRLeDZiNUF0X3R2czBFX0dGdWpCbmJvVXBhN0Y1TzNVbHFr?oc=5",
+   "source": "DXマガジン",
+   "summary": "【PayPayポイント】PayPay以外の支払いでも貯まる！JCBが2027年夏から新サービス対応へ DXマガジン",
+   "categories": [
+    "code",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T17:43+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "df4b2696bf8343c4",
+   "title": "楽天ペイ、新春おみくじで最大1万ポイント 500円以上の決済などでもれなく当たる",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81SUhOdkEtMmpxQU1Bd1JRUndwRFNwanloNUdFcFFDTU9VTkp4V3RMUDBpd1NUTTNldmhHdmlyNThudjZMamVjSHc4VGdIUQ?oc=5",
+   "source": "ポイ探ニュース",
+   "summary": "楽天ペイ、新春おみくじで最大1万ポイント 500円以上の決済などでもれなく当たる ポイ探ニュース",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2027-01-01T15:27+09:00",
+   "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "466b30ce17f48f2f",
+   "title": "子どもたちの給食カード決済が失敗し、無料でチキンを渡した夫婦…全国から「応援消費」が殺到すると、夫婦がしたこと",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRWFFFU1dDR0VJNVNQOW9JREZvc2lXaTNjenNrY2FjaVBvejFIdHBVSVVsTnV2YWRvcDN5bWExR0Z6akp5NEh6Rll6N1JHUVJ0NkE?oc=5",
+   "source": "매일경제",
+   "summary": "子どもたちの給食カード決済が失敗し、無料でチキンを渡した夫婦…全国から「応援消費」が殺到すると、夫婦がしたこと 매일경제",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T14:07+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
   {
    "id": "48e7618152fc620e",
    "title": "お年玉もキャッシュレス時代 PayPay送金2.5倍に（朝日新聞）",
@@ -70,6 +110,19 @@
    "via": "Googleニュース「コード決済」"
   },
   {
+   "id": "73083460f58d5419",
+   "title": "元3-Dセキュア技術者、銀行は不正利用の責任をカード会員に転嫁したと語る",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYzdGSGxUTUExTnZVUERQMktnRDQ0dE5ULXRiZl9qOGtYaWxrN0V0OGI2RjkwUlpCZW1Gd0hxemw2Um1YdC1aS1Y4SUV2UG5XdlNYaHpXTnNzb0Fxd3R4QU02Y2lXNzFQZXAzTV9STEoyWndYSXh0b05qY0FzYVhqT0szUFdjX2JlOUhhUDlwWDY4ai1acXo1QUFfSGZWTGpINnFMclhVWWI5UGZieXZuNzZTY2tLS3BwVTNCY1ViYkU4QTQ2aDJoMA?oc=5",
+   "source": "news.lavx.hu",
+   "summary": "元3-Dセキュア技術者、銀行は不正利用の責任をカード会員に転嫁したと語る news.lavx.hu",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T07:16+09:00",
+   "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
    "id": "6c1454226f6ecef0",
    "title": "決済の先駆者から新たな可能性まで：2026年に最も読まれた記事",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNi1UcHd5cEVOLUFhOWlCd09VY01oQWlEWEdaaTB3ZVJCVHFjWjVwdGZUSW94aGtzN28wVXhySzVpQ2RYd1p0STdfM1ZseTJwbFZ3QVdtUjZyb0JFYjdaOTJWNWZYUmVKY1M1UGsyeFh6b21CRWpYNUFpYnFaekIzTElkbWliU3ltcUVKUGJ6M0JzMDFZVGg2bEFaRHU4ZE00YVE?oc=5",
@@ -81,6 +134,19 @@
    "type": "news",
    "published": "2027-01-01T06:48+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "5b333830c3861308",
+   "title": "【注目の裁判シリーズ1】「ライダーキック」苛烈な飛び蹴りも【大学生集団暴行死事件】若者6人による凄惨な暴行「全部出せ、全額」「クレジットカードもな」〈北海道江別市〉",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lczFSQnhlX0NqVUhpcHNNV0FvbTdScDdHX0hmWkZqNFZVY0IwcXpNY3c1Z1h5NlBiM1o1M19NVkZVT191czBBUVU2ODVMR193Z1FLcFJjOHJnRnpaX3pmTThLQVRlXzNVUFJKamZ5aDlUbVV5eWsxTmRIWFNDclE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "【注目の裁判シリーズ1】「ライダーキック」苛烈な飛び蹴りも【大学生集団暴行死事件】若者6人による凄惨な暴行「全部出せ、全額」「クレジットカードもな」〈北海道江別市〉 Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2027-01-01T06:30+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "b2fc0a5c94110d15",
@@ -216,6 +282,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "3306206517486a41",
+   "title": "ナッジ、メタプラネットとビットコイン還元のクレジットカードを計画",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NcV9nNV9VeHVsZkRlRHJEZDh1YmIyblBmVlRxNzNIUU5ySzZScmZYOExOSWYyaUhJaWJPeXJwTnR5NXZBRFJWZXo5OWlaeVVOVVA4QmNWMFlaN3lTTW5V0gFkQVVfeXFMUEl0aF95ZWUxa1VyMXBvSTdXWnRwNHp0RzdhRDQwc0FQYW5rNllXVExSR3lQQTdXQmctM3paVGw0WVNFS3NSN2E1X01mY1RMdjRpWDVPNDFjNUNnNkprUnRaNHZzSg?oc=5",
+   "source": "Infoseek",
+   "summary": "ナッジ、メタプラネットとビットコイン還元のクレジットカードを計画 Infoseek",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T23:47+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "f29955e89c420f65",
    "title": "お年玉を電子マネーで渡すのはアリ？キャッシュレスで渡すときに気をつけておきたいこと (モダンリビング)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmdNQWI5R0c4dzVwTGkzOWgxQUFuQk5VYlhVek9EanNRU21EVXpFVzl2Ui0wbkxrdnJkMXhUdXgtNV93clhYcHE4OTlleTRxQUdsWUY3SGU2VHVNcmJZbUxSSm5SZWNteWJyS1BZaXk2Y3FtMW5BbzFFdzBXU296Sm9vVnRBZ2hIdWlKQmFR?oc=5",
@@ -265,6 +344,19 @@
    ],
    "type": "news",
    "published": "2026-12-30T18:14+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "6fefe16ffc0b372c",
+   "title": "米5月消費者信用残高が予想外の減少、クレジットカード債務53億ドル減と2年ぶり大幅縮小",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GT1hnNmR6UHNKQVo0enRBMExlSnJBS2VMa2hjUk1BenZLU3FoY0RVMFZaUW44bUticmtVeG1LLVh6S3lsaFN2ZXJSSHBPcGlUTHptbkNWeWFCQ0VfLW9xQ3k4d1U5MG8weUpsOTNsbnJoWjNh?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "米5月消費者信用残高が予想外の減少、クレジットカード債務53億ドル減と2年ぶり大幅縮小 BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T17:51+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -357,6 +449,19 @@
    "type": "news",
    "published": "2026-12-30T11:21+09:00",
    "via": "Googleニュース「コード決済」"
+  },
+  {
+   "id": "9b99265eea7727b0",
+   "title": "ソフマップ、「PKSHA FAQ」への不正アクセスで顧客情報11万798件が漏洩 クレジットカード番号とみられる情報も14件",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2pjZ2hoRUpZSnZjdllnYmNYVjZnbjBCTjZYMXU0YXc0aENXTGRPcExiaFFJSnR5LXpkZERveGh1bW9iRmR4MFNzbmxpdmJWa0oxQkxYblBFbGhUdXpTQm5IQmh5ekFjTmxrbEZ4RTBJemxpaG4xbVo0MTBURlF5dExTTkJObVZuRHpacjVySUhfLTE3cGswMw?oc=5",
+   "source": "合同会社ロケットボーイズ",
+   "summary": "ソフマップ、「PKSHA FAQ」への不正アクセスで顧客情報11万798件が漏洩 クレジットカード番号とみられる情報も14件 合同会社ロケットボーイズ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-30T11:07+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "a398fc4afed7a01b",
@@ -541,6 +646,45 @@
    "type": "news",
    "published": "2026-12-30T00:15+09:00",
    "via": "Googleニュース「決済サービス・加盟店」"
+  },
+  {
+   "id": "87001148b6b90a5a",
+   "title": "小学館IDに不正侵入、228万人分の個人情報流出の恐れ クレカ情報は含まれず",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LYXZKQ2hQb0N3bnZDbk43NjdyZlh1NV9iWWJvWWdUQXdaQjZLVXc3OUFsZEF2WXRNdDA1dUVHcmwwS3l5b2NGRWdfTUJjZHlFb0NWdjg1UzkxNHNjSU43Z0tFbzhTeERwTlplajNIQzVRblps?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "小学館IDに不正侵入、228万人分の個人情報流出の恐れ クレカ情報は含まれず BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T23:25+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "e20e70ab1388b9a9",
+   "title": "メタプラネット、ビットコインが貯まるクレジットカードの事前登録を開始｜ナッジが発行、3月に予告した還元率1.6%は示さず",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFJVbXl0SmkzRGVqYVlBMEE4SjlwN1RXUGI4akliOUp2bF9aRkdBNlZoZUxHZ3NQeXpxM01wbnppV294azhBUS1YSEVwMFo0OHNMby13ZnlmUEV4MkhMcDJBT0FxZHl1TE5XR3pjMXViYlFJT0otaGN5UE80VEwyRnotaldlMEk4QXI3S05hQmlpZw?oc=5",
+   "source": "CRYPTO TIMES",
+   "summary": "メタプラネット、ビットコインが貯まるクレジットカードの事前登録を開始｜ナッジが発行、3月に予告した還元率1.6%は示さず CRYPTO TIMES",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T21:58+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "dae2880416356ffd",
+   "title": "メタプラネット、クレジットカードプラットフォームへ投資",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTEzU2ZNNjBGcUJTTHpwV1hfeHpuOHQwcS1qMTNVanFSRkdnejhaaUZZNThYek5UME4zOFVkaXhBUktJa3N4SlpBYlFXa2J4TkhNOWdDMDJKdHgzZ2hGbjF2eHdqM0V4VWNRTjcyVjJ2dUtYaFktM0hya3Y2TjBoV1ZMSHdnM3FiQlpZdkt1YmxkQ3B2R0E?oc=5",
+   "source": "Moomoo",
+   "summary": "メタプラネット、クレジットカードプラットフォームへ投資 Moomoo",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T20:15+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "a0e57dea3754e668",
@@ -820,6 +964,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "dfeacfc14dc74759",
+   "title": "確定申告の所得税は3月15日までに納付。クレジットカードは手数料がかかり、0円のスマホアプリとコンビニは納税額いくらまで使える？（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wOWhYbzZERHRoUFhCczdzT3VsS1Z2Y2VvcWFHaDBCbWthNUZVZVNrOUs3VThuX1NGRno3SzJCWHVWWl9Zbml6ZUU2QndJbHJQeWZwMUg0S2FoQ1hXYzc2ZHJEdklEVVd2QjVJaVBOWEJ1TVdXR3BmLWVZSkxBUGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "確定申告の所得税は3月15日までに納付。クレジットカードは手数料がかかり、0円のスマホアプリとコンビニは納税額いくらまで使える？（LIMO） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-29T09:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "527d6e1d5694b417",
    "title": "情報漏洩が止まらない今。クレジットカードの明細に「何だコレ？」と思った時、私が頼るのはAIエージェントだ【迷惑メール評論家の提言】",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qMEVHOGU5QkpNZjdKZFptQ0dPbi11MC02Z3A5a1hKbmRrZEFlVkF1MkRHYUY3bk40SjhHZ0dzOXNNdEZaVnlzWXZNM2ZKQzNMSkZEUFVmWdIBXEFVX3lxTE5kWndHN2YtZGl4Z3lTczM2azhtenlyS043eFRUOURzRi15X0l2NkhDY2VOYTloNDdHTnJtMFFNWUJLaEpkVXlpTjBqazVFbk1YU0EtRGVYTUJFZXJ3?oc=5",
@@ -913,6 +1070,19 @@
    "via": "Googleニュース「決済サービス・加盟店」"
   },
   {
+   "id": "e5d84c7b4ca14c78",
+   "title": "クレジットカードまたは銀行振込でライトコイン（LTC）を購入する",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXcGwydk1DZEpJNkNFQ3hsOXBVUGJhaUdoenZmLTBqUW9MOUU2aU5KUnk2YlNIUTJrbGhkTUF2aFhZc1dObnp6M09lbw?oc=5",
+   "source": "Bitcoin.com",
+   "summary": "クレジットカードまたは銀行振込でライトコイン（LTC）を購入する Bitcoin.com",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T20:16+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "16b8ee68f6517158",
    "title": "長野電鉄、改札でSuicaやクレカが使えるように 2027年3月20日から全線全駅で",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zMENjeUg3b3NuTldPOENfY0JHZXZYTGM1R1ItMFBqQ1BhMWx5RXRMQjRHU29qSXhTTEpaemxDTWdVdU5PQkxabGpMdm1fdG9xVWt5UUpidjJ5T25CVUd4Tkt1ZWU3U2tXeXA0aEpnbXY?oc=5",
@@ -952,6 +1122,20 @@
    "type": "news",
    "published": "2026-12-28T19:23+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "b6bf84388204a250",
+   "title": "家計の支払い、現金や振り込みなどは5年で月1万8048円減った。クレジットカードや電子マネーなどの支払いは月いくら増えた？",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRnRwQXljLUVpUXA2Ynh4X3JJRF9DZFJyLThGUWdEYnRvSnlGU3VUOVpseWN6d2g2RXNzNUgyS1dFeThPaDNHdFVYZ19yRnRFZnBhZUN6all3dVFSSlR0bTZRMUU0WDdmVERsU1ZlQlZKRnFUcmpLRDlxVXJ3Wnc?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "家計の支払い、現金や振り込みなどは5年で月1万8048円減った。クレジットカードや電子マネーなどの支払いは月いくら増えた？ Yahoo!ニュース",
+   "categories": [
+    "cashless",
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T18:33+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "2e7481a63ef07122",
@@ -1103,6 +1287,19 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NY2l2c25YTVF1Zk9paHlHejFOalBFR3kwLVZOQTlMVXNSeHZnM3Bpd2J4dExocjFwQ3VQVGVKclRBMUl5Y2dObVk5ZnRNOUtVYkdQMkhQT3hPUW5VNDY0RHRoVmFwSkk?oc=5",
    "source": "テクノエッジ TechnoEdge",
    "summary": "イオンネットスーパーが不正アクセスで12月26日から停止、影響範囲は調査中 クレジットカード情報は保持せず対象外 テクノエッジ TechnoEdge",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T15:10+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "2560f576d4079cfc",
+   "title": "イオンネットスーパーが不正アクセスで12月26日から停止、影響範囲は調査中 クレジットカード情報は保持せず対象外 1枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xMW91MEltMXhvT01XbWJ2VVJqRzFhcVhPTlYyd1YySXBvYUJGdzZXYU9WZUFaN0NlUFNzRVRLZnVNalVTVTNEUW4xME4xNHNLeG1aMmN2ZlJ4N3RjelBreDltMW11dXUzMkdsQnJBWXh6OEtn?oc=5",
+   "source": "テクノエッジ TechnoEdge",
+   "summary": "イオンネットスーパーが不正アクセスで12月26日から停止、影響範囲は調査中 クレジットカード情報は保持せず対象外 1枚目の写真・画像 テクノエッジ TechnoEdge",
    "categories": [
     "credit"
    ],
@@ -1469,6 +1666,19 @@
    "via": "Googleニュース「キャッシュレス決済」"
   },
   {
+   "id": "e98e7562c39b59f3",
+   "title": "エレクトロラックスの豪州オンラインショップにハッカー侵入、約1万8千人のクレジットカード情報が流出か",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uMVhLYVlpbEsxWmw5ekRINXFXc3hMa3JMSFpDcHl6MTU1SUdTc0xGdVJHYVQzU3EyLUlUSUl5N1gyVUxENEdnXzdncmFNTG9ROUZ1cHBRSkQtakZoVkVld0ZkZDlSd01WdFZodlgxZF92WHJW?oc=5",
+   "source": "BigGo ファイナンス",
+   "summary": "エレクトロラックスの豪州オンラインショップにハッカー侵入、約1万8千人のクレジットカード情報が流出か BigGo ファイナンス",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-28T00:05+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "dc4cd68a14a37fe1",
    "title": "税務証明書等の支払いでキャッシュレス決済が利用できます",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VOHNpZGxzLXhpV2lUVi03Tmd0anhBakhpSW9Rd05iZTJ0OXFxdWk0TEdLRXl3U0Q2RC1FY2VDeDVlN3JsR3pLTVVwVy05Qi1pR2VrUFBhdkp1UQ?oc=5",
@@ -1709,6 +1919,19 @@
    "via": "Googleニュース「タッチ決済・電子マネー」"
   },
   {
+   "id": "30c2b9dad61cd525",
+   "title": "最強の航空系クレジットカード10選！還元率やコスパ別おすすめを徹底比較",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84TnpnTEpaMWdlY0NxTnFTM25RbmJENzBkX1F6dDV2NS1QNlNvZDYtMk5ZWlpKS3FkTmNjb0g2NElmYzFEdENVaHp1clF6YUYzMzBIVVVNYWctUnRxNmhV?oc=5",
+   "source": "投資情報のフィスコ",
+   "summary": "最強の航空系クレジットカード10選！還元率やコスパ別おすすめを徹底比較 投資情報のフィスコ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-26T17:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
    "id": "bfdf5a4e7a257204",
    "title": "KFCで最大1,000ポイント、三井住友カードのタッチ決済で外れても10ポイント",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW5nd1l6S2JvZ0ZZQ2NOYlVoVDVXYVduaW13andRdkFmUkxlSzJGeTlqZkFpcDdGNUlhTEdZTlVlcWx0bDBYQVRST2I0Yk9EMGFucnpfc3AySFpSU1ViQS1xQmpydWF1UjBhOTZZT1lSeVh3LU8wS0gweG9fUEQ1bGNfU0tGZnFVOTVYRDFxT0tmRkNNWkpTQnQyelNfQQ?oc=5",
@@ -1720,6 +1943,19 @@
    "type": "news",
    "published": "2026-12-26T15:00+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "686cddb71a06c2fa",
+   "title": "U-NEXT HOLDINGS、SBI新生銀行＜8303＞傘下でクレジットカード・リース事業のUSEN FINANCIALを子会社化",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45cVBOeFByWkx5RkJ3X0xwdGtCSXoydzNsSUR2UkFsdnZEZ0hMbXl0bGQ3Y21jX1VXV0xvbDZyNHZpSEUydXc3eGxRNVJOdmtDZFpPcTF4bUR1SVFkYmpn?oc=5",
+   "source": "コトラ",
+   "summary": "U-NEXT HOLDINGS、SBI新生銀行＜8303＞傘下でクレジットカード・リース事業のUSEN FINANCIALを子会社化 コトラ",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-26T14:35+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "1c3b88cd599dd4b8",
@@ -1746,6 +1982,19 @@
    "type": "news",
    "published": "2026-12-26T12:10+09:00",
    "via": "Googleニュース「タッチ決済・電子マネー」"
+  },
+  {
+   "id": "331f62dba5482c4e",
+   "title": "日本旅行に要注意！帰国翌日にクレジットカードを不正利用される―台湾メディア",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkQwcnEtNkJmaV92UlVJS1JPOTZJNUNDbkxCT050aUZzcTZlcHFPZV8zZUU0S0puUUVxbko3ZlZQT29OMnduTDY4Vm9JcDM1YnRwUlNuY2RTLW1JR2ZuSXJiOEtJYTFLNlZIRFFScU5zWmNVenpzUEFrak03N2F5cG1HOFIyMjZBdERF0gGQAUFVX3lxTE5jMUZ2QlIyTFFVVGRGTk5pM3Axb2FwU1dXNmtXUGl1OU13T2MwV0lwanIwYWk4VEFKZUp6ZjJsOUZxNW5KX1Zad05DSWR4WnZUTDFMMmdrZ1hQbVBlRnFxQTRJU3pRbnU2SFBwT1p2d3NoUTFSb2V6OXd5ZGtzdjJqaEU3cjUtN3MtZGZqbVMwbQ?oc=5",
+   "source": "ｄメニューニュース",
+   "summary": "日本旅行に要注意！帰国翌日にクレジットカードを不正利用される―台湾メディア ｄメニューニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-26T12:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
   },
   {
    "id": "193b92b6b4d59cd9",
@@ -2007,6 +2256,19 @@
    ],
    "type": "news",
    "published": "2026-12-25T20:22+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
+  {
+   "id": "16536712adda524b",
+   "title": "セカンドリテイリング、クレカ情報など約5万件漏えい（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fYmRxTkFlcVRGYmpBMmphc0Jfa1JtOTVnZXVFZmxMNFFJSXFDb19kcC1ncHNURVhoWmUtOTZxX21id01GUkpkQXhnTzVFcHZaRldMRjhIM2puMl9KNkNIbDBEeUY4d2xGQzc3RE1BTHoyUnYtS19HMnRtUXBvZkE?oc=5",
+   "source": "Yahoo!ニュース",
+   "summary": "セカンドリテイリング、クレカ情報など約5万件漏えい（時事通信） Yahoo!ニュース",
+   "categories": [
+    "credit"
+   ],
+   "type": "news",
+   "published": "2026-12-25T20:00+09:00",
    "via": "Googleニュース「クレジットカード」"
   },
   {
@@ -39558,275 +39820,6 @@
    ],
    "type": "news",
    "published": "2026-11-04T17:37+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "0e49fd1139a75df0",
-   "title": "ネットプロテクションズ、「NP後払い」にクレジットカード決済を追加（日本ネット経済新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpTFhmRHBmaWlpWmE4VU5oWjVMS2pjQW12UGQ0S2xEZWlaTU84X2FpQXRHMFBJamEyb096R01za2hicXZPdVBzUFhQbG5IUUZPbktaRXRsSFhva0lLdzc5eFN5endLeFJyMVY2aGJlT2V1QnBoZVZHaFYtMEpZZTA?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ネットプロテクションズ、「NP後払い」にクレジットカード決済を追加（日本ネット経済新聞） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:30+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "641d656a884669f3",
-   "title": "PayPay、上期に7期連続増収増益 日常決済の「幹」からカード・銀行の「枝」へ送客加速 - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zN1dDNmdIRGFUcGM5N3RYcmJUV3JmWjlXQWgzbFdCMFpWX1duMXAzVXlXeFpvd1o3WnB4UGZfVGlDSUdtd25Mb2xBZVhPcExkVTNGQ1BscEZvUzQxVjZfOEtxaFI3VDlxbHNQOVpHY9IBaEFVX3lxTE1tZjN6dkg2YThMZmpueDk2b1RDa28tSlh3Tkt0VmpPbmNCalhqeUlubHVOaXdzb18yOHpTcTVfWldUaGVpcmo2WXMyX05LMmwwTUE4SmU0ZUVNRE1vbl9COXNuMHhmMXd3?oc=5",
-   "source": "ITmedia",
-   "summary": "PayPay、上期に7期連続増収増益 日常決済の「幹」からカード・銀行の「枝」へ送客加速 - ITmedia Mobile ITmedia",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:17+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "2c1b8fdd045992ce",
-   "title": "PayPay、上期に7期連続増収増益 日常決済の「幹」からカード・銀行の「枝」へ送客加速",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/04/news084.html",
-   "source": "ITmedia Mobile",
-   "summary": "PayPayの2026年度上期決算は営業収益が前年同期比28％増の2279億円と好調で、通期予想を再度上方修正した。コード決済で約70％の圧倒的シェアを誇る決済基盤を「幹」とし、カードや銀行、証券といった金融の「枝」へ送客する戦略が結実している。Suicaのコード決済「teppay」の登場は歓迎する姿勢を示した。",
-   "categories": [
-    "cashless",
-    "code",
-    "psp"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:17+09:00",
-   "via": "ITmedia Mobile"
-  },
-  {
-   "id": "9060a053aa41dd24",
-   "title": "【ファイブスター×松井証券】クレカ積立のポイント増量キャンペーンを開催 「TOBハンター」など対象投信にて買付・保有のダブルで還元",
-   "link": "https://prtimes.jp/main/html/rd/p/000000301.000114007.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[松井証券株式会社] 松井証券株式会社（本社：東京都千代田区、代表取締役 社長執行役員：和里田 聰、以下「当社」）は、2026年11月2日(月)より、ファイブスター投信投資顧問株式会社（以下「ファイブスター」）が運用する5銘柄を対...",
-   "categories": [
-    "credit"
-   ],
-   "type": "release",
-   "published": "2026-11-04T17:15+09:00",
-   "company": "松井証券株式会社",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "297b72c0003248fd",
-   "title": "西鉄バス「クレカでタッチ決済」2028年度までに福岡都市圏すべての路線バスに導入へ（KBC九州朝日放送）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDaTRsdGRUQllTWjNwelppWWNVMlNnUG9XLUxsN3hqZUQ4S2VIR2FUNDVoTjdDWFRNWU53d2lSWHFzeWpUWGtlSGhYRWhMdkhVUUxpYzhVRHdNbFlVTFdmTHNJYnhWLXBZbi1xNkZXVDJLekc0Zmc5b2xJMDBLTm8?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "西鉄バス「クレカでタッチ決済」2028年度までに福岡都市圏すべての路線バスに導入へ（KBC九州朝日放送） Yahoo!ニュース",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:15+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "16bb9551465ce8c0",
-   "title": "決算:PayPay、7〜9月営業利益62%増 決済事業が好調",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FLV9RZy1BMGo5RUhqbm1GQmNPTVZSSnRqSkZTU1BxSVdPbmhQMlhtRGsxT0VTc0l0ekQxQmVlemVlRk40TU5OZlljempBdzBoVkFUY3lmdEZ2REp2SS12R19DLVNWMDJLUGRweQ?oc=5",
-   "source": "日本経済新聞",
-   "summary": "決算:PayPay、7〜9月営業利益62%増 決済事業が好調 日本経済新聞",
-   "categories": [
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:10+09:00",
-   "via": "日本経済新聞（Googleニュース経由）"
-  },
-  {
-   "id": "4e484a6bce861e25",
-   "title": "クレジットカードおすすめランキング【2026年11月最新】専門家が選ぶ人気の30枚を徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PNmhhOWFsRWhMMGZBQWZnSVgwSkdGRjh4RktGbVNHQXNKVWRHYUR3MFI0THhvQWtfQ2JHQkJrbW5HeE1xSXBQV2tWeHA0R08zZkJ6SFlpUnU?oc=5",
-   "source": "株探",
-   "summary": "クレジットカードおすすめランキング【2026年11月最新】専門家が選ぶ人気の30枚を徹底比較 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "63e8bd3c1a721efd",
-   "title": "年会費無料のクレジットカード【2026年11月】永年無料の最強おすすめクレカを比較",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wdHcwZVdKNzJpV2c4YlR2OW5XNnhxUWVaVDZwX3FxNmY4djNMZENud0w2eFdHOWt5YVYwYlQ5Mk5pWFJTV2hFLXFPZXdNZkY3TUR1emt5SFZ3cUtL?oc=5",
-   "source": "株探",
-   "summary": "年会費無料のクレジットカード【2026年11月】永年無料の最強おすすめクレカを比較 株探",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T17:00+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8dc327d36849afce",
-   "title": "西鉄バス「クレカでタッチ決済」2028年度までに福岡都市圏すべての路線バスに導入へ｜KBCニュース",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xSFp2Y0pJRVlXcDgzVWFWdGRuSEJhZVhwNVlxUWE5ei1qU3pPdE8tR1BmUDlINy1UcEJQMnZnS2swNXN3aWFtNGFTVGloUW5naFVmZHc1Q1FQTGN2SDZSYlVzZDhJWkFEdWlFODVR?oc=5",
-   "source": "KBC九州朝日放送",
-   "summary": "西鉄バス「クレカでタッチ決済」2028年度までに福岡都市圏すべての路線バスに導入へ｜KBCニュース KBC九州朝日放送",
-   "categories": [
-    "cashless",
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:53+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "8c22b2ac0851cadb",
-   "title": "ワークマン、メルマガ会員のアドレス最大１４５万件流出の可能性…氏名やクレカ情報などの流出は確認されず",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVDByVU40YkZVTGVIVlBHVTd0RmhuVk5wZnJlLWp5QjNKYnpIb0hQRGpZWmZTWndlNEk5QTIybFJFZnlZQXV2emtoTkJUVTRpTDlVbUM0STlDMkVZOXJRR3lIRDBYVWEyV2pNTHhSaEhGSVpreS1IX3BrNjJlbzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "ワークマン、メルマガ会員のアドレス最大１４５万件流出の可能性…氏名やクレカ情報などの流出は確認されず Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:48+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "9fbab9af50b06883",
-   "title": "無印良品の情報流出、クレカ情報もアクセスされた可能性 109万件 ネットストアの利用者も該当「深くお詫び申し上げます」",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oNEdnN1E3SGZiUnVXbWQxLXZ5TWVLRk5vbTdPVmlvUGxCTFQ2LVo4djh1Vm1yc0k4SkVpZ1RTbEdfREVNYkgwOVlSSFdnQ0FfNHNheHg1dnZHbjlPSGZJNW9mMXhwLVJXSjNWVzU5M0VFTUcxdU5iai1mdDRzbGM?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "無印良品の情報流出、クレカ情報もアクセスされた可能性 109万件 ネットストアの利用者も該当「深くお詫び申し上げます」 Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:45+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "01d87a6e80b3d63d",
-   "title": "「金利上昇時代の資金繰り新戦略」セミナーを大阪・新潟で開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000000099.000064450.html",
-   "source": "PR TIMES 新着（直接）",
-   "summary": "[株式会社トランザクション・メディア・ネットワークス] 電子決済サービスの株式会社トランザクション・メディア・ネットワークス（本社：東京都中央区、代表：大高 敦、以下TMN）は中小企業・個人事業主を対象とした無料セミナー「いますぐ取り組むべき 金利上昇時代の...",
-   "categories": [
-    "cashless"
-   ],
-   "type": "release",
-   "published": "2026-11-04T16:41+09:00",
-   "company": "株式会社トランザクション・メディア・ネットワークス",
-   "via": "PR TIMES 新着（直接）"
-  },
-  {
-   "id": "47e8253b4f69cfe6",
-   "title": "JR東日本、決済サービス「teppey」始動 オンラインショッピングにも利用可能（日本ネット経済新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56c3dpdTRaSklsZTljOFFIVjNnaTAyZkZOSWZKOU1SMHBrLUFESDFoaEhENXN1RWkxRlJvQU5JWl9JSVk4bDkwSXQ5ZWlzallTbEUzSlUwc2FqaElZVWtuY09ydEFrSUdSVnhhcUhQSHVqU2EzVzNyVkIyazhFcWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "JR東日本、決済サービス「teppey」始動 オンラインショッピングにも利用可能（日本ネット経済新聞） Yahoo!ニュース",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:30+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "71d3d37c41c9c852",
-   "title": "アソビダス、推し活AXプラットフォーム「win2win」に後払い決済サービス「atone」を導入",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hRGQtRDJHUWhDYVhuQ3pqX2VRcHlJNkY0M2swZHRUc2RYZHl6cXVZUkUzMUFZOEtSUmVBVnQxZDFEWDRpdTU1QmlzWDdTUXBSdm82dw?oc=5",
-   "source": "音楽業界総合情報サイト",
-   "summary": "アソビダス、推し活AXプラットフォーム「win2win」に後払い決済サービス「atone」を導入 音楽業界総合情報サイト",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T16:19+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "3626b334cfbf3c37",
-   "title": "DGグループのQRコード決済サービス「Cloud Pay Neo」、 東芝テックのタブレット・スマートフォン型セルフオーダーサービスに搭載",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VREZlRWZmaW9IUkpXLUk1U090ZmpWYVdWckdjT3UyWXJENlVFMnBzRnNJYXNlNXgzOEZWVTRHelBTUlZ4WTM2SDB3azRvUkJUYlRUQnNLako?oc=5",
-   "source": "株式会社デジタルガレージ（Digital Garage, Inc.）",
-   "summary": "DGグループのQRコード決済サービス「Cloud Pay Neo」、 東芝テックのタブレット・スマートフォン型セルフオーダーサービスに搭載 株式会社デジタルガレージ（Digital Garage, Inc.）",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T15:33+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "13a433f6c975d0c4",
-   "title": "デジタルガレージ[4819]：DGグループのQRコード決済サービス「Cloud Pay Neo」、東芝テックのタブレット・スマートフォン型セルフオーダーサービスに搭載 2026年11月4日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHVUaU91R3gtaTBsOGczV0VqeDR6RENKWUVRS3FWSU9taExleE1oRWRtYjBDc19KQWhCSU9fekR5X3lSdFJLQjEySm1FeHdoN2t3OXJhaHRwS2pEVjdabGMxMEw3bGc3MUtidzJ6TXFzLURhamtTVHZQaHhXVnBkWm5yRU9lQmo4ay1BaFItY08zaDF3LW9INXJuVkxpbEcyMlZvN1lwS0NYV1kxc0Z4eWVkdXFHYmZ3Vkw3QW5FeXNNM3BlR1YxYTdqM2o?oc=5",
-   "source": "日本経済新聞",
-   "summary": "デジタルガレージ[4819]：DGグループのQRコード決済サービス「Cloud Pay Neo」、東芝テックのタブレット・スマートフォン型セルフオーダーサービスに搭載 2026年11月4日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-   "categories": [
-    "cashless",
-    "code"
-   ],
-   "type": "news",
-   "published": "2026-11-04T15:30+09:00",
-   "via": "Googleニュース「決済サービス・加盟店」"
-  },
-  {
-   "id": "883749199a0dadef",
-   "title": "三菱UFJ、新デジタル銀行でキャッシュカード廃止へ スマホ決済でサイバー対策強化",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42UWpzazBBYkl2YkJzR1pxcEdLeU1IQ3F3ckFmcjVhVkU5XzFUdTNPeUpKNTMzN0NwbkdNYWpyUDBPc1hhcXRxV3h3LWVvRE1EQlYyMklJcDl6OVRtX1VJUHNjY3ZNMEo1Tkw1cUhSeVBhOFBx?oc=5",
-   "source": "BigGo ファイナンス",
-   "summary": "三菱UFJ、新デジタル銀行でキャッシュカード廃止へ スマホ決済でサイバー対策強化 BigGo ファイナンス",
-   "categories": [
-    "cashless"
-   ],
-   "type": "news",
-   "published": "2026-11-04T15:26+09:00",
-   "via": "Googleニュース「コード決済」"
-  },
-  {
-   "id": "d7ddc75ada9f46d7",
-   "title": "GMOペイメント、決済支援システムで「不正なユーザーによる行為」 「Vプリカ」69件漏えい、3件はセキュリティコードも",
-   "link": "https://www.itmedia.co.jp/news/article/2611/04/2000002850/",
-   "source": "ITmedia NEWS",
-   "summary": "3件は、クレジットカード番号に相当する「Vプリカ番号」（16桁）と、専用のセキュリティコード、有効期限、氏名がそろって盗み取られた可能性がある。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T14:35+09:00",
-   "via": "ITmedia NEWS"
-  },
-  {
-   "id": "77edd83cfd789d84",
-   "title": "NTTがマクラーレンF1チームとパートナーシップ締結、「F1グリッドで最もAIを自在に使うチームに」",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2153497.html",
-   "source": "ケータイWatch",
-   "summary": "NTTは、McLaren Racing（マクラーレン）と、2027年シーズンから複数年にわたりF1チーム「McLaren Mastercard Formula 1 Team」のオフィシャルパートナーとなることで合意した。",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T14:13+09:00",
-   "via": "ケータイWatch"
-  },
-  {
-   "id": "53366e7f61592a4d",
-   "title": "高速バス予約サイト「不正アクセス」でクレカ情報が約7000件漏えいか 不正利用の報告も 埼玉・志木市「平成エンタープライズ」",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44VklLTWpwQlZDb3pBQ1A1LXNuZkpTaHJIRlJ3UmhSaEtjZVpyc0FkZkRGRjRVSkRwQjJRdU11dzY4NGdFZzdGMUdDSEF4WlhOcy1JMlNtRFQyRFVadGNQQno0VGljX3ZJeHBtSHRfQ3daYjFJenQ0NUR1MEs?oc=5",
-   "source": "日テレNEWS NNN",
-   "summary": "高速バス予約サイト「不正アクセス」でクレカ情報が約7000件漏えいか 不正利用の報告も 埼玉・志木市「平成エンタープライズ」 日テレNEWS NNN",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T13:48+09:00",
    "via": "Googleニュース「クレジットカード」"
   }
  ]
