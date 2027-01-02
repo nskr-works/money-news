@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T17:25+09:00",
+ "updated_at": "2027-01-02T20:44+09:00",
  "collected_since": "2026-10-04T21:20+09:00",
  "categories": [
   {
@@ -29,6 +29,19 @@
  ],
  "topics": {},
  "items": [
+  {
+   "id": "bc21502aaa7332d8",
+   "title": "dカードは1月4日から0.5%還元に、d払い経由なら1%を維持",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejlXUDVsM3pmUjNrTmN2alBhWUs4Uy1CQ0ZxY01aLWQwQl9hOXZIdzdIZEhKRFZfVnZVNWFYNkxpUzlaUjJiUmUyc241Q05INXlwbDFtWTZ1MzFvc0dLbk9mYVF0ampSZEN1U2dyZG9ULWlWLXNFeGVQampNZDdvNUYyUHBQbDhBdzZ1V3JGaTFWNW5rUlE?oc=5",
+   "source": "オトクレ",
+   "summary": "dカードは1月4日から0.5%還元に、d払い経由なら1%を維持 オトクレ",
+   "categories": [
+    "code"
+   ],
+   "type": "news",
+   "published": "2027-01-02T18:00+09:00",
+   "via": "Googleニュース「クレジットカード」"
+  },
   {
    "id": "717a7c2d5a6ffd4b",
    "title": "秋田市、5つのスマホ決済で最大30％還元 併用で合計最大3万円相当、市外在住者も対象",
@@ -39803,19 +39816,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVFBpS0F0SjZUMjN6VlpUZ1dPWkFhX1RmODNUb093VUU4QUhtTFJSMjdYZWd5RGdZQzN0VmVMVmFSS3hLNnRXWVhSY1J5NURBUmx2VHFYM3Qxd3BGVTZVOEFSVDRoR19mN0tEZl9tV0puMm5FckJLRHRmekpyQ2M?oc=5",
    "source": "Yahoo!ニュース",
    "summary": "「デニーズ」で個人情報流出か パスワードやクレカ情報は含まれず 対象人数は確認中（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
-   "categories": [
-    "credit"
-   ],
-   "type": "news",
-   "published": "2026-11-04T19:20+09:00",
-   "via": "Googleニュース「クレジットカード」"
-  },
-  {
-   "id": "06e0c69182a04479",
-   "title": "「デニーズ」で個人情報流出か パスワードやクレカ情報は含まれず 対象人数は調査中（TBS NEWS DIG Powered by JNN）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsVFBpS0F0SjZUMjN6VlpUZ1dPWkFhX1RmODNUb093VUU4QUhtTFJSMjdYZWd5RGdZQzN0VmVMVmFSS3hLNnRXWVhSY1J5NURBUmx2VHFYM3Qxd3BGVTZVOEFSVDRoR19mN0tEZl9tV0puMm5FckJLRHRmekpyQ2M?oc=5",
-   "source": "Yahoo!ニュース",
-   "summary": "「デニーズ」で個人情報流出か パスワードやクレカ情報は含まれず 対象人数は調査中（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
    "categories": [
     "credit"
    ],
